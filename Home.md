@@ -13,8 +13,12 @@ It aims to share resources, reach consensus and encourage best practice in TMS r
 ### Training
 
 ### Study design
-<img src="https://tms-smart.info/images/tms-smart-compass-all-250px.png" alt="alt text" width="50px"> [TMS-SMART](https://tms-smart.info) 
+<img src="https://tms-smart.info/images/tms-smart-compass-all-250px.png" alt="alt text" width="50px"> [TMS-SMART](https://tms-smart.info)
 
 ### Good laboratory practice
 
+### Data formats
+NIBS-BIDS
+
 ### Data sharing
+Big TMS Data Collaboration
