@@ -10,7 +10,7 @@ It aims to share resources, reach consensus and encourage best practice in TMS r
 
 ### Ethics
 
-### Training
+### [Training](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Training)
 
 ### Study design
 <img src="https://tms-smart.info/images/tms-smart-compass-all-250px.png" alt="alt text" width="50px"> [TMS-SMART](https://tms-smart.info)
