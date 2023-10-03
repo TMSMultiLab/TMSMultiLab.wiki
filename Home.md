@@ -1,4 +1,4 @@
-Welcome to the TMS Multi-Lab wiki!
+# Welcome to the TMS Multi-Lab wiki!
 
 This resource is owned and maintained by researchers using TMS. 
 
