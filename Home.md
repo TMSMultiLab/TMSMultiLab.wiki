@@ -14,7 +14,7 @@ It aims to share resources, reach consensus and encourage best practice in TMS r
 
 ### Study design
 [TMS-SMART](https://tms-smart.info)
-file:///var/www/html/tms-smart.info/images/tms-smart-compass-all-250px.png
+https://tms-smart.info/images/tms-smart-compass-all-250px.png
 
 ### Good laboratory practice
 
