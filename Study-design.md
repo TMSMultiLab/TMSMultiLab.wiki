@@ -1,5 +1,3 @@
-# Designing a TMS study
-
 ## TMS protocols
 Many TMS protocols are available. Some general classifications are given here:
 
