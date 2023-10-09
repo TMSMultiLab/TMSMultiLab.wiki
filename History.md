@@ -1,3 +1,6 @@
+## Origins (2019-)
+The original idea was to design a [prospective TMS multi-lab study](https://docs.google.com/document/d/1vh9ozpYi55-aiHsRsvMdjIyfta2f4Ee1W5ebpnBwlZI/edit) on basic TMS methods. The 2020-2022 global pandemic then changed everyone's priorities.
+
 ## Phase 1 (2023-)
 Create a basic structure for the resources and to link and populate the pages with existing resources found elsewhere on the web.
 
