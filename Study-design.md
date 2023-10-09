@@ -1,6 +1,13 @@
 # Designing a TMS study
 
 ## TMS protocols
+Many TMS protocols are available. A general classification is given here:
+
+| On-line | Off-line |
+| --- | --- |
+| git status | List all new or modified files |
+| git diff | Show file differences that haven't been staged |
+
 ### Single-pulse
 ### Paired- or dual-pulse
 ### Triple- or quadri-pulse
