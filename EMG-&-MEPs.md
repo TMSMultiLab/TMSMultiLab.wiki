@@ -19,6 +19,7 @@ Low-frequency noise (e.g. movement of body and EMG cables) can be reduced with a
 
 High-frequency noise can be reduced with a 'low-pass' filter (e.g. <500Hz)
 
+### Electrical mains noise
 **Do not use a ~50Hz 'notch' filter!** The EMG signal and MEPs have a lot of information and energy in the ~25:250Hz range - you want to keep these frequencies.
 
 If you have a lot of ~50-60Hz electrical noise in your data you can/should:
