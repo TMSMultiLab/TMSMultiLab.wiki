@@ -8,7 +8,7 @@
 ### Patterned
 
 ## Safety & ethics
-Your TMS protocol may come with limits on the number, intensity and frequency of pulses that you can apply. See [Ethics & Safety](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Ethics-Safety).
+Your TMS protocol and local ethical approval may specify limits on the number, intensity and frequency of pulses that you can apply. See [Ethics & Safety](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Ethics-Safety).
 
 ## Trials, blocks & sessions
 
