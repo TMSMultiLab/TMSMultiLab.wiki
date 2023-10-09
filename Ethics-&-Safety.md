@@ -2,7 +2,7 @@
 
 ## International safety guidelines
 
-[rossi et al 2009; 2021]
+[Rossi et al. (2021)](https://doi.org/10.1016/j.clinph.2020.10.003)  (updated from [Rossi et al. (2009)](https://doi.org/10.1016/j.clinph.2009.08.016))
 
 ## Safety & risk assessment
 
