@@ -10,11 +10,13 @@ It aims to share resources, reach consensus and encourage best practice in TMS r
 
 ### [History](https://github.com/TMSMultiLab/TMSMultiLab/wiki/History)
 
-### [Ethics](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Ethics)
-
-### [Safety](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Safety)
+### [Ethics & Safety](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Ethics-Safety)
 
 ### [Training](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Training)
+
+### [Hardware](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hardware)
+
+### [Software](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Software)
 
 ### [Study design](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Study-design)
 
