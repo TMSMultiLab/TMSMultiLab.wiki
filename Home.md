@@ -6,14 +6,13 @@ It aims to share resources, reach consensus and encourage best practice in TMS r
 
 ## Index
 
-### Introduction
+### [Introduction](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Introduction)
 
-### Ethics
+### [Ethics](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Ethics)
 
 ### [Training](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Training)
 
-### Study design
-<img src="https://tms-smart.info/images/tms-smart-compass-all-250px.png" alt="alt text" width="50px"> [TMS-SMART](https://tms-smart.info)
+### [Study design](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Study-design)
 
 ### Good laboratory practice
 
@@ -22,3 +21,5 @@ NIBS-BIDS
 
 ### Data sharing
 Big TMS Data Collaboration
+
+### Meta-Analysis
