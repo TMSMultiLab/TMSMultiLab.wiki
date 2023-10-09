@@ -4,26 +4,24 @@ This resource is owned and maintained by researchers using TMS.
 
 It aims to share resources, reach consensus and encourage best practice in TMS research methods.
 
-## Index
+## [Introduction](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Introduction)
 
-### [Introduction](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Introduction)
+## [History](https://github.com/TMSMultiLab/TMSMultiLab/wiki/History)
 
-### [History](https://github.com/TMSMultiLab/TMSMultiLab/wiki/History)
+## [Ethics & Safety](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Ethics-&-Safety)
 
-### [Ethics & Safety](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Ethics-&-Safety)
+## [Training](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Training)
 
-### [Training](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Training)
+## [Hardware](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hardware)
 
-### [Hardware](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hardware)
+## [Software](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Software)
 
-### [Software](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Software)
+## [Study design](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Study-design)
 
-### [Study design](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Study-design)
+## [NeuroNavigation](https://github.com/TMSMultiLab/TMSMultiLab/wiki/NeuroNavigation)
 
-### [NeuroNavigation](https://github.com/TMSMultiLab/TMSMultiLab/wiki/NeuroNavigation)
+## [Thresholds](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Thresholds)
 
-### [Thresholds](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Thresholds)
+## [Data](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Data)
 
-### [Data](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Data)
-
-### [Meta-analysis](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meta-analysis)
+## [Meta-analysis](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meta-analysis)
