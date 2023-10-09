@@ -1,6 +1,11 @@
 # Designing a TMS study
 
 ## TMS protocols
+### Single-pulse
+### Paired- or dual-pulse
+### Triple- or quadri-pulse
+### Repetitive
+### Patterned
 
 ## Safety & ethics
 
