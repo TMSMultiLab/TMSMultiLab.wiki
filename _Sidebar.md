@@ -1,6 +1,6 @@
 ### [Introduction](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Introduction)
 ### [History](https://github.com/TMSMultiLab/TMSMultiLab/wiki/History)
-### [Ethics & Safety](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Ethics-Safety)
+### [Ethics & Safety](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Ethics-&-Safety)
 ### [Training](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Training)
 ### [Hardware](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hardware)
 ### [Software](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Software)
