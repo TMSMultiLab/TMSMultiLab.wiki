@@ -1,1 +1,17 @@
-Links and documents for TMS software
+# Positioning
+[StimTrack](https://doi.org/10.1016/j.jneumeth.2017.09.012)
+
+# Control
+[MAGIC, Saatlou et al. (2018)](https://doi.org/10.1016/j.brs.2018.05.015)
+[MagPy, McNair (2017)](https://doi.org/10.1016/j.jneumeth.2016.11.006)
+[Sinclair et al. (2006)](https://doi.org/10.1016/j.jneumeth.2006.05.021)
+
+# Stimulation & Recording
+[BEST](https://doi.org/10.1016/j.brs.2021.11.017)
+
+# TMS-EEG
+[TESA](https://doi.org/10.1016/j.neuroimage.2016.10.031)
+[TMS-EEG](https://doi.org/10.3389/fncir.2016.00078)
+
+# Neurophysiology
+[Shirinpour et al. (2021)](https://doi.org/10.1016/j.brs.2021.09.004)
