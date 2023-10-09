@@ -1,12 +1,16 @@
-Welcome to the TMS MultiLab wiki.
-
+## Welcome to the TMS MultiLab wiki.
 These resource provide guidance and templates for setting up, running, analysing and publishing TMS experiments.
 
-The primary aims are to:
+## Aims:
 1. Encourage best practice
 2. Prevent duplication of work
 3. Pool resources
 4. Reach broader, more representative conclusions
 5. Improve the reproducibility, reliability and validity of TMS studies
 
-
+## Contributors
+When you contribute to this page, please:
+1. Add your name and general contributions to the 'History' page
+2. Follow the wiki's style and format wherever possible
+3. To link to resources, use [DOIs](https://www.doi.org/) wherever possible
+4. To link to people, use [ORCIDs](https://orcid.org/) wherever possible
