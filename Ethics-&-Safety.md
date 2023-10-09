@@ -2,6 +2,8 @@
 
 ## International safety guidelines
 
+[rossi et al 2009; 2021]
+
 ## Safety & risk assessment
 
 ## Side-effects
