@@ -20,6 +20,10 @@ It aims to share resources, reach consensus and encourage best practice in TMS r
 
 ### [Study design](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Study-design)
 
+### [NeuroNavigation](https://github.com/TMSMultiLab/TMSMultiLab/wiki/NeuroNavigation)
+
+### [Thresholds](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Thresholds)
+
 ### [Data](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Data)
 
 ### [Meta-analysis](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meta-analysis)
