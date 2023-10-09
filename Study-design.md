@@ -1,18 +1,19 @@
 # Designing a TMS study
 
 ## TMS protocols
-Many TMS protocols are available. A general classification is given here:
+Many TMS protocols are available. Some general classifications are given here:
 
-| On-line | Off-line |
+| Protocol | Description |
 | --- | --- |
-| git status | List all new or modified files |
-| git diff | Show file differences that haven't been staged |
-
-### Single-pulse
-### Paired- or dual-pulse
-### Triple- or quadri-pulse
-### Repetitive
-### Patterned
+| On-line | TMS while your primary data are collected / while the task is performed |
+| Off-line | TMS before and/or after your primary data are collected / not while the task is performed |
+| Single-pulse | TMS with one pulse at a time, typically with more than 5 seconds between pulses |
+| Paired- / dual-pulse | TMS with two pulses, usually with the same, short, time interval between pulses (usually <1000ms) |
+| Twin-coil | A form of paired- / dual-pulse TMS when the two pulses are delivered from different coils |
+| Triple- / Quadruple-pulse | Like paired- / dual-pulse, but three or four pulses from one or more coils |
+| Repetitive | TMS is delivered in sequences of (e.g.) five or more pulses at a fixed intensity and frequency |
+| Patterned | TMS is delivered in sequences of (e.g.) five or more pulses but the frequency, interval between pulses and intensity may vary |
+| Theta-burst | A form of patterned TMS in which bursts of triple-pulse TMS at 50Hz are separated by a gap of 150ms, giving 15 pulses per second. Variations exist. |
 
 ## Safety & ethics
 Your TMS protocol and local ethical approval may specify limits on the number, intensity and frequency of pulses that you can apply. See [Ethics & Safety](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Ethics-Safety).
