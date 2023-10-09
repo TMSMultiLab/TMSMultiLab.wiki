@@ -21,6 +21,15 @@ High-frequency noise can be reduced with a 'low-pass' filter (e.g. <500Hz)
 
 **Do not use a ~50Hz 'notch' filter!** The EMG signal and MEPs have a lot of information and energy in the ~25:250Hz range - you want to keep these frequencies.
 
+If you have a lot of ~50-60Hz electrical noise in your data you can/should:
+1. Check your electrodes have not dried out or detached; secure electrodes & cables
+2. Check for loose cable connections
+3. Avoid coils & loops in the cables (or on your participant's body)
+4. Move your participant away from sources of electrical noise (power points, power packs, appliances...)
+5. Improve the skin preparation (cleaning, abrading)
+6. Improve the insulation or use twisted-pair cables
+7. Check whether shoes/clothing is producing static..?
+
 For good definition of MEP onset, shape & amplitude, you should sample data at at least 2000Hz. 1000Hz is just about OK; 4000Hz is very good.
 
 ## Measuring
