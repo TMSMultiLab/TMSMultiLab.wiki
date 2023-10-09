@@ -14,12 +14,4 @@ It aims to share resources, reach consensus and encourage best practice in TMS r
 
 ### [Study design](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Study-design)
 
-### Good laboratory practice
-
-### Data formats
-NIBS-BIDS
-
-### Data sharing
-Big TMS Data Collaboration
-
-### Meta-Analysis
+### [Data](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Data)
