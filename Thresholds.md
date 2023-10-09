@@ -1,1 +1,1 @@
-Links and documents for setting thresholds in TMS
+Links and documents for measuring and using thresholds in TMS
