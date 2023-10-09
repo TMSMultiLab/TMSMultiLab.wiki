@@ -1,5 +1,3 @@
-# Hardware
-
 ## Manufacturers
 
 ## Machines
