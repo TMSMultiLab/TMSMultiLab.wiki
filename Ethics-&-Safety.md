@@ -2,6 +2,10 @@
 
 [Rossi et al. (2021)](https://doi.org/10.1016/j.clinph.2020.10.003)  (updated from [Rossi et al. (2009)](https://doi.org/10.1016/j.clinph.2009.08.016))
 
+## Participant screening questionnaires
+
+[Rossi et al. (2011)](https://doi.org/10.1016/j.clinph.2010.12.037) - an update to the 2009 guidance, with a screening questionnaire.
+
 ## Safety & risk assessment
 [ example risk assessment forms]
 
