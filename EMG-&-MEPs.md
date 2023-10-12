@@ -1,5 +1,7 @@
 # Electromyography (EMG)
 
+[on wikipedia](https://en.wikipedia.org/wiki/Electromyography)
+
 ## Published guidelines
 Friedlund & Caccioppo (1986) [Guidelines for human electromyographic research](https://doi.org/10.1111/j.1469-8986.1986.tb00676.x)
 
@@ -10,7 +12,9 @@ Friedlund & Caccioppo (1986) [Guidelines for human electromyographic research](h
 ## Consumables
 
 ## Electrode placement
-Good placement of electrodes ensures you get the best signal from the muscle(s) of interest. For surface EMG, an atlas like [Cram's Introduction to Surface Electromyography](https://www.abebooks.co.uk/servlet/SearchResults?kn=Cram%27s%20introduction%20to%20surface%20electromyography) is really useful. The image below is taken from this atlas, showing the first dorsal interosseus muscle:
+Good placement of electrodes ensures you get the best signal from the muscle(s) of interest. For surface EMG, an atlas like [Cram's Introduction to Surface Electromyography](https://www.abebooks.co.uk/servlet/SearchResults?kn=Cram%27s%20introduction%20to%20surface%20electromyography) is really useful.
+
+The image below is taken from this atlas, showing the first dorsal interosseus muscle:
 
 <img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/EMG/FDI_electrode_placement.png" alt="Placement of bipolar EMG electrodes on the FDI muscle" width="100px">
 
