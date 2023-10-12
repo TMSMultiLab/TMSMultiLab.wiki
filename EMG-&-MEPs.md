@@ -1,6 +1,8 @@
 # Electromyography (EMG)
+Background & tutorials
+[on Wikipedia](https://en.wikipedia.org/wiki/Electromyography)
 
-[on wikipedia](https://en.wikipedia.org/wiki/Electromyography)
+[from Delsys](https://www.delsys.com/downloads/TUTORIAL/semg-detection-and-recording.pdf)
 
 ## Published guidelines
 Friedlund & Caccioppo (1986) [Guidelines for human electromyographic research](https://doi.org/10.1111/j.1469-8986.1986.tb00676.x)
