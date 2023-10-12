@@ -7,7 +7,9 @@
 [Rossi et al. (2011)](https://doi.org/10.1016/j.clinph.2010.12.037) - an update to the 2009 guidance, with a screening questionnaire.
 
 ## Safety & risk assessment
-[ example risk assessment forms]
+[example risk assessment forms]
+
+[magnetic / noise warning signs](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Safety/TMSMultiLab_TMS_warning_signs.pdf)
 
 ## Side-effects
 [example side-effect recording forms]
