@@ -10,7 +10,8 @@ Friedlund & Caccioppo (1986) [Guidelines for human electromyographic research](h
 ## Consumables
 
 ## Electrode placement
-
+Good placement of electrodes ensures you get the best signal from the muscle(s) of interest. For surface EMG, an atlas like [Cram's Introduction to Surface Electromyography](https://www.abebooks.co.uk/servlet/SearchResults?kn=Cram%27s%20introduction%20to%20surface%20electromyography) is really useful. The image below is taken from this atlas, showing the first dorsal interosseus muscle:
+![Placement of bipolar EMG electrodes on the FDI muscle](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/EMG/FDI_electrode_placement.png)
 
 # Motor evoked potentials (MEPs)
 MEPs are used in TMS for setting the intensity of TMS & as an measure of the excitability of the motor system.
