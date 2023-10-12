@@ -13,6 +13,8 @@
 [example side-effect recording forms]
 
 ## Adverse events
-Not all adverse events of TMS are publishable (due to, e.g., editorial policy). A list of adverse events is provided here:
+Not all adverse events of TMS are publishable (due to, e.g., editorial policy).
+
+A list of adverse events is provided here:
 
 [Reader et al. (2017)](https://osf.io/maurc/): Three cases of presyncope and syncope in the early stages of TMS experiments.
