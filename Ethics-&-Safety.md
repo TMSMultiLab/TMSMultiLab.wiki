@@ -17,7 +17,7 @@ Screening Questionnaires: [Example #1](https://github.com/TMSMultiLab/TMSMultiLa
 
 Information Sheets: [Example #1](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Information_Sheet_1.odt) [Example #2](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Information_Sheet_2.odt) [Example #3]
 
-Consent Forms: [Example #1] [Example #2](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Consent_Form_2.odt) [Example #3]
+Consent Forms: [Example #1] [Example #2](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Consent_Form_2.odt) [Example #3](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Consent_Form_3.odt)
 
 ## Safety & risk assessment
 [example risk assessment forms]
