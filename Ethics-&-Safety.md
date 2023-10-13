@@ -4,6 +4,10 @@
 
 International Society for TMS [managing the risks](https://doi.org/10.1017/s1092852900018952) consensus statement
 
+## Umbrella 'Rules of Operation'
+The following was used as the generic 'Rules of Operation' for all TMS studies at the University of Reading, from 2011 (updated in 2014).
+[General Rules of Operation](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_General_Rules_of_Operation.odt)
+
 ## Protocol Approval
 [Example protocol form](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Protocol_Approval_Form.odt) used at the University of Reading, from ~2011. New TMS studies complete the form and receive go-ahead from a TMS Committee.
 
