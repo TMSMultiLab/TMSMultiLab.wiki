@@ -8,6 +8,18 @@ Background & tutorials
 [Presentation by David Groh](https://www.slideserve.com/huyen/electromyography-emg-instrumentation)
 
 ## Published guidelines
+The Consensus for Experimental Design in Electromyography (CEDE) project has produced very detailed guidance on EMG research, some of which may be of use to TMS researchers:
+
+[Single motor unit](https://doi.org/10.1016/j.jelekin.2022.102726), Martinez-Valdes et al. (2023)
+
+[High-density surface electromyography](https://doi.org/10.1016/j.jelekin.2022.102656), Gallina et al. (2022)
+
+[Terminology](https://doi.org/10.1016/j.jelekin.2021.102565), McManus et al. (2021)
+
+[Amplitude normalization](https://doi.org/10.1016/j.jelekin.2020.102438), Besomi et al. (2020)
+
+[Electrode selection](https://doi.org/10.1016/j.jelekin.2019.07.008), Besomi et al. (2019)
+
 Friedlund & Caccioppo (1986) [Guidelines for human electromyographic research](https://doi.org/10.1111/j.1469-8986.1986.tb00676.x)
 
 ## Hardware
