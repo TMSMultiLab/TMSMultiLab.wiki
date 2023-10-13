@@ -20,7 +20,7 @@ The Consensus for Experimental Design in Electromyography (CEDE) project has pro
 
 [Electrode selection](https://doi.org/10.1016/j.jelekin.2019.07.008), Besomi et al. (2019)
 
-
+<br/>
 Friedlund & Caccioppo (1986) [Guidelines for human electromyographic research](https://doi.org/10.1111/j.1469-8986.1986.tb00676.x)
 
 ## Hardware
