@@ -8,7 +8,7 @@ Background & tutorials
 [Presentation by David Groh](https://www.slideserve.com/huyen/electromyography-emg-instrumentation)
 
 ## Published guidelines
-The Consensus for Experimental Design in Electromyography (CEDE) project has produced very detailed guidance on EMG research, some of which may be of use to TMS researchers:
+The Consensus for Experimental Design in Electromyography (CEDE; [editorial](https://doi.org/10.1016/j.jelekin.2019.07.013) project has produced detailed guidance on EMG methods, some of which may be of use to TMS researchers:
 
 [Single motor unit](https://doi.org/10.1016/j.jelekin.2022.102726), Martinez-Valdes et al. (2023)
 
