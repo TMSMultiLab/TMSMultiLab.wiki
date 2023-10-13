@@ -4,6 +4,9 @@
 
 International Society for TMS [managing the risks](https://doi.org/10.1017/s1092852900018952) consensus statement
 
+## Protocol Approval
+[Example protocol form](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Protocol_Approval_Form.odt) used at the University of Reading, from ~2011. New TMS studies complete the form and receive go-ahead from a TMS Committee.
+
 ## Participant Screening, Information, and Consent forms
 
 [Rossi et al. (2011)](https://doi.org/10.1016/j.clinph.2010.12.037) - an update to the 2009 guidance, with a screening questionnaire.
