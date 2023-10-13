@@ -7,6 +7,7 @@
 ### [Study design](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Study-design)
 ### [NeuroNavigation](https://github.com/TMSMultiLab/TMSMultiLab/wiki/NeuroNavigation)
 ### [Thresholds](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Thresholds)
-### [EMG & MEPs](https://github.com/TMSMultiLab/TMSMultiLab/wiki/EMG-&-MEPs)
+### [EMG](https://github.com/TMSMultiLab/TMSMultiLab/wiki/EMG)
+### [MEPs](https://github.com/TMSMultiLab/TMSMultiLab/wiki/MEPs)
 ### [Data](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Data)
 ### [Meta-analysis](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meta-analysis)
