@@ -22,7 +22,9 @@ It aims to share resources, reach consensus and encourage best practice in TMS r
 
 ## [Thresholds](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Thresholds)
 
-## [EMG & MEPs](https://github.com/TMSMultiLab/TMSMultiLab/wiki/EMG-&-MEPs)
+## [EMG](https://github.com/TMSMultiLab/TMSMultiLab/wiki/EMG)
+
+## [MEPs](https://github.com/TMSMultiLab/TMSMultiLab/wiki/MEPs)
 
 ## [Data](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Data)
 
