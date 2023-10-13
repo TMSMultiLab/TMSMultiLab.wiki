@@ -13,7 +13,7 @@ International Society for TMS [managing the risks](https://doi.org/10.1017/s1092
 
 The following forms are taken from different UK institutions (#1, #2, #3) at different times. They are examples only and not necessarily recommendations.
 
-Screening Questionnaires: [Example #1](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Screening_Form_1.odt) [Example #2](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Screening_Form_2.odt) [Example #3]
+Screening Questionnaires: [Example #1](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Screening_Form_1.odt) [Example #2](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Screening_Form_2.odt) [Example #3a] [Example #3b](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Screening_Form_3_Additional_Information.odt)
 
 Information Sheets: [Example #1](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Information_Sheet_1.odt) [Example #2](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Information_Sheet_2.odt) [Example #3]
 
