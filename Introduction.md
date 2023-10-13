@@ -9,7 +9,7 @@ These resource provide guidance and templates for setting up, running, analysing
 5. Improve the reproducibility, reliability and validity of TMS studies
 
 ## Contributors
-When you contribute to this page, please:
+When you contribute to these resources, please:
 1. Add your name and general contributions to the 'History' page
 2. Follow the wiki's style and format wherever possible
 3. To link to resources, use [DOIs](https://www.doi.org/) wherever possible
