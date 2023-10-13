@@ -41,7 +41,7 @@ Search for high-quality [meta-analyses](https://github.com/TMSMultiLab/TMSMultiL
 TMS can produce loud impulse noises, as high as ~140dB, depending on distance from the ears - [example data](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_TMS_noise_levels.png).
 
 ### Somatosensory
-TMS on most parts of the head and body can induce cutaneous and deep sensation.
+TMS on most parts of the head and body can induce cutaneous and deep sensation in the tissue and stimulate nearby nerves, skeletal muscle and smooth muscle.
 
 ### Visual
 TMS near occipital cortex or retina can induce phosphenes.
