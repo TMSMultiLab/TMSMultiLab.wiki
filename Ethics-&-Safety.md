@@ -10,7 +10,7 @@ International Society for TMS [managing the risks](https://doi.org/10.1017/s1092
 
 [Example Screening Questionnaire 1](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Screening_Form_1.odt)
 
-[Example Screening Questionnaire 2]
+[Example Screening Questionnaire 2](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Screening_Form_2.odt)
 
 [Example Screening Questionnaire 3]
 
