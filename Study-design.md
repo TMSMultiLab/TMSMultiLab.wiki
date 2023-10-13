@@ -32,7 +32,7 @@ Slow repetitive pulse TMS: 10-30 minutes of stimulation at 1Hz, followed by an e
 Rapid repetitive pulse TMS (including theta-burst TMS): Small numbers of trials composed of high numbers of TMS pulses over a short time. Refer carefully to [Ethics & Safety](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Ethics-&-Safety) guidance.
 
 ## Power & sample size
-Depends entirely on your research question! Power and sample size are directly related to the effect-size that you are studying. Effect-sizes can be increased (and sample-sizes decreased) by decreasing the variability (standard deviation) of your measures.
+Depends entirely on your research question! Power and sample size are directly related to the effect-size that you are studying. Effect-sizes can be increased (and sample-sizes decreased) by decreasing the variability (standard deviation) of your measures both within- and between-participants.
 
 Search for high-quality [meta-analyses](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meta-analysis) on your research topic, then use statistical power calculators such as [G-Power](https://en.wikipedia.org/wiki/G*Power) or [Power and Sample Size .com](https://powerandsamplesize.com/)
 
