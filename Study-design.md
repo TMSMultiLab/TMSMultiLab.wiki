@@ -34,7 +34,7 @@ Rapid repetitive pulse TMS (including theta-burst TMS): Small numbers of trials 
 ## Power & sample size
 Depends entirely on your research question! Power and sample size are directly related to the effect-size that you are studying. Effect-sizes can be increased (and sample-sizes decreased) by decreasing the variability (standard deviation) of your measures.
 
-Search for high-quality [meta-analyses](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meta-analysis) on your research topic, then use statistical power calculators such as [G-Power](https://www.psychologie.hhu.de/arbeitsgruppen/allgemeine-psychologie-und-arbeitspsychologie/gpower) or [Power and Sample Size .com](https://powerandsamplesize.com/)
+Search for high-quality [meta-analyses](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meta-analysis) on your research topic, then use statistical power calculators such as [G-Power](https://en.wikipedia.org/wiki/G*Power) or [Power and Sample Size .com](https://powerandsamplesize.com/)
 
 ## Confounds
 ### Auditory
