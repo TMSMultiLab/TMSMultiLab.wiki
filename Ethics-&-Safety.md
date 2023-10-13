@@ -8,13 +8,15 @@ International Society for TMS [managing the risks](https://doi.org/10.1017/s1092
 
 [Rossi et al. (2011)](https://doi.org/10.1016/j.clinph.2010.12.037) - an update to the 2009 guidance, with a screening questionnaire.
 
-[Example Screening Questionnaire 1](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Screening_Form_1.odt)
+[Example Screening Questionnaire #1](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Screening_Form_1.odt)
 
-[Example Screening Questionnaire 2](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Screening_Form_2.odt)
+[Example Screening Questionnaire #2](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Screening_Form_2.odt)
 
 [Example Screening Questionnaire 3]
 
 ## Participant Information Sheets
+
+[Example Information Sheet #2](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Information_Sheet_2.odt)
 
 ## Participant Consent Forms
 
