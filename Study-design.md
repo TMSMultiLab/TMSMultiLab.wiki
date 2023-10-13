@@ -20,7 +20,16 @@ Your TMS protocol and local ethical approval may specify limits on the number, i
 
 ## Trials, blocks & sessions
 Depends massively on your research question(!), however, some suggestions:
-Single-pulse TMS: 30-60 trials per block; 6-60 blocks per session (max: 1800 pulses/day); 1-3 sessions per participant.
+
+### Online
+Single pulse TMS: 30-60 trials per block; 6-60 blocks per session (max: 1800 pulses/day).
+
+Rapid repetitive pulse TMS: 5 pulses per trial at 10-20Hz; 12-60 trials per block; 6-30 blocks per session (max: 1800 pulses/day).
+
+### Offline
+Slow repetitive pulse TMS: 10-30 minutes of stimulation at 1Hz, followed by an experimental task; 1-3 blocks per session (max: 1800 pulses/day).
+
+Rapid repetitive pulse TMS (including theta-burst TMS): Small numbers of trials composed of high numbers of TMS pulses over a short time. Refer carefully to [Ethics & Safety](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Ethics-&-Safety) guidance.
 
 ## Power & sample size
 Depends entirely on your research question! Power and sample size are directly related to the effect-size that you are studying. Effect-sizes can be increased (and sample-sizes decreased) by decreasing the variability (standard deviation) of your measures.
