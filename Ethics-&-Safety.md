@@ -12,9 +12,11 @@ Screening Questionnaires: [Example #1](https://github.com/TMSMultiLab/TMSMultiLa
 
 ## Participant Information Sheets
 
-[Example Information Sheet #2](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Information_Sheet_2.odt)
+Information Sheets: [Example #1] [Example #2](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Information_Sheet_2.odt) [Example #3]
 
 ## Participant Consent Forms
+
+Consent Forms: [Example #1] [Example #2] [Example #3]
 
 ## Safety & risk assessment
 [example risk assessment forms]
