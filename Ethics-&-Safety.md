@@ -13,7 +13,7 @@ International Society for TMS [managing the risks](https://doi.org/10.1017/s1092
 
 The following forms are taken from different UK institutions (#1, #2, #3) at different times. They are examples only and not necessarily recommendations.
 
-Screening Forms: [Example #1](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Screening_Form_1.odt); [Example #2](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Screening_Form_2.odt); Example #3: [Form](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Screening_Form_3.odt) [Additional](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Screening_Form_3_Additional_Information.odt) [Administration](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Screening_Form_3_Administration.odt) [Hazardous Drugs](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Screening_Form_3_Hazardous_Drugs.odt) [Follow-Up](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Screening_3_FollowUp.odt)
+Screening Forms: [Example #1](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Screening_Form_1.odt); [Example #2](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Screening_Form_2.odt); Example #3: [Form](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Screening_Form_3.odt) [Additional](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Screening_Form_3_Additional_Information.odt) [Administration](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Screening_Form_3_Administration.odt) [Hazardous Drugs](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Screening_Form_3_Hazardous_Drugs.odt)
 
 Information Sheets: [Example #1](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Information_Sheet_1.odt); [Example #2](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Information_Sheet_2.odt); [Example #3](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Information_Sheet_3.odt)
 
@@ -25,7 +25,7 @@ Consent Forms: [Example #1]; [Example #2](https://github.com/TMSMultiLab/TMSMult
 Risk Assessment Forms: [Example #1]; [Example #2]; [Example #3](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Risk_Assessment_3.odt)
 
 ## Side-effects
-[example side-effect recording forms]
+[Example #1] [Example #2] [Example #3](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Screening_3_FollowUp.odt)
 
 ## Adverse events
 Not all adverse events of TMS are publishable (due to, e.g., editorial policy).
