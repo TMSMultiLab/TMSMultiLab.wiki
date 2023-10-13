@@ -13,16 +13,16 @@ International Society for TMS [managing the risks](https://doi.org/10.1017/s1092
 
 The following forms are taken from different UK institutions (#1, #2, #3) at different times. They are examples only and not necessarily recommendations.
 
-Screening Questionnaires: [Example #1](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Screening_Form_1.odt) [Example #2](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Screening_Form_2.odt) [Example #3: Form](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Screening_Form_3.odt) [Example #3: Additional](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Screening_Form_3_Additional_Information.odt) [Example #3: Administration](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Screening_Form_3_Administration.odt)
+Screening Questionnaires: [Example #1](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Screening_Form_1.odt); [Example #2](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Screening_Form_2.odt); [Example #3: Form](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Screening_Form_3.odt) [Example #3: Additional](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Screening_Form_3_Additional_Information.odt) [Example #3: Administration](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Screening_Form_3_Administration.odt)
 
-Information Sheets: [Example #1](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Information_Sheet_1.odt) [Example #2](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Information_Sheet_2.odt) [Example #3](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Information_Sheet_3.odt)
+Information Sheets: [Example #1](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Information_Sheet_1.odt); [Example #2](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Information_Sheet_2.odt); [Example #3](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Information_Sheet_3.odt)
 
-Consent Forms: [Example #1] [Example #2](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Consent_Form_2.odt) [Example #3](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Consent_Form_3.odt)
+Consent Forms: [Example #1]; [Example #2](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Consent_Form_2.odt); [Example #3](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Consent_Form_3.odt)
 
 ## Safety & risk assessment
 [magnetic / noise warning signs](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Safety/TMSMultiLab_TMS_warning_signs.pdf)
 
-Risk Assessment Forms: [Example #1] [Example #2] [Example #3](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Risk_Assessment_3.odt)
+Risk Assessment Forms: [Example #1]; [Example #2]; [Example #3](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Risk_Assessment_3.odt)
 
 ## Side-effects
 [example side-effect recording forms]
