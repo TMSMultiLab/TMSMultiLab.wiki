@@ -49,6 +49,7 @@ If you have a lot of ~50-60Hz electrical noise in your data you can/should:
 5. Improve the skin preparation (cleaning, abrading)
 6. Improve the insulation or use twisted-pair cables
 7. Check whether shoes/clothing is producing static..?
+8. Avoid touching your participant and/or conducting electrical noise to their body
 
 For good definition of MEP onset, shape & amplitude, you should sample data at at least 2000Hz. 1000Hz is just about OK; 4000Hz is very good.
 
