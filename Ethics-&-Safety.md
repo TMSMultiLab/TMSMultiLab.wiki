@@ -14,6 +14,10 @@ International Society for TMS [managing the risks](https://doi.org/10.1017/s1092
 
 [Example Screening Questionnaire 3]
 
+## Participant Information Sheets
+
+## Participant Consent Forms
+
 ## Safety & risk assessment
 [example risk assessment forms]
 
