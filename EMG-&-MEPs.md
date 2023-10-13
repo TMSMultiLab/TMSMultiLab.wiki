@@ -39,7 +39,7 @@ Low-frequency noise (e.g. movement of body and EMG cables) can be reduced with a
 High-frequency noise can be reduced with a 'low-pass' filter (e.g. <500Hz)
 
 ### Electrical mains noise
-**Use ~50Hz 'notch' filters with caution!** The EMG signal and MEPs have a lot of information and energy in the ~25:250Hz range - you probably want to keep these frequencies. TMS will create large transients / artefacts / large MEPs - which can result in long 'ripple' effects in your data, produced by the filter, which can affect measurement of the MEP.
+**Do not use ~50Hz 'notch' filters!** (Or use with caution.) The EMG signal and MEPs have a lot of information and energy in the ~25:250Hz range - you probably want to keep these frequencies. TMS will create large transients / artefacts / large MEPs - which can result in long 'ripple' effects in your data, produced by the filter, which can affect measurement of the MEP.
 
 If you have a lot of ~50-60Hz electrical noise in your data you can/should:
 1. Check your electrodes have not dried out or detached; secure electrodes & cables
