@@ -16,7 +16,7 @@ Information Sheets: [Example #1] [Example #2](https://github.com/TMSMultiLab/TMS
 
 ## Participant Consent Forms
 
-Consent Forms: [Example #1] [Example #2] [Example #3]
+Consent Forms: [Example #1] [Example #2](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Consent_Form_2.odt) [Example #3]
 
 ## Safety & risk assessment
 [example risk assessment forms]
