@@ -19,14 +19,19 @@ Many TMS protocols are available. Some general classifications are given here:
 Your TMS protocol and local ethical approval may specify limits on the number, intensity and frequency of pulses that you can apply. See [Ethics & Safety](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Ethics-&-Safety).
 
 ## Trials, blocks & sessions
+Depends massively on your research question(!), however, some suggestions:
+Single-pulse TMS: 30-60 trials per block; 6-60 blocks per session (max: 1800 pulses/day); 1-3 sessions per participant.
 
 ## Power & sample size
+Depends entirely on your research question! Power and sample size are directly related to the effect-size that you are studying. Effect-sizes can be increased (and sample-sizes decreased) by decreasing the variability (standard deviation) of your measures.
 
 ## Confounds
 ### Auditory
-TMS can produce loud impulse noises, as high as ~140dB, depending on distance from the ears.
+TMS can produce loud impulse noises, as high as ~140dB, depending on distance from the ears - [example data](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_TMS_noise_levels.png).
+
 ### Somatosensory
 TMS on most parts of the head and body can induce cutaneous and deep sensation.
+
 ### Visual
 TMS near occipital cortex or retina can induce phosphenes
 
