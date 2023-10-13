@@ -9,11 +9,12 @@ These resource provide guidance and templates for setting up, running, analysing
 5. Improve the reproducibility, reliability and validity of TMS studies
 
 ## Contributors
-When you contribute to these resources, please:
+When you contribute to these resources, wherever possible, please:
 1. Add your name and general contributions to the 'History' page
-2. Follow the wiki's style and format wherever possible
-3. To link to resources, use [DOIs](https://www.doi.org/) wherever possible
-4. To link to people, use [ORCIDs](https://orcid.org/) wherever possible
-5. When pages become longer than ~2 screens or ~5 sub-sections, consider creating a new page using one of the major sub-sections
-6. Documents & code must be added to the repository (if you have permission to hold & share them), or linked-to on the web
-7. When posting documents, use non-proprietary (open; free) formats wherever possible
+2. Follow the wiki's style and format
+3. To link to resources, use [DOIs](https://www.doi.org/) 
+4. To link to people, use [ORCIDs](https://orcid.org/)
+5. To link to other resources, use permanent URLs
+6. When pages become longer than ~2 screens or ~5 sub-sections, consider creating a new page using one of the major sub-sections
+7. Documents & code must be added to the repository (if you have permission to hold & share them), or linked-to on the web
+8. When posting documents, use non-proprietary (open; free) formats
