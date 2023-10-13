@@ -2,9 +2,9 @@
 These resource provide guidance and templates for setting up, running, analysing and publishing TMS experiments.
 
 ## Aims:
-1. Encourage best practice
+1. Pool resources
 2. Prevent duplication of work
-3. Pool resources
+3. Encourage best practice
 4. Reach broader, more representative conclusions
 5. Improve the reproducibility, reliability and validity of TMS studies
 
