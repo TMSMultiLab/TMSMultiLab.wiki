@@ -15,6 +15,12 @@ Many TMS protocols are available. Some general classifications are given here:
 | Patterned | TMS is delivered in sequences of (e.g.) five or more pulses but the frequency, interval between pulses and intensity may vary |
 | Theta-burst | A form of patterned TMS in which bursts of triple-pulse TMS at 50Hz are separated by a gap of 150ms, giving 15 pulses per second. Variations exist. |
 
+## Non-invasive brain stimulation design schema
+The [NIBS-BIDS](https://github.com/GiacomoBert/NIBS-BIDS) extension project has devised a three-dimensional description of non-invasive brain stimulation studies:
+1. Online vs. Offline
+2. Continuous vs. Task-based
+3. Behaviour-only vs. Neuroimaging only vs. Behaviour+Neuroimaging
+
 ## Safety & ethics
 Your TMS protocol and local ethical approval may specify limits on the number, intensity and frequency of pulses that you can apply. See [Ethics & Safety](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Ethics-&-Safety).
 
