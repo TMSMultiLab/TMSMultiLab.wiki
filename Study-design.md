@@ -6,7 +6,7 @@ Many TMS protocols are available. Some general classifications are given here:
 | On-line | TMS while your primary data are collected / while the task is performed |
 | Off-line | TMS before and/or after your primary data are collected / not while the task is performed |
 | Single-pulse | TMS with one pulse at a time, typically with more than 5 seconds between pulses |
-| Thresholding | Usually single-pulse TMS at a range of intensities to find the lowest effective intensity |
+| Thresholding | Usually single-pulse TMS at a range of intensities to find the lowest effective intensity to produce a specific effect (e.g. a particular MEP amplitude) |
 | Mapping | Usually single-pulse TMS at a single intensity to find the optimal location to induce a specific effect (e.g., an MEP) |
 | Paired- / dual-pulse | TMS with two pulses, usually with the same, short, time interval between pulses (usually <1000ms) |
 | Twin-coil | A form of paired- / dual-pulse TMS when the two pulses are delivered from different coils |
