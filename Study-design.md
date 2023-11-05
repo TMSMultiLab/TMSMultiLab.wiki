@@ -14,7 +14,7 @@ Many TMS protocols are available. Some general classifications are given here:
 | Repetitive | TMS is delivered in sequences of (e.g.) five or more pulses at a fixed intensity and frequency |
 | Patterned | TMS is delivered in sequences of (e.g.) five or more pulses but the frequency, interval between pulses and intensity may vary |
 | Theta-burst | A form of patterned TMS in which bursts of triple-pulse TMS at 50Hz are separated by a gap of 150ms, giving 15 pulses per second. Variations exist. |
-| Plasticity | A number of protocols may lead to different kinds of short-term changes in the brain. Some of these have been called 'inhibitory' and others 'facilitatory' protocols, but experimental and participant factors may affect the protocol's effects. |
+| Plasticity | A number of protocols may lead to different kinds of short-term changes in the brain. Some of these have been called 'inhibitory' and others 'facilitatory' protocols, but experimental and participant factors may be important. |
 
 ## Non-invasive brain stimulation schema
 The [NIBS-BIDS](https://github.com/GiacomoBert/NIBS-BIDS) extension project has devised a three-dimensional description of non-invasive brain stimulation studies:
