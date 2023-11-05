@@ -32,3 +32,4 @@ For good definition of MEP onset, shape & amplitude, you should sample data at a
 ### Amplitude
 ### Latency
 ### Area under the curve
+### Model-based analysis
