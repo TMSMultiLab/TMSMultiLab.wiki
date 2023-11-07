@@ -32,12 +32,16 @@ For good definition of MEP onset, shape & amplitude, you should sample data at a
 
 ### Toolboxes
 [Harquel et al. (2016)](https://hal.archives-ouvertes.fr/hal-01390016)
+
 [Giridharan et al. (2019)](https://doi.org/10.3389/fninf.2019.00008)
 
 ### Amplitude
 ### Latency
 [Milardovich et al. (2023), DELMEP](https://github.com/connect2brain/delmep) (https://doi.org/10.1038/s41598-023-34801-9) - deep learning method in Python
+
 [Šoda et al. (2020)](https://doi.org/10.1109%2FACCESS.2020.3033075)
+
 [Bigoni et al. (2022)](https://doi.org/10.1088%2F1741-2552%2Fac636c)
+
 ### Area under the curve
 ### Model-based analysis
