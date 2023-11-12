@@ -46,7 +46,7 @@ Various methods of measuring MEP latency are available
 | DELMEP | [Milardovich et al. (2023)](https://doi.org/10.1038/s41598-023-34801-9) | [Github](https://github.com/connect2brain/delmep) | deep learning method in Python |
 | Absolute Hard Threshold Estimator, AHTE | [Šoda et al. (2020)](https://doi.org/10.1109%2FACCESS.2020.3033075) | | |
 | Squared Hard Threshold Estimator, SHTE | [Šoda et al. (2020)](https://doi.org/10.1109%2FACCESS.2020.3033075) | | |
-| | [Bigoni et al. (2022)](https://doi.org/10.1088%2F1741-2552%2Fac636c) | [GitHub](https://www.github.com/clovbig/MEP_latency)| |
+| | [Bigoni et al. (2022)](https://doi.org/10.1088%2F1741-2552%2Fac636c) | [GitHub](https://www.github.com/clovbig/MEP_latency)| Trims MEP to 10:50ms post-TMS<br>derivative up to first peak abs(max or min)<br>latency = first sample of longest segment with positive derivative|
 | | | | |
 
 ### Area under the curve
