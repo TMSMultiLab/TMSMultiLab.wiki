@@ -39,7 +39,11 @@ For good definition of MEP onset, shape & amplitude, you should sample data at a
 
 ### Latency
 
+Various methods of measuring MEP latency are available
 
+| Method | Reference | Details |
+| --- | --- | --- |
+|  |  |
 [Milardovich et al. (2023), DELMEP](https://github.com/connect2brain/delmep) (https://doi.org/10.1038/s41598-023-34801-9) - deep learning method in Python
 
 [Šoda et al. (2020)](https://doi.org/10.1109%2FACCESS.2020.3033075)
