@@ -39,7 +39,7 @@ For good definition of MEP onset, shape & amplitude, you should sample data at a
 
 ### Latency
 
-Various methods of measuring MEP latency are available
+Various automated methods of measuring MEP latency are available. The 'Ground Truth' remains manual estimation by expert observers.
 
 | Method | Citation | Resource | Details |
 | --- | --- | --- | --- |
@@ -48,7 +48,11 @@ Various methods of measuring MEP latency are available
 |Absolute Hard Threshold Estimator, AHTE|[Šoda et al. (2020)](https://doi.org/10.1109%2FACCESS.2020.3033075)||first sample in EMG after TMS which is more than 10% of the abs(max(EMG)) away from mean(EMG)|
 |Statistical measures|[Šoda et al. (2020)](https://doi.org/10.1109%2FACCESS.2020.3033075)||first sample in EMG after TMS above threshold*SD(differentiated(filtered(EMG))|
 |Squared Hard Threshold Estimator, SHTE|[Šoda et al. (2020)](https://doi.org/10.1109%2FACCESS.2020.3033075)||as AHTE, but square the EMG first|
-|||||
+||Tecuapetla-Trejo et al. (2021)|||
+||Kindred et al. (2021)|||
+||Sollmann et al. (2017)|||
+|SignalHunter|Souza et al. (2018)|find_latency.m|first sample >threshold.*SD(differentiated(moving average filtered(EMG))- minus (arbitrary) 'magic number'|
+||Rábago et al. (2009)|||
 
 ### Area under the curve
 ### Model-based analysis
