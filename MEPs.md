@@ -41,8 +41,8 @@ For good definition of MEP onset, shape & amplitude, you should sample data at a
 
 Various automated methods of measuring MEP latency are available. The 'Ground Truth' remains manual estimation by expert observers.
 
-| Method | Citation | Resource | Details | Latency= |
-| --- | --- | --- | --- |
+|Method|Citation|Resource|Details|Latency|
+|---|---|---|---|---|
 |DELMEP|[Milardovich et al. (2023)](https://doi.org/10.1038/s41598-023-34801-9)|[Github](https://github.com/connect2brain/delmep)|trimmed to 10:50ms post-TMS<br>smoothed with 9ms moving average<br>rectified<br>amplitude-normalised<br>deep learning perceptron network||
 ||[Bigoni et al. (2022)](https://doi.org/10.1088%2F1741-2552%2Fac636c)|[GitHub](https://www.github.com/clovbig/MEP_latency)|reject EMG with >25uV|first sample of the longest segment with a consecutive sequence of positive derivatives in the differentiated(abs(up to first peak)) between 10 and 50ms after TMS|
 |Absolute Hard Threshold Estimator, AHTE|[Šoda et al. (2020)](https://doi.org/10.1109%2FACCESS.2020.3033075)|||first sample in EMG after TMS which is more than 10% of the abs(max(EMG)) away from mean(EMG) minus (arbitrary) 'magic number'||
