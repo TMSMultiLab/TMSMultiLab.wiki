@@ -42,7 +42,7 @@ For good definition of MEP onset, shape & amplitude, you should sample data at a
 Various methods of measuring MEP latency are available
 
 | Method | Citation | Resource | Details |
-| --- | --- | --- |
+| --- | --- | --- | --- |
 | DELMEP | [Milardovich et al. (2023)](https://doi.org/10.1038/s41598-023-34801-9) | [Github](https://github.com/connect2brain/delmep) |
  deep learning method in Python |
 
