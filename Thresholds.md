@@ -3,6 +3,8 @@
 ## Active motor threshold
 ### Isometric contraction
 ### Natural movement
+Holmes et al. (under review) recently found that motor thresholds during natural movement (a manual dexterity pegboard task) were just 61% of the standard resting motor threshold.
+
 ## Phosphene threshold
 
 # Threshold algorithms
