@@ -1,3 +1,6 @@
+## Guidance
+12 recommendations for study design are provided by [Bergmann & Hartwigsen (2021)](https://doi.org/10.1162/jocn_a_01591)
+
 ## TMS protocols
 Many TMS protocols are available. Some general classifications are given here:
 
