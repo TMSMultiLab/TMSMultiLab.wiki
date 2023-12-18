@@ -31,3 +31,5 @@ Our other web locations are: [Twitter/X](https://twitter.com/TMSMultiLab)
 ## [Data](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Data)
 
 ## [Meta-analysis](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meta-analysis)
+
+## [Teaching](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Teaching)
