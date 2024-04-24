@@ -11,7 +11,7 @@ Your hardware may come with some pre-set ranges for hardware filtering of EMG da
 
 Low-frequency noise (e.g. movement of body and EMG cables) can be reduced with a 'high-pass' filter (e.g., >1Hz)
 
-High-frequency noise can be reduced with a 'low-pass' filter (e.g. <500Hz)
+High-frequency noise can be reduced with a 'low-pass' filter (e.g. <1000Hz)
 
 ### Electrical mains noise
 **Do not use ~50Hz 'notch' filters!** (Or use with caution.) The EMG signal and MEPs have a lot of information and energy in the ~25:250Hz range - you probably want to keep these frequencies. TMS will create large transients / artefacts / large MEPs - which can result in long 'ripple' effects in your data, produced by the filter, which can affect measurement of the MEP.
