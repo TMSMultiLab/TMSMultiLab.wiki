@@ -1,6 +1,7 @@
 Links to and information about meetings focussed on TMS.
 
 TMS Workshop, University of Nottingham, April 25-26, 2024, organised by Stephen Jackson
+|---|---|---|---|---|
 | History and overview of TMS | John Rothwell |
 | Basic principles of Transcranial Magnetic Stimulation | Sam Jacobs |
 | CED Application, control, acquisition, and analysis of TMS data | Simon Gray |
