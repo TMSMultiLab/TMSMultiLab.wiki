@@ -1,5 +1,5 @@
 # Motor evoked potentials (MEPs)
-MEPs are used in TMS for setting the intensity of TMS & as a measure of the excitability of the motor system.
+MEPs are used in TMS for setting the intensity of TMS & as a measure of the excitability of the motor pathways between the cortex and the muscle.
 
 ## Stimulation
 ### Cortical
