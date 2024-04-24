@@ -33,3 +33,7 @@ To contribute, you will need a github account, then you can request access and/o
 ## [Meta-analysis](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meta-analysis)
 
 ## [Teaching](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Teaching)
+
+## [Presentations](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Presentations)
+
+## [Meetings](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings)
