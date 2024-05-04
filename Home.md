@@ -24,6 +24,8 @@ To contribute, you will need a github account, then you can request access and/o
 
 ## [Thresholds](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Thresholds)
 
+## [Nerves & Muscles](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Nerves-&-Muscles)
+
 ## [EMG](https://github.com/TMSMultiLab/TMSMultiLab/wiki/EMG)
 
 ## [MEPs](https://github.com/TMSMultiLab/TMSMultiLab/wiki/MEPs)
