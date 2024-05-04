@@ -26,9 +26,21 @@ The Consensus for Experimental Design in Electromyography (CEDE; see this [edito
 
 ## Hardware
 
+### AD Instruments PowerLab (ADI)
+
+### BioPac
+
+### Cambridge Electronic Design (CED)
+
+### Delsys
+
 ## Software
 
+(none available?)
+
 ## Consumables
+
+For surface EMG: Abrasive pads, Alcohol wipes, (Disposable) electrodes
 
 ## Electrode placement
 Good placement of electrodes ensures you get the best signal from the muscle(s) of interest. For surface EMG, an atlas like [Cram's Introduction to Surface Electromyography](https://www.abebooks.co.uk/servlet/SearchResults?kn=Cram%27s%20introduction%20to%20surface%20electromyography) is really useful.
