@@ -20,13 +20,24 @@ Depending on the muscle, MEPs of 50uV amplitude may represent different portions
 Following Rossini et al. (1994), if 5 MEPs are detected out of a series of 10 TMS pulses, the threshold is recorded.
 
 ### Parameter estimation by sequential testing (PEST) methods
-MTAT 2.0
+PEST uses statistical methods to estimate a participant's threshold based on the available data. PEST may require fewer TMS pulses overall (and less time) than the relative frequency methods [citation needed]. Available approaches are:
 
-## Active motor threshold
+MTAT 2 - 
+
+QUEST - implemented in Matlab and PsychToolBox 3.
+
+
+## Active motor threshold (AMT)
+During muscle contraction and movement, motor thresholds will likely be (much) lower than while at rest.
+
 ### Isometric contraction
+Typically, participants are asked to maintain a steady contraction of a muscle or body part. This is often reported as 20% maximal voluntary contraction (20%MVC), or 10%. Compliance with this may be better if participants are allowed to view (and/or hear) the EMG activity on screen or speakers.
 
 ### Natural movement
 [Holmes et al. (2024)](https://doi.org/10.1152/jn.00369.2023) found that motor thresholds during natural movement (e.g. a manual dexterity pegboard task) were ~61% of the resting motor threshold. Active motor threshold depends on the active task, whether isometric contraction or natural movement.
+
+### Criterion
+MEPS >200uV peak-to-peak are often used for AMT.
 
 ## Phosphene threshold
 
@@ -34,13 +45,7 @@ MTAT 2.0
 ## Relative frequency
 ## Staircase methods
 
-# Threshold criteria
-## Visible twitch
-## >50 uV peak-to-peak
-## >200 uV peak-to-peak
-## Reportable phosphene
 ## 'Localiser' tasks
 ### Saccades
 ### Somatosensory cortex
 ### Cognitive tasks
-***
