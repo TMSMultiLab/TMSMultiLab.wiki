@@ -17,6 +17,8 @@ The following was used as the generic 'Rules of Operation' for all TMS studies a
 ## Participant Screening, Information, and Consent forms
 [Rossi et al. (2011)](https://doi.org/10.1016/j.clinph.2010.12.037) - an update to the 2009 guidance, with a screening questionnaire.
 
+[Keel et al. (2001)](https://doi.org/10.1016/s1388-2457(00)00518-6) - an early screening questionnaire.
+
 The following forms are taken from different UK institutions (#1, #2, #3) at different times. They are examples only and not necessarily recommendations.
 
 Screening Forms: [Example #1](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Screening_Form_1.odt); [Example #2](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Screening_Form_2.odt); Example #3: [Form](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Screening_Form_3.odt) [Additional](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Screening_Form_3_Additional_Information.odt) [Administration](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Screening_Form_3_Administration.odt) [Hazardous Drugs](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Screening_Form_3_Hazardous_Drugs.odt)
