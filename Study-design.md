@@ -11,6 +11,7 @@ Many TMS protocols are available. Some general classifications are given here:
 | Single-pulse | TMS with one pulse at a time, typically with more than 5 seconds between pulses |
 | Thresholding | Usually single-pulse TMS at a range of intensities to find the lowest effective intensity to produce a specific effect (e.g. a particular MEP amplitude) |
 | Mapping | Usually single-pulse TMS at a single intensity to find the optimal location to induce a specific effect (e.g., an MEP) |
+| Afferent conditioning | One or more electrical or magnetic stimuli are given to a peripheral nerve or skin location at one or more time intervals before a TMS over the motor cortex. Protocols include short- and long-latency afferent inhibition and facilitation (S/LAI/F) |
 | Paired- / dual-pulse | TMS with two pulses, usually with the same, short, time interval between pulses (usually <1000ms) |
 | Twin-coil | A form of paired- / dual-pulse TMS when the two pulses are delivered from different coils |
 | Triple- / Quadruple-pulse | Like paired- / dual-pulse, but three or four pulses from one or more coils |
