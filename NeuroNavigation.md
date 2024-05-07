@@ -12,8 +12,10 @@ Careful measurement of the location of anatomical landmarks in the 10-20 system 
 ## BrainSight
 
 ## BrainView
+[expert needed!]
 
 ## InVesalius
+[expert needed!]
 
 ## Softaxic
-
+[expert needed!]
