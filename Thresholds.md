@@ -2,7 +2,7 @@
 RMT can be measured in two main ways: using motor-evoked potentials ([MEPs](https://github.com/TMSMultiLab/TMSMultiLab/wiki/MEPs)) or visible twitches.
 
 ## MEPs
-Typically, the presence of a MEP in the electromyographic (EMG) signal above a certain peak-to-peak amplitude used to estimate RMT.
+Typically, the presence of a MEP in the electromyographic ([EMG](https://github.com/TMSMultiLab/TMSMultiLab/wiki/EMG)) signal above a certain peak-to-peak amplitude used to estimate RMT.
 
 ### Time-window
 A time-window of ~10 to 50 ms after TMS is often used for hand and forearm muscles. Muscles nearer the brain (eg, upper arm, shoulder, neck, face) will need an earlier time-window; muscles further from the brain (eg, legs) will need a later time-window.
