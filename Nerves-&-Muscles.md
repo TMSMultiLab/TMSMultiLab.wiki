@@ -13,3 +13,31 @@ Many TMS studies use the first dorsal interosseus (FDI) muscle, or other intrins
 | Tibial |  |  |  |  |
 | Sural |  |  |  |  |
 |  |  |  |  |  |
+
+1DI / FDI - first dorsal interosseus
+2DI - second dorsal interosseus
+3DI - third dorsal interosseus
+4DI - fourth dorsal interosseus
+ADM - abductor digiti minimi
+AP - 
+APB - abductor pollicis brevis
+APL - abductor pollicis longus
+BB - biceps brachii
+BR - brachioradialis
+ECR - extensor carpi radialis
+ECU - extensor carpi ulnaris
+EI - extensor indicis
+EPB - 
+FCR - flexor carpi radialis
+FDI - first dorsal interosseus
+FDL - 
+FDM - 
+FDP - 
+FDS - flexor digitorum superficialis
+FCU - flexor carpi ulnaris
+FDM - 
+FDP - 
+ODP
+OP - opponens pollens
+TB - triceps brachii
+TE - thenar eminence (APB, OP)
