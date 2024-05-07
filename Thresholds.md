@@ -1,7 +1,30 @@
 # Threshold types
-## Resting motor threshold
+
+## Resting motor threshold (RMT)
+### Measure
+Typically, the presence of a motor-evoked potential (MEP) in the electromyographic (EMG) signal above a certain peak-to-peak amplitude used to estimate RMT.
+
+In the absence of EMG, a visible twitch of the target muscle can be used instead. Since small MEPs are typically not visible, RMT from MEPs will typically be lower than from visible twitches [citation needed].
+
+### Window
+A time-window of ~10 to 50 ms after TMS is often used for hand and forearm muscles. Muscles nearer the brain (eg, upper arm, shoulder, neck, face) will need an earlier time-window; muscles further from the brain (eg, legs) will need a later time-window.
+
+### Criterion
+Typically, peak-to-peak EMG changes of >50uV (0.05mV) within the time-window are used to indicate the presence of an MEP.
+
+Depending on the quality of the recording (eg, signal-to-noise ratio), MEPs smaller than this can be visible; MEPs derived from average EMG traces can be visible at less than 50uV.
+
+Depending on the muscle, MEPs of 50uV amplitude may represent different portions of the input-output response curve.
+
+### Relative frequency method
+Following Rossini et al. (1994), if 5 MEPs are detected out of a series of 10 TMS pulses, the threshold is recorded.
+
+### Parameter estimation by sequential testing (PEST) methods
+MTAT 2.0
+
 ## Active motor threshold
 ### Isometric contraction
+
 ### Natural movement
 [Holmes et al. (2024)](https://doi.org/10.1152/jn.00369.2023) found that motor thresholds during natural movement (e.g. a manual dexterity pegboard task) were ~61% of the resting motor threshold. Active motor threshold depends on the active task, whether isometric contraction or natural movement.
 
@@ -20,3 +43,4 @@
 ### Saccades
 ### Somatosensory cortex
 ### Cognitive tasks
+***
