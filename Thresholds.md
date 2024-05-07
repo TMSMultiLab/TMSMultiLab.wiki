@@ -22,7 +22,7 @@ In the absence of EMG, a visible twitch of the target muscle can be used instead
 ## Threshold methods
 
 ### Relative frequency method
-Following Rossini et al. (1994), if 5 MEPs are detected out of a series of 10 TMS pulses, the threshold is recorded.
+Following Rossini et al. (1994), if 5 MEPs are detected out of a series of 10 TMS pulses, the threshold is recorded. From Rossini et al. (2015), 10 out of 20 TMS pulses is recommended. In practice, authors almost never report exactly how many pulses were used in assessing RMT. Personally (NPHolmes), we typically require 4, 5, or 6 MEPs out of a sequence of 10 (or 3 out of 5) to set threshold.
 
 ### Staircase, or Parameter estimation by sequential testing (PEST) methods
 PEST uses statistical methods to estimate a participant's threshold based on the available data. PEST may require fewer TMS pulses overall (and less time) than the relative frequency methods [citation needed]. Available approaches are:
