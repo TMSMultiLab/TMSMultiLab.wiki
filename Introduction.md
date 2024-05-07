@@ -10,7 +10,7 @@ These resource provide guidance and templates for setting up, running, analysing
 
 ## Contributors
 When you contribute to these resources, wherever possible, please:
-1. Add your name and general contributions to the 'History' page
+1. Add your name and general contributions to the [History](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMSMultiLab-History) page
 2. Follow the wiki's style and format
 3. To link to resources, use [DOIs](https://www.doi.org/) 
 4. To link to people, use [ORCIDs](https://orcid.org/)
