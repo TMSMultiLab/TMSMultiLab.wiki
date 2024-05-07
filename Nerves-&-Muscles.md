@@ -4,7 +4,7 @@ Many TMS studies use the first dorsal interosseus (FDI) muscle, or other intrins
 
 | Nerve | Spinal segments | Muscles innervated | Motor functions | Sensory functions | 
 | --- | --- | --- | --- | --- |
-| HAND |  |  |  |  |
+| HAND | C5:T1 |  |  |  |
 | Ulnar  | C8:T1 | FDI, 2-4DI, FCU, FDP, ODP, FDM, ADM, AP | The "Musician's nerve" | hand: D5, D4 (ulnar), palm (ulnar), back |
 | Median | C6:C7 (lateral), C8:T1 (medial) | FCR, PL, FDS, FDL, FDP, TE, OP, APB, FPB | The "Labourer's nerve" | hand: D1, D2, D3, D4 (radial), nail bed, palm (radial) |
 | Radial | C5:T1 | TB, BR, ECR, EDC, ECU, APL, EPB, EDL, EI |  | hand: back (radial half) |
@@ -24,6 +24,7 @@ APB - abductor pollicis brevis;
 APL - abductor pollicis longus;
 BB - biceps brachii;
 BR - brachioradialis;
+C - cervical spine;
 D1 - first digit (thumb);
 D2 - second digit (index);
 D3 - third digit (middle);
@@ -47,5 +48,6 @@ FDP - ;
 FPB - flexor pollicis brevis;
 ODP - ;
 OP - opponens pollens;
+T - thoracic spine;
 TB - triceps brachii;
 TE - thenar eminence (APB, OP);
