@@ -1,12 +1,10 @@
-# Threshold types
+# Resting motor threshold (RMT)
+RMT can be measured in two main ways: using motor-evoked potentials (MEPs) or visible twitches.
 
-## Resting motor threshold (RMT)
-### Measure
-Typically, the presence of a motor-evoked potential (MEP) in the electromyographic (EMG) signal above a certain peak-to-peak amplitude used to estimate RMT.
+## MEPs
+Typically, the presence of a  (MEP) in the electromyographic (EMG) signal above a certain peak-to-peak amplitude used to estimate RMT.
 
-In the absence of EMG, a visible twitch of the target muscle can be used instead. Since small MEPs are typically not visible, RMT from MEPs will typically be lower than from visible twitches [citation needed].
-
-### Window
+### Time-window
 A time-window of ~10 to 50 ms after TMS is often used for hand and forearm muscles. Muscles nearer the brain (eg, upper arm, shoulder, neck, face) will need an earlier time-window; muscles further from the brain (eg, legs) will need a later time-window.
 
 ### Criterion
@@ -16,34 +14,37 @@ Depending on the quality of the recording (eg, signal-to-noise ratio), MEPs smal
 
 Depending on the muscle, MEPs of 50uV amplitude may represent different portions of the input-output response curve.
 
+## Visible twitches
+In the absence of EMG, a visible twitch of the target muscle can be used instead. Since small MEPs are typically not visible, RMT from MEPs will typically be lower than from visible twitches [citation needed]. Assessing visible twitches also depends on the expertise of the experimenter, for example in timing, muscle specificity, and amplitude.
+
+## Threshold methods
+
 ### Relative frequency method
 Following Rossini et al. (1994), if 5 MEPs are detected out of a series of 10 TMS pulses, the threshold is recorded.
 
-### Parameter estimation by sequential testing (PEST) methods
+### Staircase, or Parameter estimation by sequential testing (PEST) methods
 PEST uses statistical methods to estimate a participant's threshold based on the available data. PEST may require fewer TMS pulses overall (and less time) than the relative frequency methods [citation needed]. Available approaches are:
 
 MTAT 2 - 
 
 QUEST - implemented in Matlab and PsychToolBox 3.
 
-
-## Active motor threshold (AMT)
+***
+# Active motor threshold (AMT)
 During muscle contraction and movement, motor thresholds will likely be (much) lower than while at rest.
 
-### Isometric contraction
+## Isometric contraction
 Typically, participants are asked to maintain a steady contraction of a muscle or body part. This is often reported as 20% maximal voluntary contraction (20%MVC), or 10%. Compliance with this may be better if participants are allowed to view (and/or hear) the EMG activity on screen or speakers.
 
-### Natural movement
+## Natural movement
 [Holmes et al. (2024)](https://doi.org/10.1152/jn.00369.2023) found that motor thresholds during natural movement (e.g. a manual dexterity pegboard task) were ~61% of the resting motor threshold. Active motor threshold depends on the active task, whether isometric contraction or natural movement.
 
-### Criterion
-MEPS >200uV peak-to-peak are often used for AMT.
+## Criterion
+MEPS >200uV peak-to-peak are often used for AMT. The time-window should be the same as for RMT. MEPs will be larger (and likely with more complex waveforms) during movement. Latencies may be slightly earlier than for RMT (eg, by 1-2ms).
 
+***
 ## Phosphene threshold
 
-# Threshold algorithms
-## Relative frequency
-## Staircase methods
 
 ## 'Localiser' tasks
 ### Saccades
