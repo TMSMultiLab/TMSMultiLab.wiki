@@ -7,7 +7,9 @@ Create a basic structure for the resources and to link and populate the pages wi
 These resources began to be created in 2023 as part of a new collaboration between four UK groups using TMS: [Dr Kat Dyke](https://orcid.org/0000-0002-2154-6200) (Nottingham); [Dr Nick Holmes](https://orcid.org/0000-0001-9268-4179) (Birmingham); [Dr Helen Nuttall](https://orcid.org/0000-0001-8497-5603) (Lancaster); [Dr Luigi Tamè](https://orcid.org/0000-0002-9172-2281)  (Kent).
 
 ## Phase 2 (2024-)
-Invite new members and editors to the project, mostly in the UK and from existing collaborations. Flyers distributed and invitation given at TMS Workshop in Nottingham, April 2024.
+Invite new members and editors to the project, mostly in the UK and from existing collaborations.
+
+Flyers distributed and an invitation given at TMS Workshop in Nottingham, April 2024.
 
 ## Phase 3 (2025-) 
 Open up the resources more widely to the internet.
