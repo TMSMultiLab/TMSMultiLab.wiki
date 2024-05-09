@@ -1,3 +1,1 @@
-During voluntary contraction of a muscle, TMS over the contralateral motor cortex can induce a 'silent period' in the EMG signal - a period of lower EMG activity.
-
-Silent periods can also be induced by TMS over the ipsilateral motor cortex.
+During voluntary contraction of a muscle, TMS over the contralateral motor cortex can induce a 'silent period' in the EMG signal - a period of lower EMG activity. Silent periods can also be induced by TMS over the ipsilateral motor cortex. When evoked from stimulation of the motor cortex, these are 'cortical silent periods' or CSP or cSP. This is potentially confusing when also distinguishing contralateral cSP and ipsilateral iSP silent periods.
