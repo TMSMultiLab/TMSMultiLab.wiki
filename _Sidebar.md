@@ -10,6 +10,7 @@
 ### [Nerves & Muscles](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Nerves-&-Muscles)
 ### [EMG](https://github.com/TMSMultiLab/TMSMultiLab/wiki/EMG)
 ### [MEPs](https://github.com/TMSMultiLab/TMSMultiLab/wiki/MEPs)
+### [Silent periods](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Silent-periods)
 ### [Data](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Data)
 ### [Meta-analysis](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meta-analysis)
 ### [Teaching](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Teaching)
