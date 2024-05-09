@@ -30,6 +30,8 @@ To contribute, you will need a github account, then you can request access and/o
 
 ## [MEPs](https://github.com/TMSMultiLab/TMSMultiLab/wiki/MEPs)
 
+## [Silent periods](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Silent-periods)
+
 ## [Data](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Data)
 
 ## [Meta-analysis](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meta-analysis)
