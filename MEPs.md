@@ -6,6 +6,9 @@ MEPs are used in TMS for setting the intensity of TMS & as a measure of the exci
 ### Sub-cortical
 ### Peripheral
 
+### ipsilateral MEPs (iMEPs)
+Under certain conditions, MEPs may be produced by TMS applied over the ipsilateral motor cortex [citation needed]. Typically, this requires high TMS intensity (e.g., 200% RMT or 100% MSO), and voluntary activation of the muscle. [see also ipsilateral silent periods.]
+
 ## Recording & filtering
 Your hardware may come with some pre-set ranges for hardware filtering of EMG data. These will be (e.g.) from as lenient as 1-2000Hz or as strict as 25-250Hz.
 
