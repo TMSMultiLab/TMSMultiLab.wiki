@@ -4,10 +4,11 @@ To get started, you will need a machine and a coil. A range is given here:
 |---|---|---|---|
 | Novametrix | 200 | | |
 | Magstim | 200 | | |
+| Magstim | 200 High Power | | |
 | Magstim | Rapid | | |
 | Magstim | SuperRapid | | |
 | Magstim | 200<sup>2</sup> | | |
-| Magstim | 200 | | |
+| Magstim | Rapid<sup>2</sup> | | |
 | Magventure | | | |
 
 ## Machines
