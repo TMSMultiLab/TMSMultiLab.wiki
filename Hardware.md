@@ -1,4 +1,4 @@
-To get started, you will need a machine and a coil. A range is given here:
+To get started, you will need a machine and a coil. The relative power and focality of your TMS will depend on both of these things. A range is given here:
 
 | Manufacturer | Machine | Version | notes |
 |---|---|---|---|
@@ -11,10 +11,8 @@ To get started, you will need a machine and a coil. A range is given here:
 | Magstim | Rapid<sup>2</sup> | | |
 | Magventure | | | |
 
-## Machines
-
-
 ## Coils
+Many are available! The common shapes are round, figure-of-8, and double-cone.
 
 ## Consumables & miscellaneous
 [electrodes, alcohol, tape, stickers, hats, coil templates, coil spacers, ice packs...]
