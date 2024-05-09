@@ -1,6 +1,13 @@
-## Manufacturers
+To get started, you will need a machine and a coil. A range is given here:
+
+| Manufacturer | Machine | Version | notes |
+|---|---|---|---|
+| Novametrix | 200 | | |
+| Magstim | 200 | | |
+| Magventure | | | |
 
 ## Machines
+
 
 ## Coils
 
