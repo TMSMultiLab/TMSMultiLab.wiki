@@ -1,0 +1,1 @@
+Model the induced current in the brain, using (eg) SimNIBS
