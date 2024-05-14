@@ -1,5 +1,8 @@
 Links to and information about meetings focussed on TMS.
 
+## [Transcranial Brain Stimulation in Cognitive Neuroscience Workshop](https://event.unitn.it/tbs-cnw/), November 29-30, 2024, Rovereto (Italy)
+
+
 ## TMS Workshop, University of Nottingham, April 25-26, 2024, organised by Stephen Jackson
 |Title|Speaker|
 |---|---|
