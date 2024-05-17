@@ -2,7 +2,7 @@ A list of commonly-used protocols and links to further resources.
 
 # Single-pulse
 ## Hot-spot
-## Motor threshold
+## [Thresholds](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Thresholds)
 ## Input-output curve
 ## Silent period
 Hupfield et al (2020) [Silent period: a review of methods and call for consistency](https://doi.org/10.1016/j.jneumeth.2020.108950)
