@@ -1,4 +1,4 @@
-A list of commonly-used protocols and links to further resources.
+A list of commonly-used protocols and links to further resources. Each line links to a separate page, where sufficient material exists.
 
 # Single-pulse
 ## Hot-spot
