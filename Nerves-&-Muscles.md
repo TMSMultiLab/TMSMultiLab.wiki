@@ -1,6 +1,12 @@
 A table of nerves and the muscles they innervate.
 
-Many TMS studies use the first dorsal interosseus (FDI) muscle, or other intrinsic hand muscles; likewise many studies stimulate the median nerve. Other muscles & nerves are available!
+Many TMS studies use the first dorsal interosseus (FDI) muscle, or other intrinsic hand muscles; likewise many studies stimulate the median nerve. Other muscles & nerves are available, so choose with care!
+
+###Glossary
+Homonymous
+Heteronymous
+Homotopic
+Heterotopic
 
 | Nerve | Spinal segments | Muscles innervated | Motor functions | Sensory functions | 
 | --- | --- | --- | --- | --- |
