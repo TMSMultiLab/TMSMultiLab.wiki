@@ -22,8 +22,8 @@ To contribute, you will need a github account, then you can request access and/o
 ## [Study design](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Study-design)
 ## [NeuroNavigation](https://github.com/TMSMultiLab/TMSMultiLab/wiki/NeuroNavigation)
 ## [e-Field modelling](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Modelling)
-## [Thresholds](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Thresholds)
 ## [Common protocols](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Protocols)
+## [Thresholds](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Thresholds)
 
 # Electrophysiology
 ## [Nerves & Muscles](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Nerves-&-Muscles)
