@@ -18,7 +18,7 @@ Heterotopic
 | Musculocutaneous | C5-C7 | [BB](https://en.wikipedia.org/wiki/Biceps) [Brachialis](https://en.wikipedia.org/wiki/Brachialis_muscle) |  |  |
 | Axillary | C5-C6 | [Deltoid](https://en.wikipedia.org/wiki/Deltoid_muscle) |  |  |
 |  |  |  |  |  |
-| LEG |  |  |  |  |
+| LOWER LIMB |  |  |  |  |
 | Tibial |  |  |  |  |
 | Sural |  |  |  |  |
 | Fibular | EDL |  |  |  |
