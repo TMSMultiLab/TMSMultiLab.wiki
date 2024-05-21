@@ -13,8 +13,8 @@ Heterotopic
 | --- | --- | --- | --- | --- |
 | HAND | C5:T1 |  |  |  |
 | Ulnar  | C8:T1 | 2-4DI, ADM, AP, FCU, FDI, FDP, FDM, ODP | The "Musician's nerve" | hand: D5, D4 (ulnar), palm (ulnar), back |
-| Median | C6:C7 (lateral), C8:T1 (medial) | FCR, PL, FDS, FDL, FDP, TE, OP, APB, FPB | The "Labourer's nerve" | hand: D1, D2, D3, D4 (radial), nail bed, palm (radial) |
-| Radial | C5:T1 | [APL](https://en.wikipedia.org/wiki/Abductor_pollicis_longus_muscle), BR, [ECR-B](https://en.wikipedia.org/wiki/Extensor_carpi_radialis_brevis_muscle), [ECR-L](https://en.wikipedia.org/wiki/Extensor_carpi_radialis_longus_muscle), ECU, [EDC](https://en.wikipedia.org/wiki/Extensor_digitorum_muscle), EDL, [EI](https://en.wikipedia.org/wiki/Extensor_indicis_muscle), [EPB](https://en.wikipedia.org/wiki/Extensor_pollicis_brevis_muscle), [EPL](https://en.wikipedia.org/wiki/Extensor_pollicis_longus_muscle), TB|  | hand: back (radial half) |
+| Median | C6:C7 (lateral), C8:T1 (medial) | APB, FCR, FDL, FDP, FDS, FPB, OP, PL, TE| The "Labourer's nerve" | hand: D1, D2, D3, D4 (radial), nail bed, palm (radial) |
+| Radial | C5:T1 | [APL](https://en.wikipedia.org/wiki/Abductor_pollicis_longus_muscle), BR, [ECR-B](https://en.wikipedia.org/wiki/Extensor_carpi_radialis_brevis_muscle), [ECR-L](https://en.wikipedia.org/wiki/Extensor_carpi_radialis_longus_muscle), [ECU](https://en.wikipedia.org/wiki/Extensor_carpi_ulnaris_muscle), [EDC](https://en.wikipedia.org/wiki/Extensor_digitorum_muscle), EDL, [EDM](https://en.wikipedia.org/wiki/Extensor_digiti_minimi_muscle), [EI](https://en.wikipedia.org/wiki/Extensor_indicis_muscle), [EPB](https://en.wikipedia.org/wiki/Extensor_pollicis_brevis_muscle), [EPL](https://en.wikipedia.org/wiki/Extensor_pollicis_longus_muscle), TB|  | hand: back (radial half) |
 |  |  |  |  |  |
 | LEG |  |  |  |  |
 | Tibial |  |  |  |  |
