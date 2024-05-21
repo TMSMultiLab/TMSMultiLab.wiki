@@ -19,10 +19,10 @@ Heterotopic
 | Axillary | C5-C6 | [Deltoid](https://en.wikipedia.org/wiki/Deltoid_muscle) |  |  |
 |  |  |  |  |  |
 | LOWER LIMB |  |  |  |  |
-| Tibial | [FDL](https://en.wikipedia.org/wiki/Flexor_digitorum_longus_muscle) |  |  |  |
-| Plantar | [FDB](https://en.wikipedia.org/wiki/Flexor_digitorum_brevis_muscle) |  |  |  |
+| Tibial | | [FDL](https://en.wikipedia.org/wiki/Flexor_digitorum_longus_muscle) |  |  |  |
+| Plantar | | [FDB](https://en.wikipedia.org/wiki/Flexor_digitorum_brevis_muscle) |  |  |
 | Sural |  |  |  |  |
-| Fibular | [EDB](https://en.wikipedia.org/wiki/Extensor_digitorum_brevis_muscle), [EDL](https://en.wikipedia.org/wiki/Extensor_digitorum_longus_muscle) |  |  |  |
+| Fibular | | [EDB](https://en.wikipedia.org/wiki/Extensor_digitorum_brevis_muscle), [EDL](https://en.wikipedia.org/wiki/Extensor_digitorum_longus_muscle) |  |  |
 
 1DI / FDI - first dorsal interosseus;
 2DI - second dorsal interosseus;
