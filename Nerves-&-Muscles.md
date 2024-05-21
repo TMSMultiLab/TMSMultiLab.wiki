@@ -14,7 +14,7 @@ Heterotopic
 | HAND | C5:T1 |  |  |  |
 | Ulnar  | C8:T1 | FDI, 2-4DI, FCU, FDP, ODP, FDM, ADM, AP | The "Musician's nerve" | hand: D5, D4 (ulnar), palm (ulnar), back |
 | Median | C6:C7 (lateral), C8:T1 (medial) | FCR, PL, FDS, FDL, FDP, TE, OP, APB, FPB | The "Labourer's nerve" | hand: D1, D2, D3, D4 (radial), nail bed, palm (radial) |
-| Radial | C5:T1 | TB, BR, ECR, EDC, ECU, APL, EPB, EDL, EI |  | hand: back (radial half) |
+| Radial | C5:T1 | [APL](https://en.wikipedia.org/wiki/Abductor_pollicis_longus_muscle), TB, BR, ECR, EDC, ECU, [EPB](https://en.wikipedia.org/wiki/Extensor_pollicis_brevis_muscle), EDL, EI |  | hand: back (radial half) |
 |  |  |  |  |  |
 | LEG |  |  |  |  |
 | Tibial |  |  |  |  |
