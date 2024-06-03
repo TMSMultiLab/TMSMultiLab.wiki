@@ -32,11 +32,14 @@ The Consensus for Experimental Design in Electromyography (CEDE; see this [edito
 
 [Cambridge Electronic Design (CED) - 1401, 1902](https://ced.co.uk/)
 
-### Delsys
+[Delsys - Trigno](https://delsys.com/)
 
 ## Software
+[LabChart](https://www.adinstruments.com)
 
-(none available?)
+[Signal / Spike](https://ced.co.uk/)
+
+[Trigno](https://delsys.com)
 
 ## Consumables
 
