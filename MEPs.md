@@ -49,6 +49,8 @@ Perhaps the simplest approach is to define a temporal window (see Latency, below
 
 MEPs occur with very predictable latencies following TMS, depending primarily on the muscle location (i.e., distance from coil-to-muscle), but also (to a lesser extent), on TMS intensity & participant age. Certain diseases come with very prolonged MEP latencies.
 
+[reference to norms needed]
+
 |Body part|Muscles|Onset, ms|Offset, ms|Notes|
 |---|---|---|---|---|
 |Hand|TE, APB, OP, FDI, ADM|20-26|||
