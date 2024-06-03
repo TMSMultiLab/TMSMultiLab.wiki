@@ -26,11 +26,11 @@ The Consensus for Experimental Design in Electromyography (CEDE; see this [edito
 
 ## Hardware
 
-### AD Instruments PowerLab (ADI)
+[AD Instruments (ADI) - PowerLab](https://www.adinstruments.com)
 
-### BioPac
+[BioPac](https://www.biopac.com/)
 
-### Cambridge Electronic Design (CED)
+[Cambridge Electronic Design (CED) - 1401, 1902](https://ced.co.uk/)
 
 ### Delsys
 
