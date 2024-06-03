@@ -9,6 +9,8 @@ MEPs are used in TMS for setting the intensity of TMS & as a measure of the exci
 ### ipsilateral MEPs (iMEPs)
 Under certain conditions, MEPs may be produced by TMS applied over the ipsilateral motor cortex [citation needed]. Typically, this requires high TMS intensity (e.g., 200% RMT or 100% MSO), and voluntary activation of the muscle. [see also ipsilateral silent periods.]
 
+iMEPs may be produced by neural connections to the opposite hemisphere, ipsilateral motor pathways, or the spread of current to the opposite hemisphere.
+
 ## Recording & filtering
 Your hardware may come with some pre-set ranges for hardware filtering of EMG data. These will be (e.g.) from as lenient as 1-2000Hz or as strict as 25-250Hz.
 
@@ -29,7 +31,7 @@ If you have a lot of ~50-60Hz electrical noise in your data you can/should:
 7. Check whether shoes/clothing is producing static..?
 8. Avoid touching your participant and/or conducting electrical noise to their body
 
-For good definition of MEP onset, shape & amplitude, you should sample data at at least 2000Hz. 1000Hz is just about OK; 4000Hz is very good.
+For good definition of MEP onset, shape & amplitude, you should sample data at at least 2000Hz. 1000Hz is just about OK; 4000Hz is very good. The low-pass filter should be high - e.g., 1000 or 2000Hz with 2000 or 4000Hz sampling.
 
 ## Measuring
 
