@@ -24,6 +24,20 @@ Heterotopic
 | Sural |  |  |  |  |
 | Fibular | | [EDB](https://en.wikipedia.org/wiki/Extensor_digitorum_brevis_muscle), [EDL](https://en.wikipedia.org/wiki/Extensor_digitorum_longus_muscle) |  |  |
 
+|  |  |  |  |  |
+| FACE & HEAD |  |  |  |  |
+|  | | []() |  |  |  |
+|  | | []() |  |  |
+|  |  |  |  |  |
+|  | | []() |  |  |
+
+|  |  |  |  |  |
+| TRUNK |  |  |  |  |
+|  | | []() |  |  |  |
+|  | | []() |  |  |
+|  |  |  |  |  |
+|  | | []() |  |  |
+
 1DI / FDI - first dorsal interosseus;
 2DI - second dorsal interosseus;
 3DI - third dorsal interosseus;
