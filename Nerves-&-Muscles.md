@@ -23,14 +23,12 @@ Heterotopic
 | Plantar | | [FDB](https://en.wikipedia.org/wiki/Flexor_digitorum_brevis_muscle) |  |  |
 | Sural |  |  |  |  |
 | Fibular | | [EDB](https://en.wikipedia.org/wiki/Extensor_digitorum_brevis_muscle), [EDL](https://en.wikipedia.org/wiki/Extensor_digitorum_longus_muscle) |  |  |
-
 |  |  |  |  |  |
 | FACE & HEAD |  |  |  |  |
 |  | | []() |  |  |  |
 |  | | []() |  |  |
 |  |  |  |  |  |
 |  | | []() |  |  |
-
 |  |  |  |  |  |
 | TRUNK |  |  |  |  |
 |  | | []() |  |  |  |
