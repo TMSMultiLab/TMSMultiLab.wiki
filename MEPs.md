@@ -53,10 +53,10 @@ MEPs occur with very predictable latencies following TMS, depending primarily on
 
 |Body part|Muscles|Onset, ms|Offset, ms|Notes|
 |---|---|---|---|---|
-|Hand|TE, APB, OP, FDI, ADM|20-26|||
-|Forearm|BR, EDC, FDS ||||
-|Upperarm|BB, TB||||
-|Shoulder|Del, Pec||||
+|Shoulder|Del, Pec|10-15?|||
+|Upperarm|BB, TB|12-18?|||
+|Forearm|BR, EDC, FDS |14-20?|||
+|Hand|TE, APB, OP, FDI, ADM|20-26?|||
 
 Various automated methods of measuring MEP latency are available. The 'Ground Truth' remains manual estimation by expert observers.
 
