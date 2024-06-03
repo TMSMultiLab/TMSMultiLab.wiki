@@ -51,7 +51,7 @@ MEPs occur with very predictable latencies following TMS, depending primarily on
 
 |Body part|Muscles|Onset, ms|Offset, ms|Notes|
 |---|---|---|---|---|
-|Hand|TE, APB, OP, FDI, ADM||||
+|Hand|TE, APB, OP, FDI, ADM|20-26|||
 ||||||
 
 Various automated methods of measuring MEP latency are available. The 'Ground Truth' remains manual estimation by expert observers.
