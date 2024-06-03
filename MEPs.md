@@ -42,7 +42,16 @@ For good definition of MEP onset, shape & amplitude, you should sample data at a
 
 ### Amplitude
 
+Perhaps the simplest approach is to define a temporal window (see Latency, below), and measure the maximum & minimum EMG signals within that window. The MEP amplitude is then just Max-Min. Unless there is a good reason to exclude data (e.g., technical failure), you should perform this analysis for all epochs, not just those in which you believe an MEP occurred.
+
+
 ### Latency
+
+MEPs occur with very predictable latencies following TMS, depending primarily on the muscle location (i.e., distance from coil-to-muscle), but also (to a lesser extent), on TMS intensity & participant age. Certain diseases come with very prolonged MEP latencies.
+
+|---|---|---|---|---|
+|---|---|---|---|---|
+|---|---|---|---|---|
 
 Various automated methods of measuring MEP latency are available. The 'Ground Truth' remains manual estimation by expert observers.
 
