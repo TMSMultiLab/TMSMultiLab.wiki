@@ -62,4 +62,4 @@ TMS stimulates muscles, nerves and other excitable tissue. It also makes a noise
 
 <img src="https://tms-smart.info/images/tms-smart-compass-all-250px.png" alt="alt text" width="50px"> [TMS-SMART](https://tms-smart.info)
 
-A questionnaire was developed by the IFCN to assess these side-effects: [Giustiniani et al 2022](https://doi.org/10.1016/j.clinph.2022.06.008)
+A questionnaire was developed by the IFCN to assess some aspects of these side-effects: [Giustiniani et al 2022](https://doi.org/10.1016/j.clinph.2022.06.008)
