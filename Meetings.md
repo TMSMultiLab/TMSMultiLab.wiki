@@ -2,7 +2,7 @@ Links to and information about meetings focussed on TMS.
 
 ## [Transcranial Brain Stimulation in Cognitive Neuroscience Workshop](https://event.unitn.it/tbs-cnw/), November 29-30, 2024, Rovereto (Italy)
 
-## TMS Workshop, Oxford Brookes University, June 06-07, 2024, organised by Sanjay Kumar
+## [TMS Workshop](https://www.eventbrite.com/e/workshop-on-fundamentals-of-tms-tickets-888316327047), Oxford Brookes University, June 06-07, 2024, organised by Sanjay Kumar
 |Title|Speaker|
 |---|---|
 | Basic principles of Transcranial Magnetic Stimulation | Sam Jacobs |
