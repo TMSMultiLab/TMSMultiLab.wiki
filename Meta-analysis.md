@@ -1,5 +1,12 @@
-## Meta-analyses on TMS include...
+## Meta-analyses & systematic reviews on TMS topics include...
 (A list of some, perhaps most recent, meta-analyses...)
+
+|Topic|Study|Measure|Results|Conclusions|
+|---|---|---|---|---|
+|TMS near M1, during natural movement|[Holmes et al. 2024](https://doi.org/10.1152/jn.00369.2023)|Location of TMS|>50 experiments have applied TMS near M1 (within ~7cm) during natural movement<br>Only 2 studies reported EMG data, both showed MEPs were evoked|Natural movement lowers corticospinal threshold<br>TMS within ~55mm of M1 may induce MEPs during natural movement|
+|S1-hand location|[Holmes & Tamè, 2019](https://doi.org/10.1152/jn.00614.2018)|TMS Location|Majority of studies use M1-hand to locate S1-hand<br>Most common is 2cm posterior to M1-hand|Despite prevalence, heuristic is incorrect: S1-hand is ~2cm lateral to M1-hand|
+|Continuous theta burst|[Chung et al. 2016](https://doi.org/10.1016/j.neubiorev.2016.01.008)|MEP amplitude|SMD=-0.90 {-1.08,-0.71}<br>after trim-and-fill, SMD=-0.48 {-0.56,-0.40}<br>Bayesian SMD=-0.68|Significant decrease in MEP amplitude<br>largest studies show no effect<br>strong publication bias|
+|Intermittent theta burst|[Chung et al. 2016](https://doi.org/10.1016/j.neubiorev.2016.01.008)|MEP amplitude|SMD=0.69 {0.54,0.84}<br>after trim-and-fill, SMD=0.36 {0.28,0.44}<br>Bayesian SMD=0.57|Significant increase in MEP amplitude<br>largest studies show no effect<br>strong publication bias|
 
 ## Live systematic reviews & online meta-analyses
 A meta-analytic database of TMS Studies: [TMetaS](https://tms-smart.info/TMetaS.php) - under development
