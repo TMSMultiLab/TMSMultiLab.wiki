@@ -11,6 +11,9 @@ To get started, you will need a machine and a coil. The relative power and focal
 | Magstim | Rapid<sup>2</sup> | | |
 | Magventure | | | |
 
+## Pulse waveform
+Monophasic pulses vs biphasic pulses...
+
 ## Coils
 Many are available! The common shapes are round, figure-of-8, and double-cone.
 
