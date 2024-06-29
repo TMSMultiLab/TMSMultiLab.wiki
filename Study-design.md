@@ -47,9 +47,9 @@ Guidance:
 
 [Bastani & Jaberzadeh 2012](https://doi.org/10.1371/journal.pone.0047582)
 
-[Cuypers et al. 2014](https://doi.org/10.1371/journal.pone.0086380) - at least 30 (but this number was obtained using (an invalid) circular analysis method)
+[Cuypers et al. 2014](https://doi.org/10.1371/journal.pone.0086380) - at least 30 (but this number was obtained using a(n invalid) circular analysis method)
 
-[Goldsworthy et al. 2016](https://doi.org/10.1016/j.neuroscience.2016.02.012) - 20 to 30 (but this number was obtained using (an invalid) circular analysis method)
+[Goldsworthy et al. 2016](https://doi.org/10.1016/j.neuroscience.2016.02.012) - 20 to 30 (but this number was obtained using a(n invalid) circular analysis method)
 
 [Biabani et al. 2018](https://doi.org/10.1016/j.neulet.2018.03.026) - 20 to 30
 
