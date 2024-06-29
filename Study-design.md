@@ -42,6 +42,14 @@ Slow repetitive pulse TMS: 10-30 minutes of stimulation at 1Hz, followed by an e
 
 Rapid repetitive pulse TMS (including theta-burst TMS): Small numbers of trials composed of high numbers of TMS pulses over a short time. Refer carefully to [Ethics & Safety](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Ethics-&-Safety) guidance.
 
+### How many repetitions for MEP measures?
+Guidance:
+[Goldsworthy et al. 2016](https://doi.org/10.1016/j.neuroscience.2016.02.012)
+
+[Biabani et al. 2018](https://doi.org/10.1016/j.neulet.2018.03.026)
+
+[Amman et al. 2020](https://doi.org/10.1038/s41598-020-77383-6)
+
 ## Power & sample size
 Depends entirely on your research question! Power and sample size are directly related to the effect-size that you are studying. Effect-sizes can be increased (and sample-sizes decreased) by decreasing the variability (standard deviation) of your measures both within- and between-participants.
 
