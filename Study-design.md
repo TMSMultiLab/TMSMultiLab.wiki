@@ -43,13 +43,11 @@ Slow repetitive pulse TMS: 10-30 minutes of stimulation at 1Hz, followed by an e
 Rapid repetitive pulse TMS (including theta-burst TMS): Small numbers of trials composed of high numbers of TMS pulses over a short time. Refer carefully to [Ethics & Safety](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Ethics-&-Safety) guidance.
 
 ### How many repetitions for MEP measures?
-Guidance:
+[Amman et al. 2020](https://doi.org/10.1038/s41598-020-77383-6) - it depends. present a framework for making decisions
 
 [Schmidt et al. 2009](https://doi.org/10.1016/j.clinph.2009.02.164) - the first ~20 trials tend to have larger MEPs (so, discard the first 20?)
 
-[Bastani & Jaberzadeh 2012](https://doi.org/10.1371/journal.pone.0047582)
-
-[Amman et al. 2020](https://doi.org/10.1038/s41598-020-77383-6) - it depends. present a framework for making decisions
+[Bastani & Jaberzadeh 2012](https://doi.org/10.1371/journal.pone.0047582) - based on intra-class correlation; at least 10 (of 15 trials)
 
 A number of papers used an analysis method in which the 95% confidence interval of the whole sample (of trials per participant) was used to determine what number of trials is sufficient. This is circular because the analysis tells us only how many datapoints are required until the data look like all of the data. This only tells us about the exact data sampled in each participant, rather than allowing generalisations beyond any individual set of trials. This method cannot provide a power or sample size analysis. These studies include:
 
