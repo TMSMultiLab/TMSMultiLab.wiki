@@ -45,15 +45,20 @@ Rapid repetitive pulse TMS (including theta-burst TMS): Small numbers of trials 
 ### How many repetitions for MEP measures?
 Guidance:
 
+[Schmidt et al. 2009](https://doi.org/10.1016/j.clinph.2009.02.164) - the first ~20 trials tend to have larger MEPs (so, discard the first 20?)
+
 [Bastani & Jaberzadeh 2012](https://doi.org/10.1371/journal.pone.0047582)
 
-[Cuypers et al. 2014](https://doi.org/10.1371/journal.pone.0086380) - at least 30 (but this number was obtained using a(n invalid) circular analysis method)
-
-[Goldsworthy et al. 2016](https://doi.org/10.1016/j.neuroscience.2016.02.012) - 20 to 30 (but this number was obtained using a(n invalid) circular analysis method)
-
-[Biabani et al. 2018](https://doi.org/10.1016/j.neulet.2018.03.026) - 20 to 30
-
 [Amman et al. 2020](https://doi.org/10.1038/s41598-020-77383-6) - it depends. present a framework for making decisions
+
+A number of papers used an analysis method in which the 95% confidence interval of the whole sample (of trials per participant) was used to determine what number of trials is sufficient. This is circular because the analysis tells us only how many datapoints are required until the data look like all of the data. This only tells us about the exact data sampled in each participant, rather than allowing generalisations beyond any individual set of trials. This method cannot provide a power or sample size analysis. These studies include:
+
+[Cuypers et al. 2014](https://doi.org/10.1371/journal.pone.0086380) - at least 30
+
+[Goldsworthy et al. 2016](https://doi.org/10.1016/j.neuroscience.2016.02.012) - 20 to 30
+
+[Biabani et al. 2018](https://doi.org/10.1016/j.neulet.2018.03.026) - 20 to 30 
+
 
 ## Power & sample size
 Depends entirely on your research question! Power and sample size are directly related to the effect-size that you are studying. Effect-sizes can be increased (and sample-sizes decreased) by decreasing the variability (standard deviation) of your measures both within- and between-participants.
