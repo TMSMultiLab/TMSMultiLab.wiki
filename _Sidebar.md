@@ -5,7 +5,7 @@
 ### [Hardware](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hardware)
 ### [Software](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Software)
 ### [Study design](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Study-design)
-### [Study design](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Number-of-trials)
+### [Number of trials for MEPs](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Number-of-trials)
 ### [NeuroNavigation](https://github.com/TMSMultiLab/TMSMultiLab/wiki/NeuroNavigation)
 ### [e-Field modelling](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Modelling)
 ### [Common protocols](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Protocols)
