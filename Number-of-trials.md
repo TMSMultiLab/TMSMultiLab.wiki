@@ -14,7 +14,7 @@
 [Hashemirad et al. 2017](https://doi.org/10.15412/J.BCN.03080106) - ICC, removing first 3-5 trials
 
 ## 95% confidence intervals
-A number of papers have used an analysis method in which the 95% confidence interval of the whole sample (of trials per participant) was used to determine what number of trials is sufficient. This is circular because the analysis tells us only how many datapoints are required until the data look like all of the data. This only tells us about the exact data sampled in each participant, rather than allowing generalisations beyond any individual set of trials. [Amman et al. 2020](https://doi.org/10.1038/s41598-020-77383-6) showed that these results are a product of statistical theory, not of MEP data. The flawed studies include:
+A number of papers have used an analysis method in which the 95% confidence interval of the whole sample (of trials per participant) was used to determine what number of trials is sufficient. This is circular because the analysis tells us only how many datapoints are required until the data look like all of the data. This only tells us about the exact data sampled in each participant, rather than allowing generalisations beyond any individual set of trials. [Amman et al. 2020](https://doi.org/10.1038/s41598-020-77383-6) showed that these results are a product of statistical theory, not of MEP data. The recommended number of trials in these studies depends monotonically on the number of trials included, the N_max. The flawed studies include:
 
 [Cuypers et al. 2014](https://doi.org/10.1371/journal.pone.0086380) - at least 30 (of 40 trials)
 
