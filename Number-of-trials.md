@@ -1,4 +1,4 @@
-# How many trials do you need within each condition in MEP studies
+# How many trials per condition do you need in MEP studies?
 
 [Amman et al. 2020](https://doi.org/10.1038/s41598-020-77383-6) - it depends on many factors. present a statistical framework for making decisions; experiment with 100 trials in N=20 participants. Mathematical analysis shows that a number of previous papers (see below) do not provide a useful criterion (because of circularity).
 
