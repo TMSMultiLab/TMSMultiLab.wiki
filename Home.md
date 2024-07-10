@@ -6,6 +6,8 @@ It aims to share resources, reach consensus and encourage best practice in TMS r
 
 To contribute, you will need a github account, then you can request access and/or email npholmes@neurobiography.info.
 
+To refer to these resources, please use: "TMSMultiLab (https://github.com/TMSMultiLab/TMSMultiLab/wiki)"
+
 # Background
 ## [Introduction](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Introduction)
 ## [History](https://github.com/TMSMultiLab/TMSMultiLab/wiki/History)
