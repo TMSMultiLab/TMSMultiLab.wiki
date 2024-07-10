@@ -17,9 +17,9 @@ The meeting follow a non-traditional format, loosely described as a [hackathon](
 * There will be a social event on the evenings of Days 1 and 2
 
 ## Target audience
-This workshop is targeted at the research leaders who will develop TMS research in Experimental Psychology over the next 40 years: current PhD students, research assistants and postdocs, loosely: Early Career Researchers (ECRs). The organisers will reach out to prospective attendees to encourage participation from ECRs at the grass roots of TMS research. More senior researchers (lecturers, professors, other PIs) will also be able to attend if there is space.
+This workshop is targeted at the research leaders who will develop TMS research in Experimental Psychology over the next 40 years: current PhD students, research assistants, postdocs, and new PIs loosely: Early Career Researchers (ECRs). The organisers will reach out to prospective attendees to encourage participation from ECRs at the grass roots of TMS research. More senior researchers (eg, established lecturers & professors) will be able to attend if there is space.
 
-The workshop is limited to a maximum of 56 attendees, including speakers & organisers.
+The workshop is **limited to a maximum of 56 attendees**, including speakers & organisers.
 
 ## Draft programme
 
