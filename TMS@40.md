@@ -1,6 +1,5 @@
 # The experimental psychology of TMS: The next 40 years
-
-This free three-day workshop, funded by the [Experimental Psychology Society](https://eps.ac.uk), will take place in April 2025 at the [University of Birmingham](https://www.birmingham.ac.uk). It is organised by members of TMSMultiLab. Details will appear here.
+This free three-day workshop, funded by the [Experimental Psychology Society](https://eps.ac.uk), will take place in April 2025 at the [University of Birmingham](https://www.birmingham.ac.uk). It is organised by members of TMSMultiLab. All details will appear here. Applications to attend (via a google form) will be open in the Autumn academic term 2024.
 
 ## Aims
 1. Draft a paper: "The experimental psychology of transcranial magnetic stimulation: A consensus paper".
@@ -10,11 +9,33 @@ This free three-day workshop, funded by the [Experimental Psychology Society](ht
 
 ## Format
 The meeting follow a non-traditional format, loosely described as a [hackathon](https://en.wikipedia.org/wiki/Hackathon):
+* Before the meeting, a three-hour basic TMS training session will be provided - limited spaces will be prioritised to novice TMS users
 * There will be three or four invited talks on the history & experimental psychology of TMS, open science & reproducibility
-* Attendees are encouraged to present a poster of their scientific work
 * The majority of time will be devoted to workshop sessions. Day 2: idea & resource generation; Day 3: paper writing
-* Before the meeting, a three-hour TMS training session will be offered
-* There will be a social event on the evenings of Days 1 and 2
+* Workshops will be facilitated by one of the organisers or invited speakers
+* Attendees are encouraged to present a poster of their scientific work
+* There will be a social event (dinner + drinks) on the evenings of Day 1 and 2
+
+To make this workshop a success, you are invited to contribute actively to the hackathons and the aims of the workshop as a whole. You can contribute by writing, editing, speaking, chairing discussions or feeding back at plenary sessions.
+
+## Preparation
+To achieve the aims of the workshop - to reach consensus on the experimental psychology of TMS and to draft a consensus paper - you should prepare so that you can 'hit the ground running' when you arrive. Please do as much of the following before you arrive. Get in touch if you have any difficulties.
+
+1. Background reading: (readings will follow...)
+* Reaching consensus...
+* Guidance on TMS Practice, Experimental design, Analysis, Reproducibility
+
+2. IT accounts / registrations
+We appreciate that not all of you will want to join three personal media accounts and/or install three more apps. We have chosen the three most useful/popular to use for this workshop. Gihub and google are essential to meet the aims of the workshop. WhatsApp is recommended.
+* Github: all workshop materials will be provided and developed on github. If you are reading this, you know where it is. To contribute, you will need a github account (and two-factor authentication). [Sign up!](https://github.com/join)
+* Google documents: the paper will be drafted using google documents. This will work best if you have a google account [Sign up!](https://support.google.com/accounts/answer/27441?hl=en)
+* WhatsApp: live information about the workshop - including vital information during the day - will be broadcast on a WhatsApp group [Sign up!](https://www.whatsapp.com/coronavirus/get-started)
+* Eduroam: essential for all your devices as mobile reception is not great at the venue. Your university should be subcribed [Signup!](https://eduroam.org/)
+
+3. IT hardware
+To get the most from and contribute fully at the workshop, you will need:
+* A laptop or other portable device on which you can edit GitHub and Google documents
+* A smartphone to receive WhatsApp communications
 
 ## Target audience
 This workshop is targeted at the research leaders who will develop TMS research in Experimental Psychology over the next 40 years: current PhD students, research assistants, postdocs, and new PIs loosely: Early Career Researchers (ECRs). The organisers will reach out to prospective attendees to encourage participation from ECRs at the grass roots of TMS research. More senior researchers (eg, established lecturers & professors) will be able to attend if there is space.
@@ -49,7 +70,7 @@ The workshop is **limited to a maximum of 56 attendees**, including speakers & o
 |3|08:30|Introduction: Writing the paper|LT|
 |---|---|---|---|
 |3|09:00|Hackathon 5|Various|
-|3|10:00|Break|Atrium|
+|3|10:00|Break|Atrium|m
 |3|10:15|Hackathon 6|Various|
 |3|11:00|Summaries|LT|
 |3|12:00|Posters 2|Atrium|
@@ -60,7 +81,15 @@ The workshop is **limited to a maximum of 56 attendees**, including speakers & o
 |3|15:15|Summaries|LT|
 |3|16:00|END!|LT|
 
-## Costs, travel & accommodation
-The workshop is free to attend.
+## Location & travel
+The University of Birmingham has its own train station - [University](https://www.westmidlandsrailway.co.uk/stations/university-birmingham). The workshop venue is a five-minute walk from the station at the [School of Sport, Exercise & Rehabilitation Sciences](https://www.birmingham.ac.uk/schools/sport-exercise) [address](https://www.birmingham.ac.uk/schools/sport-exercise/contact) Building Y14 on [this map](https://www.birmingham.ac.uk/documents/university/edgbaston-map-yellow-zone.pdf).
+
+## Accommodation
+To make the most of the workshop and contribute fully you will need two nights accommodation in Birmingham. Information about accommodation on campus will be provided here.
+
+## Costs & funding
+The workshop is free to attend. Lunch and non-alcoholic drinks will be provided during Days 2 and 3. You will need to pay for dinner and drinks at the social events on Days 1 and 2.
+
 The main workshop costs (several invited speakers travel & accommodation, lunch & refreshments) are kindly being funded by the [Experimental Psychology Society](https://eps.ac.uk).
-If you are an ECR, you may be eligible to apply for membership of the EPS, and then to apply for a [Grindley Grant](https://eps.ac.uk/grindley-grant/) which should cover the cost of attending the workshop.
+
+If you are a [member of the EPS](https://eps.ac.uk/info-for-members), and then to apply for a [Grindley Grant](https://eps.ac.uk/grindley-grant/) which should cover travel and accommodation costs of attending.
