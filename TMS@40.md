@@ -10,7 +10,7 @@ This three-day workshop, funded by the [Experimental Psychology Society](https:/
 
 ## Format
 The meeting follow a non-traditional format, loosely described as a [hackathon](https://en.wikipedia.org/wiki/Hackathon):
-* There will be three or four invited speakers, focussing on the history & experimental psychology of TMS, open science & reproducibility
+* There will be three or four invited talks on the history & experimental psychology of TMS, open science & reproducibility
 * Attendees are encouraged to present a poster of their scientific work
 * The majority of time will be devoted to workshop sessions. Day 2: idea & resource generation; Day 3: paper writing
 * Before the meeting, a three-hour TMS training session will be offered
