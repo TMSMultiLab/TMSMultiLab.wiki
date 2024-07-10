@@ -26,7 +26,7 @@ The workshop is limited to a maximum of 56 attendees, including speakers & organ
 | Day | Time | Activity | Location |
 |---|---|---|---|
 |1|Morning|Arrival|Various|
-|1|12:30|Reception, IT debugging, setup|Atrium|
+| |12:30|Reception, IT debugging, setup|Atrium|
 |1|14:00|Practical|Lab 222|
 |1|17:00|Introduction|LT|
 |1|17:30|Keynote speaker 1|LT|
