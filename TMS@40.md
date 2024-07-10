@@ -63,7 +63,7 @@ To get the most from and contribute fully at the workshop, you will need:
 * A **smartphone** to receive WhatsApp communications
 
 ## Code of conduct
-We have adopted the code of conduct used by the [UK Sensorimotor24](https://www.uksensorimotor2024.co.uk/code-of-conduct-1) meeting in Cambridge 2024. This code is reproduced here.
+We have adopted the code of conduct used by the [UK Sensorimotor24](https://www.uksensorimotor2024.co.uk/code-of-conduct-1) meeting in Cambridge 2024. The [code is reproduced here](https://github.com/TMSMultiLab/TMSMultiLab/wiki/CodeOfConduct).
 
 ## Draft programme
 
