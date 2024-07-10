@@ -1,6 +1,6 @@
 # The experimental psychology of TMS: The next 40 years
 
-This three-day workshop, funded by the [Experimental Psychology Society](https://eps.ac.uk), will take place in April 2025 at the [University of Birmingham](https://www.birmingham.ac.uk). It is organised by members of TMSMultiLab. Details will appear here.
+This free three-day workshop, funded by the [Experimental Psychology Society](https://eps.ac.uk), will take place in April 2025 at the [University of Birmingham](https://www.birmingham.ac.uk). It is organised by members of TMSMultiLab. Details will appear here.
 
 ## Aims
 1. Draft a paper: "The experimental psychology of transcranial magnetic stimulation: A consensus paper".
@@ -59,3 +59,8 @@ The workshop is **limited to a maximum of 56 attendees**, including speakers & o
 |3|14:15|Hackathon 8|Various|
 |3|15:15|Summaries|LT|
 |3|16:00|END!|LT|
+
+## Costs, travel & accommodation
+The workshop is free to attend.
+The main workshop costs (several invited speakers travel & accommodation, lunch & refreshments) are kindly being funded by the [Experimental Psychology Society](https://eps.ac.uk).
+If you are an ECR, you may be eligible to apply for membership of the EPS, and then to apply for a [Grindley Grant](https://eps.ac.uk/grindley-grant/) which should cover the cost of attending the workshop.
