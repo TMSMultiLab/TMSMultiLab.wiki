@@ -16,7 +16,19 @@ The meeting follow a non-traditional format, loosely described as a [hackathon](
 * Attendees are encouraged to present a poster of their scientific work
 * There will be a social event (dinner + drinks) on the evenings of Day 1 and 2
 
-To make this workshop a success, you are invited to contribute actively to the hackathons and the aims of the workshop as a whole. You can contribute by writing, editing, speaking, chairing discussions or feeding back at plenary sessions.
+To make this workshop a success, you are invited to contribute actively to the hackathons and the aims of the workshop as a whole. You can contribute by writing, editing, speaking, chairing discussions or feeding back at plenary sessions. Ideally, you will contribute in all these different ways.
+
+## Hackathons
+For each [hackathon](https://en.wikipedia.org/wiki/Hackathon) session you will be grouped with 4-7 other attendees at a large table. You will have a facilitator to outline the aims of the session and provide guidance where needed.
+
+Each hackathon will last 60 minutes, during which you will receive a briefing (~5 minutes), review existing materials (~10 minutes), discuss the materials and decide what to revise and/or contribute (~15 minutes), & complete the main tasks of reaching consensus on and updating or writing materials (~20 minutes). In the final 5-10 minutes you will write briefing notes for the following group.
+
+Over the workshop you will take part in 8 hackathon sessions, one on each of four themes, across day 1 (generation) and day 2 (writing). In total, attendees will make over 400 hours' contributions to the generation of guidance materials for TMS researchers.
+
+## Target audience
+This workshop is targeted at the research leaders who will develop TMS research in Experimental Psychology over the next 40 years: current PhD students, research assistants, postdocs, and new PIs loosely: Early Career Researchers (ECRs). The organisers will reach out to prospective attendees to encourage participation from ECRs at the grass roots of TMS research. More senior researchers (eg, established lecturers & professors) will be able to attend if there is space.
+
+The workshop is **limited to a maximum of 56 attendees**, including speakers & organisers.
 
 ## Preparation
 To achieve the aims of the workshop - to reach consensus on the experimental psychology of TMS and to draft a consensus paper - you should prepare so that you can 'hit the ground running' when you arrive. Please do as much of the following before you arrive. Get in touch if you have any difficulties.
@@ -36,11 +48,6 @@ We appreciate that not all of you will want to join three personal media account
 To get the most from and contribute fully at the workshop, you will need:
 * A laptop or other portable device on which you can edit GitHub and Google documents
 * A smartphone to receive WhatsApp communications
-
-## Target audience
-This workshop is targeted at the research leaders who will develop TMS research in Experimental Psychology over the next 40 years: current PhD students, research assistants, postdocs, and new PIs loosely: Early Career Researchers (ECRs). The organisers will reach out to prospective attendees to encourage participation from ECRs at the grass roots of TMS research. More senior researchers (eg, established lecturers & professors) will be able to attend if there is space.
-
-The workshop is **limited to a maximum of 56 attendees**, including speakers & organisers.
 
 ## Draft programme
 
