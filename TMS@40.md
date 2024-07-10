@@ -108,7 +108,7 @@ The University of Birmingham has its own train station - [University](https://ww
 To make the most of the workshop and contribute fully you will need two nights accommodation in Birmingham. Information about accommodation on campus will be provided here.
 
 ## Costs & funding
-The workshop is free to attend. Lunch and non-alcoholic drinks will be provided during Days 2 and 3. You will need to pay for dinner and drinks at the social events on Days 1 and 2.
+The workshop is free to attend. Lunch and non-alcoholic drinks will be provided during Days 2 and 3. You will need to pay for your own dinner and drinks at the social events on Days 1 and 2.
 
 The main workshop costs (several invited speakers travel & accommodation, lunch & refreshments) are kindly being funded by the [Experimental Psychology Society](https://eps.ac.uk).
 
