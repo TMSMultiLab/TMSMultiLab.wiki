@@ -1,6 +1,6 @@
 Links to and information about meetings focussed on TMS.
 
-## The experimental psychology of transcranial magnetic stimulation: The next 40 years
+## The experimental psychology of TMS: The next 40 years
 This workshop will take place in April 2025 in Birmingham. Watch this space for more details!
 
 ## [Transcranial Brain Stimulation in Cognitive Neuroscience Workshop](https://event.unitn.it/tbs-cnw/), November 29-30, 2024, Rovereto (Italy)
