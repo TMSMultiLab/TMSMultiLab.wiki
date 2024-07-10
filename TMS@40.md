@@ -45,5 +45,15 @@ The workshop is limited to a maximum of 56 attendees, including speakers & organ
 |2|16:45|Summaries|LT|
 |2|17:30|Keynote speaker 2|LT|
 |2|18:30|Social event|Off-site|
-|3||||
-|3||||
+|3|08:30|Introduction: Writing the paper|LT|
+|3|09:00|Hackathon 5|Various|
+|3|10:00|Break|Atrium|
+|3|10:15|Hackathon 6|Various|
+|3|11:00|Summaries|LT|
+|3|12:00|Posters 2|Atrium|
+|3|12:30|Lunch|Atrium|
+|3|13:00|Hackathon 7|Various|
+|3|14:00|Break|Atrium|
+|3|14:15|Hackathon 8|Various|
+|3|15:15|Summaries|LT|
+|3|16:00|END!|LT|
