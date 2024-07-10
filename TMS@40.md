@@ -105,7 +105,7 @@ We have adopted the code of conduct used by the [UK Sensorimotor24](https://www.
 |3|16:00|END!|LT|
 
 ## Location & travel
-The University of Birmingham has its own train station - [University](https://www.westmidlandsrailway.co.uk/stations/university-birmingham). [Birmingham has buses](https://nxbus.co.uk/west-midlands)! The workshop venue is a five-minute walk from the station at the [School of Sport, Exercise & Rehabilitation Sciences](https://www.birmingham.ac.uk/schools/sport-exercise) [address](https://www.birmingham.ac.uk/schools/sport-exercise/contact) Building Y14 on [this map](https://www.birmingham.ac.uk/documents/university/edgbaston-map-yellow-zone.pdf).
+The University of Birmingham has its own train station - [University](https://www.westmidlandsrailway.co.uk/stations/university-birmingham). Birmingham also has [buses](https://nxbus.co.uk/west-midlands)! The workshop venue is a five-minute walk from the station at the [School of Sport, Exercise & Rehabilitation Sciences](https://www.birmingham.ac.uk/schools/sport-exercise) [address](https://www.birmingham.ac.uk/schools/sport-exercise/contact) Building Y14 on [this map](https://www.birmingham.ac.uk/documents/university/edgbaston-map-yellow-zone.pdf).
 
 ## Accommodation
 To make the most of the workshop and contribute fully you will need two nights accommodation in Birmingham. Information about accommodation on campus will be provided here.
