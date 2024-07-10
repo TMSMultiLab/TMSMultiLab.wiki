@@ -30,7 +30,7 @@ We appreciate that not all of you will want to join three personal media account
 * Github: all workshop materials will be provided and developed on github. If you are reading this, you know where it is. To contribute, you will need a github account (and two-factor authentication). [Sign up!](https://github.com/join)
 * Google documents: the paper will be drafted using google documents. This will work best if you have a google account [Sign up!](https://support.google.com/accounts/answer/27441?hl=en)
 * WhatsApp: live information about the workshop - including vital information during the day - will be broadcast on a WhatsApp group [Sign up!](https://www.whatsapp.com/coronavirus/get-started)
-* Eduroam: essential for all your devices as mobile reception is not great at the venue. Your university should be subcribed [Signup!](https://eduroam.org/)
+* Eduroam: essential for all your devices as mobile reception is not great at the venue. Your university should be subcribed [Sign up!](https://eduroam.org/)
 
 3. IT hardware
 To get the most from and contribute fully at the workshop, you will need:
