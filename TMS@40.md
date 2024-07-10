@@ -112,4 +112,4 @@ The workshop is free to attend. Lunch and non-alcoholic drinks will be provided 
 
 The main workshop costs (several invited speakers travel & accommodation, lunch & refreshments) are kindly being funded by the [Experimental Psychology Society](https://eps.ac.uk).
 
-If you are a [member of the EPS](https://eps.ac.uk/info-for-members), and then to apply for a [Grindley Grant](https://eps.ac.uk/grindley-grant/) which should cover travel and accommodation costs of attending.
+If you are a [member of the EPS](https://eps.ac.uk/info-for-members), you can apply for a [Grindley Grant](https://eps.ac.uk/grindley-grant/) which should cover travel and accommodation costs of attending. ECRs are encouraged to join the EPS and apply for funding.
