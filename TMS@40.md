@@ -23,3 +23,5 @@ The workshop is limited to a maximum of 56 attendees, including speakers & organ
 
 ## Draft programme
 
+| Day | Time | Activity | Location |
+|---|---|---|---|
