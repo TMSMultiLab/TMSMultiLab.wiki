@@ -8,7 +8,6 @@ This three-day workshop, funded by the [Experimental Psychology Society](https:/
 3. Update attendees on current issues in the experimental psychology of TMS
 4. Train - & learn from - ECRs on fundamental human TMS research methods
 
-
 ## Format
 The meeting follow a non-traditional format, loosely described as a [hackathon](https://en.wikipedia.org/wiki/Hackathon):
 * There will be three or four invited speakers, focussing on the history & experimental psychology of TMS, open science & reproducibility
@@ -17,11 +16,10 @@ The meeting follow a non-traditional format, loosely described as a [hackathon](
 * Before the meeting, a three-hour TMS training session will be offered
 * There will be a social event on the evenings of Days 1 and 2
 
-
 ## Target audience
 This workshop is targeted at the research leaders who will develop TMS research in Experimental Psychology over the next 40 years: current PhD students, research assistants and postdocs, loosely: Early Career Researchers (ECRs). The organisers will reach out to prospective attendees to encourage participation from ECRs at the grass roots of TMS research. More senior researchers (lecturers, professors, other PIs) will also be able to attend if there is space.
 
 The workshop is limited to a maximum of 56 attendees, including speakers & organisers.
 
+## Draft programme
 
-## 
