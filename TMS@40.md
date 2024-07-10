@@ -46,21 +46,21 @@ Four themes will be worked on chosen to represent the principal ways in which Ex
 ## Preparation
 To achieve the aims of the workshop - to reach consensus on the experimental psychology of TMS and to draft a consensus paper - you should prepare so that you can 'hit the ground running' when you arrive. Please do as much of the following before you arrive. Get in touch if you have any difficulties.
 
-1. Background reading: (readings will follow...)
+**1. Background reading**: (readings will follow...)
 * Reaching consensus...
 * Guidance on TMS Practice, Experimental design, Analysis, Reproducibility
 
-2. IT accounts / registrations
-We appreciate that not all of you will want to join three personal media accounts and/or install three more apps. We have chosen the three most useful/popular to use for this workshop. Gihub and google are essential to meet the aims of the workshop. WhatsApp is recommended.
-* Github: all workshop materials will be provided and developed on github. If you are reading this, you know where it is. To contribute, you will need a github account (and two-factor authentication). [Sign up!](https://github.com/join)
-* Google documents: the paper will be drafted using google documents. This will work best if you have a google account [Sign up!](https://support.google.com/accounts/answer/27441?hl=en)
-* WhatsApp: live information about the workshop - including vital information during the day - will be broadcast on a WhatsApp group [Sign up!](https://www.whatsapp.com/coronavirus/get-started)
-* Eduroam: essential for all your devices as mobile reception is not great at the venue. Your university should be subcribed [Sign up!](https://eduroam.org/)
+**2. IT accounts / registrations**
+We have chosen three very useful and/or popular apps to use for this workshop. Gihub and google are essential to meet the aims of the workshop. WhatsApp is highly recommended to keep in touch. Eduroam connectivity is essential.
+* **Github**: all workshop materials will be provided and developed on github. If you are reading this, you know where it is. To contribute, you will need a github account (and two-factor authentication). [Sign up!](https://github.com/join)
+* **Google** documents: the paper will be drafted using google documents. This will work best if you have a google account [Sign up!](https://support.google.com/accounts/answer/27441?hl=en)
+* **WhatsApp**: live information about the workshop - including vital information during the day - will be broadcast on a WhatsApp group [Sign up!](https://www.whatsapp.com/coronavirus/get-started)
+* **Eduroam**: essential for all your devices as mobile reception is not great at the venue. Your university should be subcribed [Sign up!](https://eduroam.org/)
 
-3. IT hardware
+**3. IT hardware**
 To get the most from and contribute fully at the workshop, you will need:
-* A laptop or other portable device on which you can edit GitHub and Google documents
-* A smartphone to receive WhatsApp communications
+* A **laptop** or other portable device on which you can edit GitHub and Google documents
+* A **smartphone** to receive WhatsApp communications
 
 ## Draft programme
 
@@ -108,7 +108,7 @@ The University of Birmingham has its own train station - [University](https://ww
 To make the most of the workshop and contribute fully you will need two nights accommodation in Birmingham. Information about accommodation on campus will be provided here.
 
 ## Costs & funding
-The workshop is free to attend. Lunch and non-alcoholic drinks will be provided during Days 2 and 3. You will need to pay for your own dinner and drinks at the social events on Days 1 and 2.
+The workshop is free to attend. Lunch and non-alcoholic drinks will be provided during Days 2 and 3. You will need to pay for your own dinner and drinks at the social events on Days 1 and 2. (Budgets will be squeezed to provide additional drinks at the end of Day 1 and 2!)
 
 The main workshop costs (several invited speakers travel & accommodation, lunch & refreshments) are kindly being funded by the [Experimental Psychology Society](https://eps.ac.uk).
 
