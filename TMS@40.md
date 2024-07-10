@@ -4,7 +4,7 @@ This three-day workshop, funded by the [Experimental Psychology Society](https:/
 
 ## Aims
 1. Draft a paper: "The experimental psychology of transcranial magnetic stimulation: A consensus paper".
-2. Celebrate 40 years of brain stimulation research
+2. Celebrate 40 years of brain stimulation research since [Barker et al. (11th May, 1985)](https://doi.org/10.1016/S0140-6736(85)92413-4)
 3. Update attendees on current issues in the experimental psychology of TMS
 4. Train - & learn from - ECRs on fundamental human TMS research methods
 
