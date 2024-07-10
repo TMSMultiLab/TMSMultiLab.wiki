@@ -7,6 +7,11 @@ This free three-day workshop, funded by the [Experimental Psychology Society](ht
 3. Update attendees on current issues in the experimental psychology of TMS
 4. Train - & learn from - ECRs on fundamental human TMS research methods
 
+## Target audience
+This workshop is targeted at the research leaders who will develop TMS research in Experimental Psychology over the next 40 years: current PhD students, research assistants, postdocs, and new PIs loosely: Early Career Researchers (ECRs). The organisers will reach out to prospective attendees to encourage participation from ECRs at the grass roots of TMS research. More senior researchers (eg, established lecturers & professors) will be able to attend if there is space.
+
+The workshop is **limited to a maximum of 56 attendees**, including speakers & organisers.
+
 ## Format
 The meeting follow a non-traditional format, loosely described as a [hackathon](https://en.wikipedia.org/wiki/Hackathon):
 * Before the meeting, a three-hour basic TMS training session will be provided - limited spaces will be prioritised to novice TMS users
@@ -25,10 +30,18 @@ Each hackathon will last 60 minutes, during which you will receive a briefing (~
 
 Over the workshop you will take part in 8 hackathon sessions, one on each of four themes, across day 1 (generation) and day 2 (writing). In total, attendees will make over 400 hours' contributions to the generation of guidance materials for TMS researchers.
 
-## Target audience
-This workshop is targeted at the research leaders who will develop TMS research in Experimental Psychology over the next 40 years: current PhD students, research assistants, postdocs, and new PIs loosely: Early Career Researchers (ECRs). The organisers will reach out to prospective attendees to encourage participation from ECRs at the grass roots of TMS research. More senior researchers (eg, established lecturers & professors) will be able to attend if there is space.
+## Themes
+Four themes will be worked on chosen to represent the principal ways in which Experimental Psychology can contribute to TMS research:
 
-The workshop is **limited to a maximum of 56 attendees**, including speakers & organisers.
+**Practice**: How should TMS experiments be performed in practice, to maximise the quality of the data and the hypotheses being tested?
+
+**Experimental design**: What constraints apply to TMS experimental design, what are the trade-offs, pros, and cons of each? What is essential and what is desirable?
+
+**Analysis**: How should data from TMS experiments be analysed? What meta-data, pre-processing, summary, and group statistical analyses are appropriate?
+
+**Reproducibility**: How can we enhance the reproducibility of TMS work within labs & between labs?
+
+(PEAR).
 
 ## Preparation
 To achieve the aims of the workshop - to reach consensus on the experimental psychology of TMS and to draft a consensus paper - you should prepare so that you can 'hit the ground running' when you arrive. Please do as much of the following before you arrive. Get in touch if you have any difficulties.
