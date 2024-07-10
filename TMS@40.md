@@ -10,7 +10,7 @@ This free three-day workshop, funded by the [Experimental Psychology Society](ht
 ## Target audience
 This workshop is targeted at the research leaders who will develop TMS research in Experimental Psychology over the next 40 years: current PhD students, research assistants, postdocs, and new PIs, loosely: Early Career Researchers (ECRs). The organisers will reach out to prospective attendees to encourage participation from ECRs at the grass roots of TMS research. More senior researchers (eg, established lecturers & professors) will also be able to attend if there is space.
 
-The workshop is **limited to a maximum of 56 attendees**, including speakers & organisers.
+The workshop is **limited to a maximum of 56 attendees**, including speakers & organisers. If more than 48 ECRs wish to attend, in accordance with our funders' criteria, we will prioritise those who are: a) EPS members, b) within the target audience, c) presenting a poster, d) from traditionally under-represented backgrounds or institutions, and e) who will attend the entire event. The application/registration form will allow you to volunteer this information to help us allocate places.
 
 ## Format
 The meeting follow a non-traditional format, loosely described as a [hackathon](https://en.wikipedia.org/wiki/Hackathon):
@@ -61,6 +61,9 @@ We have chosen three very useful and/or popular apps to use for this workshop. G
 To get the most from and contribute fully at the workshop, you will need:
 * A **laptop** or other portable device on which you can edit GitHub and Google documents
 * A **smartphone** to receive WhatsApp communications
+
+## Code of conduct
+We have adopted the code of conduct used by the [UK Sensorimotor24](https://www.uksensorimotor2024.co.uk/code-of-conduct-1) meeting in Cambridge 2024. This code is reproduced here.
 
 ## Draft programme
 
