@@ -2,7 +2,7 @@
 
 This resource is owned and maintained by researchers using TMS.
 
-It aims to share resources, reach consensus and encourage best practice in TMS research methods.
+It aims to share resources, reach consensus & encourage best practice in TMS research methods.
 
 To contribute, you will need a github account, then you can request access and/or email npholmes@neurobiography.info.
 
