@@ -9,7 +9,7 @@ Hupfield et al (2020) [Silent period: a review of methods and call for consisten
 
 ## Ipsilateral MEPs & silent periods
 
-# Electrical conditioning
+# Nerve conditioning
 ## Short/Long latency afferent inhibition/facilitation
 
 # Paired-pulse TMS, single coil
