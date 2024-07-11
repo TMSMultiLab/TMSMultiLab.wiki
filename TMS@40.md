@@ -41,7 +41,7 @@ Four themes will be worked on chosen to represent the principal ways in which Ex
 
 **Reproducibility**: How can we enhance the reproducibility of TMS work within labs & between labs? What are the challenges?
 
-## Preparation
+## Preparationand
 To achieve the aims of the workshop - to reach consensus on the experimental psychology of TMS & to draft a consensus paper - you should prepare so that you can 'hit the ground running' when you arrive. Please do as much of the following before you arrive. Get in touch if you have any difficulties.
 
 **1. Background reading**: (readings will follow...)
@@ -50,7 +50,7 @@ To achieve the aims of the workshop - to reach consensus on the experimental psy
 
 **2. IT accounts / registrations**
 We have chosen three very useful &/or popular apps to use for this workshop. Gihub & google are essential to meet the aims of the workshop. WhatsApp is highly recommended to keep in touch. Eduroam connectivity is essential.
-* **Github**: all workshop materials will be provided & developed on github. If you are reading this, you know where it is. To contribute, you will need a github account (& two-factor authentication). [Sign up!](https://github.com/join). When you have signed up, request membership of TMSMultiLab [email](mailto:npholmes@neurobiography.info)
+* **Github**: all workshop materials will be provided & developed on github. If you are reading this, you know where it is. To contribute, you will need a github account (& two-factor authentication). [Sign up!](https://github.com/join). When you have signed up, request membership of TMSMultiLab ([email your github username](mailto:npholmes@neurobiography.info))
 * **Google** documents: the paper will be drafted using google documents. This will work best if you have a google account [Sign up!](https://support.google.com/accounts/answer/27441?hl=en)
 * **WhatsApp**: live information about the workshop - including vital information during the day - will be broadcast on a WhatsApp group [Sign up!](https://www.whatsapp.com/coronavirus/get-started)
 * **Eduroam**: essential for all your devices as mobile reception is not great at the venue. Your university should be subscribed [Sign up!](https://eduroam.org/)
@@ -113,7 +113,7 @@ The University of Birmingham has its own train station - [University](https://ww
 To make the most of the workshop and contribute fully you will need two nights accommodation in Birmingham. Information about accommodation on campus will be provided here. Birmingham has lots of accommodation available for relatively low prices. The University is in Edgbaston. Nearby districts include Selly Oak & Harborne.
 
 ## Costs & funding
-The workshop is free to attend. Lunch & non-alcoholic drinks will be provided during Days 2 & 3. You will need to pay for your own dinner & drinks at the social events on Days 1 and 2. (Budgets will be squeezed to provide additional drinks at the end of Days 1 & 2!)
+The workshop is free to attend. Lunch & non-alcoholic drinks will be provided during Days 2 & 3. You will need to pay for your own dinner & drinks at the social events on Days 1 & 2. (Budgets will be squeezed to provide additional drinks at the end of Days 1 & 2!)
 
 The main workshop costs (invited speakers travel & accommodation, lunch & refreshments) are kindly being funded by the [Experimental Psychology Society](https://eps.ac.uk).
 
