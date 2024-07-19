@@ -1,5 +1,5 @@
 # The experimental psychology of TMS: The next 40 years
-This free three-day workshop, funded by the [Experimental Psychology Society](https://eps.ac.uk), will take place in April 2025 at the [University of Birmingham](https://www.birmingham.ac.uk). It is organised by members of TMSMultiLab. All details will appear here. Applications to attend (via a google form) will be open in the Autumn academic term 2024.
+This free three-day workshop, funded by the [Experimental Psychology Society](https://eps.ac.uk), will take place on 23rd - 25th April 2025 at the [University of Birmingham](https://www.birmingham.ac.uk). It is organised by members of TMSMultiLab. All details will appear here. Applications to attend (via a google form) will be open in the Autumn academic term 2024.
 
 ## Aims
 1. Draft a paper: "The experimental psychology of transcranial magnetic stimulation: A consensus paper"
@@ -10,38 +10,38 @@ This free three-day workshop, funded by the [Experimental Psychology Society](ht
 ## Target audience
 This workshop is targeted at the research leaders who will develop TMS research in experimental psychology over the next 40 years: current PhD students, research assistants, postdocs & new PIs, loosely: Early Career Researchers (ECRs). The organisers will reach out to prospective attendees to encourage participation from ECRs at the grass roots of TMS research. More senior researchers (eg, established lecturers & professors) will also be able to attend if there is space.
 
-The workshop is **limited to a maximum of 56 attendees**, including speakers & organisers. If more than 48 ECRs wish to attend, in accordance with our funders' criteria, we will prioritise those who are: a) EPS members, b) within the target audience, c) presenting a poster, d) from traditionally under-represented backgrounds or institutions, & e) who will attend the entire event. The application/registration form will allow you to volunteer this information to help us allocate places, & anonymised information about how we made any participant selection will be posted here.
+The workshop is **limited to a maximum of 56 attendees**, including speakers & organisers. If more than 48 ECRs wish to attend, in accordance with our funders' criteria, we will prioritise those who are: a) EPS members, b) within the target audience, c) presenting a poster, d) from traditionally under-represented backgrounds or institutions, & e) who will attend the entire event. The application/registration form will allow you to volunteer this information to help us allocate places. Anonymised information about how we made any participant selection will be posted here.
 
 ## Format
 The meeting follow a non-traditional format, loosely described as a [hackathon](https://en.wikipedia.org/wiki/Hackathon):
 * Before the meeting begins, a three-hour basic TMS training session will be provided - limited spaces will be prioritised to novice TMS users
 * There will be three or four invited talks on the history & experimental psychology of TMS, open science & reproducibility
 * The majority of time will be devoted to workshop sessions. Day 2: idea & resource generation; Day 3: paper writing
-* Workshops will be facilitated by one of the organisers or invited speakers
+* Workshops will be facilitated by the organisers & invited speakers
 * Attendees are encouraged to present a poster of their scientific work
-* There will be a social event (dinner + drinks) on the evenings of Day 1 and 2
+* There will be a social event (dinner + drinks) on the evenings of Days 1 & 2
 
 To make this workshop a success, you are invited to contribute actively to the hackathons & the aims of the workshop as a whole. You can contribute by writing, editing, speaking, chairing discussions or feeding back at plenary sessions. Ideally, you will contribute in all these different ways at different times.
 
 ## Hackathons
-For each hackathon session you will be grouped with 4-7 other attendees at a large table. You will have a facilitator to outline the aims of the session and provide guidance where needed.
+For each hackathon session you will be grouped with 4-7 other attendees at a large table. You will have a facilitator to outline the aims of the session & provide guidance where needed.
 
 Each hackathon will last 60 minutes, during which you will receive a briefing (~5 minutes), review existing materials (~10 minutes), discuss the materials & decide what to revise &/or contribute (~15 minutes), & complete the main tasks of reaching consensus on & updating or writing materials (~20 minutes). In the final 5-10 minutes you will write briefing notes for the following group.
 
-Over the workshop you will take part in 8 hackathon sessions, one on each of four themes, across Day 1 (material generation) and Day 2 (writing). In total, attendees will make over 400 hours' contributions to the generation of guidance materials for TMS researchers.
+Over the workshop you will take part in 8 hackathon sessions, one on each of four themes, across Day 1 (material generation) & Day 2 (writing). In total, attendees will make over 400 hours' contributions to the generation of guidance materials for TMS researchers.
 
 ## Themes
 Four themes will be worked on chosen to represent the principal ways in which Experimental Psychology may contribute to TMS research:
 
 **Practice**: How should TMS experiments be performed in practice, to maximise the quality of the data & the hypotheses being tested?
 
-**Experimental design**: What constraints apply to TMS experimental design, what are the trade-offs, pros, and cons of each? What is essential & what is desirable?
+**Experimental design**: What constraints apply to TMS experimental design, what are the trade-offs, pros, & cons of each? What is essential & what is desirable?
 
 **Analysis**: How should data from TMS experiments be analysed? What meta-data, pre-processing, summary, & group statistical analyses are appropriate? How can we incentivise fully-open sharing of data & code.
 
 **Reproducibility**: How can we enhance the reproducibility of TMS work within labs & between labs? What are the challenges?
 
-## Preparationand
+## Preparation and reading
 To achieve the aims of the workshop - to reach consensus on the experimental psychology of TMS & to draft a consensus paper - you should prepare so that you can 'hit the ground running' when you arrive. Please do as much of the following before you arrive. Get in touch if you have any difficulties.
 
 **1. Background reading**: (readings will follow...)
@@ -49,8 +49,8 @@ To achieve the aims of the workshop - to reach consensus on the experimental psy
 * Guidance on TMS Practice, Experimental design, Analysis, Reproducibility
 
 **2. IT accounts / registrations**
-We have chosen three very useful &/or popular apps to use for this workshop. Gihub & google are essential to meet the aims of the workshop. WhatsApp is highly recommended to keep in touch. Eduroam connectivity is essential.
-* **Github**: all workshop materials will be provided & developed on github. If you are reading this, you know where it is. To contribute, you will need a github account (& two-factor authentication). [Sign up!](https://github.com/join). When you have signed up, request membership of TMSMultiLab ([email your github username](mailto:npholmes@neurobiography.info))
+We have chosen three very useful &/or popular apps to use for this workshop. Github & google are essential to meet the aims of the workshop. WhatsApp is highly recommended to keep in touch. Eduroam connectivity is essential.
+* **GitHub**: all workshop materials will be provided & developed on GitHub. If you are reading this, you know where it is. To contribute, you will need a GitHub account (& two-factor authentication). [Sign up!](https://github.com/join). When you have signed up, request membership of TMSMultiLab ([email your GitHub username](mailto:npholmes@neurobiography.info))
 * **Google** documents: the paper will be drafted using google documents. This will work best if you have a google account [Sign up!](https://support.google.com/accounts/answer/27441?hl=en)
 * **WhatsApp**: live information about the workshop - including vital information during the day - will be broadcast on a WhatsApp group [Sign up!](https://www.whatsapp.com/coronavirus/get-started)
 * **Eduroam**: essential for all your devices as mobile reception is not great at the venue. Your university should be subscribed [Sign up!](https://eduroam.org/)
