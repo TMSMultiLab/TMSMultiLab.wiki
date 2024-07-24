@@ -73,7 +73,7 @@ A map of the workshop venues (Lecture theatre, Atrium, Hackathon spaces, Laborat
 |1|12:30|Reception, IT debugging, setup|Atrium|
 |1|14:00|Practical|Lab 222|
 |1|17:00|Introduction|Lecture theatre|
-|1|17:15|Keynote speaker 1|Lecture theatre|
+|1|17:15|Keynote: Professor Anthony Barker, "[title to be confirmed]"|Lecture theatre|
 |1|18:15|Drinks reception|Atrium|
 |1|19:30|Social event|Off-site|
 |---|---|---|---|
