@@ -1,7 +1,7 @@
 Links to and information about meetings focussed on TMS.
 
 ## [The experimental psychology of TMS: The next 40 years](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)
-The first TMSMultiLab workshop will take place in April 2025 in Birmingham. See the [main page](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40) for details!
+The first TMSMultiLab workshop will take place on 23rd to 25th April 2025 in Birmingham. See the [main page](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40) for details!
 
 ## [Transcranial Brain Stimulation in Cognitive Neuroscience Workshop](https://event.unitn.it/tbs-cnw/), November 29-30, 2024, Rovereto (Italy)
 
