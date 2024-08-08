@@ -1,5 +1,5 @@
 # The experimental psychology of TMS: The next 40 years
-This free three-day workshop, funded by the [Experimental Psychology Society](https://eps.ac.uk), will take place on 23rd - 25th April 2025 at the [University of Birmingham](https://www.birmingham.ac.uk). It is organised by members of TMSMultiLab. All details will appear here. Applications to attend (via a google form) will be open in the Autumn academic term 2024.
+This free three-day workshop, funded by the [Experimental Psychology Society](https://eps.ac.uk), will take place on 23rd - 25th April 2025 at the [University of Birmingham](https://www.birmingham.ac.uk). It is organised by members of TMSMultiLab. All details will appear here. Applications to attend (via a google form or EventBrite) will be open in the Autumn academic term 2024.
 
 ## Aims
 1. Draft a paper: "The experimental psychology of transcranial magnetic stimulation: A consensus paper"
@@ -37,7 +37,7 @@ Four themes will be worked on chosen to represent the principal ways in which Ex
 
 **Experimental design**: What constraints apply to TMS experimental design, what are the trade-offs, pros, & cons of each? What is essential & what is desirable?
 
-**Analysis**: How should data from TMS experiments be analysed? What meta-data, pre-processing, summary, & group statistical analyses are appropriate? How can we incentivise fully-open sharing of data & code.
+**Analysis**: How should data from TMS experiments be analysed? What meta-data, pre-processing, summary, & group statistical analyses are appropriate? How can we incentivise fully-open sharing of data & code?
 
 **Reproducibility**: How can we enhance the reproducibility of TMS work within labs & between labs? What are the challenges?
 
@@ -71,41 +71,40 @@ A map of the workshop venues (Lecture theatre, Atrium, Hackathon spaces, Laborat
 |---|---|---|---|
 |1|Morning|Arrival|Various|
 |1|12:30|Reception, IT debugging, setup|Atrium|
-|1|14:00|Practical|Lab 222|
-|1|17:00|Introduction|Lecture theatre|
-|1|17:10|Keynote: Professor Anthony Barker, "[title to be confirmed]"|Lecture theatre|
-|1|17:50|Response:|Atrium|
-|1|18:15|Drinks reception|Atrium|
+|1|13:30|Practical|Lab 222|
+|1|16:45|Introduction|Lecture theatre|
+|1|17:00|Keynote: Professor Anthony Barker, "[title to be confirmed]"|Lecture theatre|
+|1|17:40|Response: [TBA] |Lecture theatre|
+|1|18:00|Drinks reception|Atrium|
 |1|19:30|Social event|Off-site|
 |---|---|---|---|
 |2|09:00|Keynote speaker 2|Lecture theatre|
 |2|09:40|Response|Lecture theatre|
 |2|10:00|Introduction: Reaching consensus|Lecture theatre|
-|2|10:30|Hackathon 1|Various|
-|2|11:20|Break|Atrium|
-|2|11:30|Hackathon 2|Various|
-|2|12:30|Summaries|Lecture theatre|
-|2|13:00|Lunch|Atrium|
-|2|13:30|Posters 1|Atrium|
-|2|14:30|Hackathon 3|Various|
-|2|15:20|Break|Atrium|
-|2|15:30|Hackathon 4|Various|
-|2|16:30|Summaries|Lecture theatre|
-|2|17:10|Keynote speaker 3|Lecture theatre|
-|2|17:50|Response|Lecture theatre|
-|2|18:15|Drinks reception|Atrium|
+|2|10:10|Hackathon 1|Various|
+|2|11:00|Break|Atrium|
+|2|11:10|Hackathon 2|Various|
+|2|12:00|Summaries|Lecture theatre|
+|2|12:30|Lunch|Atrium|
+|2|13:00|Posters|Atrium|
+|2|14:00|Hackathon 3|Various|
+|2|15:50|Break|Atrium|
+|2|16:00|Summaries|Lecture theatre|
+|2|17:00|Keynote speaker 3|Lecture theatre|
+|2|17:40|Response|Lecture theatre|
+|2|18:00|Drinks reception|Atrium|
 |2|19:30|Social event|Off-site|
 |---|---|---|---|
 |3|09:00|Keynote speaker 4|Lecture theatre|
 |3|09:40|Response|Lecture theatre|
 |3|10:00|Introduction: Writing the paper|Lecture theatre|
 |3|10:10|Hackathon 4|Various|
-|3|10:50|Break|Atrium|
-|3|11:00|Hackathon 5|Various|
+|3|11:00|Break|Atrium|
+|3|11:10|Hackathon 5|Various|
 |3|12:00|Summaries|Lecture theatre|
 |3|12:30|Lunch|Atrium|
 |3|13:30|Hackathon 6|Various|
-|3|14:15|Summaries|Lecture theatre|
+|3|14:20|Summaries|Lecture theatre|
 |3|15:00|END!|Lecture theatre|
 
 ## Location & travel
