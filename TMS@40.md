@@ -31,15 +31,15 @@ Each hackathon will last 60 minutes, during which you will receive a briefing (~
 Over the workshop you will take part in 8 hackathon sessions, one on each of four themes, across Day 1 (material generation) & Day 2 (writing). In total, attendees will make over 400 hours' contributions to the generation of guidance materials for TMS researchers.
 
 ## Themes
-Four themes will be worked on chosen to represent the principal ways in which Experimental Psychology may contribute to TMS research:
-
-**Practice**: How should TMS experiments be performed in practice, to maximise the quality of the data & the hypotheses being tested?
+Three themes will be worked on chosen to represent the principal ways in which Experimental Psychology may contribute to TMS research:
 
 **Experimental design**: What constraints apply to TMS experimental design, what are the trade-offs, pros, & cons of each? What is essential & what is desirable?
 
 **Analysis**: How should data from TMS experiments be analysed? What meta-data, pre-processing, summary, & group statistical analyses are appropriate? How can we incentivise fully-open sharing of data & code?
 
-**Reproducibility**: How can we enhance the reproducibility of TMS work within labs & between labs? What are the challenges?
+**Reproducibility**: How can we enhance the reproducibility of TMS work within labs & between labs? What are the challenges? What does a cumulative, theory-driven science of TMS look like?
+
+Across all three themes, we will focus on how TMS can best be used to answer questions in Experimental Psychology, in each of our experiments and over the next 40 years.
 
 ## Preparation and reading
 To achieve the aims of the workshop - to reach consensus on the experimental psychology of TMS & to draft a consensus paper - you should prepare so that you can 'hit the ground running' when you arrive. Please do as much of the following before you arrive. Get in touch if you have any difficulties.
@@ -69,43 +69,43 @@ A map of the workshop venues (Lecture theatre, Atrium, Hackathon spaces, Laborat
 ## Draft programme
 |Day|Time|Activity|Location|
 |---|---|---|---|
-|1|Morning|Arrival|Various|
-|1|12:30|Reception, IT debugging, setup|Atrium|
-|1|13:30|Practical|Lab 222|
-|1|16:45|Introduction|Lecture theatre|
-|1|17:00|Keynote: Professor Anthony Barker, "[title to be confirmed]"|Lecture theatre|
-|1|17:40|Response: [TBA] |Lecture theatre|
-|1|18:00|Drinks reception|Atrium|
-|1|19:30|Social event|Off-site|
+|Weds|Morning|Arrival|Various|
+|Weds|12:30|Reception, IT debugging, setup|Atrium|
+|Weds|13:30|Practical|Lab 222|
+|Weds|16:45|Introduction|Lecture theatre|
+|Weds|17:00|Keynote 1: Professor Anthony Barker, "[title to be confirmed]"|Lecture theatre|
+|Weds|17:40|Response 1: [TBA] |Lecture theatre|
+|Weds|18:00|Drinks reception|Atrium|
+|Weds|19:30|Social event|Off-site|
 |---|---|---|---|
-|2|09:00|Keynote speaker 2|Lecture theatre|
-|2|09:40|Response|Lecture theatre|
-|2|10:00|Introduction: Reaching consensus|Lecture theatre|
-|2|10:10|Hackathon 1|Various|
-|2|11:00|Break|Atrium|
-|2|11:10|Hackathon 2|Various|
-|2|12:00|Summaries|Lecture theatre|
-|2|12:30|Lunch|Atrium|
-|2|13:00|Posters|Atrium|
-|2|14:00|Hackathon 3|Various|
-|2|15:50|Break|Atrium|
-|2|16:00|Summaries|Lecture theatre|
-|2|17:00|Keynote speaker 3|Lecture theatre|
-|2|17:40|Response|Lecture theatre|
-|2|18:00|Drinks reception|Atrium|
-|2|19:30|Social event|Off-site|
+|Thur|09:00|Keynote 2: [TBA] |Lecture theatre|
+|Thur|09:40|Response 2: [TBA] |Lecture theatre|
+|Thur|10:00|Introduction: Reaching consensus|Lecture theatre|
+|Thur|10:10|Hackathon 1|Various|
+|Thur|11:00|Break|Atrium|
+|Thur|11:10|Hackathon 2|Various|
+|Thur|12:00|Summaries|Lecture theatre|
+|Thur|12:30|Lunch|Atrium|
+|Thur|13:00|Posters|Atrium|
+|Thur|14:00|Hackathon 3|Various|
+|Thur|15:50|Break|Atrium|
+|Thur|16:00|Summaries|Lecture theatre|
+|Thur|17:00|Keynote 3: [TBA] |Lecture theatre|
+|Thur|17:40|Response 3: [TBA] |Lecture theatre|
+|Thur|18:00|Drinks reception|Atrium|
+|Thur|19:30|Social event|Off-site|
 |---|---|---|---|
-|3|09:00|Keynote speaker 4|Lecture theatre|
-|3|09:40|Response|Lecture theatre|
-|3|10:00|Introduction: Writing the paper|Lecture theatre|
-|3|10:10|Hackathon 4|Various|
-|3|11:00|Break|Atrium|
-|3|11:10|Hackathon 5|Various|
-|3|12:00|Summaries|Lecture theatre|
-|3|12:30|Lunch|Atrium|
-|3|13:30|Hackathon 6|Various|
-|3|14:20|Summaries|Lecture theatre|
-|3|15:00|END!|Lecture theatre|
+|Fri|09:00|Keynote 4: [TBA] |Lecture theatre|
+|Fri|09:40|Response 4: [TBA] |Lecture theatre|
+|Fri|10:00|Introduction: Writing the paper|Lecture theatre|
+|Fri|10:10|Hackathon 4|Various|
+|Fri|11:00|Break|Atrium|
+|Fri|11:10|Hackathon 5|Various|
+|Fri|12:00|Summaries|Lecture theatre|
+|Fri|12:30|Lunch|Atrium|
+|Fri|13:30|Hackathon 6|Various|
+|Fri|14:20|Summaries|Lecture theatre|
+|Fri|15:00|END!|Lecture theatre|
 
 ## Location & travel
 The University of Birmingham has its own train station - [University](https://www.westmidlandsrailway.co.uk/stations/university-birmingham). Birmingham also has [buses](https://nxbus.co.uk/west-midlands)! The workshop venue is a five-minute walk from the station at the [School of Sport, Exercise & Rehabilitation Sciences](https://www.birmingham.ac.uk/schools/sport-exercise) [address](https://www.birmingham.ac.uk/schools/sport-exercise/contact) Building Y14 on [this map](https://www.birmingham.ac.uk/documents/university/edgbaston-map-yellow-zone.pdf); [OpenStreetMap](https://www.openstreetmap.org/way/40545599); [GoogleMap](https://maps.app.goo.gl/oS1zYtFMZxey3C4g9).
