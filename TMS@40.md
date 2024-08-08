@@ -73,38 +73,40 @@ A map of the workshop venues (Lecture theatre, Atrium, Hackathon spaces, Laborat
 |1|12:30|Reception, IT debugging, setup|Atrium|
 |1|14:00|Practical|Lab 222|
 |1|17:00|Introduction|Lecture theatre|
-|1|17:15|Keynote: Professor Anthony Barker, "[title to be confirmed]"|Lecture theatre|
+|1|17:10|Keynote: Professor Anthony Barker, "[title to be confirmed]"|Lecture theatre|
+|1|17:50|Response:|Atrium|
 |1|18:15|Drinks reception|Atrium|
 |1|19:30|Social event|Off-site|
 |---|---|---|---|
-|2|08:30|Introduction: Reaching consensus|Lecture theatre|
 |2|09:00|Keynote speaker 2|Lecture theatre|
-|2|10:00|Hackathon 1|Various|
-|2|11:00|Break|Atrium|
-|2|11:15|Hackathon 2|Various|
-|2|12:15|Summaries|Lecture theatre|
+|2|09:40|Response|Lecture theatre|
+|2|10:00|Introduction: Reaching consensus|Lecture theatre|
+|2|10:30|Hackathon 1|Various|
+|2|11:20|Break|Atrium|
+|2|11:30|Hackathon 2|Various|
+|2|12:30|Summaries|Lecture theatre|
 |2|13:00|Lunch|Atrium|
 |2|13:30|Posters 1|Atrium|
 |2|14:30|Hackathon 3|Various|
-|2|15:30|Break|Atrium|
-|2|15:45|Hackathon 4|Various|
-|2|16:45|Summaries|Lecture theatre|
-|2|17:30|Keynote speaker 2|Lecture theatre|
-|2|18:30|Drinks reception|Atrium|
+|2|15:20|Break|Atrium|
+|2|15:30|Hackathon 4|Various|
+|2|16:30|Summaries|Lecture theatre|
+|2|17:10|Keynote speaker 3|Lecture theatre|
+|2|17:50|Response|Lecture theatre|
+|2|18:15|Drinks reception|Atrium|
 |2|19:30|Social event|Off-site|
 |---|---|---|---|
-|3|08:30|Introduction: Writing the paper|Lecture theatre|
-|3|09:00|Hackathon 5|Various|
-|3|10:00|Break|Atrium|m
-|3|10:15|Hackathon 6|Various|
-|3|11:00|Summaries|Lecture theatre|
-|3|12:00|Posters 2|Atrium|
+|3|09:00|Keynote speaker 4|Lecture theatre|
+|3|09:40|Response|Lecture theatre|
+|3|10:00|Introduction: Writing the paper|Lecture theatre|
+|3|10:10|Hackathon 4|Various|
+|3|10:50|Break|Atrium|
+|3|11:00|Hackathon 5|Various|
+|3|12:00|Summaries|Lecture theatre|
 |3|12:30|Lunch|Atrium|
-|3|13:00|Hackathon 7|Various|
-|3|14:00|Break|Atrium|
-|3|14:15|Hackathon 8|Various|
-|3|15:15|Summaries|Lecture theatre|
-|3|16:00|END!|Lecture theatre|
+|3|13:30|Hackathon 6|Various|
+|3|14:15|Summaries|Lecture theatre|
+|3|15:00|END!|Lecture theatre|
 
 ## Location & travel
 The University of Birmingham has its own train station - [University](https://www.westmidlandsrailway.co.uk/stations/university-birmingham). Birmingham also has [buses](https://nxbus.co.uk/west-midlands)! The workshop venue is a five-minute walk from the station at the [School of Sport, Exercise & Rehabilitation Sciences](https://www.birmingham.ac.uk/schools/sport-exercise) [address](https://www.birmingham.ac.uk/schools/sport-exercise/contact) Building Y14 on [this map](https://www.birmingham.ac.uk/documents/university/edgbaston-map-yellow-zone.pdf); [OpenStreetMap](https://www.openstreetmap.org/way/40545599); [GoogleMap](https://maps.app.goo.gl/oS1zYtFMZxey3C4g9).
