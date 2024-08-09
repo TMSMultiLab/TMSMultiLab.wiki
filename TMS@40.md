@@ -87,7 +87,7 @@ A map of the workshop venues (Lecture theatre, Atrium, Hackathon spaces, Laborat
 |Thur|12:00|Summaries|Lecture theatre|
 |Thur|12:30|Lunch|Atrium|
 |Thur|13:00|Posters|Atrium|
-|Thur|14:00|Hackathon 3|Various|
+|Thur|15:00|Hackathon 3|Various|
 |Thur|15:50|Break|Atrium|
 |Thur|16:00|Summaries|Lecture theatre|
 |Thur|17:00|Keynote 3: [TBA] |Lecture theatre|
@@ -105,7 +105,7 @@ A map of the workshop venues (Lecture theatre, Atrium, Hackathon spaces, Laborat
 |Fri|12:30|Lunch|Atrium|
 |Fri|13:30|Hackathon 6|Various|
 |Fri|14:20|Summaries|Lecture theatre|
-|Fri|15:00|END!|Lecture theatre|
+|Fri|14:50|END!|Lecture theatre|
 
 ## Location & travel
 The University of Birmingham has its own train station - [University](https://www.westmidlandsrailway.co.uk/stations/university-birmingham). Birmingham also has [buses](https://nxbus.co.uk/west-midlands)! The workshop venue is a five-minute walk from the station at the [School of Sport, Exercise & Rehabilitation Sciences](https://www.birmingham.ac.uk/schools/sport-exercise) [address](https://www.birmingham.ac.uk/schools/sport-exercise/contact) Building Y14 on [this map](https://www.birmingham.ac.uk/documents/university/edgbaston-map-yellow-zone.pdf); [OpenStreetMap](https://www.openstreetmap.org/way/40545599); [GoogleMap](https://maps.app.goo.gl/oS1zYtFMZxey3C4g9).
