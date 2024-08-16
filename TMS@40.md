@@ -46,7 +46,8 @@ To achieve the aims of the workshop - to reach consensus on the experimental psy
 
 **1. Background reading**: (readings will follow...)
 * Reaching consensus...
-* Guidance on TMS Practice, Experimental design, Analysis, Reproducibility
+* Guidance on TMS Practice, Experimental design, Analysis, Reproducibility...
+* [Inferring Causality from Noninvasive Brain Stimulation in Cognitive Neuroscience](https://doi.org/10.1162/jocn_a_01591)
 
 **2. IT accounts / registrations**
 We have chosen three very useful &/or popular apps to use for this workshop. Github & google are essential to meet the aims of the workshop. WhatsApp is highly recommended to keep in touch. Eduroam connectivity is essential.
