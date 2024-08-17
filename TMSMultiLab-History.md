@@ -11,9 +11,9 @@ Invite new members and editors to the project, mostly in the UK and from existin
 
 April-July, 2024: Flyers distributed & invitations given at TMS [workshops](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings) in Nottingham & Oxford.
 
-July 2024: Funding awarded to run a [meeting in April 2025](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40).
+July 2024: £4.5k funding awarded to run a [meeting in April 2025](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40).
 
-August 2024: Funding awarded to run a year-long MultiLab study among Nottingham, Kent & Birmingham.
+August 2024: £65k funding awarded to run a year-long MultiLab study among Nottingham, Kent & Birmingham.
 
 ## Phase 3 (2025-) 
 Open up the resources more widely to the internet.
