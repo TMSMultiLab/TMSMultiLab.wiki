@@ -9,7 +9,7 @@ These resources began to be created in 2023 as part of a new collaboration betwe
 ## Phase 2 (2024-)
 Invite new members and editors to the project, mostly in the UK and from existing collaborations.
 
-Flyers distributed and an invitation given at TMS Workshop in Nottingham, April 2024.
+Flyers distributed & invitations given at TMS [workshops](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings) in Nottingham April 2024 & Oxford, July 2024.
 
 ## Phase 3 (2025-) 
 Open up the resources more widely to the internet.
