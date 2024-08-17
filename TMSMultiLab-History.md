@@ -9,7 +9,11 @@ These resources began to be created in 2023 as part of a new collaboration betwe
 ## Phase 2 (2024-)
 Invite new members and editors to the project, mostly in the UK and from existing collaborations.
 
-Flyers distributed & invitations given at TMS [workshops](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings) in Nottingham April 2024 & Oxford, July 2024.
+April-July, 2024: Flyers distributed & invitations given at TMS [workshops](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings) in Nottingham & Oxford.
+
+July 2024: Funding awarded to run a [meeting in April 2025](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40).
+
+August 2024: Funding awarded to run a year-long MultiLab study among Nottingham, Kent & Birmingham.
 
 ## Phase 3 (2025-) 
 Open up the resources more widely to the internet.
