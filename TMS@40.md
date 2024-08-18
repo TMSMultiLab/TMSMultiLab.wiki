@@ -14,7 +14,7 @@ The workshop is **limited to a maximum of 56 attendees**, including speakers & o
 
 ## Format
 The meeting follow a non-traditional format, loosely described as a [**hackathon**](https://en.wikipedia.org/wiki/Hackathon):
-* Before the meeting begins, a **3-hour TMS training session** will be provided. A maximum of 12 spaces will be prioritised to less experienced TMS users. The session will use a MagStim BiStim<sup>2</sup> system & cover the basics of TMS: Machine operation, hardware integration, good laboratory practice, head measurement, EMG acquisition, coil holding(!), 'hotspot' localisation, resting & active thresholds, recruitment curve, & paired-pulse protocols.
+* Before the meeting begins, a **3-hour TMS training session** will be provided. A maximum of 12 spaces will be prioritised to less experienced TMS users. The session will use a MagStim BiStim<sup>2</sup> system & cover the basics of TMS: Machine operation, hardware integration, good laboratory practice, head measurement, EMG acquisition, coil holding(!), 'hotspot' localisation, resting & active thresholds, recruitment curve, & paired-pulse protocols. The session will be video-recorded & published on youtube after the workshop.
 * There will be **four invited talks** on the history & experimental psychology of TMS, open science & reproducibility
 * The majority of time will be devoted to **workshop sessions**. Day 2: idea & resource generation; Day 3: paper writing
 * Workshops will be facilitated by the organisers & invited speakers
