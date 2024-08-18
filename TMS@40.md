@@ -13,13 +13,13 @@ This workshop is targeted at the research leaders who will develop TMS research 
 The workshop is **limited to a maximum of 56 attendees**, including speakers & organisers. If more than 48 ECRs wish to attend, in accordance with our funders' criteria, we will prioritise those who are: a) EPS members, b) within the target audience, c) presenting a poster, d) from traditionally under-represented backgrounds or institutions, & e) who will attend the entire event. The application/registration form will allow you to volunteer this information to help us allocate places. Anonymised information about how we made any participant selection will be posted here.
 
 ## Format
-The meeting follow a non-traditional format, loosely described as a [hackathon](https://en.wikipedia.org/wiki/Hackathon):
-* Before the meeting begins, a 3-hour TMS training session will be provided. A maximum of 12 spaces will be prioritised to less experienced TMS users. The session will use a MagStim BiStim<sup>2</sup> system & cover: Machine operation, hardware integration, good laboratory practice, head measurement, EMG acquisition, coil holding(!), 'hotspot' localisation, resting & active thresholds, recruitment curve, & paired-pulse protocols.
-* There will be three or four invited talks on the history & experimental psychology of TMS, open science & reproducibility
-* The majority of time will be devoted to workshop sessions. Day 2: idea & resource generation; Day 3: paper writing
+The meeting follow a non-traditional format, loosely described as a [**hackathon**](https://en.wikipedia.org/wiki/Hackathon):
+* Before the meeting begins, a **3-hour TMS training session** will be provided. A maximum of 12 spaces will be prioritised to less experienced TMS users. The session will use a MagStim BiStim<sup>2</sup> system & cover the basics of TMS: Machine operation, hardware integration, good laboratory practice, head measurement, EMG acquisition, coil holding(!), 'hotspot' localisation, resting & active thresholds, recruitment curve, & paired-pulse protocols.
+* There will be **four invited talks** on the history & experimental psychology of TMS, open science & reproducibility
+* The majority of time will be devoted to **workshop sessions**. Day 2: idea & resource generation; Day 3: paper writing
 * Workshops will be facilitated by the organisers & invited speakers
-* Attendees are encouraged to present a poster of their scientific work
-* There will be a social event (dinner + drinks) on the evenings of Days 1 & 2
+* Attendees are encouraged to **present a poster** of their scientific work
+* There will be **social events** (dinner + drinks) on the evenings of Days 1 & 2
 
 To make this workshop a success, you are invited to contribute actively to the hackathons & the aims of the workshop as a whole. You can contribute by writing, editing, speaking, chairing discussions or feeding back at plenary sessions. Ideally, you will contribute in all these different ways at different times.
 
