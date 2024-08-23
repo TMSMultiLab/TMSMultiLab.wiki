@@ -10,11 +10,13 @@ A time-window of ~10 to 50 ms after TMS is often used for hand and forearm muscl
 Researchers typically leave at least 5 seconds between sequential pulses of TMS to avoid any build-up of effects over time. Randomly varying the timing over several seconds (e.g., 5-10s inter-pulse intervals) will also reduce participants' expectation of the TMS.
 
 ### Criterion
-Typically, peak-to-peak EMG changes of >50uV (0.05mV) within the time-window are used to indicate the presence of an MEP.
+Typically, peak-to-peak EMG changes of >50uV (0.05mV) within the time-window are used to indicate the presence of an MEP. This is typically measured using a single pair of surface EMG electrodes.
 
-Depending on the quality of the recording (eg, signal-to-noise ratio), MEPs smaller than this can be visible; MEPs derived from average EMG traces can be visible at less than 50uV.
+Depending on the quality of the recording (eg, electrode placement, signal-to-noise ratio, intrinsic noise in the hardware, hardware gain settings), MEPs smaller than this can be visible; MEPs derived from average EMG traces can be visible at even less than 50uV (and lower with more repetitions).
 
 Depending on the muscle, MEPs of 50uV amplitude may represent different portions of the input-output response curve.
+
+Because of the above, there is nothing special about an amplitude of 50uV. It should be seen as an approximate criterion for the lowest-level of responsiveness of the cortico-spinal system. Sometimes you will need to use a higher criterion, and sometimes you could go lower.
 
 ## Visible twitches
 In the absence of EMG, a visible twitch of the target muscle can be used instead. Since small MEPs are typically not visible, RMT from MEPs will typically be lower than from visible twitches [citation needed]. Assessing visible twitches also depends on the expertise of the experimenter, for example in timing, muscle specificity, and amplitude.
