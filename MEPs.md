@@ -62,7 +62,7 @@ Whether any pre-processing of the EMG data is required before measuring MEPs may
 
 [Giridharan et al. (2019)](https://doi.org/10.3389/fninf.2019.00008)
 
-### Amplitude
+### MEP amplitude
 Perhaps the simplest approach is to define a temporal window (see Latency, below), and measure the maximum & minimum EMG signals within that window. The MEP amplitude is then just Max-Min. Unless there is a good reason to exclude data (e.g., technical failure), you should perform this analysis for all epochs, not just those in which you believe an MEP occurred.
 
 ### [MEP Latency](https://github.com/TMSMultiLab/TMSMultiLab/wiki/MEP-latency)
