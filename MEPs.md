@@ -20,6 +20,7 @@ The following illustrate a range of MEPs recorded from different muscles:
 ### Cortical
 ### Sub-cortical
 ### Peripheral
+Electrical (or magnetic) stimulation of peripheral (motor or mixed) nerves can induce MEPs (M-waves) in [muscles innervated by the motor nerve](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Nerves-&-Muscles). For example, electrical stimulation of the median nerve can induce M-waves in the muscles of the thenar eminence (APB, OP)
 
 ### ipsilateral MEPs (iMEPs)
 Under certain conditions, MEPs may be produced by TMS applied over the ipsilateral motor cortex [citation needed]. Typically, this requires high TMS intensity (e.g., 200% RMT or 100% MSO), and voluntary activation of the muscle. [see also ipsilateral silent periods.]
