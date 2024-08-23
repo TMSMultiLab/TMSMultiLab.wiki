@@ -1,5 +1,8 @@
 ## Guidance
-12 recommendations for study design are provided by [Bergmann & Hartwigsen (2021)](https://doi.org/10.1162/jocn_a_01591)
+TMS can be included in many different research study designs. Each will have associated pros and cons. The perfect design is unlikely to exist (this applies to all science!). 12 recommendations for study design are provided by [Bergmann & Hartwigsen (2021)](https://doi.org/10.1162/jocn_a_01591)
+
+## Control conditions
+Whatever your study design, you will need to control for the (peripheral) side-effects of TMS as well as to account for its effects on the region of the nervous system being studied. For example, TMS is noisy, can be uncomfortable, and can produce muscle twitches in the head, face, or any part of the body. Whether and what you need to control for will depend on many other factors. Whether an uncontrolled TMS study can tell you anything of interest likely depends on the study.
 
 ## TMS protocols
 Many TMS protocols are available. Some general classifications are given here:
