@@ -31,7 +31,9 @@ Your hardware may come with some pre-set ranges for hardware filtering of EMG da
 
 Low-frequency noise (e.g. movement of body and EMG cables) can be reduced with a 'high-pass' filter (e.g., >1Hz)
 
-High-frequency noise can be reduced with a 'low-pass' filter (e.g. <1000Hz)
+High-frequency noise can be reduced with a 'low-pass' filter (e.g. <1000Hz).
+
+Filters are there to remove noise **after** it has affected your data. Much better to remove the noise **before**. See this page for more:
 
 ## [Electrical mains noise](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Electrical-noise)
 
