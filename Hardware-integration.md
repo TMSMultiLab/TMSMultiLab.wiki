@@ -11,6 +11,9 @@ In TMS studies, you can configure your software (eg Matlab) to send a trigger si
 The two most useful connctions between TMS and other machines are likely to be for: 1) Triggering the TMS automatically from a computer, and 2) Recording the time that TMS was triggered either on a computer or on an external data-acquisition device
 
 ### Triggering the TMS to start from a computer
+All (good) experimental programs (Matlab, PsychoPy, LabView, even E-prime or Presentation) will allow you to send ~5V TTL pulses ([transistor-transistor logic](https://en.wikipedia.org/wiki/Transistor%E2%80%93transistor_logic) over several different output ports (serial/RS-232, parallel, USB, via National Instruments cards, and you could likely do it using the audio output! - not recommended).
+
+Depending on how the TTL pulses are sent from the host PC, there may be a (quite!) variable delay between requesting the trigger and it being sent. At least part of this delay may be measured in the PC itself, for example using Matlab's ['Profiler' tool](https://uk.mathworks.com/help/matlab/matlab_prog/profiling-for-improving-performance.html).
 
 ### Recording the time of TMS on an external data acquisition device
 
