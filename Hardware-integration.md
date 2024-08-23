@@ -13,7 +13,11 @@ The two most useful connctions between TMS and other machines are likely to be f
 ### Triggering the TMS to start from a computer
 All (good) experimental programs (Matlab, PsychoPy, LabView, even E-prime or Presentation) will allow you to send ~5V TTL pulses ([transistor-transistor logic](https://en.wikipedia.org/wiki/Transistor%E2%80%93transistor_logic) over several different output ports (serial/RS-232, parallel, USB, via National Instruments cards, and you could likely do it using the audio output! - not recommended).
 
-Depending on how the TTL pulses are sent from the host PC, there may be a (quite!) variable delay between requesting the trigger and it being sent. At least part of this delay may be measured in the PC itself, for example using Matlab's ['Profiler' tool](https://uk.mathworks.com/help/matlab/matlab_prog/profiling-for-improving-performance.html).
+Likewise, all (good) hardware devices will have options to receive ~5V TTL inputs and use them as triggers to start or stop some process. These triggers should be extremely rapid and reliable (but always worth testing).
+
+Depending on how the TTL pulses are sent from the host PC, there may be a (quite!) variable delay between requesting the trigger and it being sent. At least part of this delay may be measured in the PC itself, for example using Matlab's ['Profiler' tool](https://uk.mathworks.com/help/matlab/matlab_prog/profiling-for-improving-performance.html). If, for example, your experiment requires a TMS pulse to be sent 5ms after a visual stimulus is presented on screen, the only way you can really check when things happened is to have both a photo-diode on your screen and the 5V TMS trigger output from your computer connected into the same data acquisition device, sampling voltage data from both devices at 1000Hz or more. Present the stimuli 100 times, measure the timing difference between the photo-diode signal and the 5V TTL signal and that will give you the constant and variable error you need.
+
+It could easily be 100ms or more. Better to find out before #reviewer2 asks for this information...
 
 ### Recording the time of TMS on an external data acquisition device
 
