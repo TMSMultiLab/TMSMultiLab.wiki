@@ -1,5 +1,20 @@
 # Motor evoked potentials (MEPs)
-MEPs are used in TMS for setting the intensity of TMS & as a measure of the excitability of the motor pathways between the cortex and the muscle.
+MEPs are used in TMS for setting the intensity of TMS & as a measure of the excitability of the motor pathways between the nervous system and the muscle.
+
+If you are using MEPs in your research, you need to know what they are, when and where you will find them, and how (for example) to distinguish between artefacts and the actual MEP.
+
+[image of artefact versus MEP]
+
+## MEPs from different muscles
+'Textbook' MEPs, or those that appear in papers, are often very beautiful, single-phase, simple events. In reality, a wide range of sizes and shapes will be measured, depending on a number of factors, likely including:
+* Muscle
+* Body size
+* Electrode placement
+* TMS intensity
+
+The following illustrate a range of MEPs recorded from different muscles:
+
+[hand, arm, shoulder, leg MEPs]
 
 ## Stimulation
 ### Cortical
