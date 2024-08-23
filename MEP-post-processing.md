@@ -3,7 +3,7 @@
 MEP amplitude varies a lot across different muscles, with different TMS intensities, or [insert] reasons, may vary over time. Before testing any hypotheses, MEP amplitudes may need to be post-processed before statistical analysis. Some approaches are given below.
 
 ## Removing (linear) trends
-If MEPs increase or decrease over the duration of an experimental block, removing these trends may increase your signal:noise ratio (by removing this extraneous noise). If your main statistical tests involve comparisons between conditions within the same block of trials, then removing linear trends is also likely to improve your statistical power.
+If MEPs increase or decrease over the duration of an experimental block, removing these trends may increase your signal:noise ratio (by removing this extraneous variation). If your main statistical tests involve comparisons between conditions within the same block of trials, then removing linear trends is also likely to improve your statistical power.
 
 Linear trends can be removed by computing the linear regression of MEP amplitude over time, then taking forward for analysis only the residuals (raw or standardized). These residuals will have a mean of zero, but you could re-scale them by adding the original mean MEP amplitude to all the MEPs. Using the standardized residuals will also re-scale the data so that the values analysed are in units of the normal distribution (ie Z-scores).
 
