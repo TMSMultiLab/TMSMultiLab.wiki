@@ -21,7 +21,7 @@ Depending on the muscle, MEPs of 50uV amplitude may represent different portions
 Because of the above, there is nothing special about an amplitude of 50uV. It should be seen as an approximate criterion for the lowest-level of responsiveness of the cortico-spinal system. Sometimes you will need to use a higher criterion, and sometimes you could go lower.
 
 ## Visible twitches
-In the absence of EMG, a visible twitch of the target muscle can be used instead. Since small MEPs are typically not visible, RMT from MEPs will typically be lower than from visible twitches [citation needed]. Assessing visible twitches also depends on the expertise of the experimenter, for example in timing, muscle specificity, and amplitude.
+In the absence of EMG, a visible twitch of the target muscle can be used instead. Since small MEPs are typically not visible as movements, RMT from MEPs will typically be lower than from visible twitches [citation needed]. Assessing visible twitches also depends on the expertise of the experimenter, for example in timing, muscle specificity, and amplitude.
 
 ## Threshold methods
 
