@@ -50,6 +50,11 @@ For good definition of MEP onset, shape & amplitude, you should sample data at a
 
 As well as the MEP itself, your choice of EMG filtering also substantially affects the artefacts produced by TMS in the EMG data. See the [artefacts](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Artefacts) page for more detail.
 
+## Pre-processing
+[are there any papers on MEP pre-processing?]
+
+Whether any pre-processing of the EMG data is required before measuring MEPs may depend on what you will be measuring. If the EMG is not rectified (made all positive), and only the peak-to-peak MEP amplitude is required, then no pre-processing may be needed. By contrast, if the MEPs are to be rectified and averaged before measurement, then pre-processing (eg low-pass filtering) may improve the signal:noise ratio.
+
 ## Measuring
 
 ### Toolboxes
@@ -59,7 +64,6 @@ As well as the MEP itself, your choice of EMG filtering also substantially affec
 
 ### Amplitude
 Perhaps the simplest approach is to define a temporal window (see Latency, below), and measure the maximum & minimum EMG signals within that window. The MEP amplitude is then just Max-Min. Unless there is a good reason to exclude data (e.g., technical failure), you should perform this analysis for all epochs, not just those in which you believe an MEP occurred.
-
 
 ### Latency
 MEPs occur with very predictable latencies following TMS, depending primarily on the muscle location (i.e., distance from coil-to-muscle), but also (to a lesser extent), on TMS intensity & participant age. Certain diseases come with very prolonged MEP latencies.
@@ -91,3 +95,21 @@ Various automated methods of measuring MEP latency are available. The 'Ground Tr
 
 ### Area under the curve
 ### Model-based analysis
+
+## Post-processing
+[are there any papers on MEP post-processing?]
+
+MEP amplitude varies a lot across different muscles, with different TMS intensities, or [insert] reasons, may vary over time. Before testing any hypotheses, MEP amplitudes may need to be post-processed before statistical analysis. Some approaches are given below.
+
+### Removing (linear) trends
+If MEPs increase or decrease over the duration of an experimental block, removing these trends may increase your signal:noise ratio (by removing this extraneous noise). If your main statistical tests involve comparisons between conditions within the same block of trials, then removing linear trends is also likely to improve your statistical power.
+
+Linear trends can be removed by computing the linear regression of MEP amplitude over time, then taking forward for analysis only the residuals (raw or standardized). These residuals will have a mean of zero, but you could re-scale them by adding the original mean MEP amplitude to all the MEPs. Using the standardized residuals will also re-scale the data so that the values analysed are in units of the normal distribution (ie Z-scores).
+
+## Standardizing MEP amplitudes
+
+
+
+
+
+
