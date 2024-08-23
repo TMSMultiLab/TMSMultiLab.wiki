@@ -97,6 +97,9 @@ Various automated methods of measuring MEP latency are available. The 'Ground Tr
 ### Model-based analysis
 
 ## Post-processing
+What to do with your MEPs after they have been measured? See the [MEP post-processing](https://github.com/TMSMultiLab/TMSMultiLab/wiki/MEP-post-processing) page.
+
+
 [are there any papers on MEP post-processing?]
 
 MEP amplitude varies a lot across different muscles, with different TMS intensities, or [insert] reasons, may vary over time. Before testing any hypotheses, MEP amplitudes may need to be post-processed before statistical analysis. Some approaches are given below.
