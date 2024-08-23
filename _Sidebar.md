@@ -3,6 +3,7 @@
 ### [Ethics & Safety](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Ethics-&-Safety)
 ### [Training](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Training)
 ### [Hardware](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hardware)
+### [Hardware integration](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hardware-integration)
 ### [Software](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Software)
 ### [Study design](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Study-design)
 ### [Number of trials for MEPs](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Number-of-trials)
