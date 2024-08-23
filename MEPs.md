@@ -47,9 +47,13 @@ Low-frequency noise (e.g. movement of body and EMG cables) can be reduced with a
 
 High-frequency noise can be reduced with a 'low-pass' filter (e.g. <1000Hz).
 
-Filters are there to remove noise **after** it has affected your data. Much better to remove the noise **before**. See this page for more:
+For good definition of MEP onset, shape & amplitude, you should sample data at at least 2000Hz. 1000Hz is just about OK; 4000Hz is very good. The low-pass filter should be high - eg, 1000 or 2000Hz with 2000 or 4000Hz sampling.
 
-## [Electrical mains noise](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Electrical-noise)
+As well as the MEP itself, your choice of EMG filtering also substantially affects the artefacts produced by TMS in the EMG data. See the [artefacts](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Artefacts) page for more detail.
+
+Filters are there to remove noise **after** it has affected your data. Much better to remove electrical noise **before** you record the data. See this page for more:
+
+### [Electrical mains noise](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Electrical-noise)
 
 ## Pre-processing
 [are there any papers on MEP pre-processing?]
