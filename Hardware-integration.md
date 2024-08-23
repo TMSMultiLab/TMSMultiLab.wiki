@@ -17,7 +17,7 @@ Likewise, all (good) hardware devices will have options to receive ~5V TTL input
 
 Depending on how the TTL pulses are sent from the host PC, there may be a (quite!) variable delay between requesting the trigger and it being sent. At least part of this delay may be measured in the PC itself, for example using Matlab's ['Profiler' tool](https://uk.mathworks.com/help/matlab/matlab_prog/profiling-for-improving-performance.html). If, for example, your experiment requires a TMS pulse to be sent 5ms after a visual stimulus is presented on screen, the only way you can really check when things happened is to have both a photo-diode on your screen and the 5V TMS trigger output from your computer connected into the same data acquisition device, sampling voltage data from both devices at 1000Hz or more. Present the stimuli 100 times, measure the timing difference between the photo-diode signal and the 5V TTL signal and that will give you the constant and variable error you need.
 
-It could easily be 100ms or more. Better to find out before #reviewer2 asks for this information...
+It could easily be 100ms or more. Better to find out now, before #reviewer2 asks for this information...
 
 ### Recording the time of TMS on an external data acquisition device
 
