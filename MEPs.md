@@ -48,6 +48,8 @@ If you have a lot of ~50-60Hz electrical noise in your data you can/should:
 
 For good definition of MEP onset, shape & amplitude, you should sample data at at least 2000Hz. 1000Hz is just about OK; 4000Hz is very good. The low-pass filter should be high - e.g., 1000 or 2000Hz with 2000 or 4000Hz sampling.
 
+As well as the MEP itself, your choice of EMG filtering also substantially affects the artefacts produced by TMS in the EMG data. See the [artefacts](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Artefacts) page for more detail.
+
 ## Measuring
 
 ### Toolboxes
@@ -56,12 +58,10 @@ For good definition of MEP onset, shape & amplitude, you should sample data at a
 [Giridharan et al. (2019)](https://doi.org/10.3389/fninf.2019.00008)
 
 ### Amplitude
-
 Perhaps the simplest approach is to define a temporal window (see Latency, below), and measure the maximum & minimum EMG signals within that window. The MEP amplitude is then just Max-Min. Unless there is a good reason to exclude data (e.g., technical failure), you should perform this analysis for all epochs, not just those in which you believe an MEP occurred.
 
 
 ### Latency
-
 MEPs occur with very predictable latencies following TMS, depending primarily on the muscle location (i.e., distance from coil-to-muscle), but also (to a lesser extent), on TMS intensity & participant age. Certain diseases come with very prolonged MEP latencies.
 
 [reference to norms needed]
