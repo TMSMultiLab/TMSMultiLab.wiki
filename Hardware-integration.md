@@ -5,7 +5,7 @@ In general, you should not trust the timing information provided by any one piec
 
 In studies of vision, for example, researchers will place a photo-diode on the display screen so that when their stimulus appears on screen, a small electrical pulse will be sent to an external data-acquisition device that can independently record the precise timing of electrical signals. Because display screens may refresh only 60-100 times per second, the latency between the computer requesting a stimulus to display onscreen and it actually appearing could be as much as 10-17ms.
 
-In TMS studies, you can configure your software (eg Matlab) to send a trigger signal to the TMS device (eg Magstim), and set the TMS device to send a trigger to the data acquisition device (eg CED) so that you have a precise record of when the TMS was given.
+In TMS studies, you can configure your software (eg Matlab) to send a trigger signal to the TMS device (eg Magstim), and set the TMS device to send a trigger to the data acquisition device (eg CED) so that you have a precise record of when the TMS was given. Recording these signals as a 'trigger' or 'comment' (or even simpler: as a voltage) in your data acquisition device will ensure accurate timing in the analysis of MEP signals.
 
 ## Connecting your TMS machine to other machines
 The two most useful connctions between TMS and other machines are likely to be for: 1) Triggering the TMS automatically from a computer, and 2) Recording the time that TMS was triggered either on a computer or on an external data-acquisition device
