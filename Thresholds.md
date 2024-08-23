@@ -14,6 +14,8 @@ Typically, peak-to-peak EMG changes of >50uV (0.05mV) within the time-window are
 
 Depending on the quality of the recording (eg, electrode placement, signal-to-noise ratio, intrinsic noise in the hardware, hardware gain settings), MEPs smaller than this can be visible; MEPs derived from average EMG traces can be visible at even less than 50uV (and lower with more repetitions).
 
+You may also be able to detect MEPs below the noise level of your system by using more [sophisticated MEP detection methods](https://doi.org/10.1088/1741-2552/ac7dfc).
+
 Depending on the muscle, MEPs of 50uV amplitude may represent different portions of the input-output response curve.
 
 Because of the above, there is nothing special about an amplitude of 50uV. It should be seen as an approximate criterion for the lowest-level of responsiveness of the cortico-spinal system. Sometimes you will need to use a higher criterion, and sometimes you could go lower.
