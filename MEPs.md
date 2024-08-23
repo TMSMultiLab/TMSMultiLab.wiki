@@ -70,5 +70,4 @@ Perhaps the simplest approach is to define a temporal window (see Latency, below
 ### Area under the curve
 ### Model-based analysis
 
-## Post-processing
-What to do with your MEPs after they have been measured? See the [MEP post-processing](https://github.com/TMSMultiLab/TMSMultiLab/wiki/MEP-post-processing) page.
+### [MEP post-processing](https://github.com/TMSMultiLab/TMSMultiLab/wiki/MEP-post-processing)
