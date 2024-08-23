@@ -18,7 +18,7 @@ Monophasic pulses vs biphasic pulses...
 Many are available! The common shapes are round, figure-of-8, and double-cone.
 
 ## Other hardware
-To trigger TMS from another machine (eg a computer), and to record the time that TMS pulses are presented, you will need to connect machines together using cables and hardware triggers. See the page on [Hardware integration](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hardware_integration) for details.
+To trigger TMS from another machine (eg a computer), and to record the time that TMS pulses are presented, you will need to connect machines together using cables and hardware triggers. See the page on [Hardware integration](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hardware-integration) for details.
 
 ## Consumables & miscellaneous
 [electrodes, alcohol, tape, stickers, hats, coil templates, coil spacers, ice packs...]
