@@ -19,8 +19,21 @@ The following illustrate a range of MEPs recorded from different muscles:
 ## Stimulation
 ### Cortical
 ### Sub-cortical
+
 ### Peripheral
-Electrical (or magnetic) stimulation of peripheral (motor or mixed) nerves can induce MEPs (M-waves) in [muscles innervated by the motor nerve](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Nerves-&-Muscles). For example, electrical stimulation of the median nerve can induce M-waves in the muscles of the thenar eminence (APB, OP)
+Electrical (or magnetic) stimulation of peripheral nerves can be used to evoke muscle responses that reflect motor, sensory, or sensory-motor activity in the periphery (ie, the spinal cord and its inputs and outputs). M-waves reflect activation of the motor nerves. H-reflexes reflect spinal sensory-motor integration, and F-waves reflect motor outputs after maximum-stimulation of the motor nerve.
+
+#### M-waves
+Electrical (or magnetic) stimulation of peripheral (motor or mixed) nerves can induce MEPs (called **M-waves**) in [muscles innervated by the motor nerve](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Nerves-&-Muscles). For example, electrical stimulation of the median nerve can induce M-waves in the muscles of the thenar eminence (APB, OP).
+
+#### H-reflexes
+Electrical (or magnetic) stimulation of peripheral (sensory or mixed) nerves at relatively low intensities can induce sensory-evoked MEPs (called **H-reflexes**) in (some) muscles near to the stimulated site. These are produced by the action potentials travelling up the sensory nerve to the spinal cord and evoking a reflex-like motor response in the muscle. It is similar to the tendon-reflex or stretch-reflex, and is taken as an index of sensory-motor integration at the spinal level. It is known to be spinal because the latency of the H-reflex is around ~28ms in hand muscles. This latency is too short for any other part of the nervous system to contribute (it takes sensory signals around ~12ms to reach the spine, several milliseconds of spinal processing, and at least another ~12ms for the motor signals to reach the muscle).
+
+#### F-waves
+[insert explanation here...]
+
+#### Triple stimulation technique
+[insert explanation here...]
 
 ### ipsilateral MEPs (iMEPs)
 Under certain conditions, MEPs may be produced by TMS applied over the ipsilateral motor cortex [citation needed]. Typically, this requires high TMS intensity (e.g., 200% RMT or 100% MSO), and voluntary activation of the muscle. [see also ipsilateral silent periods.]
@@ -30,7 +43,7 @@ iMEPs may be produced by neural connections to the opposite hemisphere, ipsilate
 ## Recording & filtering
 Your hardware may come with some pre-set ranges for hardware filtering of EMG data. These will be (e.g.) from as lenient as 1-2000Hz or as strict as 25-250Hz.
 
-Low-frequency noise (e.g. movement of body and EMG cables) can be reduced with a 'high-pass' filter (e.g., >1Hz)
+Low-frequency noise (e.g. movement of body and EMG cables) can be reduced with a 'high-pass' filter (e.g., >1Hz).
 
 High-frequency noise can be reduced with a 'low-pass' filter (e.g. <1000Hz).
 
