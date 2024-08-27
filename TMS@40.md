@@ -92,7 +92,7 @@ A map of the workshop venues (Lecture theatre, Atrium, Hackathon spaces, Laborat
 |Thur|15:00|Hackathon 3|Various|
 |Thur|15:50|Break|Atrium|
 |Thur|16:00|Summaries|Lecture theatre|
-|Thur|17:00|Keynote 3: [Professor Gesa Hartwigsen](https://orcid.org/0000-0002-8084-1330) |Lecture theatre|
+|Thur|17:00|Keynote 3: [Professor Gesa Hartwigsen](https://orcid.org/0000-0002-8084-1330), "[title to be confirmed]"|Lecture theatre|
 |Thur|17:40|Response 3: [TBA] |Lecture theatre|
 |Thur|18:00|Drinks reception|Atrium|
 |Thur|19:30|Social event|Off-site|
