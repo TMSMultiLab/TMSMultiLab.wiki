@@ -8,6 +8,8 @@ To contribute, you will need a github account, then you can request access and/o
 
 To refer to these resources, please use: "TMSMultiLab (https://github.com/TMSMultiLab/TMSMultiLab/wiki)"
 
+Here are some other [similar initiatives](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Other-initiatives).
+
 # Background
 ## [Introduction](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Introduction)
 ## [History](https://github.com/TMSMultiLab/TMSMultiLab/wiki/History)
