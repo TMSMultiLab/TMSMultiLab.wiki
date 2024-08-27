@@ -22,4 +22,8 @@ The distribution is as follows:
 
 ![Distribution of head measurements, from nasion-inion and between the pre-auricular points. The means are both around 36.5cm.](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Docs/TMSMultiLab_Head_measurement_distribution.png)
 
+The correlation between the two head measurements is:
+
+![Correlation between nasion-inion distance and the distance between the pre-auricular points - strong correlation with r~0.6](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Docs/TMSMultiLab_Head_measurement_correlation.png)
+
 
