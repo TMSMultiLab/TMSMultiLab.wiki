@@ -1,6 +1,6 @@
 Likely one of the most important - or at least the first - things you do in a TMS experiment is measure the head of your participant.
 
-Good head measurements will substantially decrease the variability of your work, particularly the placement of the TMS coil, [motor thresholds](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Thresholds), and [MEP amplitudes](https://github.com/TMSMultiLab/TMSMultiLab/wiki/MEPs). Head measurement is not an <em>alternative</em> to neuronavigation, but (in NH's view) it should always be done.
+Good head measurements will substantially decrease the variability of your work, particularly the placement of the TMS coil, [motor thresholds](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Thresholds), and [MEP amplitudes](https://github.com/TMSMultiLab/TMSMultiLab/wiki/MEPs). Head measurement is not an <em>alternative</em> to neuronavigation, but (in NH's view) it should always be done and can help minimise neuronavigation errors.
 
 The measurement system is based on the [10-10 (or 10-20) system](https://en.wikipedia.org/wiki/10%E2%80%9320_system_(EEG)) of head measurements developed by [Jasper (1958)](https://doi.org/10.1016/0013-4694(58)90053-1).
 
