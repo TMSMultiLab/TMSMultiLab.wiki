@@ -16,7 +16,9 @@ Here is a [conversion table](https://github.com/TMSMultiLab/TMSMultiLab/blob/mai
 Four-page [poster showing head measurement](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Docs/TMSMultiLab_Head_measurement.pdf) (and the [original file](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Docs/TMSMultiLab_Head_measurement.odg) for editing).
 
 ## Expected head sizes
-In a mostly-white, Western-European sample (N=286), the average head size is 36.5cm from nasion-inion (SD=1.9cm; range 31-42cm), and 36.4cm from ear-to-ear (SD=1.5cm; range 33-40cm). The distribution is as follows:
+In a mostly-white, Western-European sample (N=286), the average head size is 36.5cm from nasion-inion (SD=1.9cm; range 31-42cm), and 36.4cm from ear-to-ear (SD=1.5cm; range 33-40cm). The range and SD of the nasion-inion measurement is higher - the inion is hard to find, and experimenters need to be trained to measure these landmarks reliably.
+
+The distribution is as follows:
 
 ![Distribution of head measurements, from nasion-inion and between the pre-auricular points. The means are both around 36.5cm.](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Docs/TMSMultiLab_Head_measurement_distribution.png)
 
