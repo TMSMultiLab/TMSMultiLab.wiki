@@ -46,7 +46,7 @@ Typically, participants are asked to maintain a steady contraction of a muscle o
 [Holmes et al. (2024)](https://doi.org/10.1152/jn.00369.2023) found that motor thresholds during natural movement (e.g. a manual dexterity pegboard task) were ~61% of the resting motor threshold. Active motor threshold depends on the active task, whether isometric contraction or natural movement.
 
 ## Criterion
-MEPS >200uV peak-to-peak are often used for AMT. The time-window should be the same as for RMT. MEPs will be larger (and likely with more complex waveforms) during movement. Latencies may be slightly earlier than for RMT (eg, by 1-2ms).
+MEPS >200uV peak-to-peak are often used for AMT. The time-window should be the same as for RMT. MEPs will be larger (and likely with more complex waveforms) during movement. Latencies may be slightly earlier than for RMT (eg, by up to 4ms).
 
 ***
 ## Phosphene threshold
