@@ -9,7 +9,11 @@ The 10-10 system divides the two axes of the head surface (front-to-back, from n
 ## Head measurement posters for your lab
 These posters provide an approximate guide to measuring the head in order to find the hand area of M1 (typically 5cm lateral and 1cm anterior to the vertex, Cz(±5,+1)cm.
 
-[insert link to poster files here]
+The 10-20 system is [illustrated here](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Docs/10-20_system.pdf).
+
+Here is a [conversion table](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Docs/10-20_distance_conversion.pdf) to assist in head measurements.
+
+Four-page [poster showing head measurement](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Docs/Head_measurement.pdf) (and the [original file](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Docs/Head_measurement.odg) for editing).
 
 ## Expected head sizes
 In a mostly-white, Western-European sample (N=xxx), the average head size is ~36cm from nasion-inion, and ~36cm from ear-to-ear. The range is ~34-42cm in both axes. The distribution is as follows:
