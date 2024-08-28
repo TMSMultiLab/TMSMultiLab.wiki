@@ -24,6 +24,7 @@ Here are some other [similar initiatives](https://github.com/TMSMultiLab/TMSMult
 
 # Design & Procedure
 ## [Study design](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Study-design)
+## [Head measurement](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Head-measurement)
 ## [NeuroNavigation](https://github.com/TMSMultiLab/TMSMultiLab/wiki/NeuroNavigation)
 ## [e-Field modelling](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Modelling)
 ## [Common protocols](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Protocols)
