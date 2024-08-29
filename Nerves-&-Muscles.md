@@ -17,7 +17,7 @@ Heterotopic
 | Radial | C5:T1 | [APL](https://en.wikipedia.org/wiki/Abductor_pollicis_longus_muscle), [Brachialis](https://en.wikipedia.org/wiki/Brachialis_muscle), [BR](https://en.wikipedia.org/wiki/Brachioradialis), [ECR-B](https://en.wikipedia.org/wiki/Extensor_carpi_radialis_brevis_muscle), [ECR-L](https://en.wikipedia.org/wiki/Extensor_carpi_radialis_longus_muscle), [ECU](https://en.wikipedia.org/wiki/Extensor_carpi_ulnaris_muscle), [EDC](https://en.wikipedia.org/wiki/Extensor_digitorum_muscle), [EDM](https://en.wikipedia.org/wiki/Extensor_digiti_minimi_muscle), [EI](https://en.wikipedia.org/wiki/Extensor_indicis_muscle), [EPB](https://en.wikipedia.org/wiki/Extensor_pollicis_brevis_muscle), [EPL](https://en.wikipedia.org/wiki/Extensor_pollicis_longus_muscle), [TB](https://en.wikipedia.org/wiki/Triceps) |  | hand: back (radial half) |
 | Musculocutaneous | C5-C7 | [BB](https://en.wikipedia.org/wiki/Biceps) [Brachialis](https://en.wikipedia.org/wiki/Brachialis_muscle) |  |  |
 | Axillary | C5-C6 | [Deltoid](https://en.wikipedia.org/wiki/Deltoid_muscle) |  |  |
-|  |  |  |  |  |
+| Pectoral | C5-T1 | [Pectoral](https://en.wikipedia.org/wiki/Pectoralis_major) |  |  |
 | LOWER LIMB |  |  |  |  |
 | Tibial | | [FDL](https://en.wikipedia.org/wiki/Flexor_digitorum_longus_muscle) |  |  |  |
 | Plantar | | [FDB](https://en.wikipedia.org/wiki/Flexor_digitorum_brevis_muscle) |  |  |
