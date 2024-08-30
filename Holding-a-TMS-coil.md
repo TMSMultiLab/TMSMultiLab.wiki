@@ -7,6 +7,7 @@ You may have a neuronavigation system (or not), you may even have a robotic MRI-
 If you have two experimenters present (recommended), one experimenter's job should be focussed on maintaining coil position and orientation as well as possible. The other experimenter can run the experiment, check the data, take care of the participant, and do anything else needed.
 
 ## Coil-holding tips
+* whatever method of neuronavigation you use (marks on scalp or cap, coil outlines on cap, computer-based neuronavigation), position yourself so that you can see what you need to see to keep the coil stable
 * position your body relative to the participant's head so that you can comfortably hold the coil in the desired position and orientation with both hands, without stretching or leaning. You need to stay as still as possible in this position during the experiment
 * **use two hands** - one to hold the coil handle and take the weight, the other to hold the coil onto the head, or to hold the head
 * if you use a foot pedal to control the timing of TMS pulses (recommended - eg as a safety switch to pause the experiment), release the pedal **before** moving the coil - to minimise data loss
