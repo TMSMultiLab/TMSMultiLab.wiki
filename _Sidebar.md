@@ -9,6 +9,7 @@
 ### [Number of trials for MEPs](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Number-of-trials)
 ### [Head measurement](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Head-measurement)
 ### [NeuroNavigation](https://github.com/TMSMultiLab/TMSMultiLab/wiki/NeuroNavigation)
+### [Holding a TMS coil](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Holding-a-TMS-coil)
 ### [e-Field modelling](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Modelling)
 ### [Common protocols](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Protocols)
 ### [Thresholds](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Thresholds)
