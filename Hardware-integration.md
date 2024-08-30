@@ -13,7 +13,7 @@ The two most useful connctions between TMS and other machines are likely to be f
 2. Recording the time that TMS was triggered either on a computer or on an external data-acquisition device
 
 ### Triggering the TMS to start from a computer
-All (good) experimental programs (Matlab, PsychoPy, LabView, even E-prime or Presentation) will allow you to send ~5V TTL pulses ([transistor-transistor logic](https://en.wikipedia.org/wiki/Transistor%E2%80%93transistor_logic)) over several different output/input ports (serial/RS-232, parallel, USB, via National Instruments cards, and you could likely do it using the audio output! - not recommended).
+All (good) experimental programs (Matlab, PsychoPy, LabView, even E-prime or Presentation) will allow you to send ~5V TTL pulses ([transistor-transistor logic](https://en.wikipedia.org/wiki/Transistor%E2%80%93transistor_logic)) over several different output ports (serial/RS-232, parallel, USB, via National Instruments cards, and you could likely do it using the audio output! - not recommended).
 
 Likewise, all (good) hardware devices will have options to receive ~5V TTL inputs and use them as triggers to start or stop some process. These triggers should be extremely rapid and reliable (but always worth testing).
 
