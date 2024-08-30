@@ -8,7 +8,9 @@ In studies of vision, for example, researchers will place a photo-diode on the d
 In TMS studies, you can configure your software (eg Matlab) to send a trigger signal to the TMS device (eg Magstim), and set the TMS device to send a trigger to the data acquisition device (eg CED) so that you have a precise record of when the TMS was given. Recording these signals as a 'trigger' or 'comment' (or even simpler: as a voltage) in your data acquisition device will ensure accurate timing in the analysis of MEP signals.
 
 ## Connecting your TMS machine to other machines
-The two most useful connctions between TMS and other machines are likely to be for: 1) Triggering the TMS automatically from a computer, and 2) Recording the time that TMS was triggered either on a computer or on an external data-acquisition device
+The two most useful connctions between TMS and other machines are likely to be for:
+1. Triggering the TMS automatically from a computer, and
+2. Recording the time that TMS was triggered either on a computer or on an external data-acquisition device
 
 ### Triggering the TMS to start from a computer
 All (good) experimental programs (Matlab, PsychoPy, LabView, even E-prime or Presentation) will allow you to send ~5V TTL pulses ([transistor-transistor logic](https://en.wikipedia.org/wiki/Transistor%E2%80%93transistor_logic) over several different output ports (serial/RS-232, parallel, USB, via National Instruments cards, and you could likely do it using the audio output! - not recommended).
