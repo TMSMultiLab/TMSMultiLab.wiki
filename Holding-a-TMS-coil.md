@@ -11,6 +11,6 @@ If you have two experimenters present (recommended), one experimenter's job shou
 * **use two hands** - one to hold the coil handle and take the weight, the other to hold the coil onto the head, or to hold the head
 * if you use a foot pedal to control the timing of TMS pulses (recommended - eg as a safety switch to pause the experiment), release the pedal **before** moving the coil - to minimise data loss
 * if you are going to move the coil, do it as soon as possible after the previous TMS pulse - to minimise data loss
-* watch the coil on the head. if you need to look away from the head (eg to a monitor) hold the coil onto the head with both hands before looking
+* watch the coil on the head. if you need to look away from the head while TMS is presented (eg towards a monitor) hold the coil onto the head with both hands before looking
 * over time, you will get tired, the coil handle will likely drop down, raising the centre of the coil away from the head, potentially making the TMS ineffective. Watch out for this, adjust your posture to be less tiring, take regular breaks
 
