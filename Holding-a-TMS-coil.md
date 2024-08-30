@@ -1,4 +1,4 @@
-**Wait, don't close the page, this is important!**
+## **Wait, don't close the page, this is important!**
 
 If you need to hold a TMS coil at any time during your research (very likely), then you need to train yourself to hold it properly on your participant's head so that it doesn't move from where you want it.
 
