@@ -27,6 +27,7 @@ Here are some other [similar initiatives](https://github.com/TMSMultiLab/TMSMult
 ## [Head measurement](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Head-measurement)
 ## [NeuroNavigation](https://github.com/TMSMultiLab/TMSMultiLab/wiki/NeuroNavigation)
 ## [e-Field modelling](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Modelling)
+## [Holding a TMS coil](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Holding-a-TMS-coil)
 ## [Common protocols](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Protocols)
 ## [Thresholds](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Thresholds)
 
