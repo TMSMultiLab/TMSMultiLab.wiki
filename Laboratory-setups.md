@@ -1,4 +1,4 @@
-Here are the hardware configuration(s) used by members of TMSMultiLab, with links to hardware guides, code, and other resources where possible.
+Here are the hardware & software configuration(s) used by members of TMSMultiLab, with links to guides, code, and other resources where possible.
 
 |Lab|TMS Machine|TMS Coil(s)|Data acquisition hardware|Data acquisition software|Interfacing hardware|Experimental programming software|Other|
 |-|-|-|-|-|-|-|-|
