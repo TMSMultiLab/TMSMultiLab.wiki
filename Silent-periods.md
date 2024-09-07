@@ -1,4 +1,4 @@
-# Cortical silent periods
+# Cortical silent periods (CSP)
 
 ## Contralateral (cCSP)
 During voluntary contraction of a muscle, TMS over the contralateral motor cortex can induce a 'silent period' in the EMG signal - a period of lower EMG activity.
