@@ -11,6 +11,7 @@ If you are using MEPs in your research, you need to know what they are, when and
 * Body size
 * Electrode placement
 * TMS intensity
+* level of muscle activity
 
 The following illustrate a range of MEPs recorded from different muscles:
 
