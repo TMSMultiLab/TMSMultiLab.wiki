@@ -36,9 +36,7 @@ Electrical (or magnetic) stimulation of peripheral (sensory or mixed) nerves at 
 [insert explanation here...]
 
 ### ipsilateral MEPs (iMEPs)
-Under certain conditions, MEPs may be produced by TMS applied over the ipsilateral motor cortex [citation needed]. Typically, this requires high TMS intensity (e.g., 200% RMT or 100% MSO), and voluntary activation of the muscle. [see also ipsilateral silent periods.]
-
-iMEPs may be produced by neural connections to the opposite hemisphere, ipsilateral motor pathways, or the spread of current to the opposite hemisphere.
+Under certain conditions, MEPs may be produced by TMS applied over the ipsilateral motor cortex. See [main page](https://github.com/TMSMultiLab/TMSMultiLab/wiki/ipsilateral-MEPs).
 
 ## Recording & filtering
 Your hardware may come with some pre-set ranges for hardware filtering of EMG data. These will be (e.g.) from as lenient as 1-2000Hz or as strict as 25-250Hz.
