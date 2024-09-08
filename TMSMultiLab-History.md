@@ -16,6 +16,6 @@ July 2024: £4.5k funding awarded to run a [meeting in April 2025](https://githu
 August 2024: £65k funding awarded to run a year-long MultiLab study among Nottingham, Kent & Birmingham.
 
 ## Phase 3 (2025-) 
-Open up the resources more widely to the internet.
+Advertise the resources more widely to the internet.
 
 (Probably.)
