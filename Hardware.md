@@ -26,9 +26,11 @@ Many are available! The common shapes are round, figure-of-8, and double-cone.
 
 |Manufacturer|Model; P/N|Shape|Outer diameter|Notes|
 |---|---|---|---|---|
-|Magstim||Figure-8|70mm||
-|Magstim||Figure-8|70mm|Branding-iron|
-|Magstim||Figure-8|100mm||
+|Magstim|[Single 90mm](https://www.magstim.com/product/single-90mm-standard-coil/); 3193-00|Round|90mm||
+|Magstim|[Single 90mm RC](https://www.magstim.com/product/single-90mm-remote-control-coil/); 3192-00|Round|90mm|Remote-control|
+|Magstim|[Alpha-α flat](https://www.magstim.com/product/alpha-a-flat-coil-range-coated/)|Figure-8|40,50,60,70mm||
+|Magstim|[Alpha-α B.I.](https://www.magstim.com/product/alpha-a-b-i-coil-range-coated/)|Figure-8|25,40,50,60,70mm|Branding iron|
+|Magstim|[Alpha-α D70](https://www.magstim.com/product/d70-alpha-a-coil/); 4150-00|Figure-8|70mm||
 |Magstim||Double-cone|130mm||
 |Magventure|[C-B60](https://magventure.com/products/c-b60/)|Figure-8|60mm||
 |Magventure|[C-B70](https://magventure.com/products/c-b70/)|Figure-8|70mm||
