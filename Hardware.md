@@ -32,9 +32,9 @@ Many are available! The common shapes are round, figure-of-8, and double-cone.
 |Magstim|[Alpha-α B.I.](https://www.magstim.com/product/alpha-a-b-i-coil-range-coated/)|Figure-8|25,40,50,60,70mm|Branding iron|
 |Magstim|[Alpha-α D70](https://www.magstim.com/product/d70-alpha-a-coil/); 4150-00|Figure-8|70mm||
 |Magstim||Double-cone|130mm||
-|Magventure|[C-B60](https://magventure.com/products/c-b60/)|Figure-8|60mm||
+|[Magventure](https://magventure.com)|[C-B60](https://magventure.com/products/c-b60/)|Figure-8|60mm||
 |Magventure|[C-B70](https://magventure.com/products/c-b70/)|Figure-8|70mm||
-|[Magventure](https://magventure.com)|[C-100](https://magventure.com/products/c-100/)|Round|100mm||
+|Magventure|[C-100](https://magventure.com/products/c-100/)|Round|100mm||
 |Magventure|[D-B80](https://magventure.com/products/d-b80/)|Figure-8, 120°|80mm||
 |Magventure|[MMC-90](https://magventure.com/products/mmc-90/)|Parabolic|90mm||
 |Magventure|[MMC-140](https://magventure.com/products/mmc-140/)|Parabolic|140mm||
