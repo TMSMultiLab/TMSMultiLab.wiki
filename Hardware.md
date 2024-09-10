@@ -1,4 +1,6 @@
-To get started, you will need a machine and a coil. The relative power and focality of your TMS will depend on both of these things. A range is given here:
+To get started, you will need a machine and a coil. The relative power and focality of your TMS will depend on both of these things. A range is given below.
+
+## TMS Machines
 
 | Manufacturer | Machine | Version; P/N | notes |
 |---|---|---|---|
@@ -11,14 +13,45 @@ To get started, you will need a machine and a coil. The relative power and focal
 |Magstim|[BiStim<sup>2</sup>](https://www.magstim.com/product/magstim-bistim2/)|3234-00||
 |Magstim|[Rapid<sup>2</sup>](https://www.magstim.com/product/rapid%c2%b2/)|3004-00||
 |Magstim|[SuperRapid<sup>2</sup>](https://www.magstim.com/product/super-rapid%c2%b2/)|3005-00||
-|Magstim|[SuperRapid<sup>2</sup>Plus1](https://www.magstim.com/product/super-rapid%c2%b2-plus1/)|4100-00| 
-|Magventure||||
+|Magstim|[SuperRapid<sup>2</sup>Plus1](https://www.magstim.com/product/super-rapid%c2%b2-plus1/)|4100-00|
+|[Magventure](https://magventure.com)|MagPro R20|||
+|Magventure|MagPro R20+|||
+|Magventure|MagPro Compact|||
+|Magventure|[MagPro R30](https://magventure.com/products/magpro-r30/)|||
+|Magventure|[MagPro X100](https://magventure.com/products/magpro-x100/)|||
 
 ## Pulse waveform
 Monophasic pulses vs biphasic pulses...
 
 ## Coils
 Many are available! The common shapes are round, figure-of-8, and double-cone.
+
+|Manufacturer|Model; P/N|Shape|Outer diameter|Notes|
+|---|---|---|---|---|
+|Magstim||Figure-8|70mm||
+|Magstim||Figure-8|70mm|Branding-iron|
+|Magstim||Figure-8|100mm||
+|Magstim||Double-cone|130mm||
+|Magventure|[C-B60](https://magventure.com/products/c-b60/)|Figure-8|60mm||
+|Magventure|[C-B70](https://magventure.com/products/c-b70/)|Figure-8|70mm||
+|[Magventure](https://magventure.com)|[C-100](https://magventure.com/products/c-100/)|Round|100mm||
+|Magventure|[D-B80](https://magventure.com/products/d-b80/)|Figure-8, 120°|80mm||
+|Magventure|[MMC-90](https://magventure.com/products/mmc-90/)|Parabolic|90mm||
+|Magventure|[MMC-140](https://magventure.com/products/mmc-140/)|Parabolic|140mm||
+|Magventure|[MMC-140-ii](https://magventure.com/products/mmc-140-ii/)|Parabolic|140mm||
+|Magventure|[MCF-B70](https://magventure.com/products/mcf-b70/)|Figure-8|60mm|static cooling|
+|Magventure|[MCF-75](https://magventure.com/products/mcf-75/)|Round|75mm|static cooling|
+|Magventure|[MCF-125](https://magventure.com/products/mcf-125/)|Round|125mm|static cooling|
+|Magventure|[Cool-B65](https://magventure.com/products/cool-b65/)|Round|65mm|active cooling|
+|Magventure|[Cool-B65-co](https://magventure.com/products/cool-b65-co/)|Round|65mm|active cooling|
+|Magventure|[Cool-B70-2](https://magventure.com/products/cool-b70-2/)|Figure-8|70mm|active cooling|
+|Magventure|[Cool-125](https://magventure.com/products/cool-125/)|Round|125mm|active cooling|
+|Magventure|[Cool-D-B80](https://magventure.com/products/cool-d-b80/)|Figure-8, 120°|80mm|active cooling|
+|Magventure|[MC-B65-HO-2](https://magventure.com/products/mc-b65-ho-2/)|Figure-8|65mm|Branding-Iron, 2m cable|
+|Magventure|[MC-B65-HO-8](https://magventure.com/products/mc-b65-ho-8/)|Figure-8|65mm|Branding-Iron, 8m cable|
+|Magventure|[MC-B70](https://magventure.com/products/mc-b70/)|Figure-8|70mm||
+|Magventure|[RT-120](https://magventure.com/products/rt-120/)|Elliptical (race-track)|120mm||
+|Magventure|[RT-120-ii](https://magventure.com/products/rt-120-ii/)|Elliptical (race-track)|120mm||
 
 ## Other hardware
 To trigger TMS from another machine (eg a computer), and to record the time that TMS pulses are presented, you will need to connect machines together using cables and hardware triggers. See the page on [Hardware integration](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hardware-integration) for details.
