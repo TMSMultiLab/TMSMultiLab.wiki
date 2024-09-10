@@ -24,34 +24,34 @@ To get started, you will need a machine and a coil. The relative power and focal
 ## Coils
 Many are available! The common shapes are round, figure-of-8, and double-cone.
 
-|Manufacturer|Model; P/N|Shape|Outer diameter|Notes|
-|---|---|---|---|---|
-|Magstim|[Single 90mm](https://www.magstim.com/product/single-90mm-standard-coil/); 3193-00|Round|90mm||
-|Magstim|[Single 90mm RC](https://www.magstim.com/product/single-90mm-remote-control-coil/); 3192-00|Round|90mm|Remote-control|
-|Magstim|[Alpha-α flat](https://www.magstim.com/product/alpha-a-flat-coil-range-coated/)|Figure-8|40,50,60,70mm||
-|Magstim|[Alpha-α B.I.](https://www.magstim.com/product/alpha-a-b-i-coil-range-coated/)|Figure-8|25,40,50,60,70mm|Branding iron|
-|Magstim|[Alpha-α D70](https://www.magstim.com/product/d70-alpha-a-coil/); 4150-00|Figure-8|70mm||
-|Magstim||Double-cone|130mm||
-|[Magventure](https://magventure.com)|[C-B60](https://magventure.com/products/c-b60/)|Figure-8|60mm||
-|Magventure|[C-B70](https://magventure.com/products/c-b70/)|Figure-8|70mm||
-|Magventure|[C-100](https://magventure.com/products/c-100/)|Round|100mm||
-|Magventure|[D-B80](https://magventure.com/products/d-b80/)|Figure-8, 120°|80mm||
-|Magventure|[MMC-90](https://magventure.com/products/mmc-90/)|Parabolic|90mm||
-|Magventure|[MMC-140](https://magventure.com/products/mmc-140/)|Parabolic|140mm||
-|Magventure|[MMC-140-ii](https://magventure.com/products/mmc-140-ii/)|Parabolic|140mm||
-|Magventure|[MCF-B70](https://magventure.com/products/mcf-b70/)|Figure-8|60mm|static cooling|
-|Magventure|[MCF-75](https://magventure.com/products/mcf-75/)|Round|75mm|static cooling|
-|Magventure|[MCF-125](https://magventure.com/products/mcf-125/)|Round|125mm|static cooling|
-|Magventure|[Cool-B65](https://magventure.com/products/cool-b65/)|Round|65mm|active cooling|
-|Magventure|[Cool-B65-co](https://magventure.com/products/cool-b65-co/)|Round|65mm|active cooling|
-|Magventure|[Cool-B70-2](https://magventure.com/products/cool-b70-2/)|Figure-8|70mm|active cooling|
-|Magventure|[Cool-125](https://magventure.com/products/cool-125/)|Round|125mm|active cooling|
-|Magventure|[Cool-D-B80](https://magventure.com/products/cool-d-b80/)|Figure-8, 120°|80mm|active cooling|
-|Magventure|[MC-B65-HO-2](https://magventure.com/products/mc-b65-ho-2/)|Figure-8|65mm|Branding-Iron, 2m cable|
-|Magventure|[MC-B65-HO-8](https://magventure.com/products/mc-b65-ho-8/)|Figure-8|65mm|Branding-Iron, 8m cable|
-|Magventure|[MC-B70](https://magventure.com/products/mc-b70/)|Figure-8|70mm||
-|Magventure|[RT-120](https://magventure.com/products/rt-120/)|Elliptical (race-track)|120mm||
-|Magventure|[RT-120-ii](https://magventure.com/products/rt-120-ii/)|Elliptical (race-track)|120mm||
+|Manufacturer|Model|P/N|Shape|Outer diameter|Notes|
+|---|---|---|---|---|---|
+|Magstim|[Single 90mm](https://www.magstim.com/product/single-90mm-standard-coil/)|3193-00|Round|90mm||
+|Magstim|[Single 90mm RC](https://www.magstim.com/product/single-90mm-remote-control-coil/)|3192-00|Round|90mm|Remote-control|
+|Magstim|[Alpha-α flat](https://www.magstim.com/product/alpha-a-flat-coil-range-coated/)||Figure-8|40,50,60,70mm||
+|Magstim|[Alpha-α B.I.](https://www.magstim.com/product/alpha-a-b-i-coil-range-coated/)||Figure-8|25,40,50,60,70mm|Branding iron|
+|Magstim|[Alpha-α D70](https://www.magstim.com/product/d70-alpha-a-coil/)|4150-00|Figure-8|70mm||
+|Magstim|||Double-cone|130mm||
+|[Magventure](https://magventure.com)|[C-B60](https://magventure.com/products/c-b60/)||Figure-8|60mm||
+|Magventure|[C-B70](https://magventure.com/products/c-b70/)||Figure-8|70mm||
+|Magventure|[C-100](https://magventure.com/products/c-100/)||Round|100mm||
+|Magventure|[D-B80](https://magventure.com/products/d-b80/)||Figure-8, 120°|80mm||
+|Magventure|[MMC-90](https://magventure.com/products/mmc-90/)||Parabolic|90mm||
+|Magventure|[MMC-140](https://magventure.com/products/mmc-140/)||Parabolic|140mm||
+|Magventure|[MMC-140-ii](https://magventure.com/products/mmc-140-ii/)||Parabolic|140mm||
+|Magventure|[MCF-B70](https://magventure.com/products/mcf-b70/)||Figure-8|60mm|static cooling|
+|Magventure|[MCF-75](https://magventure.com/products/mcf-75/)||Round|75mm|static cooling|
+|Magventure|[MCF-125](https://magventure.com/products/mcf-125/)||Round|125mm|static cooling|
+|Magventure|[Cool-B65](https://magventure.com/products/cool-b65/)||Round|65mm|active cooling|
+|Magventure|[Cool-B65-co](https://magventure.com/products/cool-b65-co/)||Round|65mm|active cooling|
+|Magventure|[Cool-B70-2](https://magventure.com/products/cool-b70-2/)||Figure-8|70mm|active cooling|
+|Magventure|[Cool-125](https://magventure.com/products/cool-125/)||Round|125mm|active cooling|
+|Magventure|[Cool-D-B80](https://magventure.com/products/cool-d-b80/)||Figure-8, 120°|80mm|active cooling|
+|Magventure|[MC-B65-HO-2](https://magventure.com/products/mc-b65-ho-2/)||Figure-8|65mm|Branding-Iron, 2m cable|
+|Magventure|[MC-B65-HO-8](https://magventure.com/products/mc-b65-ho-8/)||Figure-8|65mm|Branding-Iron, 8m cable|
+|Magventure|[MC-B70](https://magventure.com/products/mc-b70/)||Figure-8|70mm||
+|Magventure|[RT-120](https://magventure.com/products/rt-120/)||Elliptical|120mm|Race-track|
+|Magventure|[RT-120-ii](https://magventure.com/products/rt-120-ii/)||Elliptical|120mm|Race-track|
 
 ## Pulse waveform
 Monophasic pulses vs biphasic pulses...
