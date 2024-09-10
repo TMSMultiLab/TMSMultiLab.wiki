@@ -1,11 +1,11 @@
 Links to and information about meetings focussed on TMS.
 
-## [The experimental psychology of TMS: The next 40 years](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)
+## [The experimental psychology of TMS: The next 40 years](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40), April 23-25, 2025, Birmingham (UK)
 The first TMSMultiLab workshop will take place on 23rd to 25th April 2025 in Birmingham. See the [main page](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40) for details!
 
 ## [Transcranial Brain Stimulation in Cognitive Neuroscience Workshop](https://event.unitn.it/tbs-cnw/), November 29-30, 2024, Rovereto (Italy)
 
-## [BrainBox 8](https://brainbox-initiative.com/conference/2024) London 19-20th September  2024
+## [BrainBox 8](https://brainbox-initiative.com/conference/2024) September 19-20, 2024, London
 
 ## [TMS Workshop](https://www.eventbrite.com/e/workshop-on-fundamentals-of-tms-tickets-888316327047), Oxford Brookes University, June 06-07, 2024, organised by Sanjay Kumar
 |Title|Speaker|
