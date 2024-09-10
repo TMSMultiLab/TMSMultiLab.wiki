@@ -5,6 +5,8 @@ The first TMSMultiLab workshop will take place on 23rd to 25th April 2025 in Bir
 
 ## [Transcranial Brain Stimulation in Cognitive Neuroscience Workshop](https://event.unitn.it/tbs-cnw/), November 29-30, 2024, Rovereto (Italy)
 
+## [BrainBox 8](https://brainbox-initiative.com/conference/2024) London 19-20th September  2024
+
 ## [TMS Workshop](https://www.eventbrite.com/e/workshop-on-fundamentals-of-tms-tickets-888316327047), Oxford Brookes University, June 06-07, 2024, organised by Sanjay Kumar
 |Title|Speaker|
 |---|---|
