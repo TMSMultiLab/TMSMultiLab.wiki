@@ -2,10 +2,11 @@ Links to and information about meetings focussed on TMS.
 
 |Meeting|Dates|Location|Contents|
 |---|---|---|---|
-|[The experimental psychology of TMS: The next 40 years](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)|April 23-25, 2025|Birmingham (UK)|The first TMSMultiLab workshop will take place on 23rd to 25th April 2025 in Birmingham. See the [main page](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40) for details|
+|[The experimental psychology of TMS: The next 40 years](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)|April 23-25, 2025|Birmingham (UK)|The first TMSMultiLab workshop. See the [main page](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40) for details|
 |[Transcranial Brain Stimulation in Cognitive Neuroscience Workshop](https://event.unitn.it/tbs-cnw/)|November 29-30, 2024|Rovereto (Italy)||
 |[BrainBox 8](https://brainbox-initiative.com/conference/2024)|September 19-20, 2024|London||
 |[TMS Workshop](https://www.eventbrite.com/e/workshop-on-fundamentals-of-tms-tickets-888316327047)|June 06-07, 2024|Oxford Brookes University|organised by Sanjay Kumar|
+|TMS Workshop|April 25-26, 2024|University of Nottingham|Organised by Stephen Jackson|
 
 |Title|Speaker|
 |---|---|
@@ -17,8 +18,6 @@ Links to and information about meetings focussed on TMS.
 | CED Application, control, acquisition, and analysis of TMS data | Simon Gray |
 | Optimising rTMS treatment outcomes by modulating cognitive brain states | Sanjay Kumar |
 | Applying TMS during fMRI scanning for inferring causal communication across the brain) | Eva Feredoes |
-
-|TMS Workshop|April 25-26, 2024|University of Nottingham|Organised by Stephen Jackson|
 
 |Title|Speaker|
 |---|---|
