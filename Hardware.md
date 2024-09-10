@@ -4,7 +4,7 @@ To get started, you will need a machine and a coil. The relative power and focal
 
 | Manufacturer | Machine | Version; P/N | notes |
 |---|---|---|---|
-|Novametrix|200|||
+|Novametrix|200||[FDA notice](https://fda.report/PMN/K871338)|
 |[Magstim](https://www.magstim.com/)|200|||
 |Magstim|200 High Power|||
 |Magstim|Rapid|||
@@ -14,6 +14,7 @@ To get started, you will need a machine and a coil. The relative power and focal
 |Magstim|[Rapid<sup>2</sup>](https://www.magstim.com/product/rapid%c2%b2/)|3004-00||
 |Magstim|[SuperRapid<sup>2</sup>](https://www.magstim.com/product/super-rapid%c2%b2/)|3005-00||
 |Magstim|[SuperRapid<sup>2</sup>Plus1](https://www.magstim.com/product/super-rapid%c2%b2-plus1/)|4100-00|
+|Magstim|[Horizon](https://www.magstim.com/horizon-3-0/)||Clinical system|
 |[Magventure](https://magventure.com)|MagPro R20|||
 |Magventure|MagPro R20+|||
 |Magventure|MagPro Compact|||
