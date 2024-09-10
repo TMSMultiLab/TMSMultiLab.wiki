@@ -20,6 +20,12 @@ To get started, you will need a machine and a coil. The relative power and focal
 |Magventure|MagPro Compact|||
 |Magventure|[MagPro R30](https://magventure.com/products/magpro-r30/)|||
 |Magventure|[MagPro X100](https://magventure.com/products/magpro-x100/)|||
+|Mag&More|PowerMAG lab 30|||
+|Mag&More|PowerMAG lab 100|||
+|Mag&More|PowerMAG EEG 30|||
+|Mag&More|PowerMAG EEG 100|||
+|Mag&More|PowerMAG ppTMS|||
+|Mag&More|PowerMAG QPS|||
 
 ## Coils
 Many are available! The common shapes are round, figure-of-8, and double-cone.
