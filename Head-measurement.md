@@ -11,7 +11,7 @@ The 10-10 system divides the two axes of the head surface (front-to-back, from n
 * Place a tight-fitting cap (eg swimming cap) on the head to stop the hair moving around. Roll-up the edges of the cap for smaller heads
 * Do not cover the ears with the cap - you need to see them to measure the head
 * Measure the head before placing any electrodes or other things on the head
-* Learn how to use a tape measure correctly (trainee researchers often do this wrong, adding ~1-2cm error to every measurement)
+* Learn [how to use a tape measure correctly](https://www.wikihow.com/Read-a-Measuring-Tape) (trainee researchers often do this wrong, adding ~1-2cm error to every measurement)
   * place the distant corner (usually covered in metal) on the same side as the centimetre scale on the start point
   * if the start or end point is a marker or sticker, measure from the very centre of the marker, not from one of its edges
   * stretch the tape tightly in a straight line to the end point
