@@ -20,9 +20,6 @@ To get started, you will need a machine and a coil. The relative power and focal
 |Magventure|[MagPro R30](https://magventure.com/products/magpro-r30/)|||
 |Magventure|[MagPro X100](https://magventure.com/products/magpro-x100/)|||
 
-## Pulse waveform
-Monophasic pulses vs biphasic pulses...
-
 ## Coils
 Many are available! The common shapes are round, figure-of-8, and double-cone.
 
@@ -52,6 +49,9 @@ Many are available! The common shapes are round, figure-of-8, and double-cone.
 |Magventure|[MC-B70](https://magventure.com/products/mc-b70/)|Figure-8|70mm||
 |Magventure|[RT-120](https://magventure.com/products/rt-120/)|Elliptical (race-track)|120mm||
 |Magventure|[RT-120-ii](https://magventure.com/products/rt-120-ii/)|Elliptical (race-track)|120mm||
+
+## Pulse waveform
+Monophasic pulses vs biphasic pulses...
 
 ## Other hardware
 To trigger TMS from another machine (eg a computer), and to record the time that TMS pulses are presented, you will need to connect machines together using cables and hardware triggers. See the page on [Hardware integration](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hardware-integration) for details.
