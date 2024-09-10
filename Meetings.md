@@ -4,10 +4,9 @@ Links to and information about meetings focussed on TMS.
 |---|---|---|---|
 |[The experimental psychology of TMS: The next 40 years](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)|April 23-25, 2025|Birmingham (UK)|The first TMSMultiLab workshop will take place on 23rd to 25th April 2025 in Birmingham. See the [main page](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40) for details|
 |[Transcranial Brain Stimulation in Cognitive Neuroscience Workshop](https://event.unitn.it/tbs-cnw/)|November 29-30, 2024|Rovereto (Italy)||
+|[BrainBox 8](https://brainbox-initiative.com/conference/2024)|September 19-20, 2024|London||
+|[TMS Workshop](https://www.eventbrite.com/e/workshop-on-fundamentals-of-tms-tickets-888316327047)|June 06-07, 2024|Oxford Brookes University|organised by Sanjay Kumar|
 
-## [BrainBox 8](https://brainbox-initiative.com/conference/2024) September 19-20, 2024, London
-
-## [TMS Workshop](https://www.eventbrite.com/e/workshop-on-fundamentals-of-tms-tickets-888316327047), Oxford Brookes University, June 06-07, 2024, organised by Sanjay Kumar
 |Title|Speaker|
 |---|---|
 | Basic principles of Transcranial Magnetic Stimulation | Sam Jacobs |
@@ -19,7 +18,8 @@ Links to and information about meetings focussed on TMS.
 | Optimising rTMS treatment outcomes by modulating cognitive brain states | Sanjay Kumar |
 | Applying TMS during fMRI scanning for inferring causal communication across the brain) | Eva Feredoes |
 
-## TMS Workshop, University of Nottingham, April 25-26, 2024, organised by Stephen Jackson
+|TMS Workshop|April 25-26, 2024|University of Nottingham|Organised by Stephen Jackson|
+
 |Title|Speaker|
 |---|---|
 | History and overview of TMS | John Rothwell |
