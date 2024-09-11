@@ -97,7 +97,7 @@ A map of the workshop venues (Lecture theatre, Atrium, Hackathon spaces, Laborat
 |Thur|18:00|Drinks reception|Atrium|
 |Thur|19:30|Social event|Off-site|
 |---|---|---|---|
-|Fri|09:00|Keynote 4: [TBA] |Lecture theatre|
+|Fri|09:00|Keynote 4: [Dr Charlotte Pennington](https://orcid.org/0000-0002-5259-642X) "[title to be confirmed]"|Lecture theatre|
 |Fri|09:40|Response 4: [TBA] |Lecture theatre|
 |Fri|10:00|Introduction: Writing the paper|Lecture theatre|
 |Fri|10:10|Hackathon 4|Various|
