@@ -7,3 +7,10 @@ Links to and information about meetings focussed on TMS.
 |[UK Symposium on Neuromodulation and Neurotechnology](https://neuromodplus.org/event2/uk-symposium-on-neuromodulation-and-neurotechnology/)|September 12-13, 2024|University of Nottingham (UK)||
 |[TMS Workshop](https://www.eventbrite.com/e/workshop-on-fundamentals-of-tms-tickets-888316327047)|June 06-07, 2024|Oxford Brookes University (UK)|Organised by Sanjay Kumar, [details](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Oxford-TMS-Workshop-2025)|
 |TMS Workshop|April 25-26, 2024|University of Nottingham (UK)|Organised by Stephen Jackson [details](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Nottingham-TMS-Workshop-2025)|
+|[BrainBox 7](https://brainbox-initiative.com/conference/2023)|September 21-23, 2023|London (UK)||
+|[BrainBox 6](https://brainbox-initiative.com/conference/2022)|September 22-23, 2022|London (UK)||
+|[BrainBox 5](https://brainbox-initiative.com/conference/2021)|September 21-24, 2021|Online||
+|[BrainBox 4](https://brainbox-initiative.com/conference/2020)|September 22-25, 2020|Online||
+|[BrainBox 3](https://brainbox-initiative.com/conference/2019)|September 26-27, 2019|London (UK)||
+|[BrainBox 2](https://brainbox-initiative.com/conference/2018)|September 27-28, 2018|London (UK)||
+|[BrainBox 1](https://brainbox-initiative.com/conference/2017)|September 21-22, 2017|London (UK)||
