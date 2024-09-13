@@ -1,6 +1,6 @@
 # Welcome to the TMS MultiLab wiki!
 
-This resource is owned and maintained by researchers using TMS.
+This resource is maintained by researchers using transcranial magnetic stimulation (TMS).
 
 It aims to share resources, reach consensus & encourage best practice in TMS research methods.
 
