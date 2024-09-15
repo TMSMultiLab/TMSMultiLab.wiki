@@ -8,6 +8,8 @@ These resource provide guidance and templates for setting up, running, analysing
 4. Reach broader, more representative conclusions
 5. Improve the reproducibility, reliability & validity of TMS studies
 
+How will these aims will be achieved? Sèe the [Theory of Change](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Theory-of-Change) page.
+
 ## Contributors
 When you contribute to these resources, wherever possible, please:
 1. Add your name & general contributions to the [History](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMSMultiLab-History) page
