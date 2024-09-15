@@ -15,6 +15,8 @@ July 2024: £4.5k funding awarded to run a [meeting in April 2025](https://githu
 
 August 2024: £65k funding awarded to run a year-long MultiLab study among Nottingham, Kent & Birmingham.
 
+October 2024: Workshop invitations sent to UK TMS researchers.
+
 ## Phase 3 (2025-) 
 Advertise the resources more widely to the internet.
 
