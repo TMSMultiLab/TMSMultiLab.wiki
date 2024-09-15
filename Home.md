@@ -13,6 +13,7 @@ Here are some other [similar initiatives](https://github.com/TMSMultiLab/TMSMult
 # Background
 ## [Introduction](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Introduction)
 ## [About TMS MultiLab](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMSMultiLab-History)
+## [What is TMS?](https://github.com/TMSMultiLab/TMSMultiLab/wiki/What-is-TMS%3F)
 ## [Training](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Training)
 
 # Participants
