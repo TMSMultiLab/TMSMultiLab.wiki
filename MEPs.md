@@ -37,7 +37,7 @@ Electrical (or magnetic) stimulation of peripheral (sensory or mixed) nerves at 
 [insert explanation here...]
 
 ### ipsilateral MEPs (iMEPs)
-Under certain conditions, MEPs may be produced by TMS applied over the ipsilateral motor cortex. See [main page](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Ipsilateral-motor-evoked-potentials-(iMEPs))
+Under certain conditions, MEPs may be produced by TMS applied over the ipsilateral motor cortex. See [main page](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Ipsilateral-motor-evoked-potentials-(iMEPs)).
 
 
 ## Recording & filtering
