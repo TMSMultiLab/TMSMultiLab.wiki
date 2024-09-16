@@ -1,4 +1,4 @@
-Under certain conditions, MEPs may be produced by TMS applied over the ipsilateral motor cortex. Typically, this requires high TMS intensity (eg, 200% RMT or 100% MSO), and voluntary activation of the muscle. see also [ipsilateral silent periods](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Silent-periods).
+Under certain conditions, MEPs may be produced by TMS applied over the ipsilateral motor cortex. Typically, this requires high TMS intensity (eg, 200% RMT or 100% MSO), and voluntary activation of the muscle. See also [ipsilateral silent periods, (iSP)](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Silent-periods) and [Inter-hemispheric-Inhibition (IHI)](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Inter-hemispheric-Inhibition).
 
 It is not known where in the brain iMEPs are generated. Alternative hypotheses are:
 
