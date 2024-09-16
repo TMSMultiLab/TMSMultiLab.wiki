@@ -10,7 +10,7 @@ To get started, you will need a machine and a coil. The relative power and focal
 |Magstim|Rapid|||
 |Magstim|SuperRapid|||
 |Magstim|[200<sup>2</sup>](https://www.magstim.com/product/magstim-m200%c2%b2/)|3231-00||
-|Magstim|[BiStim<sup>2</sup>](https://www.magstim.com/product/magstim-bistim2/)|3234-00||
+|Magstim|[BiStim<sup>2</sup>](https://www.magstim.com/product/magstim-bistim2/)|3234-00|[YouTube video](https://youtu.be/R_ugD0ICbaM?si=yusk2CwFu32Sqzyg)|
 |Magstim|[Rapid<sup>2</sup>](https://www.magstim.com/product/rapid%c2%b2/)|3004-00||
 |Magstim|[SuperRapid<sup>2</sup>](https://www.magstim.com/product/super-rapid%c2%b2/)|3005-00||
 |Magstim|[SuperRapid<sup>2</sup>Plus1](https://www.magstim.com/product/super-rapid%c2%b2-plus1/)|4100-00|
