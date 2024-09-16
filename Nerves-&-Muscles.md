@@ -2,6 +2,8 @@ A table of nerves and the muscles they innervate.
 
 Many TMS studies use the first dorsal interosseus (FDI) muscle, or other intrinsic hand muscles; likewise many studies stimulate the median nerve. Other muscles & nerves are available, so choose with care!
 
+Here are two introductory videos to the [anatomy of the arm and hand](https://youtu.be/xZbwqtg1tPs?si=jHxxkZo0GdygtQYx), and to the [muscles of the arm and hand](https://youtu.be/Q04NQPuhSeE?si=e7cWO65dcWiV4uMf).
+
 ### Glossary
 Homonymous
 Heteronymous
