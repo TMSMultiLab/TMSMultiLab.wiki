@@ -7,4 +7,4 @@ The following map is produced from the locations stimulated in experiments on M1
 
 The colours show distinct muscles innervated by different nerves. Blues: Ulnar nerve; Reds: Median nerve; Purples: Radial nerve; Greens: Musculo-cutaneous nerve; Greyscale: Axillary & Pectoral nerves. The numbers in parentheses show the number of unique participants contributing data to each location. The mean location is at the centre of the cross, with 95% confidence ellipses surrounding. Square symbols are for locations with fewer than 6 participants. Explanation of muscle names and acronyms is given on the [Nerves & Muscles](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Nerves-&-Muscles) page.
 
-The data and code to reproduce the following plots is in the [TMSHeads folder](https://github.com/TMSMultiLab/TMSMultiLab/tree/main/TMSHeads).
+The data and code to reproduce the above plot is in the [TMSHeads folder](https://github.com/TMSMultiLab/TMSMultiLab/tree/main/TMSHeads).
