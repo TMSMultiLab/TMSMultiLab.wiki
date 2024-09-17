@@ -1,7 +1,7 @@
 The primary motor cortex (M1) is often used to calibrate TMS methods - the location and intensity of TMS is very often based directly on measurements taken about M1.
 
 ## Expected location of hand and arm muscles
-The following map is produced from the locations stimulated in experiments on M1, or those which used M1 to find the representation of particular muscles. At present the data are from a single laboratory, mostly from white, Western-European participants, mostly focussed on the hand area of M1, and with a very strong bias towards data from the FDI muscle. That said, here is a map of the locations used:
+The following map is produced from the locations stimulated in experiments on M1, or those which used M1 to find the representation of particular muscles. At present the data are from a single laboratory, mostly from white, Western-European participants, mostly focussed on the hand area of left M1, and with a very strong bias towards data from the FDI muscle. That said, here is a map of the locations used to target these muscles:
 
 ![Distribution of locations of hand and arm muscles in M1, relative to the vertex.](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Docs/TMSMultiLab_TMSSites_M1.png)
 
