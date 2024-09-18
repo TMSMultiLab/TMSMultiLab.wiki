@@ -46,10 +46,10 @@ To achieve the aims of the workshop - to reach consensus on the experimental psy
 
 **1. Background reading**:
 * Reaching consensus: [WikiHowTo](https://www.wikihow.com/Reach-a-Consensus); [Guidance for developing reporting guidelines](https://doi.org/10.1371/journal.pmed.1000217); [Delphi Methods](https://en.wikipedia.org/wiki/Delphi_method)
-* [Bergmann & Hartwigsen (2021): "Inferring Causality from Noninvasive Brain Stimulation"](https://doi.org/10.1162/jocn_a_01591)
-* Team for TMS & EEG: [T4TE](https://www.t4te.org/); [Bortoletto et al. (2023)](https://doi.org/10.1016/j.brs.2022.12.004)
-* The Big TMS Data Collaboration: Paper2: [single & paired-pulse TMS](https://doi.org/10.1016/j.clinph.2021.06.014); Paper1: [Theta-burst TMS](https://doi.org/10.1016/j.brs.2020.07.018)
-* [Open research practice in UK psychology](https://doi.org/10.1111/bjop.12700); [Teaching open scholarship](https://doi.org/10.1098/rsos.221255); [Big team science](https://doi.org/10.1037/pha0000541); [FORRT](https://doi.org/10.1186/s13104-022-05944-1)
+* Experimental design in TMS: [Bergmann & Hartwigsen (2021): "Inferring Causality..."](https://doi.org/10.1162/jocn_a_01591)
+* TMS-EEG collaboration: [T4TE](https://www.t4te.org/); [Bortoletto et al. (2023)](https://doi.org/10.1016/j.brs.2022.12.004)
+* Big TMS Data Collaboration: [single & paired-pulse TMS](https://doi.org/10.1016/j.clinph.2021.06.014); [Theta-burst TMS](https://doi.org/10.1016/j.brs.2020.07.018)
+* Open Science practices: [UK psychology](https://doi.org/10.1111/bjop.12700); [Teaching](https://doi.org/10.1098/rsos.221255); [Big team science](https://doi.org/10.1037/pha0000541); [FORRT](https://doi.org/10.1186/s13104-022-05944-1)
 * Guidance on TMS Practice, Experimental design, Analysis, Reproducibility...
 
 **2. IT accounts / registrations**
