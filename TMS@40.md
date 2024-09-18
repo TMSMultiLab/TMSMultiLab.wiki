@@ -44,8 +44,8 @@ Across all three themes, we will focus on how TMS can best be used to answer que
 ## Preparation and reading
 To achieve the aims of the workshop - to reach consensus on the experimental psychology of TMS & to draft a consensus paper - you should prepare so that you can 'hit the ground running' when you arrive. Please do as much of the following before you arrive. Get in touch if you do not have free access to the readings.
 
-**1. Background reading**: (readings will follow...)
-* Reaching consensus...
+**1. Background reading**:
+* Reaching consensus: [How to](https://www.wikihow.com/Reach-a-Consensus); 
 * Guidance on TMS Practice, Experimental design, Analysis, Reproducibility...
 * [Inferring Causality from Noninvasive Brain Stimulation in Cognitive Neuroscience](https://doi.org/10.1162/jocn_a_01591)
 
