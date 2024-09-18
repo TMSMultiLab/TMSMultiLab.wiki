@@ -45,9 +45,11 @@ Across all three themes, we will focus on how TMS can best be used to answer que
 To achieve the aims of the workshop - to reach consensus on the experimental psychology of TMS & to draft a consensus paper - you should prepare so that you can 'hit the ground running' when you arrive. Please do as much of the following before you arrive. Get in touch if you do not have free access to the readings.
 
 **1. Background reading**:
-* Reaching consensus: [How to](https://www.wikihow.com/Reach-a-Consensus); [Guidance for developing reporting guidelines[(https://doi.org/10.1371/journal.pmed.1000217); [Delphi Methods](https://en.wikipedia.org/wiki/Delphi_method)
+* Reaching consensus: [WikiHowTo](https://www.wikihow.com/Reach-a-Consensus); [Guidance for developing reporting guidelines](https://doi.org/10.1371/journal.pmed.1000217); [Delphi Methods](https://en.wikipedia.org/wiki/Delphi_method)
+* [Bergmann & Hartwigsen (2021): "Inferring Causality from Noninvasive Brain Stimulation"](https://doi.org/10.1162/jocn_a_01591)
+* Team for TMS & EEG: [T4TE](https://www.t4te.org/); [Bortoletto et al. (2023)](https://doi.org/10.1016/j.brs.2022.12.004)
+* The Big TMS Data Collaboration: Paper2: [single & paired-pulse TMS](https://doi.org/10.1016/j.clinph.2021.06.014); Paper1: [Theta-burst TMS](https://doi.org/10.1016/j.brs.2020.07.018)
 * Guidance on TMS Practice, Experimental design, Analysis, Reproducibility...
-* [Inferring Causality from Noninvasive Brain Stimulation in Cognitive Neuroscience](https://doi.org/10.1162/jocn_a_01591)
 
 **2. IT accounts / registrations**
 We have chosen three very useful &/or popular apps to use for this workshop. Github & google are essential to meet the aims of the workshop. WhatsApp is highly recommended to keep in touch. Eduroam connectivity is essential.
