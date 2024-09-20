@@ -7,4 +7,4 @@ Here are the hardware & software configuration(s) used by members of TMSMultiLab
 |MRC CBU (Cambridge, UK)|DuoMag XT-100 (standalone) & MagPro XP (TMS-MR)|Fig-8 flat 50mm<br><br>Fig-8 flat 70mm<br><br>Fig-8 flat 70mm - sham|[OTBioelettronica sessantaquattro+](https://otbioelettronica.it/en/hardware/)|Spike2 (tba)|National Instruments card (specifics to be confirmed with tech team)|[Matlab](https://uk.mathworks.com/)|[Brainsight](https://brainbox-neuro.com/products/brainsight-tms-navigation)|[Alixium Robotics Cobot](https://www.axilumrobotics.com/en/?noredirect=en-US)|
 |Kent, UK|||||||||
 |Lancaster, UK|||||||||
-|Nottingham, UK|||||||||
+|Nottingham, UK|Magstim BiStim<br>Magstim Rapid<br>also Magventure machines|Branding iron (figure of 8) -  40mm *2<br>Branding iron (figure of 8) -  70mm*2<br>Butterfly coil<br>(access to double cone)|1902 and [1401s](https://ced.co.uk/products/power3)|Signal|[CED1401](https://ced.co.uk/products/power3)<br>also National Instruments cards|Signal interface<br>Matlab, Psychpy (python)|Brainsight|Brain vision recorder<br>national instruments cards|
