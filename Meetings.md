@@ -11,7 +11,9 @@ Links to and information about meetings focussed on TMS.
 |TMS Workshop|April 25-26, 2024|University of Nottingham (UK)|Organised by Stephen Jackson [details](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Nottingham-TMS-Workshop-2025)|
 |5th International Brain Stimulation Conference|2023|Lisbon (Portugal)||
 |[BrainBox 7](https://brainbox-initiative.com/conference/2023)|September 21-23, 2023|London (UK)||
+|[2nd International Workshop on Concurrent TMS/fMRI](https://sites.google.com/view/tmsfmri/home)|May 31-June 02, 2023|Island of Evia, Greece||
 |[BrainBox 6](https://brainbox-initiative.com/conference/2022)|September 22-23, 2022|London (UK)||
+|[1st International Workshop on Concurrent TMS/fMRI](https://sites.google.com/view/tmsfmri/past-meetings/2022)|May 04-06, 2022|Pissouri Bay, Cyprus||
 |4th International Brain Stimulation Conference|2021|Charleston||
 |[BrainBox 5](https://brainbox-initiative.com/conference/2021)|September 21-24, 2021|Online||
 |[BrainBox 4](https://brainbox-initiative.com/conference/2020)|September 22-25, 2020|Online||
