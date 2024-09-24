@@ -6,8 +6,7 @@ A list of commonly-used protocols and links to further resources. Each line link
 ## Input-output curve
 [There will be a page on this; Boltzmann/sigmoidal fits, etc]
 
-## Silent period
-Hupfield et al (2020) [Silent period: a review of methods and call for consistency](https://doi.org/10.1016/j.jneumeth.2020.108950)
+## [Silent period](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Silent-periods)
 
 ## Ipsilateral MEPs & silent periods
 
