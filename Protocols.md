@@ -11,7 +11,7 @@ A list of commonly-used protocols and links to further resources. Each line link
 ## [Ipsilateral MEPs](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Ipsilateral-motor-evoked-potentials-(iMEPs))
 
 # Nerve conditioning
-## [Short/Long latency afferent inhibition/facilitation](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Afferent-conditioning)
+## [Short/Long latency afferent inhibition/facilitation (SAI, SAF, LAI)](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Afferent-conditioning)
 
 # Paired-pulse TMS, single coil
 ## Short-latency intracortical inhibition (SICI)
