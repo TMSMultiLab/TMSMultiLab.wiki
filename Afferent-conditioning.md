@@ -1,29 +1,12 @@
-Presenting a stimulus to the body can affect the size of motor-evoked potentials elicited shortly afterwards. Various protocols are available:
+Presenting a stimulus to the body (such as an electrical, magnetic, or mechanical pulse) can affect the size of motor-evoked potentials elicited shortly afterwards. Various protocols are available:
 
-## Short-latency afferent inhibition
+## Short-latency afferent inhibition (SAI)
+Afferent inhibition occurs when a sensory afferent volley inhibits the motor response in a given muscle ([Turco, 2018](https://doi.org/10.1016/j.brs.2017.09.009)). It is typically studied by combining non-invasive peripheral electrical nerve stimulation with transcranial magnetic stimulation (TMS) over the motor cortex, with the typical finding that motor evoked potentials induced by TMS are inhibited (smaller). Two different time-dependent phases of afferent inhibition have generally been studied. It is generally accepted that SAI occurs with TMS presented approximately 20 ms after nerve conditioning, while LAI (see below) occurs later. SAI has been extensively studied, with a majority of studies focussed on a window of 16-22 ms.
 
-Afferent inhibition occurs when a sensory afferent volley inhibits the motor response in a given muscle (Turco, 2018). It is typically studied by combining non-invasive peripheral electrical nerve stimulation with transcranial magnetic stimulation (TMS) over the motor cortex (Turco, 2018), where motor evoked potentials induced by TMS are inhibited. Two time-dependent phases of afferent inhibition occur called short afferent inhibition (SAI) and long afferent inhibition (LAI). It is generally accepted that SAI occurs at an interstimulus interval of approximately 20 ms, while LAI at approximately 200 ms (Sailer et. al., 2003). While SAI has been extensively studied with a majority of studies have focussed on its narrow time window at 16-22 ms, LAI is significantly understudied in comparison. 
+## Long-latency afferent inhibition (LAI)
+LAI tends to be tested with TMS presented ~100-200ms after nerve conditioning. LAI is understudied in comparison to SAI.
 
- 
+## Practical application 
+SAI and LAI have been argued to involve cholinergic and GABA-ergic  (gamma-aminobutyric acid) mechanisms. They have been used to evaluate sensorimotor function in a range of conditions, following injury, and during or after motor or cognitive tasks.  
 
-Practical application 
-
-SAI and LAI involve a cholinergic pathway, the activity of which is modulated by the neurotransmitter gamma-aminobutyric acid (GABAA). They are therefore practical tools for evaluating sensorimotor function, and disease or injury, and their changes during or after motor cognitive tasks have also been studied (Kato, 2023).  
-
-In particular, SAI has been found to be altered in Alzheimer’s disease and Parkinson’s disease (Udupa, 2009). Therefore, the idea of whether SAI and LAI could serve as biomarkers for functional recovery has been raised (Turco, 2018). 
-
- 
-
-Useful papers: Turco (2018), Tokimura (2000) 
-
- 
-
-Citation 
-
-https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9870969/ Kato 
-
-https://pubmed.ncbi.nlm.nih.gov/12805105/ Sailer  
-
-https://pubmed.ncbi.nlm.nih.gov/19730839/ Udupa 
-
-Turco 
+Clinically, SAI is argued to be altered in dementias such as Alzheimer's disease and in Parkinson's disease (Udupa, 2009). SAI and LAI may therefore serve as biomarkers for functional recovery.
