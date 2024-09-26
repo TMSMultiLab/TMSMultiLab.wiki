@@ -10,7 +10,7 @@
 ### [NeuroNavigation](https://github.com/TMSMultiLab/TMSMultiLab/wiki/NeuroNavigation)
 ### [e-Field modelling](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Modelling)
 ### [Holding a TMS coil](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Holding-a-TMS-coil)
-### [Common protocols](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Protocols)
+### [Protocols](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Protocols)
 ### [Thresholds](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Thresholds)
 ### [Nerves & Muscles](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Nerves-&-Muscles)
 ### [EMG](https://github.com/TMSMultiLab/TMSMultiLab/wiki/EMG)
