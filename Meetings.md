@@ -24,6 +24,6 @@ Links to and information about meetings focussed on TMS.
 |[BrainBox 1](https://brainbox-initiative.com/conference/2017)|September 21-22, 2017|London (UK)||
 |1st International Brain Stimulation Conference|2015|Singapore||
 |Magstim Neuroscience Conference|May 10-11, 2014|Oxford (UK)||
-|Magstim Neuroenhancement Conference & Workshop|May 04-05, 2013|Oxford (UK)||
+|[Magstim Neuroenhancement Conference & Workshop](https://www.psych.ox.ac.uk/events/tms)|May 04-05, 2013|Oxford (UK)||
 |Magstim Neuroscience Conference & Workshop|May 12-13, 2012|Oxford (UK)||
 |Magstim TMS Summer School|2011|Oxford (UK)||
