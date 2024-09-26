@@ -1,5 +1,5 @@
 Links to and information about meetings focussed on TMS.
-|Meeting|Dates|Location|Contents|
+|Meeting|Dates|Location|Details|
 |---|---|---|---|
 |[The experimental psychology of TMS: The next 40 years](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)|April 23-25, 2025|University of Birmingham (UK)|The first TMSMultiLab workshop. See the [main page](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40) for details|
 |[6th International Brain Stimulation Conference](https://www.elsevier.com/events/conferences/all/international-brain-stimulation-conference)|February 23-26, 2025|Kobe (Japan)||
@@ -22,8 +22,13 @@ Links to and information about meetings focussed on TMS.
 |[BrainBox 2](https://brainbox-initiative.com/conference/2018)|September 27-28, 2018|London (UK)||
 |2nd International Brain Stimulation Conference|2017|Barcelona (Spain)||
 |[BrainBox 1](https://brainbox-initiative.com/conference/2017)|September 21-22, 2017|London (UK)||
+|[Magstim Neurostim Academy](https://www.ticketsource.co.uk/whats-on/united-kingdom/basc-common-room-ucl-main-campus/magstim-neurostim-academy-2-day-course/e-pklpol)|August 06,20, 2016|London, UK||
 |1st International Brain Stimulation Conference|2015|Singapore||
 |Magstim Neuroscience Conference|May 10-11, 2014|Oxford (UK)||
 |[Magstim Neuroenhancement Conference & Workshop](https://www.psych.ox.ac.uk/events/tms)|May 04-05, 2013|Oxford (UK)||
 |Magstim Neuroscience Conference & Workshop|May 12-13, 2012|Oxford (UK)||
 |Magstim TMS Summer School|2011|Oxford (UK)||
+|[Magstim TMS Summer School](https://www.nitrc.org/forum/forum.php?forum_id=1535)|Jun 28-29, 2010|Oxford (UK)||
+|Magstim TMS Summer School|2009|Oxford (UK)|Media coverage:[one](https://laboratorytalk.com/article/348841/stroke-therapies-recognised-at), [two](https://www.prlog.org/10200844-dr-marco-davare-to-present-at-tms-summer-school.html)|
+|Magstim TMS Summer School|2008|Oxford (UK)||
+|Magstim TMS Summer School|2007|Oxford (UK)||
