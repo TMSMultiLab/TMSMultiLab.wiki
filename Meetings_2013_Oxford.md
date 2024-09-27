@@ -1,34 +1,39 @@
-Speakers:
+# Day 1
 
-Antonio P. Strafella - Canada Research Chair in Movement disorders and Neuroimaging, Associate Professor, Dept of Medicine/Neurology, University of Toronto
-"Combining TMS and PET to study the dopamine neurotransmission in the frontostriatal network"
+## Session 1: Integrating methods in cognition
+Chair: Vince Walsh
 
-Marom Bikson - Professor, The City College of New York
-"Individualized and targeted neuromodulation with High-Definition tDCS"
+Combining TMS and PET to study the dopamine neurotransmission in the frontostriatal network (Antonio P. Strafella, University of Toronto, Canada)
 
- Lorella Battelli - Professor, Italian Institute of Technology/ Harvard Medical School
-"Improving perceptual functions in the normal and diseased brain through cortical stimulation"
+Individualized and targeted neuromodulation with High-Definition tDCS (Marom Bikson, City College of New York, USA)
 
-Roi Cohen Kadosh  - University of Oxford
-"High-Level Cognitive Enhancement & Learning"
+Brain stimulation and memory: from models to rehabilitation (Simone Rossi, Italy)
 
-Simone Rossi - Sezione Neurologia e Neurofisiologia Clinica
-"Brain stimulation and memory: from models to rehabilitation"
+Multimodal TMS in the study of visual cognition (Alex Sack, Maastricht University, The Netherlands)
 
-Marinella Cappeletti - Institute of Cognitive Neuroscience, University College London
-"Stimulating young and old participants' brain"
+## Session 2: Clinical applications and depression
+Chair: Vince Walsh
 
-Linda L Carpenter - Professor, Brown Department of Psychiatry and Human Behavior/Chief, Butler Hospital Mood Disorders Program
-"Clinical application of rTMS for treatment of pharmacoresistant major depression"
+Clinical application of rTMS for treatment of pharmacoresistant major depression (Linda L Carpenter, Butler Hospital)
 
-Richard Carson - Professor, Trinity College Institute of Neuroscience and School of Psychology, Trinity College Dublin
-"Genotype-related differences in response to non-invasive brain stimulation"
+TMS and Depression (Klaus Ebmeier, University of Oxford, UK)
 
-Alex Sack - Professor of Functional Brain Stimulation and Neurocognitive Psychology, Maastricht University/Maastricht Brain Imaging Center
-"Multimodal TMS in the study of visual cognition"
+# Day 2
+
+## Session 3: 
+
+Improving perceptual functions in the normal and diseased brain through cortical stimulation (Lorella Battelli, Italian Institute of Technology, Italy; Harvard Medical School, USA)
+
+High-Level Cognitive Enhancement & Learning (Roi Cohen Kadosh, University of Oxford, UK)
+
+
+
+Stimulating young and old participants' brain (Marinella Cappeletti, University College London, UK)
+
+
+
+Genotype-related differences in response to non-invasive brain stimulation (Richard Carson, Trinity College Dublin, Ireland)
 
 Salvatore Maria Aglioti - Professor Sapienza University of Rome & Santa Lucia Foundation, Rome, Italy
 "Cortico-spinal correlates of action perception in expert brains"
 
-Klaus Ebmeier - Professor of Old Age Psychiatry, Oxford University
-"Efficacy of TMS in Depression"
