@@ -19,3 +19,20 @@ Interactions between different cortical circuits in the motor cortex (Robert Che
 Measuring and inducing functional connectivity between brain areas with TMS (Matthew Rishworth, University of Oxford, UK)
 
 Understanding the role of the cerebellum in motor adaptation with brain stimulation (Joseph Galea, University College London, UK)
+
+Stimulating speech - combining transcranial direct current stimulation (tDCS) with functional neuroimaging to study facilitation of picture naming (Jenny Crinion, University College London, UK)
+
+# Day 2
+
+## Keynote
+Daily prefrontal TMS for treating depression: are we really modifying cortico-limbic governance and connectivity when we get people undepressed? (Mark S George, Medical University of South Carolina, USA)
+
+## Session 3: Plasticity and change
+Chair: Charlotte Stagg
+
+How to induce neuronal plasticity by rTMS in humans (Yoshikazu Ogawa, Fukushima Medical University, Japan)
+
+Effects of static magnetic field stimulation of the motor cortex (Antonio Oliviero, SESCAM, Spain)
+
+Factors to consider for optimising rTMS-induced plasticity (Gabrielle Todd, University of South Australia, Australia)
+
