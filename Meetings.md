@@ -26,7 +26,7 @@ Links to and information about meetings focussed on TMS.
 |1st International Brain Stimulation Conference|2015|Singapore||
 |Magstim Neuroscience Conference|May 10-11, 2014|Oxford (UK)||
 |[Magstim Neuroenhancement Conference & Workshop](https://www.psych.ox.ac.uk/events/tms)|May 04-05, 2013|Oxford (UK)|Organised by<br>Vince Walsh<br>Charlotte Stagg<br>Sven Bestman|
-|Magstim Neuroscience Conference & Workshop|May 12-13, 2012|Oxford (UK)||
+|Magstim Neuroscience Conference & Workshop|May 12-13, 2012|Oxford (UK)|Organised by<br>Vince Walsh<br>Charlotte Stagg<br>Sven Bestman<br>[Details](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings_2012_Oxford)|
 |Magstim TMS Summer School|2011|Oxford (UK)||
 |[Magstim TMS Summer School](https://www.nitrc.org/forum/forum.php?forum_id=1535)|Jun 28-29, 2010|Oxford (UK)|Organised by<br>Jacinta O’Shea<br>Heidi Johansen-Berg<br>Vincent Walsh|
 |Magstim TMS Summer School|2009|Oxford (UK)|Media coverage:[one](https://laboratorytalk.com/article/348841/stroke-therapies-recognised-at), [two](https://www.prlog.org/10200844-dr-marco-davare-to-present-at-tms-summer-school.html)|
