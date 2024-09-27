@@ -36,3 +36,13 @@ Effects of static magnetic field stimulation of the motor cortex (Antonio Olivie
 
 Factors to consider for optimising rTMS-induced plasticity (Gabrielle Todd, University of South Australia, Australia)
 
+## Session 4: Clinical applications
+Chair: Vince Walsh
+
+TMS in diagnosis and treatment of movement disorders (Mark Edwards, University College London, UK)
+
+Repetitive transcranial magnetic stimulation (rTMS) therapy for patients with generalized anxiety disorder (GAD) (Yuping Wang, Capital Medical University, Beijing)
+
+TMS as a tool to modulate cognition and emotion (Ysbrand Van Der Werf, VU University Amsterdam, The Netherlands)
+
+Modulation of decision making processes with noninvasive stimulation over the prefrontal cortex (Shirley Fecteau, Laval University, Canada)
