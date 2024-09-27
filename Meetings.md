@@ -24,8 +24,8 @@ Links to and information about meetings focussed on TMS.
 |[BrainBox 1](https://brainbox-initiative.com/conference/2017)|September 21-22, 2017|London (UK)||
 |[Magstim Neurostim Academy](https://www.ticketsource.co.uk/whats-on/united-kingdom/basc-common-room-ucl-main-campus/magstim-neurostim-academy-2-day-course/e-pklpol)|August 06,20, 2016|London, UK||
 |1st International Brain Stimulation Conference|2015|Singapore||
-|Magstim Neuroscience Conference|May 10-11, 2014|Oxford (UK)||
-|[Magstim Neuroenhancement Conference & Workshop](https://www.psych.ox.ac.uk/events/tms)|May 04-05, 2013|Oxford (UK)|Organised by<br>Vince Walsh<br>Charlotte Stagg<br>Sven Bestman|
+|Magstim Neuroscience Conference|May 10-11, 2014|Oxford (UK)|Organised by<br>Vince Walsh<br>Charlotte Stagg<br>Sven Bestman<br>[Details](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings_2014_Oxford)|
+|[Magstim Neuroenhancement Conference & Workshop](https://www.psych.ox.ac.uk/events/tms)|May 04-05, 2013|Oxford (UK)|Organised by<br>Vince Walsh<br>Charlotte Stagg<br>Sven Bestman<br>[Details](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings_2013_Oxford)|
 |Magstim Neuroscience Conference & Workshop|May 12-13, 2012|Oxford (UK)|Organised by<br>Vince Walsh<br>Charlotte Stagg<br>Sven Bestman<br>[Details](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings_2012_Oxford)|
 |Magstim TMS Summer School|2011|Oxford (UK)||
 |[Magstim TMS Summer School](https://www.nitrc.org/forum/forum.php?forum_id=1535)|Jun 28-29, 2010|Oxford (UK)|Organised by<br>Jacinta O’Shea<br>Heidi Johansen-Berg<br>Vincent Walsh|
