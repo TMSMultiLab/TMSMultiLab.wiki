@@ -1,7 +1,7 @@
 Links to and information about meetings focussed on TMS.
 |Meeting|Dates|Location|Details|
 |---|---|---|---|
-|[The experimental psychology of TMS: The next 40 years](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)|April 23-25, 2025|University of Birmingham (UK)|The first TMSMultiLab workshop. See the [main page](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40) for details|
+|[The experimental psychology of TMS: The next 40 years](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)|April 23-25, 2025|University of Birmingham (UK)|The first TMSMultiLab workshop. [Details](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)|
 |[6th International Brain Stimulation Conference](https://www.elsevier.com/events/conferences/all/international-brain-stimulation-conference)|February 23-26, 2025|Kobe (Japan)||
 |[Transcranial Brain Stimulation in Cognitive Neuroscience Workshop](https://event.unitn.it/tbs-cnw/)|November 29-30, 2024|Trento University, Rovereto (Italy)||
 |[BrainBox 8](https://brainbox-initiative.com/conference/2024)|September 19-20, 2024|London (UK)||
