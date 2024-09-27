@@ -20,20 +20,16 @@ TMS and Depression (Klaus Ebmeier, University of Oxford, UK)
 
 # Day 2
 
-## Session 3: 
-
-Improving perceptual functions in the normal and diseased brain through cortical stimulation (Lorella Battelli, Italian Institute of Technology, Italy; Harvard Medical School, USA)
+## Session 3: Cognition and enhancements
+Chair: Vince Walsh
 
 High-Level Cognitive Enhancement & Learning (Roi Cohen Kadosh, University of Oxford, UK)
 
-
+Improving perceptual functions in the normal and diseased brain through cortical stimulation (Lorella Battelli, Italian Institute of Technology, Italy; Harvard Medical School, USA)
 
 Stimulating young and old participants' brain (Marinella Cappeletti, University College London, UK)
 
+## Session 4: Magstim recognition of achievement awards
+Chair: Vince Walsh
 
-
-Genotype-related differences in response to non-invasive brain stimulation (Richard Carson, Trinity College Dublin, Ireland)
-
-Salvatore Maria Aglioti - Professor Sapienza University of Rome & Santa Lucia Foundation, Rome, Italy
-"Cortico-spinal correlates of action perception in expert brains"
-
+Cortico-spinal correlates of action perception in expert brains (Salvatore Maria Aglioti, University of Rome & Santa Lucia Foundation, Italy)
