@@ -32,4 +32,4 @@ Stimulating young and old participants' brain (Marinella Cappeletti, University 
 ## Session 4: Magstim recognition of achievement awards
 Chair: [Vince Walsh](https://orcid.org/0000-0003-0077-1756)
 
-Cortico-spinal correlates of action perception in expert brains (]Salvatore Maria Aglioti](https://orcid.org/0000-0001-8175-7563), University of Rome & Santa Lucia Foundation, Italy)
+Cortico-spinal correlates of action perception in expert brains ([Salvatore Maria Aglioti](https://orcid.org/0000-0001-8175-7563), University of Rome & Santa Lucia Foundation, Italy)
