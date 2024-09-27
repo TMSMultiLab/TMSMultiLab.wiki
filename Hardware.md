@@ -33,11 +33,20 @@ Many are available! The common shapes are round, figure-of-8, and double-cone.
 |Manufacturer|Model|P/N|Shape|Outer diameter|Notes|
 |---|---|---|---|---|---|
 |[Magstim](https://www.magstim.com/)|[Single 90mm](https://www.magstim.com/product/single-90mm-standard-coil/)|3193-00|Round|90mm||
-|Magstim|[Single 90mm RC](https://www.magstim.com/product/single-90mm-remote-control-coil/)|3192-00|Round|90mm|Remote-control|
+|Magstim|[Single RC](https://www.magstim.com/product/single-90mm-remote-control-coil/)|3192-00|Round|90mm|Remote-control|
+|Magstim|Single HP|9784-00|Round|90mm|High power; 1st Generation|
+|Magstim|Double, B.I.||Figure-8|25mm|Branding iron|
+|Magstim|Double|3190-00|Figure-8|70mm||
+|Magstim|Double B.I.|3271-00|Figure-8|70mm|Branding iron;Polyurethane; 1st Generation|
+|Magstim|Double|3281-00|Figure-8|70mm|Polyurethane; 1st Generation|
 |Magstim|[Alpha-α flat](https://www.magstim.com/product/alpha-a-flat-coil-range-coated/)||Figure-8|40,50,60,70mm||
 |Magstim|[Alpha-α B.I.](https://www.magstim.com/product/alpha-a-b-i-coil-range-coated/)||Figure-8|25,40,50,60,70mm|Branding iron|
 |Magstim|[Alpha-α D70](https://www.magstim.com/product/d70-alpha-a-coil/)|4150-00|Figure-8|70mm||
-|Magstim|||Double-cone|130mm||
+|Magstim||9902-00|Double-cone|110mm|1st Generation|
+|Magstim|Double D70<sup>2</sup>|4102-00|Figure-8|70mm|High performance|
+|Magstim|Double|3530-00|Figure-8|70mm|Air cooled|
+|Magstim|Double|3910-00|Figure-8|70mm|Air film|
+|Magstim|Double|3950-00|Figure-8|110mm|Sham / placebo coil|
 |[Magventure](https://magventure.com)|[C-B60](https://magventure.com/products/c-b60/)||Figure-8|60mm||
 |Magventure|[C-B70](https://magventure.com/products/c-b70/)||Figure-8|70mm||
 |Magventure|[C-100](https://magventure.com/products/c-100/)||Round|100mm||
