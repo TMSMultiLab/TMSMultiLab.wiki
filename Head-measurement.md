@@ -4,7 +4,9 @@ Good head measurements will substantially decrease the variability of your work,
 
 The measurement system is based on the [10-10 (or 10-20) system](https://en.wikipedia.org/wiki/10%E2%80%9320_system_(EEG)) of head measurements developed by [Jasper (1958)](https://doi.org/10.1016/0013-4694(58)90053-1).
 
-The 10-10 system divides the two axes of the head surface (front-to-back, from nasion to inion; left-to-right, from ear-to-ear) into 10 segments each being 10% of the distance between the two landmarks. Learning how to find these landmarks and measure in straight lines between them should not be taken for granted. It takes some skill & students need to be supervised while learning to measure the head.
+The 10-10 system divides the two axes of the head surface (front-to-back, from nasion to inion; left-to-right, from ear-to-ear) into 10 segments each being 10% of the distance between the two landmarks.
+
+Learning how to find these landmarks and measure in straight lines between them should not be taken for granted. It takes some skill & students need to be supervised while learning to measure the head.
 
 ## Head measurement tips
 * Remove bands, clips, & earrings - anything that might get in the way
