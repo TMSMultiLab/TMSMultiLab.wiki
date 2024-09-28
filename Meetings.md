@@ -29,6 +29,6 @@ Links to and information about meetings focussed on TMS.
 |Magstim Neuroscience Conference & Workshop|May 12-13, 2012|Oxford (UK)|Organised by<br>[Vince Walsh](https://orcid.org/0000-0003-0077-1756)<br>[Charlotte Stagg](https://orcid.org/0000-0002-5542-5036)<br>Sven Bestman<br>[Details](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings_2012_Oxford)|
 |Magstim TMS Summer School|2011|Oxford (UK)||
 |[Magstim TMS Summer School](https://www.nitrc.org/forum/forum.php?forum_id=1535)|Jun 28-29, 2010|Oxford (UK)|Organised by<br>[Jacinta O’Shea](https://orcid.org/0000-0002-6007-0698)<br>[Heidi Johansen-Berg](https://orcid.org/0000-0002-4134-9730)<br>[Vince Walsh](https://orcid.org/0000-0003-0077-1756)|
-|Magstim TMS Summer School|2009|Oxford (UK)|Media coverage:[one](https://laboratorytalk.com/article/348841/stroke-therapies-recognised-at), [two](https://www.prlog.org/10200844-dr-marco-davare-to-present-at-tms-summer-school.html)|
+|Magstim TMS Summer School|2009|Oxford (UK)|Media coverage: [one](https://laboratorytalk.com/article/348841/stroke-therapies-recognised-at), [two](https://www.prlog.org/10200844-dr-marco-davare-to-present-at-tms-summer-school.html)|
 |Magstim TMS Summer School|2008|Oxford (UK)||
 |Magstim TMS Summer School|2007|Oxford (UK)||
