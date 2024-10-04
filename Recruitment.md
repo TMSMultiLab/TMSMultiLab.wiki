@@ -1,0 +1,3 @@
+# Input-output curve (IOC) or MEP recruitment curve
+
+Boltzmann/sigmoidal fits, etc...
