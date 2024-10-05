@@ -21,7 +21,7 @@ Heterotopic
 |Axillary|C5:C6|[Deltoid](https://en.wikipedia.org/wiki/Deltoid_muscle)|||
 |Pectoral|C5:T1|[Pectoral](https://en.wikipedia.org/wiki/Pectoralis_major)|||
 |**SHOULDER**|||||
-|Accessory||[Trapezius](https://en.wikipedia.org/wiki/Trapezius)||||
+|Accessory||[Sternocleidomastoid](https://en.wikipedia.org/wiki/Sternocleidomastoid_muscle) [Trapezius](https://en.wikipedia.org/wiki/Trapezius)||||
 |Suprascapular||[Infraspinatus](https://en.wikipedia.org/wiki/Infraspinatus_muscle) [Supraspinatus](https://en.wikipedia.org/wiki/Supraspinatus_muscle)||||
 |**LOWER LIMB**|||||
 |Tibial||[FDL](https://en.wikipedia.org/wiki/Flexor_digitorum_longus_muscle)||||
