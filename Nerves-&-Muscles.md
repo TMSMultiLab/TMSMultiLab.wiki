@@ -23,22 +23,22 @@ Heterotopic
 |**SHOULDER**|||||
 |Accessory||[Sternocleidomastoid](https://en.wikipedia.org/wiki/Sternocleidomastoid_muscle), [Trapezius](https://en.wikipedia.org/wiki/Trapezius)||||
 |Suprascapular||[Infraspinatus](https://en.wikipedia.org/wiki/Infraspinatus_muscle), [Supraspinatus](https://en.wikipedia.org/wiki/Supraspinatus_muscle)||||
-|**LOWER LIMB**|||||
-|Tibial||[FDL](https://en.wikipedia.org/wiki/Flexor_digitorum_longus_muscle)||||
-|Plantar||[FDB](https://en.wikipedia.org/wiki/Flexor_digitorum_brevis_muscle)|||
-|Sural|||||
-|Fibular||[EDB](https://en.wikipedia.org/wiki/Extensor_digitorum_brevis_muscle), [EDL](https://en.wikipedia.org/wiki/Extensor_digitorum_longus_muscle)|||
-||||||
 |**FACE & HEAD**|||||
 |||[]()||||
 |||[]()|||
 ||||||
 |||[]()|||
 ||||||
-|TRUNK|||||
+|**TRUNK**|||||
 |||[]()|||
 ||||||
 |||[]()|||
+|**LOWER LIMB**|||||
+|Tibial||[FDL](https://en.wikipedia.org/wiki/Flexor_digitorum_longus_muscle)||||
+|Plantar||[FDB](https://en.wikipedia.org/wiki/Flexor_digitorum_brevis_muscle)|||
+|Sural|||||
+|Fibular||[EDB](https://en.wikipedia.org/wiki/Extensor_digitorum_brevis_muscle), [EDL](https://en.wikipedia.org/wiki/Extensor_digitorum_longus_muscle)|||
+||||||
 
 1DI / FDI - first dorsal interosseus;
 2DI - second dorsal interosseus;
