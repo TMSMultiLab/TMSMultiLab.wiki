@@ -19,6 +19,8 @@ A statistically more powerful approach is to study the full range of the continu
 
 Assuming that the variable really is truly continuous (this is likely true for %, ms), then, on average, continuous sampling will give larger r<sup>2</sup> values (or t-test scores) and smaller p-values for the same data - so, greater power.
 
+Continuous designs also give you the _possibility_ of discovering non-linear trends in your data (sigmoidal, sinusoidal, logarithmic), which are much more difficult to find with a small number of X-axis values.
+
 ## Simulation
 A simulation was performed in Matlab. The [code is here](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Simulations/discrete_continuous.m). The output is below.
 
