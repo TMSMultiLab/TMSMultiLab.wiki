@@ -17,7 +17,7 @@ Good reasons to use a discrete design may include if it is really not possible t
 ## Continuous designs
 A statistically more powerful approach is to study the full range of the continuous variable and not to 'clump' together levels of the independent variable.
 
-Assuming that the variable really is truly continuous (this is likely true for %, ms), then, on average, continuous sampling will give larger r^2 values (or t-test scores) and smaller p-values for the same data - so, greater power.
+Assuming that the variable really is truly continuous (this is likely true for %, ms), then, on average, continuous sampling will give larger r<sup>2</sup> values (or t-test scores) and smaller p-values for the same data - so, greater power.
 
 ## Simulation
 A simulation was performed in Matlab. The [code is here](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Simulations/discrete_continuous.m). The output is below.
