@@ -38,8 +38,8 @@ Across the 10,000 simulations, the different designs produced the following Mean
 
 |Design|intercept|slope|r|r<sup>2</sup>|t|p|N for 90% power|
 |-|-|-|-|-|-|-|-|
-|Continuous|0.169 {0.0249,0.333}|0.661 {0.442,0.871}|0.741 {0.552,0.872}|**0.549** {0.3045,0.708}|4.69 {2.81,7.55}|**0.000184** {5.42e-07,0.0117}|12 {6,29}|
-|Discrete|0.119 {-0.0680,0.321}|0.760 {0.420,1.10}|0.675 {0.430,0.841}|**0.456** {0.185,0.708}|3.88 {2.02,6.60}|**0.001087** {3.56e-06,0.0584}|17 {7,54}|
+|Continuous|0.169 {0.0249,0.333}|0.661 {0.442,0.871}|0.741 {0.552,0.872}|**0.549** {0.305,0.708}|4.69 {2.81,7.55}|**0.000184** {5.42e-07,0.0117}|12 {6,29}|
+|Discrete|0.119 {-0.0680,0.321}|0.760 {0.420,1.10}|0.675 {0.430,0.841}|**0.456** {0.185,0.708}|3.88 {2.02,6.60}|**0.00109** {3.56e-06,0.0584}|17 {7,54}|
 
 ### Discussion
 Using continuous designs wherever possible, and fitting appropriate models to the data (eg, sigmodal or Boltzmann for recruitment curves) will very likely increase the statistical power of your design without requiring any more data collection. For the above simulation, you can achieve 90% power for a 2-sided test with 12 datapoints for the continuous design, and 17 datapoints for the discrete design.
