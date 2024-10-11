@@ -36,7 +36,7 @@ Two conditions were compared:
 
 _Figure: The top row shows data from the Continuous design, the bottom from the Discrete design. Exactly the same process was used to create the Y-axis data, the only difference is which X-axis values were used. The left column shows one example dataset from the simulation (the 10,000th), with the raw data shown as open circles, the true relationship between X and Y in the black line, and the fitted values of X and Y for this sample. The middle column shows the histogram of r<sup>2</sup> over 10,000 simulations. The right column shows the distribution of log(p) over the 10,000 simulations. The vertical red lines in the histogram shows the mean._
 
-Across the 10,000 simulations, the different designs produced the following Mean {95% confidence interval}; bold shows the data in the Figure:
+Across the 10,000 simulations, the different designs produced the following mean {95% confidence interval} values; bold shows the data in the Figure:
 
 |Design|intercept|slope|r|r<sup>2</sup>|t|p|N for 90% power|
 |-|-|-|-|-|-|-|-|
