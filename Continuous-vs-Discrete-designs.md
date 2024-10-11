@@ -29,7 +29,7 @@ N=20 datapoints, sampled between 0 and 1 on X-axis (input). Y-axis values (outpu
 
 Two conditions were compared:
 * Continuous: the raw X-axis values, ranging from 0 to 1 were used - eg, a simple correlation
-* Discrete: X-axis values were converted to either 0.25 or 0.75 - eg, a simple t-test
+* Discrete: X-axis values were converted to either 0.25 or 0.75 - eg, an independent t-test
 
 ### Results
 ![](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Simulations/discrete_continuous.png)
