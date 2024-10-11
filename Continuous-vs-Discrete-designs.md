@@ -30,8 +30,11 @@ Two conditions were compared:
 * Discrete: X-axis values were converted to either 0.25 or 0.75 - eg, a simple t-test
 
 ### Results
+![](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Simluations/discrete_continuous.png)
 
-[IMG]
+Figure: The top row shows data from the Continuous design, the bottom from the discrete design. Exactly the same process was used to create the Y-axis data, the only difference is which X-axis values were used. The left column shows one example dataset from the simulation (the 10,000th), with the raw data shown as open circles, the true relationship between X and Y in the black line, and the fitted values of X and Y for this sample. The middle column shows the histogram of r<sup>2</sup> over 10,000 simulations. The right column shows the distribution of log(p) over the 10,000 simulations.
+
+Across the 10,000 simulations, the continuous 
 
 ### Discussion
 Using continuous designs wherever possible, and fitting appropriate models to the data (eg, sigmodal or Boltzmann for recruitment curves) will very likely increase the statistical power of your design without requiring any more data collection.
