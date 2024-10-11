@@ -34,12 +34,12 @@ Two conditions were compared:
 
 Figure: The top row shows data from the Continuous design, the bottom from the discrete design. Exactly the same process was used to create the Y-axis data, the only difference is which X-axis values were used. The left column shows one example dataset from the simulation (the 10,000th), with the raw data shown as open circles, the true relationship between X and Y in the black line, and the fitted values of X and Y for this sample. The middle column shows the histogram of r<sup>2</sup> over 10,000 simulations. The right column shows the distribution of log(p) over the 10,000 simulations. The vertical red lines in the histogram shows the mean.
 
-Across the 10,000 simulations, the different designs produced the following Mean {95% confidence interval}:
+Across the 10,000 simulations, the different designs produced the following Mean {95% confidence interval}; bold shows the data in the Figure:
 
 |Design|intercept|slope|r|r<sup>2</sup>|t|p|
 |-|-|-|-|-|-|-|
-||||||||
-||||||||
+|Continuous|0.169 {0.0249,0.333}|0.661 {0.442,0.871}|0.741 {0.552,0.872}|**0.549** {0.3045,0.708}|4.69 {2.81,7.55}|**0.000184** {5.42e-07,0.0117}|
+|Discrete|0.119 {-0.0680,0.321}|0.760 {0.420,1.10}|0.675 {0.430,0.841}|**0.456** {0.185,0.708}|3.88 {2.02,6.60}|**0.001087** {3.56e-06,0.0584}|
 
 ### Discussion
 Using continuous designs wherever possible, and fitting appropriate models to the data (eg, sigmodal or Boltzmann for recruitment curves) will very likely increase the statistical power of your design without requiring any more data collection.
