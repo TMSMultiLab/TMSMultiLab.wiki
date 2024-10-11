@@ -1,6 +1,6 @@
-When designing TMS experiments, researchers often choose to use discrete levels of stimulus parameters, present multiple repetitions of those parameters within the experiment, average across repetitions per condition and subject, then perform some sort of group-level analysis (t-test, ANOVA, correlation, etc).
+When designing TMS experiments, researchers often choose to use discrete levels of stimulus parameters, present multiple repetitions of those parameters within the experiment, average across repetitions per condition and subject, then perform some sort of group-level analysis (t-test, ANOVA, correlation, or curve-fitting).
 
-This is likely a statistically sub-optimal approach when the underlying variables being studied are **continuous** rather than **discrete**.
+This is likely a statistically sub-optimal approach when the underlying variables being studied are **continuous** rather than **discrete**. This is explained below, and a numerical simulation is provided.
 
 ## Continuous variables
 Typical continuous variables in TMS research include:
