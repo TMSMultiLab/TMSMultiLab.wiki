@@ -29,12 +29,17 @@ AGE GROUPS, years: <=40: 189; >40: 314
  
 PROPORTION FEMALE, mean(SD): 0.457 (0.217), range 0:1
  
+PROPORTION LEFT-HANDED, mean(SD): 0.0256 (0.0832), range 0:1
+ 
 NERVE INTENSITY, mean(SD), mA: 14.3 (20.3), range 0.42:93
  
 TRIALS, mean(SD): 17.3 (16), range 3:120
  
+N20 LATENCY, mean(SD), ms: 20.1 (2.35), range 15.9:33.8
+ 
+RMT, mean(SD), %MSO: 48.9 (8.57), range 35:83.6
+ 
 LATENCY, mean(SD), ms: 27 (31.7), range -50:240
-
 
 ## Distribution of group sizes (N)
 ![](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Metaanalysis/SAI_meta_N_dist.png)
@@ -56,6 +61,9 @@ LATENCY, mean(SD), ms: 27 (31.7), range -50:240
 
 ## Distribution of mean N20 latencies
 ![](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Metaanalysis/SAI_meta_N20M_dist.png)
+
+## Distribution of mean RMT
+![](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Metaanalysis/SAI_meta_RMTM_dist.png)
 
 ## Distribution of trials per condition
 ![](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Metaanalysis/SAI_meta_C_dist.png)
