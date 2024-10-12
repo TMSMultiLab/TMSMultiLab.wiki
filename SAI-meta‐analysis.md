@@ -26,7 +26,7 @@ STIMULUS INTENSITY: strong (above threshold): 4886; weak (below threshold): 288
 AGE GROUPS: <=40: 189; >40: 314
 
 ## Distribution of mean ages
-
+![](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Metaanalysis/SAI_meta_AgeM_dist.png)
 
 ## Distribution of mean nerve intensities
-
+![](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Metaanalysis/SAI_meta_IntM_dist.png)
