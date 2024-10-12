@@ -54,5 +54,8 @@ LATENCY, mean(SD), ms: 27 (31.7), range -50:240
 ## Distribution of mean TMS latencies
 ![](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Metaanalysis/SAI_meta_Latency_dist.png)
 
+## Distribution of mean N20 latencies
+![](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Metaanalysis/SAI_meta_N20M_dist.png)
+
 ## Distribution of trials per condition
 ![](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Metaanalysis/SAI_meta_C_dist.png)
