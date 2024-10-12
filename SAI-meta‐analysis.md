@@ -40,6 +40,10 @@ N20 LATENCY, mean(SD), ms: 20.1 (2.35), range 15.9:33.8
 RMT, mean(SD), %MSO: 48.9 (8.57), range 35:83.6
  
 LATENCY, mean(SD), ms: 27 (31.7), range -50:240
+ 
+TMS intensity, mean(SD), %RMT: 118 (18.8), range 0:160
+ 
+TMS intensity, mean(SD), %MSO: 57.5 (12.3), range 35:86.2
 
 ## Distribution of group sizes (N)
 ![](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Metaanalysis/SAI_meta_N_dist.png)
@@ -67,3 +71,9 @@ LATENCY, mean(SD), ms: 27 (31.7), range -50:240
 
 ## Distribution of trials per condition
 ![](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Metaanalysis/SAI_meta_C_dist.png)
+
+## Distribution of mean TMS intensity used, %RMT
+![](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Metaanalysis/SAI_meta_RMTM1_dist.png)
+
+## Distribution of mean TMS intensity used, %MSO
+![](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Metaanalysis/SAI_meta_MSOM_dist.png)
