@@ -36,5 +36,5 @@ AGE GROUPS: <=40: 189; >40: 314
 ## Distribution of mean nerve intensities
 ![](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Metaanalysis/SAI_meta_IntM_dist.png)
 
-## Distribution of mean nerve intensities
-![](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Metaanalysis/SAI_meta_IntM_dist.png)
+## Distribution of trials per condition
+![](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Metaanalysis/SAI_meta_C_dist.png)
