@@ -22,58 +22,47 @@ POPULATION: healthy: 4161; patients: 1440
 NERVE-MUSCLE COMPATIBILITY: homo (compatible): 1237; hetero (incompatible): 4364
  
 STIMULUS INTENSITY: strong (above threshold): 4886; weak (below threshold): 288
- 
-SAMPLE SIZE, mean(SD): 15.4 (15.4), range 0:207
- 
-AGE GROUPS, years: <=40: 189; >40: 314
- 
-PROPORTION FEMALE, mean(SD): 0.457 (0.217), range 0:1
- 
-PROPORTION LEFT-HANDED, mean(SD): 0.0256 (0.0832), range 0:1
- 
-NERVE INTENSITY, mean(SD), mA: 14.3 (20.3), range 0.42:93
- 
-TRIALS, mean(SD): 17.3 (16), range 3:120
- 
-N20 LATENCY, mean(SD), ms: 20.1 (2.35), range 15.9:33.8
- 
-RMT, mean(SD), %MSO: 48.9 (8.57), range 35:83.6
- 
-LATENCY, mean(SD), ms: 27 (31.7), range -50:240
- 
-TMS intensitiy, mean(SD), %RMT: 118 (18.8), range 0:160
- 
-TMS intensitiy, mean(SD), %MSO: 57.5 (12.3), range 35:86.2
 
 ## Distribution of group sizes (N)
 ![](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Metaanalysis/SAI_meta_N_dist.png)
+SAMPLE SIZE, mean(SD): 15.4 (15.4), range 0:207
 
 ## Distribution of mean ages
 ![](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Metaanalysis/SAI_meta_AgeM_dist.png)
+AGE GROUPS, years: <=40: 189; >40: 314
 
 ## Distribution of group proportion female
 ![](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Metaanalysis/SAI_meta_Female_dist.png)
+PROPORTION FEMALE, mean(SD): 0.457 (0.217), range 0:1
 
 ## Distribution of group proportion left-handed
 ![](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Metaanalysis/SAI_meta_Lhand_dist.png)
+PROPORTION LEFT-HANDED, mean(SD): 0.0256 (0.0832), range 0:1
 
 ## Distribution of mean nerve intensities
 ![](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Metaanalysis/SAI_meta_IntM_dist.png)
-
-## Distribution of mean TMS latencies
-![](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Metaanalysis/SAI_meta_Latency_dist.png)
+NERVE INTENSITY, mean(SD), mA: 14.3 (20.3), range 0.42:93
 
 ## Distribution of mean N20 latencies
 ![](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Metaanalysis/SAI_meta_N20M_dist.png)
+N20 LATENCY, mean(SD), ms: 20.1 (2.35), range 15.9:33.8
 
 ## Distribution of mean RMT
 ![](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Metaanalysis/SAI_meta_RMTM_dist.png)
+RMT, mean(SD), %MSO: 48.9 (8.57), range 35:83.6
 
 ## Distribution of trials per condition
 ![](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Metaanalysis/SAI_meta_C_dist.png)
+TRIALS, mean(SD): 17.3 (16), range 3:120
+
+## Distribution of mean TMS latencies
+![](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Metaanalysis/SAI_meta_Latency_dist.png)
+LATENCY, mean(SD), ms: 27 (31.7), range -50:240
 
 ## Distribution of mean TMS intensity used, %RMT
 ![](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Metaanalysis/SAI_meta_RMTM1_dist.png)
+TMS intensitiy, mean(SD), %RMT: 118 (18.8), range 0:160
 
 ## Distribution of mean TMS intensity used, %MSO
 ![](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Metaanalysis/SAI_meta_MSOM_dist.png)
+TMS intensitiy, mean(SD), %MSO: 57.5 (12.3), range 35:86.2
