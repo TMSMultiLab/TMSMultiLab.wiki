@@ -41,9 +41,9 @@ RMT, mean(SD), %MSO: 48.9 (8.57), range 35:83.6
  
 LATENCY, mean(SD), ms: 27 (31.7), range -50:240
  
-TMS intensity, mean(SD), %RMT: 118 (18.8), range 0:160
+TMS intensitiy, mean(SD), %RMT: 118 (18.8), range 0:160
  
-TMS intensity, mean(SD), %MSO: 57.5 (12.3), range 35:86.2
+TMS intensitiy, mean(SD), %MSO: 57.5 (12.3), range 35:86.2
 
 ## Distribution of group sizes (N)
 ![](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Metaanalysis/SAI_meta_N_dist.png)
