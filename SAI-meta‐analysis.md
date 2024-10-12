@@ -1,0 +1,32 @@
+The following data are taken from a large, ongoing systematic review and meta-analysis of the literature on short-latency afferent inhibition (SAI). A publication and further details will appear here in due course.
+
+## Summary of methods used
+HEMISPHERE: ipsilateral: 4974; contralateral: 627
+ 
+BODY PART: hand: 4489; forearm: 282; upperarm: 136; face: 62; foot: 171
+ 
+COIL: figure-8: 2257; round: 822
+ 
+ACTIVITY: rest: 4220; movement: 398
+ 
+NERVE THRESHOLD TYPE: motor: 2886; sensory: 2195
+ 
+NERVE LOCATION: wrist: 3194; finger: 1559; head: 215; leg: 177
+ 
+WRIST NERVES: D1: 145; D2: 663; D3: 95; D4: 3; D5: 238
+ 
+FINGER NERVES: ulnar: 233; median: 3173; radial: 0
+ 
+POPULATION: healthy: 4161; patients: 1440
+ 
+NERVE-MUSCLE COMPATIBILITY: homo (compatible): 1237; hetero (incompatible): 4364
+ 
+STIMULUS INTENSITY: strong (above threshold): 4886; weak (below threshold): 288
+ 
+AGE GROUPS: <=40: 189; >40: 314
+
+## Distribution of mean ages
+
+
+## Distribution of mean nerve intensities
+
