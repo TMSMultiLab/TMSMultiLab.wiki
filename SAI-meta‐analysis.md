@@ -35,6 +35,9 @@ TRIALS, mean(SD): 17.3 (16), range 3:120
 ## Distribution of mean ages
 ![](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Metaanalysis/SAI_meta_AgeM_dist.png)
 
+## Distribution of group proportion female
+![](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Metaanalysis/SAI_meta_Female_dist.png)
+
 ## Distribution of mean nerve intensities
 ![](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Metaanalysis/SAI_meta_IntM_dist.png)
 
