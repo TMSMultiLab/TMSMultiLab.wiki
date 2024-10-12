@@ -23,9 +23,11 @@ NERVE-MUSCLE COMPATIBILITY: homo (compatible): 1237; hetero (incompatible): 4364
  
 STIMULUS INTENSITY: strong (above threshold): 4886; weak (below threshold): 288
 
-SAMPLE SIZE mean(SD): 15.4 (15.4), range 0:207
+SAMPLE SIZE, mean(SD): 15.4 (15.4), range 0:207
 
 AGE GROUPS: <=40: 189; >40: 314
+
+TRIALS, mean(SD): 17.3 (16), range 3:120
 
 ## Distribution of group sizes (N)
 ![](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Metaanalysis/SAI_meta_N_dist.png)
@@ -35,6 +37,9 @@ AGE GROUPS: <=40: 189; >40: 314
 
 ## Distribution of mean nerve intensities
 ![](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Metaanalysis/SAI_meta_IntM_dist.png)
+
+## Distribution of mean TMS latencies
+![](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Metaanalysis/SAI_meta_Latency_dist.png)
 
 ## Distribution of trials per condition
 ![](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Metaanalysis/SAI_meta_C_dist.png)
