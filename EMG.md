@@ -50,4 +50,4 @@ Good placement of electrodes ensures you get the best signal from the muscle(s) 
 
 The image below is taken from this atlas, showing the first dorsal interosseus muscle:
 
-<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/EMG/FDI_electrode_placement.png" alt="Placement of bipolar EMG electrodes on the FDI muscle" width="100px">
+<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Docs/FDI_electrode_placement.png" alt="Placement of bipolar EMG electrodes on the FDI muscle" width="100px">
