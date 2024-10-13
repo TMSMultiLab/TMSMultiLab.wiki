@@ -5,10 +5,10 @@ TMS can be included in many different research study designs. Each will have ass
 Whatever your study design, you will need to control for the (peripheral) side-effects of TMS as well as to account for its effects on the region of the nervous system being studied. For example, TMS is noisy, can be uncomfortable, and can produce muscle twitches in the head, face, or any part of the body. Whether and what you need to control for will depend on many other factors. Whether an uncontrolled TMS study can tell you anything of interest likely depends on the study.
 
 Various options for control conditions include:
-* Control locations on the head
-* Control timings
-* Control conditions in the experiment
-* Control intensities of TMS
+* Locations on the head
+* Timings of TMS
+* Intensities of TMS
+* Conditions in the experiment
 * Control (sham) coils
 
 Whether a control condition actually controls for the effects of no interest cannot be assumed and should be measured where possible.
