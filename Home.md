@@ -45,7 +45,7 @@ Here are some other [similar initiatives](https://github.com/TMSMultiLab/TMSMult
 ## [Meta-analysis](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meta-analysis)
 
 # Communication
-## [BlueSky](https://bsky.app/profile/tmsmultilab.bsky.social)
-## [Teaching](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Teaching)
 ## [Conferences](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Conferences)
+## [Teaching](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Teaching)
 ## [Meetings](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings)
+## [BlueSky](https://bsky.app/profile/tmsmultilab.bsky.social)
