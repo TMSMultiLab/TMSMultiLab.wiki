@@ -12,11 +12,11 @@ Meetings will be recorded and posted online (probably YouTube) - as a record and
 |23-25 April 2025||TMS@40 Workshop|||
 |30 May 2025||Workshop wash-up: What worked?|||
 |27 June 2025||Finishing the paper|||
-|25 July 2025|||||
-|29 August 2025|||||
-|26 September 2025|||||
-|31 October 2025|||||
-|28 November 2025|||||
-|December 2025 - No meeting|||||
+|25 July 2025||...topic needed...|||
+|29 August 2025||...topic needed...|||
+|26 September 2025||...topic needed...|||
+|31 October 2025||...topic needed...|||
+|28 November 2025||...topic needed...|||
+|December 2025 - No meeting||Merry Christmas|||
 
 
