@@ -17,7 +17,7 @@ This workshop is targeted at the research leaders who will develop TMS research 
 The workshop is **limited to a maximum of 56 attendees**, including speakers & organisers. If more than 48 ECRs wish to attend, in accordance with our funders' criteria, we will prioritise those who are: a) EPS members, b) within the target audience, c) presenting a poster, d) from traditionally under-represented backgrounds or institutions, & e) who will attend the entire event. The application/registration form will allow you to volunteer this information to help us allocate places. Anonymised information about how we made any participant selection will be posted here.
 
 ## Format
-The meeting follow a non-traditional format, loosely described as a [**hackathon**](https://en.wikipedia.org/wiki/Hackathon):
+The meeting follows a non-traditional format, loosely described as a [**hackathon**](https://en.wikipedia.org/wiki/Hackathon):
 * Before the meeting begins, a **3-hour TMS training session** will be provided. A maximum of 12 spaces will be prioritised to less experienced TMS users. The session will be video-recorded & published on youtube after the workshop.
 * There will be **four invited talks** on the history & experimental psychology of TMS, open science & reproducibility
 * The majority of time will be devoted to **workshop sessions**. Day 2: idea & resource generation; Day 3: paper writing
