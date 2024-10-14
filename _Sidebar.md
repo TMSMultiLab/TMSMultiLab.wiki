@@ -18,7 +18,7 @@
 ### [Silent periods](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Silent-periods)
 ### [Data](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Data)
 ### [Meta-analysis](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meta-analysis)
-### [Teaching](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Teaching)
 ### [Conferences](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Conferences)
+### [Teaching](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Teaching)
 ### [Meetings](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings)
 ### [History](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMSMultiLab-History)
