@@ -6,8 +6,8 @@ TMSMultiLab will meet on the last Friday of each month for ~45 minutes, starting
 |28 February 2025|using GitHub|||
 |28 March 2025|pre-Workshop discussion: how to make it work|||
 |23-25 April 2025|TMS@40 Workshop|||
-|30 May 2025||||
-|27 June 2025||||
+|30 May 2025|Workshop wash-up: What worked?|||
+|27 June 2025|Finishing the paper|||
 |25 July 2025||||
 |29 August 2025||||
 |26 September 2025||||
