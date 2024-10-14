@@ -17,6 +17,6 @@ Meetings will be recorded and posted online (probably YouTube) - as a record and
 |26 September 2025|||||
 |31 October 2025|||||
 |28 November 2025|||||
-|No meeting|||||
+|December 2025 - No meeting|||||
 
 
