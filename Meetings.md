@@ -2,6 +2,8 @@ TMSMultiLab will meet on the last Friday of each month for ~45 minutes, starting
 
 The (proposed) schedule of meetings is below. Zoom links will be emailed to members before the meeting.
 
+Meetings will be recorded and posted online (probably YouTube) - as a record and resource.
+
 |Date|Time|Topic|Host|Links|
 |-|-|-|-|-|
 |31 January  2025||Introduction, aims, discussion|||
