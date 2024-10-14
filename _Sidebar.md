@@ -20,4 +20,5 @@
 ### [Meta-analysis](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meta-analysis)
 ### [Teaching](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Teaching)
 ### [Meetings](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings)
+### [Conferences](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Conferences)
 ### [History](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMSMultiLab-History)
