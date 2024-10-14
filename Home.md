@@ -10,7 +10,7 @@ To get started, see some [very basic help here](https://github.com/TMSMultiLab/T
 
 To refer to these resources, please use: "TMSMultiLab (https://github.com/TMSMultiLab/TMSMultiLab/wiki)"
 
-Here are some other [similar initiatives](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Other-initiatives).
+Here are some other [similar initiatives](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Other-initiatives). We are also on [BlueSky](https://bsky.app/profile/tmsmultilab.bsky.social)
 
 # Background
 ## [Introduction](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Introduction)
@@ -48,4 +48,3 @@ Here are some other [similar initiatives](https://github.com/TMSMultiLab/TMSMult
 ## [Conferences](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Conferences)
 ## [Teaching](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Teaching)
 ## [Meetings](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings)
-## [BlueSky](https://bsky.app/profile/tmsmultilab.bsky.social)
