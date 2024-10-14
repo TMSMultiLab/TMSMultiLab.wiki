@@ -1,4 +1,6 @@
-TMSMultiLab will meet on the last Friday of each month for ~45 minutes, starting in January 2025. The (proposed) schedule of meetings is below. Zoom links will be emailed to members before the meeting.
+TMSMultiLab will meet on the last Friday of each month for ~45 minutes, starting in January 2025.
+
+The (proposed) schedule of meetings is below. Zoom links will be emailed to members before the meeting.
 
 |Date|Time|Topic|Host|Links|
 |-|-|-|-|-|
