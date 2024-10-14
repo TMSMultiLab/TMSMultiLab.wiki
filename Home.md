@@ -46,5 +46,4 @@ Here are some other [similar initiatives](https://github.com/TMSMultiLab/TMSMult
 
 # Communication
 ## [Teaching](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Teaching)
-## [Presentations](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Presentations)
 ## [Meetings](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings)
