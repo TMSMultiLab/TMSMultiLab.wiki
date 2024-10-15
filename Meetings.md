@@ -8,12 +8,12 @@ The GitHub wiki will be updated to reflect the discussion and outcome of meeting
 
 |Date|Time|Topic|Host|Links|
 |-|-|-|-|-|
-|31 January  2025||Introduction, aims, discussion|||
-|28 February 2025||GitHub: beginner's guide|||
-|28 March 2025||pre-Workshop discussion: how to make it work|||
-|23-25 April 2025||TMS@40 Workshop|||
-|30 May 2025||Workshop wash-up: What worked?|||
-|27 June 2025||Finishing the paper|||
+|31 January  2025|15:00 GMT|Introduction, aims, discussion|||
+|28 February 2025|15:00 GMT|GitHub: beginner's guide|||
+|28 March 2025|15:00 GMT|pre-Workshop discussion: how to make it work|||
+|23-25 April 2025|-|TMS@40 Workshop|||
+|30 May 2025|15:00 BST<br>(14:00 GMT)|Workshop wash-up: What worked?|||
+|27 June 2025|15:00 BST<br>(14:00 GMT)|Finishing the paper|||
 |25 July 2025||...topic needed...|||
 |29 August 2025||...topic needed...|||
 |26 September 2025||...topic needed...|||
