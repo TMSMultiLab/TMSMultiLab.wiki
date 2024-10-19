@@ -1,5 +1,5 @@
 ## Welcome to the TMS MultiLab wiki.
-These resource provide guidance and templates for setting up, running, analysing & publishing TMS experiments.
+These resource provide guidance, templates & code for setting up, running, analysing & publishing TMS experiments.
 
 ## Aims:
 1. Pool resources
