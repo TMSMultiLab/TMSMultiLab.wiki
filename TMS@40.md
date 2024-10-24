@@ -49,6 +49,7 @@ Across all three themes, we will focus on how TMS can best be used to answer que
 To achieve the aims of the workshop - to reach consensus on the experimental psychology of TMS & to draft a consensus paper - you should prepare so that you can 'hit the ground running' when you arrive. Please do as much of the following before you arrive. Get in touch if you do not have free access to the readings.
 
 **1. Background reading**:
+* TMS@40 - [Barker et al. (1985)](https://doi.org/10.1016/s0140-6736(85)92413-4)
 * Reaching consensus: [WikiHowTo](https://www.wikihow.com/Reach-a-Consensus); [Guidance for developing reporting guidelines](https://doi.org/10.1371/journal.pmed.1000217); [Delphi Methods](https://en.wikipedia.org/wiki/Delphi_method)
 * Experimental design in TMS: [Bergmann & Hartwigsen (2021): "Inferring Causality..."](https://doi.org/10.1162/jocn_a_01591)
 * TMS-EEG collaboration: [T4TE](https://www.t4te.org/); [Bortoletto et al. (2023)](https://doi.org/10.1016/j.brs.2022.12.004)
