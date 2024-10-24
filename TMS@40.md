@@ -50,11 +50,11 @@ To achieve the aims of the workshop - to reach consensus on the experimental psy
 
 **1. Background reading**:
 * TMS@40 - [Barker et al. (1985)](https://doi.org/10.1016/s0140-6736(85)92413-4)
-* Reaching consensus: [WikiHowTo](https://www.wikihow.com/Reach-a-Consensus); [Guidance for developing reporting guidelines](https://doi.org/10.1371/journal.pmed.1000217); [Delphi Methods](https://en.wikipedia.org/wiki/Delphi_method)
 * Experimental design in TMS: [Bergmann & Hartwigsen (2021): "Inferring Causality..."](https://doi.org/10.1162/jocn_a_01591)
 * TMS-EEG collaboration: [T4TE](https://www.t4te.org/); [Bortoletto et al. (2023)](https://doi.org/10.1016/j.brs.2022.12.004)
 * Big TMS Data Collaboration: [single & paired-pulse TMS](https://doi.org/10.1016/j.clinph.2021.06.014); [Theta-burst TMS](https://doi.org/10.1016/j.brs.2020.07.018)
 * Open Science practices: [UK psychology](https://doi.org/10.1111/bjop.12700); [Teaching](https://doi.org/10.1098/rsos.221255); [Big team science](https://doi.org/10.1037/pha0000541); [FORRT](https://doi.org/10.1186/s13104-022-05944-1)
+* Reaching consensus: [WikiHowTo](https://www.wikihow.com/Reach-a-Consensus); [Guidance for developing reporting guidelines](https://doi.org/10.1371/journal.pmed.1000217); [Delphi Methods](https://en.wikipedia.org/wiki/Delphi_method)
 * Guidance on TMS Practice, Experimental design, Analysis, Reproducibility [to follow...]
 
 **2. IT accounts / registrations**
