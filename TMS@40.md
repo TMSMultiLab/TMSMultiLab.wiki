@@ -45,7 +45,9 @@ Three themes will be worked on, chosen to represent the principal ways in which 
 
 **Reproducibility**: How can we enhance the reproducibility of TMS work within labs & between labs? What are the challenges? What does a cumulative, theory-driven science of TMS look like?
 
-Across all three themes, we will focus on how TMS can best be used to answer questions in Experimental Psychology, in each of our experiments and over the next 40 years.
+A fourth theme will focus on **Implementation** - how can we best ensure that TMS methods improve, that guidance is implemented, that consensus is put into practice?
+
+Across all themes, we will focus on how TMS can best be used to answer questions in Experimental Psychology, in each of our experiments and over the next 40 years.
 
 ## Preparation and reading
 To achieve the aims of the workshop - to reach consensus on the experimental psychology of TMS & to draft a consensus paper - you should prepare so that you can 'hit the ground running' when you arrive. Please do as much of the following before you arrive. Get in touch if you do not have free access to the readings.
