@@ -5,6 +5,8 @@ Applications to attend the workshop are **Open Now!** Complete the following goo
 
 ### [Apply to attend the workshop](https://forms.gle/d1GCpQo4HwwqtoZKA)
 
+**Applications will close on the 30th November 2024 (23:59 GMT!)** We aim to inform everyone whether they have a place at the workshop by the 9th December 2024.
+
 ## Aims
 1. Draft a paper: "The experimental psychology of transcranial magnetic stimulation: A consensus paper"
 2. Celebrate 40 years of brain stimulation research since [Barker et al. (11th May, 1985)](https://doi.org/10.1016/S0140-6736(85)92413-4)
