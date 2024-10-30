@@ -80,6 +80,8 @@ We have adopted the code of conduct used by the [UK Sensorimotor24](https://www.
 A map of the workshop venues (Lecture theatre, Atrium, Hackathon spaces, Laboratory) will appear here when confirmed.
 
 ## Draft programme
+Apart from the days and the start and end times, the below details are likely to change, so please refresh your browser and only rely on the latest version here:
+
 |Day|Time|Activity|Location|
 |---|---|---|---|
 |Weds|Morning|Arrival|Various|
