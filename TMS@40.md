@@ -59,7 +59,6 @@ To achieve the aims of the workshop - to reach consensus on the experimental psy
 * Big TMS Data Collaboration: [single & paired-pulse TMS](https://doi.org/10.1016/j.clinph.2021.06.014); [Theta-burst TMS](https://doi.org/10.1016/j.brs.2020.07.018)
 * Open Science practices: [UK psychology](https://doi.org/10.1111/bjop.12700); [Teaching](https://doi.org/10.1098/rsos.221255); [Big team science](https://doi.org/10.1037/pha0000541); [FORRT](https://doi.org/10.1186/s13104-022-05944-1)
 * Reaching consensus: [WikiHowTo](https://www.wikihow.com/Reach-a-Consensus); [Guidance for developing reporting guidelines](https://doi.org/10.1371/journal.pmed.1000217); [Delphi Methods](https://en.wikipedia.org/wiki/Delphi_method)
-* Guidance on TMS Practice, Experimental design, Analysis, Reproducibility [to follow...]
 
 **2. IT accounts / registrations**
 We have chosen three very useful &/or popular apps to use for this workshop. Github & google are essential to meet the aims of the workshop. WhatsApp is highly recommended to keep in touch. Eduroam connectivity is essential.
