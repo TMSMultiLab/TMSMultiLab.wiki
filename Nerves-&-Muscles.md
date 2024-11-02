@@ -30,7 +30,7 @@ Heterotopic
 |||[]()|||
 ||||||
 |**TRUNK**|||||
-|||[]()|||
+|Long thoracic nerve||[Serratus anterior](https://en.wikipedia.org/wiki/Serratus_anterior_muscle)|||
 ||||||
 |||[]()|||
 |**LOWER LIMB**|||||
