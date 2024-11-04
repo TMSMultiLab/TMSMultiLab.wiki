@@ -30,7 +30,7 @@ The meeting follows a non-traditional format, loosely described as a [**hackatho
 To make this workshop a success, you are invited to contribute actively to the hackathons & the aims of the workshop as a whole. You can contribute by writing, editing, speaking, chairing discussions or feeding back at plenary sessions. Ideally, you will contribute in all these different ways at different times.
 
 ## Hackathons
-For each hackathon session you will be grouped with 4-7 other attendees at a large table. You will have a facilitator to outline the aims of the session & provide guidance where needed.
+For each hackathon session you will be grouped with 4-5 other attendees at a large table. You will have a facilitator to outline the aims of the session & provide guidance where needed.
 
 Each hackathon will last 60 minutes, during which you will receive a briefing (~5 minutes), review existing materials (~10 minutes), discuss the materials & decide what to revise &/or contribute (~15 minutes), & complete the main tasks of reaching consensus on & updating or writing materials (~20 minutes). In the final 5-10 minutes you will write briefing notes for the following group.
 
