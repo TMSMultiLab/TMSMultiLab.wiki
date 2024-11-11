@@ -3,17 +3,16 @@ Attendees at the TMS@40 workshop will need to edit these github pages. When your
 1. Making your membership of TMSMultiLab public
 2. Adding your name, github username, and ORCID (if you have one) here:
 
-|Name|github username|[ORCID](https://orcid.org/)|
-|-|-|-|
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
+|Name|github username|[ORCID](https://orcid.org/)|Meetings?*|
+|-|-|-|-|
+|||||
+|||||
+|||||
+|||||
+|||||
+|||||
+|||||
+|||||
+|||||
+
+* please indicate if you wish to be added to the [monthly meeting](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings) mailing list
