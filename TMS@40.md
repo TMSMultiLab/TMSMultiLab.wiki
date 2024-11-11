@@ -88,7 +88,7 @@ Apart from the days and the start and end times, the below details are likely to
 |Weds|13:00|Practical|Lab 222|
 |Weds|16:00|Registration|Atrium|
 |Weds|16:45|Introduction|Lecture theatre|
-|Weds|17:00|Keynote 1: Professor Anthony Barker, "[title to be confirmed]"|Lecture theatre|
+|Weds|17:00|Keynote 1: Professor Anthony Barker, "TMS - History, Basic Principles, Strengths and Limitations"|Lecture theatre|
 |Weds|17:40|Response 1: [TBA] |Lecture theatre|
 |Weds|18:00|Drinks reception|Atrium|
 |Weds|19:30|Social event|Off-site|
