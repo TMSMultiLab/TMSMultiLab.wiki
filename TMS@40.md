@@ -93,7 +93,7 @@ Apart from the days and the start and end times, the below details are likely to
 |Weds|18:00|Drinks reception|Atrium|
 |Weds|19:30|Social event|Off-site|
 |---|---|---|---|
-|Thur|09:00|Keynote 2: [Dr Marta Bortoletto](https://orcid.org/0000-0002-8489-8043), "[title to be confirmed]"|Lecture theatre|
+|Thur|09:00|Keynote 2: [Dr Marta Bortoletto](https://orcid.org/0000-0002-8489-8043), "T4TE: A collaborative effort for understanding Validity and Robustness of TMS-EEG measures"|Lecture theatre|
 |Thur|09:40|Response 2: [TBA] |Lecture theatre|
 |Thur|10:00|Introduction: Reaching consensus|Lecture theatre|
 |Thur|10:10|Hackathon 1|Various|
