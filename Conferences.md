@@ -21,7 +21,7 @@ Links to and information about meetings focussed on TMS.
 |[BrainBox 4](https://brainbox-initiative.com/conference/2020)|September 22-25, 2020|Online||
 |3rd International Brain Stimulation Conference|2019|Vancouver (Canada)||
 |[BrainBox 3](https://brainbox-initiative.com/conference/2019)|September 26-27, 2019|London (UK)||
-|[1st Transcranial Brain Stimulation in Cognitive Neuroscience Workshop](https://event.unitn.it/2018/tbs-cnw/)|December 06-07, 2018|Trento University, Rovereto (Italy)||
+|[1st Transcranial Brain Stimulation in Cognitive Neuroscience Workshop](https://event.unitn.it/tbs-cnw2018/)|December 06-07, 2018|Trento University, Rovereto (Italy)||
 |[BrainBox 2](https://brainbox-initiative.com/conference/2018)|September 27-28, 2018|London (UK)||
 |2nd International Brain Stimulation Conference|2017|Barcelona (Spain)||
 |[BrainBox 1](https://brainbox-initiative.com/conference/2017)|September 21-22, 2017|London (UK)||
