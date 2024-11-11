@@ -1,4 +1,5 @@
-Links to and information about meetings focussed on TMS.
+Links to and information about meetings focussed on TMS (and other non-invasive brain stimulation methods).
+
 |Meeting|Dates|Location|Details|
 |---|---|---|---|
 |[The experimental psychology of TMS: The next 40 years](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)|April 23-25, 2025|University of Birmingham (UK)|The first TMSMultiLab workshop. [Details](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)|
