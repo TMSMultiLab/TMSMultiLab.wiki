@@ -21,4 +21,6 @@ The GitHub wiki will be updated to reflect the discussion and outcome of meeting
 |28 November 2025||...topic needed...|||
 |December 2025 - No meeting||Merry Christmas|||
 
-Topics can be anything. For example we could focus on one method, one page on the wiki, or one piece of code.
+Topics can be anything. For example we could focus on one method, one page on the wiki, or one piece of code. Suggestions for topics so far include:
+
+Motor-evoked-potential (MEP) analysis
