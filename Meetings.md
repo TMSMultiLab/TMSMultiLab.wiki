@@ -23,4 +23,5 @@ The GitHub wiki will be updated to reflect the discussion and outcome of meeting
 
 Topics can be anything. For example we could focus on one method, one page on the wiki, or one piece of code. Suggestions for topics so far include:
 
+Artefact removal
 Motor-evoked-potential (MEP) analysis
