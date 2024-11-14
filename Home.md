@@ -1,4 +1,4 @@
-# Welcome to the TMS MultiLab wiki!
+# Welcome to the TMS MultiLab wiki
 
 This resource is maintained by researchers using transcranial magnetic stimulation (TMS).
 
