@@ -27,4 +27,4 @@ Topics can be anything. For example we could focus on one method, one page on th
 * Artefact removal (removing bad things from raw data)
 * Motor-evoked-potential (MEP) pre-processing (filtering or 'cleaning', noisy baselines)
 * MEP analysis (extracting amplitude, latency and waveform)
-* MEP post-processing (trends over time, outliers, covariates)
+* MEP post-processing (trends over time, outliers, covariates, normalisation for between-subjects analysis)
