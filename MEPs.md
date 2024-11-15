@@ -22,17 +22,7 @@ The following illustrate a range of MEPs recorded from different muscles:
 ### Sub-cortical
 
 ### Peripheral
-Electrical (or magnetic) stimulation of peripheral nerves can be used to evoke muscle responses that reflect motor, sensory, or sensory-motor activity in the periphery (ie, the spinal cord and its inputs and outputs). M-waves reflect activation of the motor nerves. H-reflexes reflect spinal sensory-motor integration, and F-waves reflect motor outputs after maximum-stimulation of the motor nerve.
-
-#### M-waves
-Electrical (or magnetic) stimulation of peripheral (motor or mixed) nerves can induce MEPs (called **M-waves**) in [muscles innervated by the motor nerve](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Nerves-&-Muscles). For example, electrical stimulation of the median nerve can induce M-waves in the muscles of the thenar eminence (APB, OP). [link to a page one day...]
-
-#### H-reflexes
-Electrical (or magnetic) stimulation of peripheral (sensory or mixed) nerves at relatively low intensities can induce sensory-evoked MEPs (called **H-reflexes**) in (some) muscles near to the stimulated site. These are produced by the action potentials travelling up the sensory nerve to the spinal cord and evoking a reflex-like motor response in the muscle. It is similar to the tendon-reflex or stretch-reflex, and is taken as an index of sensory-motor integration at the spinal level. It is known to be spinal because the latency of the H-reflex is around ~28ms in hand muscles. This latency is too short for any other part of the nervous system to contribute (it takes sensory signals around ~12ms to reach the spine, several milliseconds of spinal processing, and at least another ~12ms for the motor signals to reach the muscle).
-[link to a page]
-
-#### F-waves
-[link to a page]
+Electrical (or magnetic) stimulation of peripheral nerves can be used to evoke muscle responses that reflect motor, sensory, or sensory-motor activity in the periphery (ie, the spinal cord and its inputs and outputs). [M-waves](https://github.com/TMSMultiLab/TMSMultiLab/wiki/M%E2%80%90wave) reflect direct activation of the muscle via a motor nerve. [H-reflexes](https://github.com/TMSMultiLab/TMSMultiLab/wiki/H%E2%80%90reflex) reflect spinal sensory-motor integration, and [F-waves](https://github.com/TMSMultiLab/TMSMultiLab/wiki/F%E2%80%90wave) reflect motor outputs after maximum-stimulation of the motor nerve.
 
 #### Triple stimulation technique
 [link to a page]
