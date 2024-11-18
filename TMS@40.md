@@ -94,33 +94,33 @@ Apart from the days and the start and end times, the below details are likely to
 |Weds|19:30|Social event|Off-site|
 |---|---|---|---|
 |Thur|09:00|Keynote 2: [Dr Marta Bortoletto](https://orcid.org/0000-0002-8489-8043), "T4TE: A collaborative effort for understanding Validity and Robustness of TMS-EEG measures"|Lecture theatre|
-|Thur|09:40|Response 2: [TBA] |Lecture theatre|
-|Thur|10:00|Introduction: Reaching consensus|Lecture theatre|
+|Thur|09:40|Response 2: [TBA] |Lecture theatre 2|
+|Thur|10:00|Introduction: Reaching consensus|Lecture theatre 2|
 |Thur|10:10|Hackathon 1|Various|
 |Thur|11:00|Break|Atrium|
 |Thur|11:10|Hackathon 2|Various|
-|Thur|12:00|Summaries|Lecture theatre|
+|Thur|12:00|Summaries|Lecture theatre 2|
 |Thur|12:30|Lunch|Atrium|
 |Thur|13:00|Posters|Atrium|
 |Thur|15:00|Hackathon 3|Various|
 |Thur|15:50|Break|Atrium|
-|Thur|16:00|Summaries|Lecture theatre|
-|Thur|17:00|Keynote 3: [Professor Gesa Hartwigsen](https://orcid.org/0000-0002-8084-1330), "Inferring Causality from Non-Invasive Brain Stimulation: Promises, Pitfalls, and Potential Solutions"|Lecture theatre|
-|Thur|17:40|Response 3: [TBA] |Lecture theatre|
+|Thur|16:00|Summaries|Lecture theatre 2|
+|Thur|17:00|Keynote 3: [Professor Gesa Hartwigsen](https://orcid.org/0000-0002-8084-1330), "Inferring Causality from Non-Invasive Brain Stimulation: Promises, Pitfalls, and Potential Solutions"|Lecture theatre 2|
+|Thur|17:40|Response 3: [TBA] |Lecture theatre 2|
 |Thur|18:00|Drinks reception|Atrium|
 |Thur|19:30|Social event|Off-site|
 |---|---|---|---|
-|Fri|09:00|Keynote 4: [Dr Charlotte Pennington](https://orcid.org/0000-0002-5259-642X) "The expert in anything was once a beginner: Open Science in TMS research"|Lecture theatre|
-|Fri|09:40|Response 4: [TBA] |Lecture theatre|
-|Fri|10:00|Introduction: Writing the paper|Lecture theatre|
+|Fri|09:00|Keynote 4: [Dr Charlotte Pennington](https://orcid.org/0000-0002-5259-642X) "The expert in anything was once a beginner: Open Science in TMS research"|Lecture theatre 2|
+|Fri|09:40|Response 4: [TBA] |Lecture theatre 2|
+|Fri|10:00|Introduction: Writing the paper|Lecture theatre 2|
 |Fri|10:10|Hackathon 4|Various|
 |Fri|11:00|Break|Atrium|
 |Fri|11:10|Hackathon 5|Various|
-|Fri|12:00|Summaries|Lecture theatre|
+|Fri|12:00|Summaries|Lecture theatre 2|
 |Fri|12:30|Lunch|Atrium|
 |Fri|13:30|Hackathon 6|Various|
-|Fri|14:20|Summaries|Lecture theatre|
-|Fri|14:50|END!|Lecture theatre|
+|Fri|14:20|Summaries|Lecture theatre 2|
+|Fri|14:50|END!|Lecture theatre 2|
 
 ## Location & travel
 The University of Birmingham has its own train station - [University](https://www.westmidlandsrailway.co.uk/stations/university-birmingham). Birmingham also has [buses](https://nxbus.co.uk/west-midlands) - numbers [X21](https://nxbus.co.uk/west-midlands/services-timetables/x21-birmingham-bartley-green), [X22](https://nxbus.co.uk/west-midlands/services-timetables/x22-birmingham-bartley-green) and [48](https://nxbus.co.uk/west-midlands/services-timetables/48-west-bromwich-qe-hospital) stop at University station. The workshop venue is a five-minute walk from the station at the [School of Sport, Exercise & Rehabilitation Sciences](https://www.birmingham.ac.uk/schools/sport-exercise) [address](https://www.birmingham.ac.uk/schools/sport-exercise/contact) Building Y14 on [this map](https://www.birmingham.ac.uk/documents/university/edgbaston-map-yellow-zone.pdf); [OpenStreetMap](https://www.openstreetmap.org/way/40545599); [GoogleMap](https://maps.app.goo.gl/oS1zYtFMZxey3C4g9).
