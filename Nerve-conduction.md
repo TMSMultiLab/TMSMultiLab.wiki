@@ -2,16 +2,20 @@ Sensory and motor nerves in the peripheral nervous system conduct different sign
 
 ## Motor
 α (Aα) - 55m/s, extrafusal muscle fibres
+
 γ (Aγ) - 15m/s, intrafusal muscle fibres
 
 ## Sensory
 ### Proprioceptors
 Ia (Aα) - 100m/s, muscle spindles
+
 Ib (Aα) - 100m/s, Golgi tendon organs
+
 II (Aβ) - 60m/s, secondary muscle spindles
 
 ### Mechanoreceptors
 II (Aβ) - 60m/s, cutaneous mechanoreceptors
+
 III (Aδ) - 15m/s, free nerve endings
 
 ### Nociceptors & thermoreceptors
