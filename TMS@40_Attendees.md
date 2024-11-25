@@ -3,16 +3,18 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 1. Making your membership of TMSMultiLab public
 2. Adding your name, github username, and ORCID (if you have one) here:
 
-|Name|github username|[ORCID](https://orcid.org/)|Meetings?*|
-|-|-|-|-|
-|||||
-|||||
-|||||
-|||||
-|||||
-|||||
-|||||
-|||||
-|||||
+|Name|github username|[ORCID](https://orcid.org/)|Meetings?*|Poster**|
+|-|-|-|-|-|
+||||||
+||||||
+||||||
+||||||
+||||||
+||||||
+||||||
+||||||
+||||||
 
 * please indicate if you wish to be added to the [monthly meeting](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings) mailing list
+
+** if you have been allocated a poster presentation, please enter your provisional title here
