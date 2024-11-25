@@ -25,7 +25,7 @@ Topics can be anything. For example we could focus on one method, one page on th
 
 ### Participants
 * What demographic variables should we measure?
-* What biometric variables should we measure? (head size/shame, height, weight, arm length...)
+* What biometric variables should we measure? (head size/shape, height, weight, arm length...)
 * Can we harmonize participant screening questionnaires across labs?
 
 ### Electromyography processing
