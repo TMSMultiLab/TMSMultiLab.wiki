@@ -19,7 +19,8 @@ II (Aβ) - 60m/s, cutaneous mechanoreceptors
 III (Aδ) - 15m/s, free nerve endings
 
 ### Nociceptors & thermoreceptors
-III
+III (Aδ) - 15m/s, free nerve endings
+
 IV (C) - 1m/s, nociceptors, warmth, tactile
 
 ## Mixed peripheral nerves ~40-70m/s
