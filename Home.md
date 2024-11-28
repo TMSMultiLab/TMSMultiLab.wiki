@@ -1,4 +1,5 @@
 # Welcome to the TMS MultiLab wiki
+![TMS Multi Lab logo](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/TMSMultiLab.png)
 
 This resource is maintained by researchers using transcranial magnetic stimulation (TMS).
 
