@@ -46,7 +46,7 @@ The Consensus for Experimental Design in Electromyography (CEDE; see this [edito
 For surface EMG: Abrasive pads, Alcohol wipes, (Disposable) electrodes
 
 ## Electrode placement
-Good placement of electrodes ensures you get the best signal from the muscle(s) of interest. For surface EMG, an atlas like [Cram's Introduction to Surface Electromyography](https://www.abebooks.co.uk/servlet/SearchResults?kn=Cram%27s%20introduction%20to%20surface%20electromyography) is really useful.
+Good placement of electrodes ensures you get the best signal from the muscle(s) of interest. For surface EMG, an atlas like [Cram's Introduction to Surface Electromyography](https://www.abebooks.co.uk/servlet/SearchResults?kn=Cram%27s%20introduction%20to%20surface%20electromyography) is really useful. Here is some [more guidance](https://doi.org/10.1016/s1050-6411(00)00027-4).
 
 The image below is taken from this atlas, showing the first dorsal interosseus muscle:
 
