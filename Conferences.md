@@ -10,7 +10,7 @@ Links to and information about meetings focussed on TMS (and other non-invasive 
 |[NYC Neuromodulation Conference](https://neuromodec.org/nyc-neuromodulation-2024/)|July 31-August 04, 2024|New York (USA)|
 |[TMS Workshop](https://www.eventbrite.com/e/workshop-on-fundamentals-of-tms-tickets-888316327047)|June 06-07, 2024|Oxford Brookes University (UK)|Organised by<br>Sanjay Kumar<br>[Details](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings_2024_Oxford)|
 |TMS Workshop|April 25-26, 2024|University of Nottingham (UK)|Organised by<br>Stephen Jackson<br>[Details](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings_2024_Nottingham)|
-|6th European Conference on Brain Stimulation in Mental Health: Optimising therapeutic brain stimulation: from precision to personalisation|April 11-12, 2024|Lisbon, Portugal|
+|[6th European Conference on Brain Stimulation in Mental Health: Optimising therapeutic brain stimulation: from precision to personalisation](https://www.brain-stimulation.eu/events-education/conferences/)|April 11-12, 2024|Lisbon, Portugal|
 |5th International Brain Stimulation Conference|2023|Lisbon (Portugal)||
 |[BrainBox 7](https://brainbox-initiative.com/conference/2023)|September 21-23, 2023|London (UK)||
 |[2nd International Workshop on Concurrent TMS/fMRI](https://sites.google.com/view/tmsfmri/home)|May 31-June 02, 2023|Island of Evia, Greece||
