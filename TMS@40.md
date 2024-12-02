@@ -124,7 +124,7 @@ The University of Birmingham has its own train station - [University](https://ww
 ## Accommodation
 To make the most of the workshop and contribute fully you will need two nights accommodation in Birmingham. The on-campus accommodation locations ([Peter Scott House](https://maps.app.goo.gl/cHNaKPYqpq8Sc6Tt9); [Conference Park](https://maps.app.goo.gl/QzQFT61PLMhs7uHDA); [Edgbaston Park Hotel](https://maps.app.goo.gl/bezqJozirii5bEqP9)) are 15-20 minutes walk from the workshop venue. Birmingham has lots of other accommodation available for relatively low prices. The University is in Edgbaston. Nearby districts include Selly Oak & Harborne.
 
-We have negotiated at 12.5% discount for attendees staying at Peter Scott House (£83.50 for a single person per night). Details of how to book and the discount code will be sent to workshop attendees in mid-December.
+We have negotiated at 12.5% discount for attendees staying at Peter Scott House (£83.50 for a single person per night, including breakfast). Details of how to book and the discount code will be sent to workshop attendees in mid-December.
 
 ## Costs & funding
 The workshop is free to attend. Lunch & non-alcoholic drinks will be provided during Days 2 & 3. You will need to pay for your own dinner & drinks at the social events on Days 1 & 2. (Budgets will be squeezed to provide additional drinks at the end of Days 1 & 2!)
