@@ -1,5 +1,7 @@
 TMSMultiLab will meet on the last Friday of each month for ~45 minutes, starting in January 2025.
 
+Some of these meetings may become day-long hackathons, with attendees working on a task and/or writing a paper.
+
 The (proposed) schedule of meetings is below. Zoom links will be emailed to members before the meeting.
 
 Meetings will be recorded and posted online (probably YouTube) - as a record and a resource.
@@ -26,6 +28,7 @@ Topics can be anything. For example we could focus on one method, one page on th
 ### Participants
 * What demographic variables should we measure?
 * What biometric variables should we measure? (head size/shape, height, weight, arm length...)
+* Can we build normative databases of these biometric variables
 * Can we harmonize participant screening questionnaires across labs?
 
 ### Electromyography processing
