@@ -15,6 +15,6 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 ||||||
 ||||||
 
-\* please indicate if you wish to be added to the [monthly meeting](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings) mailing list
+\* please add 'yes' if you wish to be added to the [monthly meeting](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings) mailing list
 
 ** if you have been allocated a poster presentation, please enter/edit your provisional title here
