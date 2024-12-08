@@ -9,7 +9,7 @@ It was very difficult to allocate places to the workshop, but we have done it as
 1. Each applicant was assessed against the published objective criteria (a-d above) and scored 0:5
 2. One member estimated the level of experience in TMS from information provided by applicants (score 1:5, where 1=no experience; 5= >10 years)
 3. Four independent assessors rated each application subjectively, reaching a 'yes' 'maybe' or 'no' decision for each applicant
-4. The four ratings from #3 were combined. If 3 or 4 of the decisions were the same, the provisional decision for that applicant was made. Other cases, where only 0 or  raters agreed were discussed in #5. At this stage, 41 applications were rated 'Yes', 10 'Maybe', 8 'No', and 26 were undecided.
+4. The four ratings from #3 were combined. If 3 or 4 of the decisions were the same, the provisional decision for that applicant was made. Other cases, where only 0 or 2 raters agreed were discussed in #5. At this stage, 41 applications were rated 'Yes', 10 'Maybe', 8 'No', and 26 were undecided.
 5. Panel short-listing meeting
 
 Three raters and one additional member discussed each case, as follows, for all applicants:
