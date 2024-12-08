@@ -1,8 +1,6 @@
 # The experimental psychology of TMS: The next 40 years
 This free three-day workshop, funded by the [Experimental Psychology Society](https://eps.ac.uk), will take place on 23rd - 25th April 2025 at the [University of Birmingham](https://www.birmingham.ac.uk). It is organised by members of TMSMultiLab. All details will appear here. 
 
-Applications to attend the workshop are **Now Closed**. There were 85 applications for the 48 available places. We aim to inform everyone whether they have a place at the workshop by the 9th December 2024. We will post information about how we selected participants here.
-
 ## Aims
 1. Draft a paper: "The experimental psychology of transcranial magnetic stimulation: A consensus paper"
 2. Celebrate 40 years of brain stimulation research since [Barker et al. (11th May, 1985)](https://doi.org/10.1016/S0140-6736(85)92413-4)
@@ -10,9 +8,7 @@ Applications to attend the workshop are **Now Closed**. There were 85 applicatio
 4. Train - & learn from - ECRs on fundamental human TMS research methods
 
 ## Target audience
-This workshop is targeted at the research leaders who will develop TMS research in experimental psychology over the next 40 years: current PhD students, research assistants, postdocs & new PIs, loosely: Early Career Researchers (ECRs). The organisers will reach out to prospective attendees to encourage participation from ECRs at the grass roots of TMS research. More senior researchers (eg, established lecturers & professors) will also be able to attend if there is space.
-
-The workshop is **limited to a maximum of 56 attendees**, including speakers & organisers. If more than 48 participants wish to attend, in accordance with our funders' criteria, we will prioritise those who are: a) EPS members, b) within the target audience, c) presenting a poster, d) from traditionally under-represented backgrounds or institutions, & e) who will attend the entire event. The application/registration form will allow you to volunteer this information to help us allocate places. Anonymised information about how we made any participant selection will be posted here.
+This workshop is targeted at the research leaders who will develop TMS research in experimental psychology over the next 40 years: current PhD students, research assistants, postdocs & new PIs, loosely: Early Career Researchers (ECRs). The organisers will reach out to prospective attendees to encourage participation from ECRs at the grass roots of TMS research. More senior researchers (eg, established lecturers & professors) will also be able to attend if there is space. Read about the [application and selection](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Applications) process.
 
 ## Format
 The meeting follows a non-traditional format, loosely described as a [**hackathon**](https://en.wikipedia.org/wiki/Hackathon):
