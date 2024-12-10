@@ -1,9 +1,9 @@
 Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40) will need to edit these github pages. When your place at TMS@40 is offered, please confirm your attendance by:
 
 1. Making your membership of TMSMultiLab public (https://github.com/orgs/TMSMultiLab/people)
-2a. Adding your name, github username, and ORCID (if you have one) here:
-2b. (if you've been allocated a poster, add the title here - you can edit it any time)
-2c. (if you wish to attend the practical sessions (~3hours, 13-16h on Day 1), please indicate - there are ~24 spaces)
+2. Adding your name, github username, and ORCID (if you have one) here:
+3. (if you've been allocated a poster, add the title here - you can edit it any time)
+4. (if you wish to attend the practical sessions (~3hours, 13-16h on Day 1), please indicate - there are ~24 spaces)
 
 |Name|github username|[ORCID](https://orcid.org/)|Meetings?*|Practical?|Poster**|
 |-|-|-|-|-|-|
