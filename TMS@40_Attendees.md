@@ -11,7 +11,7 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 |Pradeep D|pd2|0000-0002-1575-154X|yes||
 |Maryam Hussain|maryamhussain31|0000-0001-5547-9889|yes||
 |Nick Davis|nickjdavis|0000-0001-7630-2097|yes|Talk/poster if you like, on TMS meta-analysis? Or just hang out|
-||||||
+|N.Valentina Di Chiaro|nvdichiaro|0000-0002-6204-5680|yes|Role of SMA in the motor response preparation|
 ||||||
 ||||||
 ||||||
