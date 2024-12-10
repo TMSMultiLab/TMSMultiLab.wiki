@@ -9,6 +9,7 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 |Caitlin Smith|ppzcs2|https://orcid.org/0000-0002-2189-3288|yes|Phase-locked TBS on cortical excitability (tbc)|
 |Isabel Farr|isabelfarr|https://orcid.org/0000-0002-7755-8497|yes|M1-M1 interactions using dual coil TMS (tbc?)|
 |Pradeep D|pd2|https://orcid.org/0000-0002-1575-154X|yes||
+|Maryam Hussain|maryamhussain31|https://orcid.org/0000-0001-5547-9889|yes||
 ||||||
 ||||||
 ||||||
