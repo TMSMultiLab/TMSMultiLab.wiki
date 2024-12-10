@@ -7,11 +7,11 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 
 |Name|github username|[ORCID](https://orcid.org/)|Meetings?*|Practical?|Poster**|
 |-|-|-|-|-|-|
-|Umair Hassan|umair-hassan|0000-0001-8245-0061|yes||The BEST toolbox |
+|Umair Hassan|umair-hassan|0000-0001-8245-0061|yes|yes|The BEST toolbox |
 |Caitlin Smith|ppzcs2|0000-0002-2189-3288|yes||Phase-locked TBS on cortical excitability (tbc)|
 |Isabel Farr|isabelfarr|0000-0002-7755-8497|yes||M1-M1 interactions using dual coil TMS (tbc?)|
 |Pradeep D|pd2|0000-0002-1575-154X|yes|yes||
-|Maryam Hussain|maryamhussain31|0000-0001-5547-9889|yes|||
+|Maryam Hussain|maryamhussain31|0000-0001-5547-9889|yes|yes||
 |Nick Davis|nickjdavis|0000-0001-7630-2097|yes||TMS meta-analysis|
 |N.Valentina Di Chiaro|nvdichiaro|0000-0002-6204-5680|yes||Role of SMA in the preparation of chosen and unchosen responses|
 |||||||
