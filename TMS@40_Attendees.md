@@ -10,7 +10,7 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 |Isabel Farr|isabelfarr|0000-0002-7755-8497|yes|M1-M1 interactions using dual coil TMS (tbc?)|
 |Pradeep D|pd2|0000-0002-1575-154X|yes||
 |Maryam Hussain|maryamhussain31|0000-0001-5547-9889|yes||
-||||||
+|Nick Davis|nickjdavis|0000-0001-7630-2097|yes|Talk/poster if you like, on TMS meta-analysis? Or just hang out|
 ||||||
 ||||||
 ||||||
