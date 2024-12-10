@@ -14,7 +14,7 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 |Maryam Hussain|maryamhussain31|0000-0001-5547-9889|yes|yes||
 |Nick Davis|nickjdavis|0000-0001-7630-2097|yes||TMS meta-analysis|
 |N.Valentina Di Chiaro|nvdichiaro|0000-0002-6204-5680|yes||Role of SMA in the preparation of chosen and unchosen responses|
-|Jemma Sedgmond|jemma-sedgmond||yes|yes||
+|Jemma Sedgmond|jemma-sedgmond|0009-0001-1623-1511|yes|yes||
 |||||||
 |||||||
 |||||||
