@@ -16,7 +16,7 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 |N.Valentina Di Chiaro|nvdichiaro|0000-0002-6204-5680|yes||Role of SMA in the preparation of chosen and unchosen responses|
 |Jemma Sedgmond|jemma-sedgmond|0009-0001-1623-1511|yes|yes||
 |Jennifer Ashton|jea506|0009-0006-3949-4652|yes|yes||
-|||||||
+|Justin W Andrushko|jandrushko|0000-0003-2258-1689|Yes|yes||
 |||||||
 |||||||
 |||||||
