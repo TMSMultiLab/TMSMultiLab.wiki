@@ -18,7 +18,7 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 |Jennifer Ashton|jea506|0009-0006-3949-4652|yes|yes||
 |Justin W Andrushko|jandrushko|0000-0003-2258-1689|Yes|yes||
 |Xiaoxia Yuan|Xiaoxia-Y|0009-0005-0317-3913|yes|yes||
-|||||||
+|Eddie Wiggins|eddiewiggins| |yes|yes||
 |||||||
 |||||||
 |||||||
