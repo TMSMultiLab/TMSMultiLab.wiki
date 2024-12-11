@@ -21,7 +21,7 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 |Eddie Wiggins|eddiewiggins| |yes|yes||
 |GuanYu Seng|GuanYuAriel||yes|yes||
 |Hsin-Yuan Chen|ThomasChenChen|0000-0002-5361-380X|yes|yes||
-|||||||
+|Nico Biagi|NicoBiagi|0000-0002-7119-0767|yes|yes|Exploring Spatial Separation Perception: The Role of the Superior Parietal Lobule and Frontal Eye Field through TMS|
 |||||||
 |||||||
 |||||||
