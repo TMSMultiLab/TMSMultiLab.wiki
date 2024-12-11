@@ -52,4 +52,4 @@ The image below is taken from this atlas, showing the first dorsal interosseus m
 
 <img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Docs/FDI_electrode_placement.png" alt="Placement of bipolar EMG electrodes on the FDI muscle" width="100px">
 
-[SENIAM](https://seniam.org/)
+**Surface ElectroMyoGraphy for the Non-Invasive Assessment of Muscles (SENIAM)** have produced recommended electrode placement standards for many muscles in the human body. These guidelines can be found here:  [SENIAM](https://seniam.org/)
