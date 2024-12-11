@@ -19,7 +19,7 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 |Justin W Andrushko|jandrushko|0000-0003-2258-1689|Yes|yes||
 |Xiaoxia Yuan|Xiaoxia-Y|0009-0005-0317-3913|yes|yes||
 |Eddie Wiggins|eddiewiggins| |yes|yes||
-|||||||
+|GuanYu Seng|GuanYuAriel||yes|yes||
 |||||||
 |||||||
 |||||||
