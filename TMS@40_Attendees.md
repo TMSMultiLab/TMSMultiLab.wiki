@@ -22,7 +22,7 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 |GuanYu Seng|GuanYuAriel||yes|yes||
 |Hsin-Yuan Chen|ThomasChenChen|0000-0002-5361-380X|yes|yes||
 |Nico Biagi|NicoBiagi|0000-0002-7119-0767|yes|yes|Exploring Spatial Separation Perception: The Role of the Superior Parietal Lobule and Frontal Eye Field through TMS|
-|||||||
+|Arran Reader|ArranReader|0000-0002-0273-6367|yes||Can the discomfort associated with TMS over the ventral premotor cortex explain effects on digit movement?|
 |||||||
 |||||||
 |||||||
