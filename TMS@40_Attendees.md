@@ -20,7 +20,7 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 |Xiaoxia Yuan|Xiaoxia-Y|0009-0005-0317-3913|yes|yes||
 |Eddie Wiggins|eddiewiggins| |yes|yes||
 |GuanYu Seng|GuanYuAriel||yes|yes||
-|||||||
+|Hsin-Yuan Chen|ThomasChenChen|0000-0002-5361-380X|yes|yes||
 |||||||
 |||||||
 |||||||
