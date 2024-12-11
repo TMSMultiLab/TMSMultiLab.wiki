@@ -8,7 +8,7 @@ This free three-day workshop, funded by the [Experimental Psychology Society](ht
 4. Train - & learn from - ECRs on fundamental human TMS research methods
 
 ## Target audience
-This workshop is targeted at the research leaders who will develop TMS research in experimental psychology over the next 40 years: current PhD students, research assistants, postdocs & new PIs, loosely: Early Career Researchers (ECRs). The organisers will reach out to prospective attendees to encourage participation from ECRs at the grass roots of TMS research. More senior researchers (eg, established lecturers & professors) will also be able to attend if there is space. Read about the [application and selection](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Applications) process.
+This workshop is targeted at the research leaders who will develop TMS research in experimental psychology over the next 40 years: current PhD students, research assistants, postdocs & new PIs, loosely: Early Career Researchers (ECRs). The organisers will reach out to prospective attendees to encourage participation from ECRs at the grass roots of TMS research. More senior researchers (eg, established lecturers & professors) will also be able to attend if there is space. Read about the [application and selection](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Applications) process.
 
 ## Format
 The meeting follows a non-traditional format, loosely described as a [**hackathon**](https://en.wikipedia.org/wiki/Hackathon):
