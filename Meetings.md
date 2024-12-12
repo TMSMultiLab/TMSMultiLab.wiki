@@ -1,6 +1,6 @@
 TMSMultiLab will meet on the last Friday of each month for ~45 minutes, starting in January 2025.
 
-Some of these meetings may become day-long hackathons, with attendees working on a task and/or writing a paper.
+Some of these meetings could become day-long hackathons, with attendees working on a task and/or writing a paper.
 
 The (proposed) schedule of meetings is below. Zoom links will be emailed to members before the meeting.
 
