@@ -38,6 +38,6 @@ Topics can be anything. For example we could focus on one method, one page on th
 * MEP analysis (extracting amplitude, latency and waveform)
 * MEP post-processing (trends over time, outliers, covariates, normalisation for between-subjects analysis)
 
-### Data arvhiving & sharing
+### Data archiving & sharing
 * NIBS-BIDS
 * Big TMS Data Collaboration
