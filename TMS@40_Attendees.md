@@ -23,7 +23,7 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 |Hsin-Yuan Chen|[GitHub](https://github.com/ThomasChenChen) [OrcID](https://orcid.org/0000-0002-5361-380X)|yes|yes||
 |Nico Biagi|[GitHub](https://github.com/NicoBiagi) [OrcID](https://orcid.org/0000-0002-7119-0767)|yes|yes|Exploring Spatial Separation Perception: The Role of the Superior Parietal Lobule and Frontal Eye Field through TMS|
 |Arran Reader|[GitHub](https://github.com/ArranReader) [OrcID](https://orcid.org/0000-0002-0273-6367)|yes||Can the discomfort associated with TMS over the ventral premotor cortex explain effects on digit movement?|
-|||||||
+|Catriona Scrivener|[GitHub](https://github.com/catrionascrivener) [OrcID](https://orcid.org/0000-0002-9507-5587)|yes|yes||
 |||||||
 |||||||
 |||||||
