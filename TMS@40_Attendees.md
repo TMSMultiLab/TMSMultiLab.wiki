@@ -3,7 +3,7 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 1. Making your membership of TMSMultiLab public (https://github.com/orgs/TMSMultiLab/people)
 2. Adding your name, github username, and ORCID (if you have one) here:
 3. (if you've been allocated a poster, add the title here - you can edit it any time)
-4. (if you wish to attend the practical sessions (~3hours, 13-16h on Day 1), please indicate - there are ~24 spaces)
+4. (if you wish to attend the practical sessions (13-16h on Day 1, ~40mins each of: a) BEST toolbox, b) HandLab c) MagVenture) - there are ~24 spaces)
 
 |Name|IDs|Meetings?*|Practical?|Poster**|
 |-|-|-|-|-|
