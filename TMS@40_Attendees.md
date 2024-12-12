@@ -7,22 +7,22 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 
 |Name|github username|[ORCID](https://orcid.org/)|Meetings?*|Practical?|Poster**|
 |-|-|-|-|-|-|
-|Umair Hassan|umair-hassan|0000-0001-8245-0061|yes|yes|The BEST toolbox |
-|Caitlin Smith|ppzcs2|0000-0002-2189-3288|yes||Phase-locked TBS on cortical excitability (tbc)|
-|Isabel Farr|isabelfarr|0000-0002-7755-8497|yes||M1-M1 interactions using dual coil TMS (tbc?)|
-|Pradeep D|pd2|0000-0002-1575-154X|yes|yes||
-|Maryam Hussain|maryamhussain31|0000-0001-5547-9889|yes|yes||
-|Nick Davis|nickjdavis|0000-0001-7630-2097|yes||TMS meta-analysis|
-|N.Valentina Di Chiaro|nvdichiaro|0000-0002-6204-5680|yes||Role of SMA in the preparation of chosen and unchosen responses|
-|Jemma Sedgmond|jemma-sedgmond|0009-0001-1623-1511|yes|yes||
-|Jennifer Ashton|jea506|0009-0006-3949-4652|yes|yes||
-|Justin W Andrushko|jandrushko|0000-0003-2258-1689|Yes|yes||
-|Xiaoxia Yuan|Xiaoxia-Y|0009-0005-0317-3913|yes|yes||
-|Eddie Wiggins|eddiewiggins| |yes|yes||
-|GuanYu Seng|GuanYuAriel||yes|yes||
-|Hsin-Yuan Chen|ThomasChenChen|0000-0002-5361-380X|yes|yes||
-|Nico Biagi|NicoBiagi|0000-0002-7119-0767|yes|yes|Exploring Spatial Separation Perception: The Role of the Superior Parietal Lobule and Frontal Eye Field through TMS|
-|Arran Reader|ArranReader|0000-0002-0273-6367|yes||Can the discomfort associated with TMS over the ventral premotor cortex explain effects on digit movement?|
+|Umair Hassan|[GitHub](https://github.com/umair-hassan) [OrcID](https://orcid.org/0000-0001-8245-0061)||yes|yes|The BEST toolbox |
+|Caitlin Smith|[GitHub](https://github.com/) [OrcID](https://orcid.org/)ppzcs2|0000-0002-2189-3288|yes||Phase-locked TBS on cortical excitability (tbc)|
+|Isabel Farr|[GitHub](https://github.com/) [OrcID](https://orcid.org/)isabelfarr|0000-0002-7755-8497|yes||M1-M1 interactions using dual coil TMS (tbc?)|
+|Pradeep D|[GitHub](https://github.com/) [OrcID](https://orcid.org/)pd2|0000-0002-1575-154X|yes|yes||
+|Maryam Hussain|[GitHub](https://github.com/) [OrcID](https://orcid.org/)maryamhussain31|0000-0001-5547-9889|yes|yes||
+|Nick Davis|[GitHub](https://github.com/) [OrcID](https://orcid.org/)nickjdavis|0000-0001-7630-2097|yes||TMS meta-analysis|
+|N.Valentina Di Chiaro|[GitHub](https://github.com/) [OrcID](https://orcid.org/)nvdichiaro|0000-0002-6204-5680|yes||Role of SMA in the preparation of chosen and unchosen responses|
+|Jemma Sedgmond|[GitHub](https://github.com/) [OrcID](https://orcid.org/)jemma-sedgmond|0009-0001-1623-1511|yes|yes||
+|Jennifer Ashton|[GitHub](https://github.com/) [OrcID](https://orcid.org/)jea506|0009-0006-3949-4652|yes|yes||
+|Justin W Andrushko|[GitHub](https://github.com/) [OrcID](https://orcid.org/)jandrushko|0000-0003-2258-1689|Yes|yes||
+|Xiaoxia Yuan|[GitHub](https://github.com/) [OrcID](https://orcid.org/)Xiaoxia-Y|0009-0005-0317-3913|yes|yes||
+|Eddie Wiggins|[GitHub](https://github.com/) [OrcID](https://orcid.org/)eddiewiggins| |yes|yes||
+|GuanYu Seng|[GitHub](https://github.com/) [OrcID](https://orcid.org/)GuanYuAriel||yes|yes||
+|Hsin-Yuan Chen|[GitHub](https://github.com/) [OrcID](https://orcid.org/)ThomasChenChen|0000-0002-5361-380X|yes|yes||
+|Nico Biagi|[GitHub](https://github.com/) [OrcID](https://orcid.org/)NicoBiagi|0000-0002-7119-0767|yes|yes|Exploring Spatial Separation Perception: The Role of the Superior Parietal Lobule and Frontal Eye Field through TMS|
+|Arran Reader|[GitHub](https://github.com/) [OrcID](https://orcid.org/)ArranReader|0000-0002-0273-6367|yes||Can the discomfort associated with TMS over the ventral premotor cortex explain effects on digit movement?|
 |||||||
 |||||||
 |||||||
