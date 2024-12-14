@@ -25,7 +25,7 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 |Arran Reader|[GitHub](https://github.com/ArranReader) [OrcID](https://orcid.org/0000-0002-0273-6367)|yes||Can the discomfort associated with TMS over the ventral premotor cortex explain effects on digit movement?|
 |Catriona Scrivener|[GitHub](https://github.com/catrionascrivener) [OrcID](https://orcid.org/0000-0002-9507-5587)|yes|yes||
 | Aliya Warden|[GitHub](https://github.com/allymckenzie) [OrcID](https://orcid.org/0000-0001-6989-9091)|yes||Identifying impulsivity problems in Parkinson’s: Corticomotor excitability and muscle bursting dynamics as markers of impaired impulse control
-|Runhao Lu|[GitHub](https://github.com/rl671) [OrcID](https://orcid.org/0000-0001-5703-076X)|yes|||
+|Runhao Lu|[GitHub](https://github.com/rl671) [OrcID](https://orcid.org/0000-0001-5703-076X)|yes|yes||
 |||||||
 |||||||
 |||||||
