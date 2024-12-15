@@ -29,8 +29,8 @@ Topics can be anything. For example we could focus on one method, one page on th
 * What demographic variables should we measure?
 * What biometric variables should we measure? (head size/shape, height, weight, arm length...)
 * Can we build normative databases of these biometric variables
-* Can we harmonize participant screening questionnaires across labs?
-* Can we harmonize procedures for dealing with & reporting adverse effects, side-effects?
+* Participant screening questionnaires - harmonise across labs?
+* Procedures for dealing with & reporting adverse effects, side-effects (eg, faint, headache; flowcharts, procedures, ethics approval)
 
 ### Electromyography processing
 * Hardware settings, de-noising your experiment
