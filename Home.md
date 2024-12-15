@@ -5,7 +5,7 @@ This resource is maintained by researchers using transcranial magnetic stimulati
 
 It aims to share resources, reach consensus & encourage best practice in TMS research methods.
 
-To contribute, you will need a github account, then you can request access and/or email npholmes@neurobiography.info.
+To contribute, you will need a github account, then you can request access by emailing your github username to npholmes@neurobiography.info.
 
 To get started, see some [very basic help here](https://github.com/TMSMultiLab/TMSMultiLab/wiki/How-to-edit-the-git-pages).
 
