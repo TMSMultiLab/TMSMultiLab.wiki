@@ -14,7 +14,7 @@ The GitHub wiki will be updated to reflect the discussion and outcome of meeting
 |28 February 2025|14:00 GMT|Workshop update & topics, GitHub++|||
 |28 March 2025|14:00 GMT|Workshop update & discussion: how to make it work|||
 |23-25 April 2025|-|**TMS@40 Workshop**|||
-|30 May 2025|14:00 BST<br>(13:00 GMT)|Workshop wash-up: What worked? Writing the paper|||
+|30 May 2025|14:00 BST<br>(13:00 GMT)|Workshop wash-up: What worked?<br>Writing the paper|||
 |27 June 2025|14:00 BST<br>(13:00 GMT)|Finishing the paper|||
 |25 July 2025||...topic needed...|||
 |29 August 2025||...topic needed...|||
