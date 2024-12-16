@@ -28,7 +28,7 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 |Runhao Lu|[GitHub](https://github.com/rl671) [OrcID](https://orcid.org/0000-0001-5703-076X)|yes|yes||
 |Brian Mathias|[GitHub](https://github.com/brian-mathias) [OrcID](https://orcid.org/0000-0001-7361-1054)|yes|yes|Roles of Visual and Motor Cortices in  Word Recognition|
 |Poly Frangou|[GitHub](https://github.com/PolyFrangou) [OrcID](https://orcid.org/0000-0003-3524-0306)|yes|yes|Using TMS and PNS to probe cortical excitability changes following drug administration|
-|Friederike Breuer|[Github] (https://github.com/F-Breuer) [OrcID] (https://orcid.org/0000-0002-3020-6590)|yes||Characterising corticospinal excitability & intracortical inhibition across sleep spindle-phases with EEG-triggered TMS||
+|Friederike Breuer|[Github](https://github.com/F-Breuer) [OrcID](https://orcid.org/0000-0002-3020-6590)|yes||Characterising corticospinal excitability and intracortical inhibition across sleep spindle-phases with EEG-triggered TMS||
 |||||||
 |||||||
 |||||||
