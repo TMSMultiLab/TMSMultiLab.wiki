@@ -27,6 +27,7 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 | Aliya Warden|[GitHub](https://github.com/allymckenzie) [OrcID](https://orcid.org/0000-0001-6989-9091)|yes||Identifying impulsivity problems in Parkinson’s: Corticomotor excitability and muscle bursting dynamics as markers of impaired impulse control
 |Runhao Lu|[GitHub](https://github.com/rl671) [OrcID](https://orcid.org/0000-0001-5703-076X)|yes|yes||
 |Brian Mathias|[GitHub](https://github.com/brian-mathias) [OrcID](https://orcid.org/0000-0001-7361-1054)|yes|yes|Roles of Visual and Motor Cortices in  Word Recognition|
+|Poly Frangou|[GitHub](https://github.com/PolyFrangou) [OrcID](https://orcid.org/0000-0003-3524-0306)|yes|yes|Using TMS and PNS to probe cortical excitability changes following drug administration|
 |||||||
 |||||||
 |||||||
