@@ -32,6 +32,7 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 |John A. Allen|[GitHub](https://github.com/jacanterbury) [OrcID](https://oricid.org/0000-0002-2574-3025)|yes|yes|||
 |Isabelle Woods Rogan|[GitHub](https://github.com/ITWR-CBU)|||Harmonising Brain Rhythms: control conditions for rhythmic TMS entrainment||
 |Mengyan Zhu|[Github](https://github.com/VerbenaLilith) [OrcID](https://orcid.org/0000-0002-0270-0014)|yes|yes|||
+|Jade Jackson|[GitHub](https://github.com/jbusejackson) [OrcID](https://orcid.org/0000-0002-9066-2627)|yes|yes|Causal dynamics of task-relevant rule and stimulus processing in prefrontal cortex|
 |||||||
 |||||||
 |||||||
