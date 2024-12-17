@@ -31,7 +31,7 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 |Friederike Breuer|[Github](https://github.com/F-Breuer) [OrcID](https://orcid.org/0000-0002-3020-6590)|yes||Characterising corticospinal excitability and intracortical inhibition across sleep spindle-phases with real-time EEG-triggered TMS||
 |John A. Allen|[GitHub](https://github.com/jacanterbury) [OrcID](https://oricid.org/0000-0002-2574-3025)|yes|yes|||
 |Isabelle Woods Rogan|[GitHub](https://github.com/ITWR-CBU)|||Harmonising Brain Rhythms: control conditions for rhythmic TMS entrainment||
-|||||||
+|Mengyan Zhu|[Github](https://github.com/VerbenaLilith) [OrcID](https://orcid.org/0000-0002-0270-0014)|yes|yes|||
 |||||||
 |||||||
 |||||||
