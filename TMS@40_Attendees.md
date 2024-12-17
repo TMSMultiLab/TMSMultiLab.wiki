@@ -10,7 +10,7 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 |Umair Hassan|[GitHub](https://github.com/umair-hassan) [OrcID](https://orcid.org/0000-0001-8245-0061)|yes|yes|The BEST toolbox |
 |Caitlin Smith|[GitHub](https://github.com/ppzcs2) [OrcID](https://orcid.org/0000-0002-2189-3288)|yes||Phase-locked TBS on cortical excitability (tbc)|
 |Isabel Farr|[GitHub](https://github.com/isabelfarr) [OrcID](https://orcid.org/0000-0002-7755-8497)|yes||M1-M1 interactions using dual coil TMS (tbc?)|
-|Pradeep D|[GitHub](https://github.com/pd2) [OrcID](https://orcid.org/0000-0002-1575-154X)|yes|yes||
+|Pradeep Dheerendra|[GitHub](https://github.com/pd2) [OrcID](https://orcid.org/0000-0002-1575-154X)|yes|yes||
 |Maryam Hussain|[GitHub](https://github.com/maryamhussain31) [OrcID](https://orcid.org/0000-0001-5547-9889)|yes|yes||
 |Nick Davis|[GitHub](https://github.com/nickjdavis) [OrcID](https://orcid.org/0000-0001-7630-2097)|yes||TMS meta-analysis|
 |N.Valentina Di Chiaro|[GitHub](https://github.com/nvdichiaro) [OrcID](https://orcid.org/0000-0002-6204-5680)|yes|yes|Role of SMA in the preparation of chosen and unchosen responses using spTMS|
