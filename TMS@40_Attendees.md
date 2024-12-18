@@ -52,6 +52,10 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 |||||||
 |||||||
 
+\* please add 'yes' if you wish to be added to the [monthly meeting](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings) mailing list
+
+** if you have been allocated a poster presentation, please enter/edit your provisional title here
+
 ## the keynote speakers..!
 |Name|IDs|Meetings?*|Practical?|Poster**|
 |-|-|-|-|-|
@@ -68,8 +72,3 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 |Luigi Tamè|[GitHub](https://github.com/katdyke) [OrcID](https://orcid.org/0000-0002-9172-2281)||||
 |Helen Nuttall|[GitHub](https://github.com/henuttall) [OrcID](https://orcid.org/0000-0001-8497-5603)||||
 |Ken Valyear|[OrcID](https://orcid.org/0000-0002-9513-8445)||||
-
-
-\* please add 'yes' if you wish to be added to the [monthly meeting](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings) mailing list
-
-** if you have been allocated a poster presentation, please enter/edit your provisional title here
