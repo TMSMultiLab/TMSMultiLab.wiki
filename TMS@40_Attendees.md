@@ -67,7 +67,7 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 ## organisers
 |Name|IDs|Institution|Meetings?*|Practical?|Poster**|
 |-|-|-|-|-|-|
-|Nick Holmes|[GitHub](https://github.com/TheHandLab) [OrcID](https://orcid.org/0000-0001-9268-4179)||Yes|Yes||
+|Nick Holmes|[GitHub](https://github.com/TheHandLab) [OrcID](https://orcid.org/0000-0001-9268-4179)|[<img src="https://qbr.birmingham2022.com/resources/v2.10.1/i/elements/University-of-Birmingham-logo.png" height=50px alt="University of Birmingham">](https://www.birmingham.ac.uk/staff/profiles/sportex/holmes-nick)|Yes|Yes||
 |Kat Dyke|[GitHub](https://github.com/LTKent) [OrcID](https://orcid.org/0000-0002-2154-6200)|||||
 |Luigi Tamè|[GitHub](https://github.com/katdyke) [OrcID](https://orcid.org/0000-0002-9172-2281)|||||
 |Helen Nuttall|[GitHub](https://github.com/henuttall) [OrcID](https://orcid.org/0000-0001-8497-5603)|||||
