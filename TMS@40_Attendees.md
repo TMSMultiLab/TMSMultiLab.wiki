@@ -62,7 +62,7 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 |Anthony Barker||<img src="https://www.ricsrecruit.com/getasset/10614ac6-81a2-4767-9ac3-a60837a00bb8" height=50px alt="University of Sheffield">||||
 |Marta Bortoletto|[OrcID](https://orcid.org/0000-0002-8489-8043)|[<img src="https://www.cognitiveneuroscience.it/wp-content/uploads/2021/11/cropped-logonuovo.png" height=50px alt="IRCCS">](https://www.cognitiveneuroscience.it)|||
 |Gesa Hartwigsen|[OrcID](https://orcid.org/0000-0002-8084-1330)|<img src="https://www.jobs.ac.uk/enhanced/job/max-planck-institute-for-human-cog-brain-sciences-resp-2018/images/default-logo.png" height=50px alt="Max Planck Institute for Human Cognitive and Brain Sciences">|||
-|Charlotte Pennington|[OrcID](https://orcid.org/0000-0002-5259-642X)|<img src="https://www.seatssoftware.com/wp-content/uploads/2021/09/Uni_Aston.png" height=50px alt="Aston University"|||
+|Charlotte Pennington|[OrcID](https://orcid.org/0000-0002-5259-642X)|<img src="https://www.seatssoftware.com/wp-content/uploads/2021/09/Uni_Aston.png" height=50px alt="Aston University">|||
 
 ## the organisers
 |Name|IDs|Institution|Meetings?*|Practical?|Poster**|
