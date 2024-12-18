@@ -55,11 +55,11 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 (the organisers...)
 |Name|IDs|Meetings?*|Practical?|Poster**|
 |-|-|-|-|-|
-|Nick Holmes|[GitHub](https://github.com/) [OrcID](https://orcid.org/)|Yes|Yes||
-|Kat Dyke|[GitHub](https://github.com/) [OrcID](https://orcid.org/)||||
-|Luigi Tamè|[GitHub](https://github.com/) [OrcID](https://orcid.org/)||||
-|Helen Nuttall|[GitHub](https://github.com/) [OrcID](https://orcid.org/)||||
-|Ken Valyear|[GitHub](https://github.com/) [OrcID](https://orcid.org/)||||
+|Nick Holmes|[GitHub](https://github.com/TheHandLab) [OrcID](https://orcid.org/0000-0001-9268-4179)|Yes|Yes||
+|Kat Dyke|[GitHub](https://github.com/LTKent) [OrcID](https://orcid.org/)||||
+|Luigi Tamè|[GitHub](https://github.com/katdyke) [OrcID](https://orcid.org/)||||
+|Helen Nuttall|[GitHub](https://github.com/henuttall) [OrcID](https://orcid.org/)||||
+|Ken Valyear|[OrcID](https://orcid.org/)||||
 
 
 \* please add 'yes' if you wish to be added to the [monthly meeting](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings) mailing list
