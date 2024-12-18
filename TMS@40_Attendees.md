@@ -57,18 +57,18 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 ** if you have been allocated a poster presentation, please enter/edit your provisional title here
 
 ## the keynote speakers..!
-|Name|IDs|Meetings?*|Practical?|Poster**|
-|-|-|-|-|-|
-|Anthony Barker|||||
-|Marta Bortoletto|[OrcID](https://orcid.org/0000-0002-8489-8043)||||
-|Gesa Hartwigsen|[OrcID](https://orcid.org/0000-0002-8084-1330)||||
-|Charlotte Pennington|[OrcID](https://orcid.org/0000-0002-5259-642X)||||
+|Name|IDs|Institution|Meetings?*|Practical?|Poster**|
+|-|-|-|-|-|-|
+|Anthony Barker||||||
+|Marta Bortoletto||[OrcID](https://orcid.org/0000-0002-8489-8043)||||
+|Gesa Hartwigsen||[OrcID](https://orcid.org/0000-0002-8084-1330)||||
+|Charlotte Pennington||[OrcID](https://orcid.org/0000-0002-5259-642X)||||
 
 ## the organisers
-|Name|IDs|Meetings?*|Practical?|Poster**|
-|-|-|-|-|-|
-|Nick Holmes|[GitHub](https://github.com/TheHandLab) [OrcID](https://orcid.org/0000-0001-9268-4179)|Yes|Yes||
-|Kat Dyke|[GitHub](https://github.com/LTKent) [OrcID](https://orcid.org/0000-0002-2154-6200)||||
-|Luigi Tamè|[GitHub](https://github.com/katdyke) [OrcID](https://orcid.org/0000-0002-9172-2281)||||
-|Helen Nuttall|[GitHub](https://github.com/henuttall) [OrcID](https://orcid.org/0000-0001-8497-5603)||||
-|Ken Valyear|[OrcID](https://orcid.org/0000-0002-9513-8445)||||
+|Name|IDs|Institution|Meetings?*|Practical?|Poster**|
+|-|-|-|-|-|-|
+|Nick Holmes|[GitHub](https://github.com/TheHandLab) [OrcID](https://orcid.org/0000-0001-9268-4179)||Yes|Yes||
+|Kat Dyke|[GitHub](https://github.com/LTKent) [OrcID](https://orcid.org/0000-0002-2154-6200)|||||
+|Luigi Tamè|[GitHub](https://github.com/katdyke) [OrcID](https://orcid.org/0000-0002-9172-2281)|||||
+|Helen Nuttall|[GitHub](https://github.com/henuttall) [OrcID](https://orcid.org/0000-0001-8497-5603)|||||
+|Ken Valyear|[OrcID](https://orcid.org/0000-0002-9513-8445)|||||
