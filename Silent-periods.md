@@ -6,8 +6,11 @@ During voluntary contraction of a muscle, TMS over the contralateral motor corte
 ## Ipsilateral (iCSP)
 Silent periods can also be induced by TMS over the ipsilateral motor cortex.
 
+# Peripheral nerve silent periods (PSP?)
+During voluntary contraction, electrical stimulation of peripheral nerves can induce a silent period.
+
 # Cutaneous silent periods (CuSP)
-During voluntary contraction, electrical stimulation of the skin can induce a silent period.
+During voluntary contraction, electrical stimulation of the skin and/or digital nerves can induce a silent period.
 
 # Measurement
 Many different approaches [needs work!]...
