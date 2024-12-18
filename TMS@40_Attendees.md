@@ -34,7 +34,7 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 |Mengyan Zhu|[Github](https://github.com/VerbenaLilith) [OrcID](https://orcid.org/0000-0002-0270-0014)|yes|yes|||
 |Jade Jackson|[GitHub](https://github.com/jbusejackson) [OrcID](https://orcid.org/0000-0002-9066-2627)|yes|yes|Causal dynamics of task-relevant rule and stimulus processing in prefrontal cortex|
 |Kat Gialopsou|[GitHub](https://github.com/KaterinaGial) [OrcID](https://orcid.org/0000-0002-6236-6038) |yes|yes|||
-|||||||
+|Aneta Dvorakova|[GitHub](https://github.com/AnetaDL)|yes|yes|||
 |||||||
 |||||||
 |||||||
