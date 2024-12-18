@@ -52,7 +52,15 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 |||||||
 |||||||
 
-(the organisers...)
+## the keynote speakers..!
+|Name|IDs|Meetings?*|Practical?|Poster**|
+|-|-|-|-|-|
+|Anthony Barker|||||
+|Marta Bortoletto|[OrcID](https://orcid.org/0000-0002-8489-8043)||||
+|Gesa Hartwigsen|[OrcID](https://orcid.org/0000-0002-8084-1330)||||
+|Charlotte Pennington|[OrcID](https://orcid.org/0000-0002-5259-642X)||||
+
+## the organisers
 |Name|IDs|Meetings?*|Practical?|Poster**|
 |-|-|-|-|-|
 |Nick Holmes|[GitHub](https://github.com/TheHandLab) [OrcID](https://orcid.org/0000-0001-9268-4179)|Yes|Yes||
