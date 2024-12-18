@@ -60,9 +60,9 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 |Name|IDs|Institution|Meetings?*|Practical?|Poster**|
 |-|-|-|-|-|-|
 |Anthony Barker||<img src="https://www.ricsrecruit.com/getasset/10614ac6-81a2-4767-9ac3-a60837a00bb8" width=120px alt="University of Sheffield">||||
-|Marta Bortoletto||[OrcID](https://orcid.org/0000-0002-8489-8043)||||
-|Gesa Hartwigsen||[OrcID](https://orcid.org/0000-0002-8084-1330)||||
-|Charlotte Pennington||[OrcID](https://orcid.org/0000-0002-5259-642X)||||
+|Marta Bortoletto|[OrcID](https://orcid.org/0000-0002-8489-8043)||||
+|Gesa Hartwigsen|[OrcID](https://orcid.org/0000-0002-8084-1330)||||
+|Charlotte Pennington|[OrcID](https://orcid.org/0000-0002-5259-642X)||||
 
 ## the organisers
 |Name|IDs|Institution|Meetings?*|Practical?|Poster**|
