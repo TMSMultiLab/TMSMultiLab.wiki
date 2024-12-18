@@ -10,7 +10,7 @@ The GitHub wiki will be updated to reflect the discussion and outcome of meeting
 
 |Date|Time|Topic|Host|Links|
 |-|-|-|-|-|
-|31 January  2025|14:00 GMT|Introduction: TMSMultiLab, TMS@40, GitHub basics|@TheHandLab||
+|31 January  2025|14:00 GMT|Introduction: TMSMultiLab, [TMS@40](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40), GitHub basics|[@TheHandLab](https://github.com/TheHandLab)||
 |28 February 2025|14:00 GMT|Workshop update & topics, GitHub++|||
 |28 March 2025|14:00 GMT|Workshop update & discussion: how to make it work|||
 |23-25 April 2025|-|**TMS@40 Workshop**|||
