@@ -69,6 +69,6 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 |-|-|-|-|-|-|
 |Nick Holmes|[GitHub](https://github.com/TheHandLab) [OrcID](https://orcid.org/0000-0001-9268-4179)|[<img src="https://qbr.birmingham2022.com/resources/v2.10.1/i/elements/University-of-Birmingham-logo.png" height=50px alt="University of Birmingham">](https://www.birmingham.ac.uk/staff/profiles/sportex/holmes-nick)|Yes|Yes||
 |Kat Dyke|[GitHub](https://github.com/katdyke) [OrcID](https://orcid.org/0000-0002-2154-6200)|[<img src="http://www.universityreview.org/wp-content/uploads/2012/03/University-of-Nottingham-Logo.png" height=50px alt="University of Nottingham">](https://www.nottingham.ac.uk/Psychology/people/katherine.dyke)||||
-|Luigi Tamè|[GitHub](https://github.com/LTKent) [OrcID](https://orcid.org/0000-0002-9172-2281)|||||
+|Luigi Tamè|[GitHub](https://github.com/LTKent) [OrcID](https://orcid.org/0000-0002-9172-2281)|<img src="http://static.studyin-uk.com/assets/images/profiles/logos/kent-logo.jpg" height=50px alt="University of Kent">||||
 |Helen Nuttall|[GitHub](https://github.com/henuttall) [OrcID](https://orcid.org/0000-0001-8497-5603)|||||
 |Ken Valyear|[OrcID](https://orcid.org/0000-0002-9513-8445)|||||
