@@ -41,6 +41,27 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 |||||||
 |||||||
 |||||||
+|||||||
+|||||||
+|||||||
+|||||||
+|||||||
+|||||||
+|||||||
+|||||||
+|||||||
+|||||||
+
+(the organisers...)
+|Name|IDs|Meetings?*|Practical?|Poster**|
+|-|-|-|-|-|
+|Nick Holmes||||||
+|Kat Dyke||||||
+|Luigi Tamè||||||
+|Helen Nuttall||||||
+|Ken Valyear||||||
+
+|||||||
 
 \* please add 'yes' if you wish to be added to the [monthly meeting](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings) mailing list
 
