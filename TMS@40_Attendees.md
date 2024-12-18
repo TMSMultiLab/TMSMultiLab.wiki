@@ -56,7 +56,7 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 
 ** if you have been allocated a poster presentation, please enter/edit your provisional title here
 
-## the keynote speakers..!
+## keynote speakers
 |Name|IDs|Institution|Meetings?*|Practical?|Poster**|
 |-|-|-|-|-|-|
 |Anthony Barker||<img src="https://www.ricsrecruit.com/getasset/10614ac6-81a2-4767-9ac3-a60837a00bb8" height=50px alt="University of Sheffield">||||
@@ -64,7 +64,7 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 |Gesa Hartwigsen|[OrcID](https://orcid.org/0000-0002-8084-1330)|[<img src="https://www.jobs.ac.uk/enhanced/job/max-planck-institute-for-human-cog-brain-sciences-resp-2018/images/default-logo.png" height=50px alt="Max Planck Institute for Human Cognitive and Brain Sciences">](https://www.cbs.mpg.de/2038497/hartwigsen)|||
 |Charlotte Pennington|[OrcID](https://orcid.org/0000-0002-5259-642X)|[<img src="https://www.seatssoftware.com/wp-content/uploads/2021/09/Uni_Aston.png" height=50px alt="Aston University">](https://research.aston.ac.uk/en/persons/charlotte-rebecca-pennington)|||
 
-## the organisers
+## organisers
 |Name|IDs|Institution|Meetings?*|Practical?|Poster**|
 |-|-|-|-|-|-|
 |Nick Holmes|[GitHub](https://github.com/TheHandLab) [OrcID](https://orcid.org/0000-0001-9268-4179)||Yes|Yes||
