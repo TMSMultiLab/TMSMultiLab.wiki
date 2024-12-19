@@ -38,6 +38,8 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 |Cassandra Lowe|[GitHub](https://github.com/cassandralowe) [OrcID](https://orcid.org/0000-0003-3830-5283)|yes|yes|||
 |Elizabeth Michael|[GitHub](https://github.com/emichael15) [OrcID](https://orcid.org/0000-0003-3732-0799)|yes|yes|||
 |Jessica Pepper|[Github](https://github.com/jesspep99)|yes||Entraining alpha oscillations to facilitate auditory working memory: A TMS-EEG study||
+|Michael Threlfall|[GitHub](https://github.com/MPTHRELFALL) [OrcID](https://orcid.org/0009-0004-8482-234X)|yes|yes|||
+
 |||||||
 |||||||
 |||||||
