@@ -41,6 +41,7 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 |Jessica Pepper|[Github](https://github.com/jesspep99)|yes||Entraining alpha oscillations to facilitate auditory working memory: A TMS-EEG study||
 |Michael Threlfall|[GitHub](https://github.com/MPTHRELFALL) [OrcID](https://orcid.org/0009-0004-8482-234X)|yes|yes|||
 |Alekhya Mandali|[GitHub](https://github.com/alekhyamandali) [OrcID](https://orcid.org/0000-0001-9206-7613)|yes||Modulating uncertainty based decision making by targeting right-ventrolateral prefrontal cortex||
+|Yi Hao|[GitHub](https://github.com/haoyi92) [OrcID](https://orcid.org/0009-0009-7581-6913)|yes|yes|
 |||||||
 |||||||
 |||||||
