@@ -37,7 +37,7 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 |Kat Gialopsou|[GitHub](https://github.com/KaterinaGial) [OrcID](https://orcid.org/0000-0002-6236-6038) |yes|yes|||
 |Aneta Dvorakova|[GitHub](https://github.com/AnetaDL)|yes|yes|||
 |Cassandra Lowe|[GitHub](https://github.com/cassandralowe) [OrcID](https://orcid.org/0000-0003-3830-5283)|yes|yes|||
-|Elizabeth Michael|[GitHub](https://github.com/emichael15) [OrcID](https://orcid.org/0000-0003-3732-0799)|yes|yes|||
+|Elizabeth Michael|[GitHub](https://github.com/emichael15) [OrcID](https://orcid.org/0000-0003-3732-0799)|yes|yes||Concurrent TMS-fMRI to validate use of e-field models in selecting individualised stimulation intensity|
 |Jessica Pepper|[Github](https://github.com/jesspep99)|yes||Entraining alpha oscillations to facilitate auditory working memory: A TMS-EEG study||
 |Michael Threlfall|[GitHub](https://github.com/MPTHRELFALL) [OrcID](https://orcid.org/0009-0004-8482-234X)|yes|yes|||
 |Alekhya Mandali|[GitHub](https://github.com/alekhyamandali) [OrcID](https://orcid.org/0000-0001-9206-7613)|yes||Modulating uncertainty based decision making by targeting right-ventrolateral prefrontal cortex||
