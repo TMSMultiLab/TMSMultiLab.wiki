@@ -76,30 +76,32 @@ Apart from the days and the start and end times, the below details are likely to
 |Day|Time|Activity|Location|
 |---|---|---|---|
 |Weds|Morning|Arrival|Various|
-|Weds|12:00|Reception, IT debugging, setup|Atrium|
-|Weds|13:00|Practicals: a) Lab 222; b) TBA; c) |Atrium|
+|Weds|11:00|Reception, IT debugging, setup|Atrium|
+|Weds|13:00|Practical 1 |Lab 222 / TBA  / Atrium|
+|Weds|13:00|Practical 2 |Lab 222 / TBA  / Atrium|
+|Weds|13:00|Practical 3 |Lab 222 / TBA  / Atrium|
 |Weds|16:00|Registration|Atrium|
 |Weds|16:45|Introduction (NH)|Lecture theatre|
 |Weds|17:00|Keynote 1: Professor Anthony Barker, "TMS - History, Basic Principles, Strengths and Limitations"|Lecture theatre|
-|Weds|17:40|Response 1: [TBA] |Lecture theatre|
-|Weds|18:00|Drinks reception|Atrium|
+|Weds|17:45|Response 1: [TBA] |Lecture theatre|
+|Weds|18:30|Drinks reception|Atrium|
 |Weds|19:30|Social event|Off-site|
 |---|---|---|---|
 |Thur|09:00|Keynote 2: [Dr Marta Bortoletto](https://orcid.org/0000-0002-8489-8043), "T4TE: A collaborative effort for understanding Validity and Robustness of TMS-EEG measures"|Lecture theatre|
-|Thur|09:40|Response 2: [TBA] |Lecture theatre 2|
-|Thur|10:00|Introduction: Reaching consensus|Lecture theatre 2|
-|Thur|10:10|Hackathon 1|Various|
-|Thur|11:00|Break|Atrium|
-|Thur|11:10|Hackathon 2|Various|
-|Thur|12:00|Summaries|Lecture theatre 2|
+|Thur|09:45|Response 2: [TBA] |Lecture theatre 2|
+|Thur|10:30|Introduction: Reaching consensus|Lecture theatre 2|
+|Thur|10:45|Hackathon 1|Various|
+|Thur|11:30|Break|Atrium|
+|Thur|11:45|Hackathon 2|Various|
 |Thur|12:30|Lunch|Atrium|
-|Thur|13:00|Posters|Atrium|
-|Thur|15:00|Hackathon 3|Various|
-|Thur|15:50|Break|Atrium|
-|Thur|16:00|Summaries|Lecture theatre 2|
+|Thur|13:00|Poster Session 1 (#1-#18)|Atrium|
+|Thur|14:00|Hackathon 3|Various|
+|Thur|14:45|Break|Atrium|
+|Thur|15:00|Hackathon 4|Various|
+|Thur|15:45|Summaries, discussion, voting!|Lecture theatre 2|
 |Thur|17:00|Keynote 3: [Professor Gesa Hartwigsen](https://orcid.org/0000-0002-8084-1330), "Inferring Causality from Non-Invasive Brain Stimulation: Promises, Pitfalls, and Potential Solutions"|Lecture theatre 2|
-|Thur|17:40|Response 3: [TBA] |Lecture theatre 2|
-|Thur|18:00|Drinks reception|Atrium|
+|Thur|17:45|Response 3: [TBA] |Lecture theatre 2|
+|Thur|18:30|Drinks reception|Atrium|
 |Thur|19:30|Social event|Off-site|
 |---|---|---|---|
 |Fri|09:00|Keynote 4: [Dr Charlotte Pennington](https://orcid.org/0000-0002-5259-642X) "The expert in anything was once a beginner: Open Science in TMS research"|Lecture theatre 2|
