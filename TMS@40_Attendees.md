@@ -24,7 +24,7 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 |Hsin-Yuan Chen|[GitHub](https://github.com/ThomasChenChen) [OrcID](https://orcid.org/0000-0002-5361-380X)|yes|yes||
 |Nico Biagi|[GitHub](https://github.com/NicoBiagi) [OrcID](https://orcid.org/0000-0002-7119-0767)|yes|yes|Exploring Spatial Separation Perception: The Role of the Superior Parietal Lobule and Frontal Eye Field through TMS|
 |Arran Reader|[GitHub](https://github.com/ArranReader) [OrcID](https://orcid.org/0000-0002-0273-6367)|yes||Can the discomfort associated with TMS over the ventral premotor cortex explain effects on digit movement?|
-|Catriona Scrivener|[GitHub](https://github.com/catrionascrivener) [OrcID](https://orcid.org/0000-0002-9507-5587)|yes|yes||
+|Catriona Scrivener|[GitHub](https://github.com/catrionascrivener) [OrcID](https://orcid.org/0000-0002-9507-5587)|yes|yes|The role of the right intraparietal sulcus in driving brain-wide focus on task-relevant information (concurrent TMS-fMRI)|
 | Aliya Warden|[GitHub](https://github.com/allymckenzie) [OrcID](https://orcid.org/0000-0001-6989-9091)|yes||Identifying impulsivity problems in Parkinson’s: Corticomotor excitability and muscle bursting dynamics as markers of impaired impulse control|
 |Runhao Lu|[GitHub](https://github.com/rl671) [OrcID](https://orcid.org/0000-0001-5703-076X)|yes|yes||
 |Brian Mathias|[GitHub](https://github.com/brian-mathias) [OrcID](https://orcid.org/0000-0001-7361-1054)|yes|yes|Roles of Visual and Motor Cortices in  Word Recognition|
