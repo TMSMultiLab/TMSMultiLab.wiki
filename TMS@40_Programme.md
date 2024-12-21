@@ -42,5 +42,5 @@ Apart from the days and the start and end times, the below details are likely to
 |Fri|12:30|Lunch|Atrium|
 |Fri|12:45|Poster session 2: (#19-#36)|Atrium|
 |Fri|13:45|Hackathon 7|Various|
-|Fri|14:30|Summaries|Lecture theatre 2|
+|Fri|14:30|Summaries, discussion, what's next..?|Lecture theatre 2|
 |Fri|15:30|END!|Lecture theatre 2|
