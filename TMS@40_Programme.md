@@ -5,9 +5,9 @@ Apart from the days and the start and end times, the below details are likely to
 |---|---|---|---|
 |Weds|Morning|Arrival|Various|
 |Weds|11:00|Reception, IT debugging, setup|Atrium|
-|Weds|13:00|Practical 1 |Lab 222 / TBA  / Atrium|
-|Weds|13:00|Practical 2 |Lab 222 / TBA  / Atrium|
-|Weds|13:00|Practical 3 |Lab 222 / TBA  / Atrium|
+|Weds|13:00|Practical 1 |Lab 222<br>TBA<br>Atrium|
+|Weds|13:00|Practical 2 |Lab 222<br>TBA<br>Atrium|
+|Weds|13:00|Practical 3 |Lab 222<br>TBA<br>Atrium|
 |Weds|16:00|Registration; posters up|Atrium|
 |Weds|16:45|Introduction (NH)|Lecture theatre|
 |Weds|17:00|Keynote 1: Professor Anthony Barker, "TMS - History, Basic Principles, Strengths and Limitations" Chair: TBA|Lecture theatre|
