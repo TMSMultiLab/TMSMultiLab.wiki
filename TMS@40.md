@@ -77,9 +77,9 @@ Apart from the days and the start and end times, the below details are likely to
 |---|---|---|---|
 |Weds|Morning|Arrival|Various|
 |Weds|12:00|Reception, IT debugging, setup|Atrium|
-|Weds|13:00|Practical|Lab 222|
+|Weds|13:00|Practicals: a) Lab 222; b) TBA; c) |Atrium|
 |Weds|16:00|Registration|Atrium|
-|Weds|16:45|Introduction|Lecture theatre|
+|Weds|16:45|Introduction (NH)|Lecture theatre|
 |Weds|17:00|Keynote 1: Professor Anthony Barker, "TMS - History, Basic Principles, Strengths and Limitations"|Lecture theatre|
 |Weds|17:40|Response 1: [TBA] |Lecture theatre|
 |Weds|18:00|Drinks reception|Atrium|
