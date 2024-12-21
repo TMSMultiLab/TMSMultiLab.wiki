@@ -25,23 +25,23 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 |Nico Biagi|[GitHub](https://github.com/NicoBiagi) [OrcID](https://orcid.org/0000-0002-7119-0767)|yes|yes|Exploring Spatial Separation Perception: The Role of the Superior Parietal Lobule and Frontal Eye Field through TMS|
 |Arran Reader|[GitHub](https://github.com/ArranReader) [OrcID](https://orcid.org/0000-0002-0273-6367)|yes||Can the discomfort associated with TMS over the ventral premotor cortex explain effects on digit movement?|
 |Catriona Scrivener|[GitHub](https://github.com/catrionascrivener) [OrcID](https://orcid.org/0000-0002-9507-5587)|yes|yes||
-| Aliya Warden|[GitHub](https://github.com/allymckenzie) [OrcID](https://orcid.org/0000-0001-6989-9091)|yes||Identifying impulsivity problems in Parkinson’s: Corticomotor excitability and muscle bursting dynamics as markers of impaired impulse control
+| Aliya Warden|[GitHub](https://github.com/allymckenzie) [OrcID](https://orcid.org/0000-0001-6989-9091)|yes||Identifying impulsivity problems in Parkinson’s: Corticomotor excitability and muscle bursting dynamics as markers of impaired impulse control|
 |Runhao Lu|[GitHub](https://github.com/rl671) [OrcID](https://orcid.org/0000-0001-5703-076X)|yes|yes||
 |Brian Mathias|[GitHub](https://github.com/brian-mathias) [OrcID](https://orcid.org/0000-0001-7361-1054)|yes|yes|Roles of Visual and Motor Cortices in  Word Recognition|
 |Poly Frangou|[GitHub](https://github.com/PolyFrangou) [OrcID](https://orcid.org/0000-0003-3524-0306)|yes|yes|Using TMS and PNS to probe cortical excitability changes following drug administration|
 |Friederike Breuer|[Github](https://github.com/F-Breuer) [OrcID](https://orcid.org/0000-0002-3020-6590)|yes||Characterising corticospinal excitability and intracortical inhibition across sleep spindle-phases with real-time EEG-triggered TMS||
-|John A. Allen|[GitHub](https://github.com/jacanterbury) [OrcID](https://oricid.org/0000-0002-2574-3025)|yes|yes|||
+|John A. Allen|[GitHub](https://github.com/jacanterbury) [OrcID](https://oricid.org/0000-0002-2574-3025)|yes|yes||
 |Isabelle Woods Rogan|[GitHub](https://github.com/ITWR-CBU)|||Harmonising Brain Rhythms: control conditions for rhythmic TMS entrainment||
-|Mengyan Zhu|[Github](https://github.com/VerbenaLilith) [OrcID](https://orcid.org/0000-0002-0270-0014)|yes|yes|||
+|Mengyan Zhu|[Github](https://github.com/VerbenaLilith) [OrcID](https://orcid.org/0000-0002-0270-0014)|yes|yes||
 |Jade Jackson|[GitHub](https://github.com/jbusejackson) [OrcID](https://orcid.org/0000-0002-9066-2627)|yes|yes|Causal dynamics of task-relevant rule and stimulus processing in prefrontal cortex|
-|Kat Gialopsou|[GitHub](https://github.com/KaterinaGial) [OrcID](https://orcid.org/0000-0002-6236-6038) |yes|yes|||
-|Aneta Dvorakova|[GitHub](https://github.com/AnetaDL)|yes|yes|||
-|Cassandra Lowe|[GitHub](https://github.com/cassandralowe) [OrcID](https://orcid.org/0000-0003-3830-5283)|yes|yes|||
-|Elizabeth Michael|[GitHub](https://github.com/emichael15) [OrcID](https://orcid.org/0000-0003-3732-0799)|yes|yes||Concurrent TMS-fMRI to validate use of e-field models in selecting individualised stimulation intensity|
-|Jessica Pepper|[Github](https://github.com/jesspep99)|yes||Entraining alpha oscillations to facilitate auditory working memory: A TMS-EEG study||
-|Michael Threlfall|[GitHub](https://github.com/MPTHRELFALL) [OrcID](https://orcid.org/0009-0004-8482-234X)|yes|yes|||
-|Alekhya Mandali|[GitHub](https://github.com/alekhyamandali) [OrcID](https://orcid.org/0000-0001-9206-7613)|yes||Modulating uncertainty based decision making by targeting right-ventrolateral prefrontal cortex||
-|Yi Hao|[GitHub](https://github.com/haoyi92) [OrcID](https://orcid.org/0009-0009-7581-6913)|yes|yes|
+|Kat Gialopsou|[GitHub](https://github.com/KaterinaGial) [OrcID](https://orcid.org/0000-0002-6236-6038) |yes|yes||
+|Aneta Dvorakova|[GitHub](https://github.com/AnetaDL)|yes|yes||
+|Cassandra Lowe|[GitHub](https://github.com/cassandralowe) [OrcID](https://orcid.org/0000-0003-3830-5283)|yes|yes||
+|Elizabeth Michael|[GitHub](https://github.com/emichael15) [OrcID](https://orcid.org/0000-0003-3732-0799)|yes|yes|Concurrent TMS-fMRI to validate use of e-field models in selecting individualised stimulation intensity|
+|Jessica Pepper|[Github](https://github.com/jesspep99)|yes||Entraining alpha oscillations to facilitate auditory working memory: A TMS-EEG study|
+|Michael Threlfall|[GitHub](https://github.com/MPTHRELFALL) [OrcID](https://orcid.org/0009-0004-8482-234X)|yes|yes||
+|Alekhya Mandali|[GitHub](https://github.com/alekhyamandali) [OrcID](https://orcid.org/0000-0001-9206-7613)|yes||Modulating uncertainty based decision making by targeting right-ventrolateral prefrontal cortex|
+|Yi Hao|[GitHub](https://github.com/haoyi92) [OrcID](https://orcid.org/0009-0009-7581-6913)|yes|yes||
 |||||||
 |||||||
 |||||||
