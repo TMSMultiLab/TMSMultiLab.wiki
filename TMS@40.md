@@ -70,52 +70,6 @@ We have adopted the code of conduct used by the [UK Sensorimotor24](https://www.
 ## Venues
 A map of the workshop venues (Lecture theatre, Atrium, Hackathon spaces, Laboratory) will appear here when confirmed.
 
-## Draft programme
-Apart from the days and the start and end times, the below details are likely to change, so please refresh your browser and only rely on the latest version here:
-
-|Day|Time|Activity|Location|
-|---|---|---|---|
-|Weds|Morning|Arrival|Various|
-|Weds|11:00|Reception, IT debugging, setup|Atrium|
-|Weds|13:00|Practical 1 |Lab 222 / TBA  / Atrium|
-|Weds|13:00|Practical 2 |Lab 222 / TBA  / Atrium|
-|Weds|13:00|Practical 3 |Lab 222 / TBA  / Atrium|
-|Weds|16:00|Registration|Atrium|
-|Weds|16:45|Introduction (NH)|Lecture theatre|
-|Weds|17:00|Keynote 1: Professor Anthony Barker, "TMS - History, Basic Principles, Strengths and Limitations"|Lecture theatre|
-|Weds|17:45|Response 1: [TBA] |Lecture theatre|
-|Weds|18:30|Drinks reception|Atrium|
-|Weds|19:30|Social event|Off-site|
-|---|---|---|---|
-|Thur|09:00|Keynote 2: [Dr Marta Bortoletto](https://orcid.org/0000-0002-8489-8043), "T4TE: A collaborative effort for understanding Validity and Robustness of TMS-EEG measures"|Lecture theatre|
-|Thur|09:45|Response 2: [TBA] |Lecture theatre 2|
-|Thur|10:30|Introduction: Reaching consensus|Lecture theatre 2|
-|Thur|10:45|Hackathon 1|Various|
-|Thur|11:30|Break|Atrium|
-|Thur|11:45|Hackathon 2|Various|
-|Thur|12:30|Lunch|Atrium|
-|Thur|13:00|Poster Session 1 (#1-#18)|Atrium|
-|Thur|14:00|Hackathon 3|Various|
-|Thur|14:45|Break|Atrium|
-|Thur|15:00|Hackathon 4|Various|
-|Thur|15:45|Summaries, discussion, voting!|Lecture theatre 2|
-|Thur|17:00|Keynote 3: [Professor Gesa Hartwigsen](https://orcid.org/0000-0002-8084-1330), "Inferring Causality from Non-Invasive Brain Stimulation: Promises, Pitfalls, and Potential Solutions"|Lecture theatre 2|
-|Thur|17:45|Response 3: [TBA] |Lecture theatre 2|
-|Thur|18:30|Drinks reception|Atrium|
-|Thur|19:30|Social event|Off-site|
-|---|---|---|---|
-|Fri|09:00|Keynote 4: [Dr Charlotte Pennington](https://orcid.org/0000-0002-5259-642X) "The expert in anything was once a beginner: Open Science in TMS research"|Lecture theatre 2|
-|Fri|09:40|Response 4: [TBA] |Lecture theatre 2|
-|Fri|10:00|Introduction: Writing the paper|Lecture theatre 2|
-|Fri|10:10|Hackathon 4|Various|
-|Fri|11:00|Break|Atrium|
-|Fri|11:10|Hackathon 5|Various|
-|Fri|12:00|Summaries|Lecture theatre 2|
-|Fri|12:30|Lunch|Atrium|
-|Fri|13:30|Hackathon 6|Various|
-|Fri|14:20|Summaries|Lecture theatre 2|
-|Fri|14:50|END!|Lecture theatre 2|
-
 ## Location & travel
 The University of Birmingham has its own train station - [University](https://www.westmidlandsrailway.co.uk/stations/university-birmingham). Birmingham also has [buses](https://nxbus.co.uk/west-midlands) - numbers [X21](https://nxbus.co.uk/west-midlands/services-timetables/x21-birmingham-bartley-green), [X22](https://nxbus.co.uk/west-midlands/services-timetables/x22-birmingham-bartley-green) and [48](https://nxbus.co.uk/west-midlands/services-timetables/48-west-bromwich-qe-hospital) stop at University station. The workshop venue is a five-minute walk from the station at the [School of Sport, Exercise & Rehabilitation Sciences](https://www.birmingham.ac.uk/schools/sport-exercise) [address](https://www.birmingham.ac.uk/schools/sport-exercise/contact) Building Y14 on [this map](https://www.birmingham.ac.uk/documents/university/edgbaston-map-yellow-zone.pdf); [OpenStreetMap](https://www.openstreetmap.org/way/40545599); [GoogleMap](https://maps.app.goo.gl/oS1zYtFMZxey3C4g9).
 
