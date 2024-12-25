@@ -5,7 +5,7 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 3. If you've been allocated a poster, add the title here - you can edit it any time
 4. If you wish to attend the practical sessions (13-16h on Day 1, ~40mins each of: a) BEST toolbox, b) HandLab c) MagVenture) - there are ~24 spaces
 
-|Name|IDs|Meetings / Practical|Groups<br>Day 1/Day 2|Poster**|
+|Name|IDs|Meetings / Practicals|Groups<br>Day 1/Day 2|Poster**|
 |-|-|-|-|-|
 |Umair Hassan|[GitHub](https://github.com/umair-hassan) [OrcID](https://orcid.org/0000-0001-8245-0061)|yes/yes||The BEST toolbox |
 |Caitlin Smith|[GitHub](https://github.com/ppzcs2) [OrcID](https://orcid.org/0000-0002-2189-3288)|yes/-||Phase-locked TBS on cortical excitability (tbc)|
