@@ -29,7 +29,7 @@ Apart from the days and the start and end times, the below details are likely to
 |Thur|14:45|Break|Atrium|
 |Thur|15:00|Hackathon 4|Various|
 |Thur|15:45|Poster swap|Atrium|
-|Thur|16:00|Summaries, discussion, voting!|LT2|
+|Thur|16:00|Summaries, discussion, voting! Chair: TBA|LT2|
 |Thur|17:00|Keynote 3: [Professor Gesa Hartwigsen](https://orcid.org/0000-0002-8084-1330), "Inferring Causality from Non-Invasive Brain Stimulation: Promises, Pitfalls, and Potential Solutions" Chair: TBA|LT2|
 |Thur|17:45|Response 3: TBA |LT2|
 |Thur|18:30|Drinks reception|Atrium|
@@ -44,5 +44,5 @@ Apart from the days and the start and end times, the below details are likely to
 |Fri|12:30|Lunch|Atrium|
 |Fri|12:45|Poster session 2: (#19-#36)|Atrium|
 |Fri|13:45|Hackathon 7|Various|
-|Fri|14:30|Summaries, discussion, what's next..?|LT2|
+|Fri|14:30|Summaries, discussion, what's next..? Chair: TBA|LT2|
 |Fri|15:30|END!|LT2|
