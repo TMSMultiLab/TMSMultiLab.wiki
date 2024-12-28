@@ -14,7 +14,7 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 |Maryam Hussain|[GitHub](https://github.com/maryamhussain31) [OrcID](https://orcid.org/0000-0001-5547-9889)|yes/yes|||
 |Nick Davis|[GitHub](https://github.com/nickjdavis) [OrcID](https://orcid.org/0000-0001-7630-2097)|yes/-|||TMS meta-analysis|
 |N.Valentina Di Chiaro|[GitHub](https://github.com/nvdichiaro) [OrcID](https://orcid.org/0000-0002-6204-5680)|yes/yes||Role of SMA in the preparation of chosen and unchosen responses using spTMS|
-|Joshua Pearson|[GitHub](https://github.com/Josh-Pearson189) [OrcID](https://orcid.org/0009-0009-9862-5597)||||
+|Joshua Pearson|[GitHub](https://github.com/Josh-Pearson189) [OrcID](https://orcid.org/0009-0009-9862-5597)|||Utilising TMS-EEG and neurocognitive measures to predict antipsychotic treatment response in schizophrenia|
 |Jemma Sedgmond|[GitHub](https://github.com/jemma-sedgmond) [OrcID](https://orcid.org/0009-0001-1623-1511)|yes/yes|||
 |Jennifer Ashton|[GitHub](https://github.com/jea506) [OrcID](https://orcid.org/0009-0006-3949-4652)|yes/yes|||
 |Justin W Andrushko|[GitHub](https://github.com/jandrushko) [OrcID](https://orcid.org/0000-0003-2258-1689)|yes/yes|||
