@@ -63,7 +63,7 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 ## keynote speakers
 |Name|IDs|Institution|Meetings?*|Practical?|Presentation|
 |-|-|-|-|-|-|
-|Anthony Barker||<img src="https://www.ricsrecruit.com/getasset/10614ac6-81a2-4767-9ac3-a60837a00bb8" height=50px alt="University of Sheffield">|||TMS - History, Basic Principles, Strengths and Limitations|
+|Anthony Barker||<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoSheffield.png" height=50px alt="University of Sheffield">|||TMS - History, Basic Principles, Strengths and Limitations|
 |Marta Bortoletto|[OrcID](https://orcid.org/0000-0002-8489-8043)|[<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/IRCCS.png" height=50px alt="IRCCS">](https://www.cognitiveneuroscience.it) IRCCS|||T4TE: A collaborative effort for understanding Validity and Robustness of TMS-EEG measures|
 |Gesa Hartwigsen|[OrcID](https://orcid.org/0000-0002-8084-1330)|[<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/MaxPlanck.png" height=50px alt="Max Planck Institute for Human Cognitive and Brain Sciences">](https://www.cbs.mpg.de/2038497/hartwigsen)|||Inferring Causality from Non-Invasive Brain Stimulation: Promises, Pitfalls, and Potential Solutions|
 |Charlotte Pennington|[OrcID](https://orcid.org/0000-0002-5259-642X)|[<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/AstonU.png" height=50px alt="Aston University">](https://research.aston.ac.uk/en/persons/charlotte-rebecca-pennington)|||The expert in anything was once a beginner: Open Science in TMS research|
