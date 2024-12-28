@@ -5,7 +5,7 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 3. If you wish to attend the monthly meetings (last Friday, 14h GMT)  / practical sessions [13-16h on Day 1, ~45mins each of: a) BEST toolbox, b) HandLab sensory/motor c) MagVenture]
 4. If you've been allocated a poster, add the title here - you can edit it any time
 
-|Name|IDs|Institution|Meetings* / Practicals|Groups<br>Day 1/Day 2|Poster**|
+|Name|IDs|Institution|Meetings* / Practicals|Groups<br>Day1/Day2|Poster**|
 |-|-|-|-|-|-|
 |Umair Hassan|[GitHub](https://github.com/umair-hassan) [OrcID](https://orcid.org/0000-0001-8245-0061)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/StanfordU.png" height=50px alt="Stanford University">|yes/yes||The BEST toolbox |
 |Caitlin Smith|[GitHub](https://github.com/ppzcs2) [OrcID](https://orcid.org/0000-0002-2189-3288)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoNottingham.png" height=50px alt="University of Nottingham">|yes/-||Phase-locked TBS on cortical excitability (TBC)|
@@ -64,20 +64,20 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 TBC: To be confirmed (all titles are provisional)
 
 ## keynote speakers
-|Name|IDs|Institution|Meetings* / Practical?|Presentation|
-|-|-|-|-|-|
-|Anthony Barker||<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoSheffield.png" height=50px alt="University of Sheffield">||TMS - History, Basic Principles, Strengths and Limitations|
-|Marta Bortoletto|[OrcID](https://orcid.org/0000-0002-8489-8043)|[<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/IRCCS.png" height=50px alt="IRCCS">](https://www.cognitiveneuroscience.it) IRCCS||T4TE: A collaborative effort for understanding Validity and Robustness of TMS-EEG measures|
-|Gesa Hartwigsen|[OrcID](https://orcid.org/0000-0002-8084-1330)|[<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/MaxPlanck.png" height=50px alt="Max Planck Institute for Human Cognitive and Brain Sciences">](https://www.cbs.mpg.de/2038497/hartwigsen)||Inferring Causality from Non-Invasive Brain Stimulation: Promises, Pitfalls, and Potential Solutions|
-|Charlotte Pennington|[OrcID](https://orcid.org/0000-0002-5259-642X)|[<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/AstonU.png" height=50px alt="Aston University">](https://research.aston.ac.uk/en/persons/charlotte-rebecca-pennington)||The expert in anything was once a beginner: Open Science in TMS research|
+|Name|IDs|Institution|Meetings* / Practical?|Groups<br>Day1/Day2|Presentation|
+|-|-|-|-|-|-|
+|Anthony Barker||<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoSheffield.png" height=50px alt="University of Sheffield">|||TMS - History, Basic Principles, Strengths and Limitations|
+|Marta Bortoletto|[OrcID](https://orcid.org/0000-0002-8489-8043)|[<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/IRCCS.png" height=50px alt="IRCCS">](https://www.cognitiveneuroscience.it) IRCCS|||T4TE: A collaborative effort for understanding Validity and Robustness of TMS-EEG measures|
+|Gesa Hartwigsen|[OrcID](https://orcid.org/0000-0002-8084-1330)|[<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/MaxPlanck.png" height=50px alt="Max Planck Institute for Human Cognitive and Brain Sciences">](https://www.cbs.mpg.de/2038497/hartwigsen)|||Inferring Causality from Non-Invasive Brain Stimulation: Promises, Pitfalls, and Potential Solutions|
+|Charlotte Pennington|[OrcID](https://orcid.org/0000-0002-5259-642X)|[<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/AstonU.png" height=50px alt="Aston University">](https://research.aston.ac.uk/en/persons/charlotte-rebecca-pennington)|||The expert in anything was once a beginner: Open Science in TMS research|
 
 ## organisers
-|Name|IDs|Institution|Meetings* / Practical?|Poster**|
-|-|-|-|-|-|
-|Nick Holmes|[GitHub](https://github.com/TheHandLab) [OrcID](https://orcid.org/0000-0001-9268-4179)|[<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoBirmingham.png" height=50px alt="University of Birmingham">](https://www.birmingham.ac.uk/staff/profiles/sportex/holmes-nick)|yes/yes|Short-latency afferent inhibition (SAI) is (probably) spinal|
-|Kat Dyke|[GitHub](https://github.com/katdyke) [OrcID](https://orcid.org/0000-0002-2154-6200)|[<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoNottingham.png" height=50px alt="University of Nottingham">](https://www.nottingham.ac.uk/Psychology/people/katherine.dyke)|||
-|Luigi Tamè|[GitHub](https://github.com/LTKent) [OrcID](https://orcid.org/0000-0002-9172-2281)|[<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoKent.png" height=50px alt="University of Kent">](https://www.kent.ac.uk/psychology/people/1589/tam%C3%A8-luigi)|||
-|Helen Nuttall|[GitHub](https://github.com/henuttall) [OrcID](https://orcid.org/0000-0001-8497-5603)|[<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/LancasterU.png" height=50px alt="Lancaster University">](https://www.lancaster.ac.uk/psychology/about-us/people/helen-nuttall)|||
-|Ken Valyear|[OrcID](https://orcid.org/0000-0002-9513-8445)|[<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/BangorU.png" height=50px alt="Bangor University">](https://www.bangor.ac.uk/staff/spss/ken-valyear-106266/en)|||
-|Mimma Veniero|[GitHub](https://github.com/MimmaV) [OrcID](https://orcid.org/0000-0001-8235-7270)|[<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoNottingham.png" height=50px alt="Nottingham University">](https://www.nottingham.ac.uk/psychology/people/domenica.veniero)|||
-|Craig McAllister| [OrcID](https://orcid.org/0000-0002-2972-039X)|[<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoBirmingham.png" height=50px alt="University of Birmingham">](https://www.birmingham.ac.uk/staff/profiles/sportex/mcallister-craig)|||
+|Name|IDs|Institution|Meetings* / Practical?|Groups<br>Day1/Day2|Poster**|
+|-|-|-|-|-|-|
+|Nick Holmes|[GitHub](https://github.com/TheHandLab) [OrcID](https://orcid.org/0000-0001-9268-4179)|[<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoBirmingham.png" height=50px alt="University of Birmingham">](https://www.birmingham.ac.uk/staff/profiles/sportex/holmes-nick)|yes/yes||Short-latency afferent inhibition (SAI) is (probably) spinal|
+|Kat Dyke|[GitHub](https://github.com/katdyke) [OrcID](https://orcid.org/0000-0002-2154-6200)|[<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoNottingham.png" height=50px alt="University of Nottingham">](https://www.nottingham.ac.uk/Psychology/people/katherine.dyke)||||
+|Luigi Tamè|[GitHub](https://github.com/LTKent) [OrcID](https://orcid.org/0000-0002-9172-2281)|[<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoKent.png" height=50px alt="University of Kent">](https://www.kent.ac.uk/psychology/people/1589/tam%C3%A8-luigi)||||
+|Helen Nuttall|[GitHub](https://github.com/henuttall) [OrcID](https://orcid.org/0000-0001-8497-5603)|[<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/LancasterU.png" height=50px alt="Lancaster University">](https://www.lancaster.ac.uk/psychology/about-us/people/helen-nuttall)||||
+|Ken Valyear|[OrcID](https://orcid.org/0000-0002-9513-8445)|[<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/BangorU.png" height=50px alt="Bangor University">](https://www.bangor.ac.uk/staff/spss/ken-valyear-106266/en)||||
+|Mimma Veniero|[GitHub](https://github.com/MimmaV) [OrcID](https://orcid.org/0000-0001-8235-7270)|[<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoNottingham.png" height=50px alt="Nottingham University">](https://www.nottingham.ac.uk/psychology/people/domenica.veniero)||||
+|Craig McAllister| [OrcID](https://orcid.org/0000-0002-2972-039X)|[<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoBirmingham.png" height=50px alt="University of Birmingham">](https://www.birmingham.ac.uk/staff/profiles/sportex/mcallister-craig)||||
