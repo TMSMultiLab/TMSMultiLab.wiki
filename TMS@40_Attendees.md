@@ -43,6 +43,7 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 |Alekhya Mandali|[GitHub](https://github.com/alekhyamandali) [OrcID](https://orcid.org/0000-0001-9206-7613)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoSheffield.png" height=50px alt="University of Sheffield">|yes/-||Modulating uncertainty based decision making by targeting right-ventrolateral prefrontal cortex|
 |Yi Hao|[GitHub](https://github.com/haoyi92) [OrcID](https://orcid.org/0009-0009-7581-6913)||yes/yes|||
 |Louisa Gwynne|[GitHub](https://github.com/LouisaG98)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoKent.png" height=50px alt="University of Kent">|yes/yes||Understanding the neural processes of pain and touch with TMS.|
+|Anna-Lisa Schuler|[GitHub](https://github.com/anna-lisa-vibes) [OrcID](https://orcid.org/0000-0003-0959-280X)||yes/-||tba|
 ||||||||
 ||||||||
 ||||||||
