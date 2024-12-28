@@ -5,56 +5,56 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 3. If you wish to attend the monthly meetings (last Friday, 14h GMT)  / practical sessions [13-16h on Day 1, ~45mins each of: a) BEST toolbox, b) HandLab sensory/motor c) MagVenture]
 4. If you've been allocated a poster, add the title here - you can edit it any time
 
-|Name|IDs|Meetings* / Practicals|Groups<br>Day 1/Day 2|Poster**|
-|-|-|-|-|-|
-|Umair Hassan|[GitHub](https://github.com/umair-hassan) [OrcID](https://orcid.org/0000-0001-8245-0061)|yes/yes||The BEST toolbox |
-|Caitlin Smith|[GitHub](https://github.com/ppzcs2) [OrcID](https://orcid.org/0000-0002-2189-3288)|yes/-||Phase-locked TBS on cortical excitability (tbc)|
-|Isabel Farr|[GitHub](https://github.com/isabelfarr) [OrcID](https://orcid.org/0000-0002-7755-8497)|yes/-||M1-M1 interactions using dual coil TMS (tbc?)|
-|Pradeep Dheerendra|[GitHub](https://github.com/pd2) [OrcID](https://orcid.org/0000-0002-1575-154X)|yes/yes|||
-|Maryam Hussain|[GitHub](https://github.com/maryamhussain31) [OrcID](https://orcid.org/0000-0001-5547-9889)|yes/yes|||
-|Nick Davis|[GitHub](https://github.com/nickjdavis) [OrcID](https://orcid.org/0000-0001-7630-2097)|yes/-|||TMS meta-analysis|
-|N.Valentina Di Chiaro|[GitHub](https://github.com/nvdichiaro) [OrcID](https://orcid.org/0000-0002-6204-5680)|yes/yes||Role of SMA in the preparation of chosen and unchosen responses using spTMS|
-|Joshua Pearson|[GitHub](https://github.com/Josh-Pearson189) [OrcID](https://orcid.org/0009-0009-9862-5597)|||Utilising TMS-EEG and neurocognitive measures to predict antipsychotic treatment response in schizophrenia|
-|Jemma Sedgmond|[GitHub](https://github.com/jemma-sedgmond) [OrcID](https://orcid.org/0009-0001-1623-1511)|yes/yes|||
-|Jennifer Ashton|[GitHub](https://github.com/jea506) [OrcID](https://orcid.org/0009-0006-3949-4652)|yes/yes|||
-|Justin W Andrushko|[GitHub](https://github.com/jandrushko) [OrcID](https://orcid.org/0000-0003-2258-1689)|yes/yes|||
-|Xiaoxia Yuan|[GitHub](https://github.com/Xiaoxia-Y) [OrcID](https://orcid.org/0009-0005-0317-3913)|yes/yes|||
-|Eddie Wiggins|[GitHub](https://github.com/eddiewiggins)|yes/yes|||
-|GuanYu Seng|[GitHub](https://github.com/GuanYuAriel)|yes/yes|||
-|Hsin-Yuan Chen|[GitHub](https://github.com/ThomasChenChen) [OrcID](https://orcid.org/0000-0002-5361-380X)|yes/yes|||
-|Nico Biagi|[GitHub](https://github.com/NicoBiagi) [OrcID](https://orcid.org/0000-0002-7119-0767)|yes/yes||Exploring Spatial Separation Perception: The Role of the Superior Parietal Lobule and Frontal Eye Field through TMS|
-|Arran Reader|[GitHub](https://github.com/ArranReader) [OrcID](https://orcid.org/0000-0002-0273-6367)|yes/-|||Can the discomfort associated with TMS over the ventral premotor cortex explain effects on digit movement?|
-|Catriona Scrivener|[GitHub](https://github.com/catrionascrivener) [OrcID](https://orcid.org/0000-0002-9507-5587)|yes/yes||The role of the right intraparietal sulcus in driving brain-wide focus on task-relevant information (concurrent TMS-fMRI)|
-| Aliya Warden|[GitHub](https://github.com/allymckenzie) [OrcID](https://orcid.org/0000-0001-6989-9091)|yes/-||Identifying impulsivity problems in Parkinson’s: Corticomotor excitability and muscle bursting dynamics as markers of impaired impulse control|
-|Runhao Lu|[GitHub](https://github.com/rl671) [OrcID](https://orcid.org/0000-0001-5703-076X)|yes/yes|||
-|Brian Mathias|[GitHub](https://github.com/brian-mathias) [OrcID](https://orcid.org/0000-0001-7361-1054)|yes/yes||Roles of Visual and Motor Cortices in  Word Recognition|
-|Poly Frangou|[GitHub](https://github.com/PolyFrangou) [OrcID](https://orcid.org/0000-0003-3524-0306)|yes/yes||Using TMS and PNS to probe cortical excitability changes following drug administration|
-|Friederike Breuer|[Github](https://github.com/F-Breuer) [OrcID](https://orcid.org/0000-0002-3020-6590)|yes/-||Characterising corticospinal excitability and intracortical inhibition across sleep spindle-phases with real-time EEG-triggered TMS||
-|John A. Allen|[GitHub](https://github.com/jacanterbury) [OrcID](https://oricid.org/0000-0002-2574-3025)|yes/yes|||
+|Name|IDs|Institution|Meetings* / Practicals|Groups<br>Day 1/Day 2|Poster**|
+|-|-|-|-|-|-|
+|Umair Hassan|[GitHub](https://github.com/umair-hassan) [OrcID](https://orcid.org/0000-0001-8245-0061)||yes/yes||The BEST toolbox |
+|Caitlin Smith|[GitHub](https://github.com/ppzcs2) [OrcID](https://orcid.org/0000-0002-2189-3288)||yes/-||Phase-locked TBS on cortical excitability (tbc)|
+|Isabel Farr|[GitHub](https://github.com/isabelfarr) [OrcID](https://orcid.org/0000-0002-7755-8497)||yes/-||M1-M1 interactions using dual coil TMS (tbc?)|
+|Pradeep Dheerendra|[GitHub](https://github.com/pd2) [OrcID](https://orcid.org/0000-0002-1575-154X)||yes/yes|||
+|Maryam Hussain|[GitHub](https://github.com/maryamhussain31) [OrcID](https://orcid.org/0000-0001-5547-9889)||yes/yes|||
+|Nick Davis|[GitHub](https://github.com/nickjdavis) [OrcID](https://orcid.org/0000-0001-7630-2097)||yes/-|||TMS meta-analysis|
+|N.Valentina Di Chiaro|[GitHub](https://github.com/nvdichiaro) [OrcID](https://orcid.org/0000-0002-6204-5680)||yes/yes||Role of SMA in the preparation of chosen and unchosen responses using spTMS|
+|Joshua Pearson|[GitHub](https://github.com/Josh-Pearson189) [OrcID](https://orcid.org/0009-0009-9862-5597)||||Utilising TMS-EEG and neurocognitive measures to predict antipsychotic treatment response in schizophrenia|
+|Jemma Sedgmond|[GitHub](https://github.com/jemma-sedgmond) [OrcID](https://orcid.org/0009-0001-1623-1511)||yes/yes|||
+|Jennifer Ashton|[GitHub](https://github.com/jea506) [OrcID](https://orcid.org/0009-0006-3949-4652)||yes/yes|||
+|Justin W Andrushko|[GitHub](https://github.com/jandrushko) [OrcID](https://orcid.org/0000-0003-2258-1689)||yes/yes|||
+|Xiaoxia Yuan|[GitHub](https://github.com/Xiaoxia-Y) [OrcID](https://orcid.org/0009-0005-0317-3913)||yes/yes|||
+|Eddie Wiggins|[GitHub](https://github.com/eddiewiggins)||yes/yes|||
+|GuanYu Seng|[GitHub](https://github.com/GuanYuAriel)||yes/yes|||
+|Hsin-Yuan Chen|[GitHub](https://github.com/ThomasChenChen) [OrcID](https://orcid.org/0000-0002-5361-380X)||yes/yes|||
+|Nico Biagi|[GitHub](https://github.com/NicoBiagi) [OrcID](https://orcid.org/0000-0002-7119-0767)||yes/yes||Exploring Spatial Separation Perception: The Role of the Superior Parietal Lobule and Frontal Eye Field through TMS|
+|Arran Reader|[GitHub](https://github.com/ArranReader) [OrcID](https://orcid.org/0000-0002-0273-6367)||yes/-|||Can the discomfort associated with TMS over the ventral premotor cortex explain effects on digit movement?|
+|Catriona Scrivener|[GitHub](https://github.com/catrionascrivener) [OrcID](https://orcid.org/0000-0002-9507-5587)||yes/yes||The role of the right intraparietal sulcus in driving brain-wide focus on task-relevant information (concurrent TMS-fMRI)|
+|Aliya Warden|[GitHub](https://github.com/allymckenzie) [OrcID](https://orcid.org/0000-0001-6989-9091)||yes/-||Identifying impulsivity problems in Parkinson’s: Corticomotor excitability and muscle bursting dynamics as markers of impaired impulse control|
+|Runhao Lu|[GitHub](https://github.com/rl671) [OrcID](https://orcid.org/0000-0001-5703-076X)||yes/yes|||
+|Brian Mathias|[GitHub](https://github.com/brian-mathias) [OrcID](https://orcid.org/0000-0001-7361-1054)||yes/yes||Roles of Visual and Motor Cortices in  Word Recognition|
+|Poly Frangou|[GitHub](https://github.com/PolyFrangou) [OrcID](https://orcid.org/0000-0003-3524-0306)||yes/yes||Using TMS and PNS to probe cortical excitability changes following drug administration|
+|Friederike Breuer|[Github](https://github.com/F-Breuer) [OrcID](https://orcid.org/0000-0002-3020-6590)||yes/-||Characterising corticospinal excitability and intracortical inhibition across sleep spindle-phases with real-time EEG-triggered TMS||
+|John A. Allen|[GitHub](https://github.com/jacanterbury) [OrcID](https://oricid.org/0000-0002-2574-3025)||yes/yes|||
 |Isabelle Woods Rogan|[GitHub](https://github.com/ITWR-CBU)|||Harmonising Brain Rhythms: control conditions for rhythmic TMS entrainment||
-|Mengyan Zhu|[Github](https://github.com/VerbenaLilith) [OrcID](https://orcid.org/0000-0002-0270-0014)|yes/yes|||
-|Jade Jackson|[GitHub](https://github.com/jbusejackson) [OrcID](https://orcid.org/0000-0002-9066-2627)|yes/yes||Causal dynamics of task-relevant rule and stimulus processing in prefrontal cortex|
-|Kat Gialopsou|[GitHub](https://github.com/KaterinaGial) [OrcID](https://orcid.org/0000-0002-6236-6038) |yes/yes|||
-|Aneta Dvorakova|[GitHub](https://github.com/AnetaDL)|yes/yes|||
-|Cassandra Lowe|[GitHub](https://github.com/cassandralowe) [OrcID](https://orcid.org/0000-0003-3830-5283)|yes/yes|||
-|Elizabeth Michael|[GitHub](https://github.com/emichael15) [OrcID](https://orcid.org/0000-0003-3732-0799)|yes/yes||Concurrent TMS-fMRI to validate use of e-field models in selecting individualised stimulation intensity|
-|Jessica Pepper|[Github](https://github.com/jesspep99)|yes/-||Entraining alpha oscillations to facilitate auditory working memory: A TMS-EEG study|
-|Michael Threlfall|[GitHub](https://github.com/MPTHRELFALL) [OrcID](https://orcid.org/0009-0004-8482-234X)|yes/yes|||
-|Alekhya Mandali|[GitHub](https://github.com/alekhyamandali) [OrcID](https://orcid.org/0000-0001-9206-7613)|yes/-||Modulating uncertainty based decision making by targeting right-ventrolateral prefrontal cortex|
-|Yi Hao|[GitHub](https://github.com/haoyi92) [OrcID](https://orcid.org/0009-0009-7581-6913)|yes/yes|||
-|Louisa Gwynne|[GitHub](https://github.com/LouisaG98)|yes/yes||Understanding the neural processes of pain and touch with TMS.|
-|||||||
-|||||||
-|||||||
-|||||||
-|||||||
-|||||||
-|||||||
-|||||||
-|||||||
-|||||||
-|||||||
-|||||||
+|Mengyan Zhu|[Github](https://github.com/VerbenaLilith) [OrcID](https://orcid.org/0000-0002-0270-0014)||yes/yes|||
+|Jade Jackson|[GitHub](https://github.com/jbusejackson) [OrcID](https://orcid.org/0000-0002-9066-2627)||yes/yes||Causal dynamics of task-relevant rule and stimulus processing in prefrontal cortex|
+|Kat Gialopsou|[GitHub](https://github.com/KaterinaGial) [OrcID](https://orcid.org/0000-0002-6236-6038)||yes/yes|||
+|Aneta Dvorakova|[GitHub](https://github.com/AnetaDL)||yes/yes|||
+|Cassandra Lowe|[GitHub](https://github.com/cassandralowe) [OrcID](https://orcid.org/0000-0003-3830-5283)||yes/yes|||
+|Elizabeth Michael|[GitHub](https://github.com/emichael15) [OrcID](https://orcid.org/0000-0003-3732-0799)||yes/yes||Concurrent TMS-fMRI to validate use of e-field models in selecting individualised stimulation intensity|
+|Jessica Pepper|[Github](https://github.com/jesspep99)||yes/-||Entraining alpha oscillations to facilitate auditory working memory: A TMS-EEG study|
+|Michael Threlfall|[GitHub](https://github.com/MPTHRELFALL) [OrcID](https://orcid.org/0009-0004-8482-234X)||yes/yes|||
+|Alekhya Mandali|[GitHub](https://github.com/alekhyamandali) [OrcID](https://orcid.org/0000-0001-9206-7613)||yes/-||Modulating uncertainty based decision making by targeting right-ventrolateral prefrontal cortex|
+|Yi Hao|[GitHub](https://github.com/haoyi92) [OrcID](https://orcid.org/0009-0009-7581-6913)||yes/yes|||
+|Louisa Gwynne|[GitHub](https://github.com/LouisaG98)||yes/yes||Understanding the neural processes of pain and touch with TMS.|
+||||||||
+||||||||
+||||||||
+||||||||
+||||||||
+||||||||
+||||||||
+||||||||
+||||||||
+||||||||
+||||||||
+||||||||
 
 \* please add 'yes' if you wish to be added to the [monthly meeting](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings) mailing list
 
