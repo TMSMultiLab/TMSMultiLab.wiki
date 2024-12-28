@@ -1,8 +1,8 @@
 Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40) will need to edit these github pages. When your place at TMS@40 is offered, please confirm your attendance by:
 
 1. Making your membership of TMSMultiLab public (https://github.com/orgs/TMSMultiLab/people)
-2. Adding your name, github username, and ORCID (if you have one) here:
-3. If you wish to attend the monthly meetings (last Friday, 14h GMT)  / practical sessions (13-16h on Day 1, ~45mins each of: a) BEST toolbox, b) HandLab sensory/motor c) MagVenture) - there are ~24 spaces
+2. Adding your name, github username, and ORCID (if you have one) to the table below
+3. If you wish to attend the monthly meetings (last Friday, 14h GMT)  / practical sessions [13-16h on Day 1, ~45mins each of: a) BEST toolbox, b) HandLab sensory/motor c) MagVenture]
 4. If you've been allocated a poster, add the title here - you can edit it any time
 
 |Name|IDs|Meetings* / Practicals|Groups<br>Day 1/Day 2|Poster**|
@@ -43,6 +43,7 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 |Alekhya Mandali|[GitHub](https://github.com/alekhyamandali) [OrcID](https://orcid.org/0000-0001-9206-7613)|yes/-||Modulating uncertainty based decision making by targeting right-ventrolateral prefrontal cortex|
 |Yi Hao|[GitHub](https://github.com/haoyi92) [OrcID](https://orcid.org/0009-0009-7581-6913)|yes/yes|||
 |Louisa Gwynne|[GitHub](https://github.com/LouisaG98)|yes/yes||Understanding the neural processes of pain and touch with TMS.|
+|||||||
 |||||||
 |||||||
 |||||||
