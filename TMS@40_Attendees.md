@@ -8,8 +8,8 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 |Name|IDs|Institution|Meetings* / Practicals|Groups<br>Day 1/Day 2|Poster**|
 |-|-|-|-|-|-|
 |Umair Hassan|[GitHub](https://github.com/umair-hassan) [OrcID](https://orcid.org/0000-0001-8245-0061)||yes/yes||The BEST toolbox |
-|Caitlin Smith|[GitHub](https://github.com/ppzcs2) [OrcID](https://orcid.org/0000-0002-2189-3288)||yes/-||Phase-locked TBS on cortical excitability (tbc)|
-|Isabel Farr|[GitHub](https://github.com/isabelfarr) [OrcID](https://orcid.org/0000-0002-7755-8497)||yes/-||M1-M1 interactions using dual coil TMS (tbc?)|
+|Caitlin Smith|[GitHub](https://github.com/ppzcs2) [OrcID](https://orcid.org/0000-0002-2189-3288)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoNottingham.png" height=50px alt="University of Nottingham">|yes/-||Phase-locked TBS on cortical excitability (tbc)|
+|Isabel Farr|[GitHub](https://github.com/isabelfarr) [OrcID](https://orcid.org/0000-0002-7755-8497)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoNottingham.png" height=50px alt="University of Nottingham">|yes/-||M1-M1 interactions using dual coil TMS (tbc?)|
 |Pradeep Dheerendra|[GitHub](https://github.com/pd2) [OrcID](https://orcid.org/0000-0002-1575-154X)||yes/yes|||
 |Maryam Hussain|[GitHub](https://github.com/maryamhussain31) [OrcID](https://orcid.org/0000-0001-5547-9889)||yes/yes|||
 |Nick Davis|[GitHub](https://github.com/nickjdavis) [OrcID](https://orcid.org/0000-0001-7630-2097)||yes/-|||TMS meta-analysis|
@@ -34,8 +34,8 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 |Isabelle Woods Rogan|[GitHub](https://github.com/ITWR-CBU)|||Harmonising Brain Rhythms: control conditions for rhythmic TMS entrainment||
 |Mengyan Zhu|[Github](https://github.com/VerbenaLilith) [OrcID](https://orcid.org/0000-0002-0270-0014)||yes/yes|||
 |Jade Jackson|[GitHub](https://github.com/jbusejackson) [OrcID](https://orcid.org/0000-0002-9066-2627)||yes/yes||Causal dynamics of task-relevant rule and stimulus processing in prefrontal cortex|
-|Kat Gialopsou|[GitHub](https://github.com/KaterinaGial) [OrcID](https://orcid.org/0000-0002-6236-6038)||yes/yes|||
-|Aneta Dvorakova|[GitHub](https://github.com/AnetaDL)||yes/yes|||
+|Kat Gialopsou|[GitHub](https://github.com/KaterinaGial) [OrcID](https://orcid.org/0000-0002-6236-6038)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoNottingham.png" height=50px alt="University of Nottingham">|yes/yes|||
+|Aneta Dvorakova|[GitHub](https://github.com/AnetaDL)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoNottingham.png" height=50px alt="University of Nottingham">|yes/yes|||
 |Cassandra Lowe|[GitHub](https://github.com/cassandralowe) [OrcID](https://orcid.org/0000-0003-3830-5283)||yes/yes|||
 |Elizabeth Michael|[GitHub](https://github.com/emichael15) [OrcID](https://orcid.org/0000-0003-3732-0799)||yes/yes||Concurrent TMS-fMRI to validate use of e-field models in selecting individualised stimulation intensity|
 |Jessica Pepper|[Github](https://github.com/jesspep99)||yes/-||Entraining alpha oscillations to facilitate auditory working memory: A TMS-EEG study|
