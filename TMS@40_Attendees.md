@@ -30,7 +30,7 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 |Brian Mathias|[GitHub](https://github.com/brian-mathias) [OrcID](https://orcid.org/0000-0001-7361-1054)||yes/yes||Roles of Visual and Motor Cortices in  Word Recognition|
 |Poly Frangou|[GitHub](https://github.com/PolyFrangou) [OrcID](https://orcid.org/0000-0003-3524-0306)||yes/yes||Using TMS and PNS to probe cortical excitability changes following drug administration|
 |Friederike Breuer|[Github](https://github.com/F-Breuer) [OrcID](https://orcid.org/0000-0002-3020-6590)||yes/-||Characterising corticospinal excitability and intracortical inhibition across sleep spindle-phases with real-time EEG-triggered TMS||
-|John A. Allen|[GitHub](https://github.com/jacanterbury) [OrcID](https://oricid.org/0000-0002-2574-3025)||yes/yes|||
+|John A Allen|[GitHub](https://github.com/jacanterbury) [OrcID](https://oricid.org/0000-0002-2574-3025)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoKent.png" height=50px alt="University of Kent">|yes/yes|||
 |Isabelle Woods Rogan|[GitHub](https://github.com/ITWR-CBU)|||Harmonising Brain Rhythms: control conditions for rhythmic TMS entrainment||
 |Mengyan Zhu|[Github](https://github.com/VerbenaLilith) [OrcID](https://orcid.org/0000-0002-0270-0014)||yes/yes|||
 |Jade Jackson|[GitHub](https://github.com/jbusejackson) [OrcID](https://orcid.org/0000-0002-9066-2627)||yes/yes||Causal dynamics of task-relevant rule and stimulus processing in prefrontal cortex|
@@ -42,7 +42,7 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 |Michael Threlfall|[GitHub](https://github.com/MPTHRELFALL) [OrcID](https://orcid.org/0009-0004-8482-234X)||yes/yes|||
 |Alekhya Mandali|[GitHub](https://github.com/alekhyamandali) [OrcID](https://orcid.org/0000-0001-9206-7613)||yes/-||Modulating uncertainty based decision making by targeting right-ventrolateral prefrontal cortex|
 |Yi Hao|[GitHub](https://github.com/haoyi92) [OrcID](https://orcid.org/0009-0009-7581-6913)||yes/yes|||
-|Louisa Gwynne|[GitHub](https://github.com/LouisaG98)||yes/yes||Understanding the neural processes of pain and touch with TMS.|
+|Louisa Gwynne|[GitHub](https://github.com/LouisaG98)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoKent.png" height=50px alt="University of Kent">|yes/yes||Understanding the neural processes of pain and touch with TMS.|
 ||||||||
 ||||||||
 ||||||||
