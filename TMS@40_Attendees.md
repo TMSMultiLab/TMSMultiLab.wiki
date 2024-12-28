@@ -74,7 +74,7 @@ TBC: To be confirmed (all titles are provisional)
 ## organisers
 |Name|IDs|Institution|Meetings* / Practical?|Poster**|
 |-|-|-|-|-|
-|Nick Holmes|[GitHub](https://github.com/TheHandLab) [OrcID](https://orcid.org/0000-0001-9268-4179)|[<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoBirmingham.png" height=50px alt="University of Birmingham">](https://www.birmingham.ac.uk/staff/profiles/sportex/holmes-nick)|Yes/Yes|Short-latency afferent inhibition (SAI) is (probably) spinal|
+|Nick Holmes|[GitHub](https://github.com/TheHandLab) [OrcID](https://orcid.org/0000-0001-9268-4179)|[<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoBirmingham.png" height=50px alt="University of Birmingham">](https://www.birmingham.ac.uk/staff/profiles/sportex/holmes-nick)|yes/yes|Short-latency afferent inhibition (SAI) is (probably) spinal|
 |Kat Dyke|[GitHub](https://github.com/katdyke) [OrcID](https://orcid.org/0000-0002-2154-6200)|[<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoNottingham.png" height=50px alt="University of Nottingham">](https://www.nottingham.ac.uk/Psychology/people/katherine.dyke)|||
 |Luigi Tamè|[GitHub](https://github.com/LTKent) [OrcID](https://orcid.org/0000-0002-9172-2281)|[<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoKent.png" height=50px alt="University of Kent">](https://www.kent.ac.uk/psychology/people/1589/tam%C3%A8-luigi)|||
 |Helen Nuttall|[GitHub](https://github.com/henuttall) [OrcID](https://orcid.org/0000-0001-8497-5603)|[<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/LancasterU.png" height=50px alt="Lancaster University">](https://www.lancaster.ac.uk/psychology/about-us/people/helen-nuttall)|||
