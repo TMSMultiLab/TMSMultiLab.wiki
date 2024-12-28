@@ -8,8 +8,8 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 |Name|IDs|Institution|Meetings* / Practicals|Groups<br>Day 1/Day 2|Poster**|
 |-|-|-|-|-|-|
 |Umair Hassan|[GitHub](https://github.com/umair-hassan) [OrcID](https://orcid.org/0000-0001-8245-0061)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/StanfordU.png" height=50px alt="Stanford University">|yes/yes||The BEST toolbox |
-|Caitlin Smith|[GitHub](https://github.com/ppzcs2) [OrcID](https://orcid.org/0000-0002-2189-3288)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoNottingham.png" height=50px alt="University of Nottingham">|yes/-||Phase-locked TBS on cortical excitability (tbc)|
-|Isabel Farr|[GitHub](https://github.com/isabelfarr) [OrcID](https://orcid.org/0000-0002-7755-8497)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoNottingham.png" height=50px alt="University of Nottingham">|yes/-||M1-M1 interactions using dual coil TMS (tbc?)|
+|Caitlin Smith|[GitHub](https://github.com/ppzcs2) [OrcID](https://orcid.org/0000-0002-2189-3288)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoNottingham.png" height=50px alt="University of Nottingham">|yes/-||Phase-locked TBS on cortical excitability (TBC)|
+|Isabel Farr|[GitHub](https://github.com/isabelfarr) [OrcID](https://orcid.org/0000-0002-7755-8497)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoNottingham.png" height=50px alt="University of Nottingham">|yes/-||M1-M1 interactions using dual coil TMS (TBC)|
 |Pradeep Dheerendra|[GitHub](https://github.com/pd2) [OrcID](https://orcid.org/0000-0002-1575-154X)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoGlasgow.png" height=50px alt="University of Glasgow">|yes/yes|||
 |Maryam Hussain|[GitHub](https://github.com/maryamhussain31) [OrcID](https://orcid.org/0000-0001-5547-9889)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoManchester.png" height=50px alt="University of Manchester">|yes/yes|||
 |Nick Davis|[GitHub](https://github.com/nickjdavis) [OrcID](https://orcid.org/0000-0001-7630-2097)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/MMU.png" height=50px alt="Manchester Metropolitan University">|yes/-|||TMS meta-analysis|
@@ -42,8 +42,8 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 |Michael Threlfall|[GitHub](https://github.com/MPTHRELFALL) [OrcID](https://orcid.org/0009-0004-8482-234X)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/MMU.png" height=50px alt="Manchester Metropolitan University">|yes/yes|||
 |Alekhya Mandali|[GitHub](https://github.com/alekhyamandali) [OrcID](https://orcid.org/0000-0001-9206-7613)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoSheffield.png" height=50px alt="University of Sheffield">|yes/-||Modulating uncertainty based decision making by targeting right-ventrolateral prefrontal cortex|
 |Yi Hao|[GitHub](https://github.com/haoyi92) [OrcID](https://orcid.org/0009-0009-7581-6913)||yes/yes|||
-|Louisa Gwynne|[GitHub](https://github.com/LouisaG98)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoKent.png" height=50px alt="University of Kent">|yes/yes||Understanding the neural processes of pain and touch with TMS.|
-|Anna-Lisa Schuler|[GitHub](https://github.com/anna-lisa-vibes) [OrcID](https://orcid.org/0000-0003-0959-280X)||yes/-||tba|
+|Louisa Gwynne|[GitHub](https://github.com/LouisaG98)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoKent.png" height=50px alt="University of Kent">|yes/yes||Understanding the neural processes of pain and touch with TMS|
+|Anna-Lisa Schuler|[GitHub](https://github.com/anna-lisa-vibes) [OrcID](https://orcid.org/0000-0003-0959-280X)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/MaxPlanck.png" height=50px alt="Max Planck Institute for Human Cognitive and Brain Sciences">|yes/-||Interleaved TMS-fMRI to study semantic processing (TBC)|
 ||||||||
 ||||||||
 ||||||||
@@ -60,6 +60,8 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 \* please add 'yes' if you wish to be added to the [monthly meeting](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings) mailing list
 
 ** if you have been allocated a poster presentation, please enter/edit your provisional title here
+
+TBC: To be confirmed (all titles are provisional)
 
 ## keynote speakers
 |Name|IDs|Institution|Meetings?*|Practical?|Presentation|
