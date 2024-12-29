@@ -1,3 +1,5 @@
+Silent periods are brief pauses in electromyographic (EMG) activity following an event such as a peripheral or central stimulus. Cortical, peripheral nerve, and cutaneous silent periods are described below.
+
 # Cortical silent periods (CSP)
 
 ## Contralateral (cCSP)
