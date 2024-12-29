@@ -7,7 +7,7 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 
 |Name|IDs|Institution|Meetings* / Practicals|Groups<br>Day1/Day2|Poster**|
 |-|-|-|-|-|-|
-|Umair Hassan|[GitHub](https://github.com/umair-hassan) [OrcID](https://orcid.org/0000-0001-8245-0061)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/StanfordU.png" alt="Stanford University">|yes/yes||The BEST toolbox |
+|![](https://avatars.githubusercontent.com/u/46323919?size=64)<br>Umair Hassan|[GitHub](https://github.com/umair-hassan) [OrcID](https://orcid.org/0000-0001-8245-0061)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/StanfordU.png" alt="Stanford University">|yes/yes||The BEST toolbox |
 |Caitlin Smith|[GitHub](https://github.com/ppzcs2) [OrcID](https://orcid.org/0000-0002-2189-3288)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoNottingham.png" alt="University of Nottingham">|yes/-||Phase-locked TBS on cortical excitability (TBC)|
 |Isabel Farr|[GitHub](https://github.com/isabelfarr) [OrcID](https://orcid.org/0000-0002-7755-8497)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoNottingham.png" alt="University of Nottingham">|yes/-||M1-M1 interactions using dual coil TMS (TBC)|
 |Pradeep Dheerendra|[GitHub](https://github.com/pd2) [OrcID](https://orcid.org/0000-0002-1575-154X)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoGlasgow.png" alt="University of Glasgow">|yes/yes|||
