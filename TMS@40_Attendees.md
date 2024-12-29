@@ -2,7 +2,7 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 
 1. Making your membership of TMSMultiLab public (https://github.com/orgs/TMSMultiLab/people)
 2. Adding your name, github username, and ORCID (if you have one) to the table below
-3. If you wish to attend the monthly meetings (last Friday, 14h GMT)  / practical sessions [13-16h on Day 1, ~45mins each of: a) BEST toolbox, b) HandLab sensory/motor c) MagVenture]
+3. If you wish to attend the [monthly meeting](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings) (last Friday, 14h GMT)  / practical sessions [13-16h on Day 1, ~45mins each of: a) BEST toolbox, b) HandLab sensory/motor c) MagVenture]
 4. If you've been allocated a poster, add the title here - you can edit it any time
 
 |Name|IDs|Institution|Meetings* / Practicals|Groups<br>Day1/Day2|Poster**|
