@@ -5,7 +5,7 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 3. If you wish to attend the [monthly meeting](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings) (last Friday, 14h GMT)  / practical sessions [13-16h on Day 1, ~45mins each of: a) BEST toolbox, b) HandLab sensory/motor c) MagVenture]
 4. If you've been allocated a poster, add the title here - you can edit it any time
 
-|Name|IDs|Institution|Meetings* / Practicals|Groups<br>Day1/Day2|Poster**|
+|Avatar<br>& Name|IDs|Institution|Meetings* / Practicals|Groups<br>Day1/Day2|Poster**|
 |-|-|-|-|-|-|
 |![](https://avatars.githubusercontent.com/u/46323919?size=64)<br>Umair Hassan|[GitHub](https://github.com/umair-hassan) [OrcID](https://orcid.org/0000-0001-8245-0061)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/StanfordU.png" alt="Stanford University">|yes/yes||The BEST toolbox |
 |![](https://avatars.githubusercontent.com/u/?size=64)<br>Caitlin Smith|[GitHub](https://github.com/ppzcs2) [OrcID](https://orcid.org/0000-0002-2189-3288)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoNottingham.png" alt="University of Nottingham">|yes/-||Phase-locked TBS on cortical excitability (TBC)|
