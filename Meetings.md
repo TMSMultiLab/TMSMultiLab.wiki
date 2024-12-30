@@ -2,7 +2,7 @@ TMSMultiLab will meet on the last Friday of each month for 45 minutes, starting 
 
 Some of these meetings could become day-long hackathons, with attendees working on a task and/or writing a paper.
 
-The (proposed) schedule of meetings is below. Zoom links will be emailed to members before the meeting.
+The (proposed) schedule of meetings is below. Zoom links will be sent to members before the meeting, via github.
 
 Meetings will be recorded and posted online (probably YouTube) - as a record and a resource.
 
