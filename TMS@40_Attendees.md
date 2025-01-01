@@ -45,6 +45,7 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 |![](https://avatars.githubusercontent.com/u/?size=64)<br>Yi Hao|[GitHub](https://github.com/haoyi92) [OrcID](https://orcid.org/0009-0009-7581-6913)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoLiverpool.png" alt="University of Liverpool">|yes/yes|||
 |![](https://avatars.githubusercontent.com/u/?size=64)<br>Louisa Gwynne|[GitHub](https://github.com/LouisaG98)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoKent.png"  alt="University of Kent">|yes/yes||Understanding the neural processes of pain and touch with TMS|
 |![](https://avatars.githubusercontent.com/u/?size=64)<br>Anna-Lisa Schuler|[GitHub](https://github.com/anna-lisa-vibes) [OrcID](https://orcid.org/0000-0003-0959-280X)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/MaxPlanck.png" alt="Max Planck Institute for Human Cognitive and Brain Sciences">|yes/-||Interleaved TMS-fMRI to study semantic processing (TBC)|
+|![](https://avatars.githubusercontent.com/u/?size=64)<br>Kiranpreet Gill|[GitHub](https://github.com/k-gill-2) [OrcID]( https://orcid.org/0009-0000-3628-4234)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/ UoBirmingham.png" alt="University of Birmingham">|yes/-|||
 ||||||||
 ||||||||
 ||||||||
@@ -70,6 +71,7 @@ TBC: To be confirmed (all titles are provisional)
 |<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Bortoletto_Marta.png height=64><br>Marta Bortoletto|[OrcID](https://orcid.org/0000-0002-8489-8043)|[<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/IRCCS.png" alt="IRCCS">](https://www.cognitiveneuroscience.it) IRCCS|||T4TE: A collaborative effort for understanding Validity and Robustness of TMS-EEG measures|
 |<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Hartwigsen_Gesa.png height=64><br>Gesa Hartwigsen|[OrcID](https://orcid.org/0000-0002-8084-1330)|[<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/MaxPlanck.png" alt="Max Planck Institute for Human Cognitive and Brain Sciences">](https://www.cbs.mpg.de/2038497/hartwigsen)|||Inferring Causality from Non-Invasive Brain Stimulation: Promises, Pitfalls, and Potential Solutions|
 |<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Pennington_Charlotte.png height=64><br>Charlotte Pennington|[OrcID](https://orcid.org/0000-0002-5259-642X)|[<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/AstonU.png" alt="Aston University">](https://research.aston.ac.uk/en/persons/charlotte-rebecca-pennington)|||The expert in anything was once a beginner: Open Science in TMS research|
+
 
 ## organisers
 |Name|IDs|Institution|Meetings* / Practical?|Groups<br>Day1/Day2|Poster**|
