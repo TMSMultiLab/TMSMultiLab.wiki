@@ -47,6 +47,7 @@
 |![](https://avatars.githubusercontent.com/u/?size=64)<br>Anna-Lisa Schuler|[GitHub](https://github.com/anna-lisa-vibes) [OrcID](https://orcid.org/0000-0003-0959-280X)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/MaxPlanck.png" alt="Max Planck Institute for Human Cognitive and Brain Sciences">|yes/-||Interleaved TMS-fMRI to study semantic processing (TBC)|
 |![](https://avatars.githubusercontent.com/u/?size=64)<br>Kiranpreet Gill|[GitHub](https://github.com/k-gill-2) [OrcID]( https://orcid.org/0009-0000-3628-4234)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/ UoBirmingham.png" alt="University of Birmingham">|yes/-|||
 |Shanelle Chan|[GitHub](https://github.com/shanelle-chan)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoBirmingham.png" alt="University of Birmingham">|yes/yes||||
+|![](https://avatars.githubusercontent.com/u/191361297?size=64)<br>Roisin McMackin|[GitHub](https://github.com/RMcM-Physiol) [OrcID](https://orcid.org/0000-0002-9223-2241)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoDublinTrinityCollege.png" alt="Trinity College, The University of Dublin">|yes/yes||	Lurking variables affecting paired pulse TMS measurements |
 ||||||||
 ||||||||
 ||||||||
