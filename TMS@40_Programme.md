@@ -39,10 +39,10 @@ Apart from the days and the start and end times, the below details are likely to
 |Fri|09:45|Response 4: TBA |LT2|
 |Fri|10:30|Introduction (TBA): Writing the paper|LT2|
 |Fri|10:45|Hackathon 5|Various|
-|Fri|11:30|Break|Atrium|
-|Fri|11:45|Hackathon 6|Various|
+|Fri|11:30|Poster session 2: (#19-#36)|Atrium|
 |Fri|12:30|Lunch|Atrium|
-|Fri|12:45|Poster session 2: (#19-#36)|Atrium|
-|Fri|13:45|Hackathon 7|Various|
-|Fri|14:30|Summaries, discussion, what's next..? Chair: TBA|LT2|
+|Fri|13:00|Hackathon 6|Various|
+|Fri|13:45|Break|Atrium|
+|Fri|14:00|Hackathon 7|Various|
+|Fri|14:45|Summaries, discussion, what's next..? Chair: TBA|LT2|
 |Fri|15:30|END!|LT2|
