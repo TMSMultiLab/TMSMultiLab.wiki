@@ -83,6 +83,6 @@ We have negotiated at 12.5% discount for attendees staying at Peter Scott House 
 ## Costs & funding
 The workshop is free to attend. Lunch & non-alcoholic drinks will be provided during Days 2 & 3. You will need to pay for your own dinner & drinks at the social events on Days 1 & 2. (Budgets will be squeezed to provide additional drinks at the end of Days 1 & 2!)
 
-The main workshop costs (invited speakers travel & accommodation, lunch & refreshments) are kindly being funded by the [Experimental Psychology Society](https://eps.ac.uk).
+The main workshop costs (invited speakers travel & accommodation, lunch & refreshments) are kindly being funded by the [Experimental Psychology Society](https://eps.ac.uk). Several members of TMSMultiLab have received financial support from [NeuroModPlus](https://neuromodplus.org/) - many thanks!
 
 If you are a [member of the EPS](https://eps.ac.uk/info-for-members), you can apply for a [Grindley Grant](https://eps.ac.uk/grindley-grant/) which should cover travel & accommodation costs of attending. ECRs are encouraged to join the EPS & apply for funding.
