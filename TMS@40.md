@@ -14,7 +14,7 @@ This workshop is targeted at the research leaders who will develop TMS research 
 
 ## Format
 The meeting follows a non-traditional format, loosely described as a [**hackathon**](https://en.wikipedia.org/wiki/Hackathon):
-* Before the meeting begins, a **3-hour TMS training session** will be provided. Due to (frankly overwhelming! demand) there will be three separate workshop sessions, with a maximum of 12 spaces in each (36 in total). The three sessions will cover: a) The BEST toolbox (Hassan), b) Sensory-Motor TMS (Holmes), and c) TMS fundamentals (Magventure). Some of the sessions will be video-recorded & published on youtube.
+* Before the meeting begins, a **3-hour TMS training session** will be provided. Due to (frankly overwhelming!) demand there will be three separate workshop sessions, with a maximum of 12 spaces in each (36 in total). The three sessions will cover: a) The BEST toolbox (Hassan), b) Sensory-Motor TMS (Holmes), and c) TMS fundamentals (Magventure). Some of the sessions will be video-recorded & published on youtube.
 * There will be **four invited talks** on the history & experimental psychology of TMS, open science & reproducibility
 * The majority of time will be devoted to **workshop sessions**. Day 2: idea & resource generation; Day 3: paper writing
 * Workshops will be facilitated by the organisers & invited speakers
