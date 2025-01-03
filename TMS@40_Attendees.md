@@ -2,7 +2,7 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 
 1. Making your membership of TMSMultiLab public (https://github.com/orgs/TMSMultiLab/people)
 2. Adding your name, github username, and ORCID (if you have one) to the table below
-3. For your photo to appear, add your [gravatar](https://gravatar.com/) image to your GitHub account, then add the user number to the URL. eg, <code>(.../u/123456789?size=64)</code>
+3. For your photo to appear, add your [gravatar](https://gravatar.com/) image to your GitHub account, then add the user number from the URL of the image to the URL on this page. eg, <code>(.../u/123456789?size=64)</code> (or you can upload an image to your github profile and link to that)
 4. Indicating if you wish to attend the [monthly meeting](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings) (last Friday, 14h GMT) / practical sessions [13-16h on Day 1, ~45mins each of: a) BEST toolbox, b) HandLab sensory/motor c) MagVenture]
 5. If you've been allocated a poster, add the title here - you can edit it any time
 
