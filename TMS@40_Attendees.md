@@ -49,6 +49,7 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 |Shanelle Chan|[GitHub](https://github.com/shanelle-chan)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoBirmingham.png" alt="University of Birmingham">|yes/yes||||
 |![](https://avatars.githubusercontent.com/u/191361297?size=64)<br>Roisin McMackin|[GitHub](https://github.com/RMcM-Physiol) [OrcID](https://orcid.org/0000-0002-9223-2241)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoDublinTrinityCollege.png" alt="Trinity College, The University of Dublin">|yes/yes||Lurking variables affecting paired pulse TMS measurements|
 |![](https://avatars.githubusercontent.com/u/?size=64)<br>Fengyun Hou|[Github](https://github.com/Fengyun-Hou) [OrcID](https://orcid.org/0000-0002-6225-9523)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoBristol.png" alt="University of Bristol">|yes/yes|||
+|![](https://avatars.githubusercontent.com/u/?size=64)<br>Mairi Houlgreave|[GitHub](https://github.com/MairiH) [OrcID](https://orcid.org/0000-0003-1780-2168)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoNottingham.png" alt="University of Nottingham">|yes/yes||
 ||||||||
 ||||||||
 ||||||||
