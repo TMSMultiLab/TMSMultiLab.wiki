@@ -51,7 +51,7 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 |![](https://avatars.githubusercontent.com/u/?size=64)<br>Fengyun Hou|[Github](https://github.com/Fengyun-Hou) [OrcID](https://orcid.org/0000-0002-6225-9523)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoBristol.png" alt="University of Bristol">|yes/yes|||
 |![](https://avatars.githubusercontent.com/u/?size=64)<br>Mairi Houlgreave|[GitHub](https://github.com/MairiH) [OrcID](https://orcid.org/0000-0003-1780-2168)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoNottingham.png" alt="University of Nottingham">|yes/yes||
 |![](https://avatars.githubusercontent.com/u/87538573?size=64)<br>Brent Vernaillen|[GitHub](https://github.com/BrentVernaillen) [OrcID](https://orcid.org/0000-0002-1286-2666)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UGent.png" alt="Ghent University">|yes/yes||Boosting Adaptation: The Effect of Disruptive Stimulation of Bilateral DLPFC in Implicit Multi-Structure Statistical Learning|
-|![](https://avatars.githubusercontent.com/u/46323919?size=64)<br>Maggie Szymanska|[GitHub](https://github.com/MaggieSzym)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoCambridge.png" alt="University of Cambridge">|yes/yes||Investigating phantom sensations using TMS and EMG|
+|![]Maggie Szymanska|[GitHub](https://github.com/MaggieSzym)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoCambridge.png" alt="University of Cambridge">|yes/yes||Investigating phantom sensations using TMS and EMG|
 |||||||| 
 ||||||||
 ||||||||
