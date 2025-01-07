@@ -9,7 +9,7 @@
 [Sinclair et al. (2006)](https://doi.org/10.1016/j.jneumeth.2006.05.021)
 
 ## Stimulation & Recording
-[BEST, Hassan et al. (2022)](https://doi.org/10.1016/j.brs.2021.11.017)
+[BEST, Hassan et al. (2022)](https://doi.org/10.1016/j.brs.2021.11.017) - [GitHub page](https://github.com/umair-hassan/best-toolbox/releases)
 
 ## TMS-EEG
 [TESA, Rogasch et al. (2017)](https://doi.org/10.1016/j.neuroimage.2016.10.031)
