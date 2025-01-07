@@ -2,7 +2,7 @@
 [StimTrack, Ambrosini et al. (2018)](https://doi.org/10.1016/j.jneumeth.2017.09.012)
 
 ## Control
-[MAGIC, Saatlou et al. (2018)](https://doi.org/10.1016/j.brs.2018.05.015)
+[MAGIC, Saatlou et al. (2018)](https://doi.org/10.1016/j.brs.2018.05.015) - [GitHub page](https://github.com/nigelrogasch/MAGIC/releases)
 
 [MagPy, McNair (2017)](https://doi.org/10.1016/j.jneumeth.2016.11.006) 
 
