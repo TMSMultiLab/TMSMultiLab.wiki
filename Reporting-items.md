@@ -1,6 +1,6 @@
 This page details work on [TMS reporting quality assessments](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Reporting-quality).
 
-Sources are referred to as C1...C20 for items coming from / used by Chiphase et al. (2012), and R1...R20 are from Rohel et al. (2020). Operational definitions were first taken from Rohel et al. (2020) and have since been adapted. N/A = not applicable.
+Sources are referred to as C1...C20 for items coming from / used by [Chipchase et al. (2012)](https://doi.org/10.1016/j.clinph.2012.05.003), and R1...R20 are from Rohel et al. (2020). Operational definitions were first taken from [Rohel et al. (2021)](https://doi.org/10.1002/ejp.1746) and have since been adapted. N/A = not applicable.
 
 ## Section A. Items for all TMS studies: Participants
 |Item|Sources|Description|Operational definition|Reliability|
