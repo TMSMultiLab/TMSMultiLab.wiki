@@ -13,8 +13,11 @@ These resources detail the TMS reporting tools that are available and how they h
 * 2 items with low agreement were removed to produce a final version with good agreement (Cronbach's alpha=0.88)
 
 This questionnaire has been well-used & cited (263 times at start of 2025), but has several limitations:
+* the checklist focussed on TMS studies of the motor system, and needs revision to be applied to other domains
 * there was no formal testing of the final checklist
 * there are no operational definitions or details of how the items are to be scored
 * there was no assessment of inter-rater reliability
 
-[Rohel et al. (2021)](https://doi.org/10.1002/ejp.1746)
+## Operational definition TMS reporting checklist items
+[Rohel et al. (2021)](https://doi.org/10.1002/ejp.1746) implemented the Chipchase et al. checklist in a meta-analysis of 40 studies of the effect of pain on corticospinal excitability. As well as assessing inter-rater reliability between two raters, these authors developed operational definitions for how each item was to be assessed in practice.
+
