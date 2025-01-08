@@ -2,7 +2,7 @@ This page details work on [TMS reporting quality assessments](https://github.com
 
 Sources are referred to as C1...C20 for items coming from / used by Chiphase et al. (2012), and R1...R20 are from Rohel et al. (2020).
 
-## Section A. Items for all TMS studies: Participants
+## Section A. Items for all TMS studies: Participants & Methods
 |Item|Sources|Description|Operational definition|Reliability|
 |-|-|-|-|-|
 |A1|C, R1|Age|||
@@ -17,8 +17,10 @@ Sources are referred to as C1...C20 for items coming from / used by Chiphase et 
 |A10|C, R13a|Stimulator brand|||
 |A11|C, R13b|Pulse shape|||
 |A12|C, R14|Stimulation intensity|||
+|A13|C, R16|Time between days of testing|||
+|A14|C, R17|Subject attention (arousal) during testing|||
 
-## Section B. Items for motor studies: Participants
+## Section B. Items for motor studies: Participants & Methods
 |Item|Sources|Description|Operational definition|Reliability|
 |-|-|-|-|-|
 |B1|C, R5|History of specific motor activity|||
@@ -28,8 +30,11 @@ Sources are referred to as C1...C20 for items coming from / used by Chiphase et 
 |B5|C, R9|Contraction level of non-target muscles|||
 |B6|C, R15|Determination of optimal hotspot|||
 |B7|C, R16|Time between MEP trials|||
+|B8|C, R19|Method to determine motor threshold|||
+|B9|C, R20|Number of MEP measures made|||
+|B10|C, R21|Method for determining MEP size during analysis|||
 
-## Items for SAI studies
+## C. Items for SAI studies
 |Item|Source|Description|Operational definition|Reliability|
 |-|-|-|-|-|
 ||||||
@@ -37,15 +42,7 @@ Sources are referred to as C1...C20 for items coming from / used by Chiphase et 
 ||||||
 ||||||
 
-## Risk of bias
-|Item|Source|Description|Operational definition|Reliability|
-|-|-|-|-|-|
-||||||
-||||||
-||||||
-||||||
-
-## QualSyst
+## D. Risk of bias
 |Item|Source|Description|Operational definition|Reliability|
 |-|-|-|-|-|
 ||||||
