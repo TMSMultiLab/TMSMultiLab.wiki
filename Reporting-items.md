@@ -9,6 +9,8 @@ Sources are referred to as:
 * R1...R20 are from [Rohel et al. (2021)](https://doi.org/10.1002/ejp.1746)
 * S1..S20 are from Szekely, Holmes, et al. (in progress)
 
+Examples are suggestions only!
+
 ## Section A. Items for all TMS studies: Participants
 |Item|Sources|Description|Operational definition|Reliability|Examples|
 |-|-|-|-|-|-|
