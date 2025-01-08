@@ -3,8 +3,8 @@ This page details work on [TMS reporting quality assessments](https://github.com
 Sources are referred to as C1...C20 for items coming from / used by [Chipchase et al. (2012)](https://doi.org/10.1016/j.clinph.2012.05.003), and R1...R20 are from  [Rohel et al. (2021)](https://doi.org/10.1002/ejp.1746). Operational definitions were first taken from Rohel et al. (2021) and have since been adapted. N/A = not applicable. S1..S20 are from Szekely, Holmes, et al. (in progress).
 
 ## Section A. Items for all TMS studies: Participants
-|Item|Sources|Description|Operational definition|Reliability|
-|-|-|-|-|-|
+|Item|Sources|Description|Operational definition|Reliability|Examples|
+|-|-|-|-|-|-|
 |A1|C1, R1|Age|_Reported_: The age of the participants is reported<br><br>_Controlled_: If there are more than one group of participants the age of participants has been statistically compared between groups and is not significantly different<br><br>If there is only one group of participants, the controlled part of this criterion is N/A||
 |A2|C2, R2|Gender|_Reported_: The gender of the participants is reported<br><br>_Controlled_: If there are more than one group of participants the proportion of male and female has been statistically compared between groups and is not significantly different<br><br>If there is only one group of participants, the controlled part of this criterion is N/A||
 |A3|C3, R3|Handedness|_Reported_: The handedness of participants is reported<br><br>_Controlled_: If there is more than one group of participants the proportion of right handed and left handed has been statistically compared between groups and is not significantly different<br><br>If there is only one group of participants, the controlled part of this criterion is N/A||
