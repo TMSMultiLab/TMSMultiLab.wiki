@@ -19,11 +19,15 @@ This questionnaire has been well-used & cited (263 times at start of 2025), but 
 * there was no assessment of inter-rater reliability
 
 ## Operational definition & testing of TMS reporting checklist items
-[Rohel et al. (2021)](https://doi.org/10.1002/ejp.1746) implemented the Chipchase et al. checklist in a meta-analysis of 40 studies of the effect of pain on corticospinal excitability. As well as assessing inter-rater reliability between two raters, these authors developed operational definitions for how each item was to be assessed in practice.
+[Rohel et al. (2021)](https://doi.org/10.1002/ejp.1746) implemented the Chipchase et al. checklist in a meta-analysis of 40 studies of the effect of pain on corticospinal excitability. As well as assessing inter-rater reliability between two raters, these authors developed operational definitions for how each item was to be assessed in practice:
+* combined Chipchase et al. (2021) items with their own pain assessment items, and [QualSyst](https://doi.org/10.7939/R37M04F16) items
+* developed operational definitions for all items
+* two authors independently rated all papers
+* third author was consulted if consensus was not reached
+* inter-rater-reliability was assessed
 
 ## Generalisation and further testing of TMS reporting checklist items
-New work by TMSMultiLab members aims to expand, improve, and generalise upon the prior work, in several ways:
+New work by TMSMultiLab members aims to expand, improve, and generalise upon this prior work, in several ways:
 * separate items for different types of TMS study: a) All TMS studies, b) Motor studies, c) SAI studies
-* improve operational definitions
-* test the checklist on a large body of TMS research papers (SAI meta-analysis)
-
+* improve operational definitions further
+* test the checklist on a large body of TMS research papers (SAI meta-analysis) & with relatively non-expert assessors
