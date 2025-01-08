@@ -37,9 +37,9 @@ Sources are referred to as C1...C20 for items coming from / used by Chiphase et 
 |C5|C12, R9|Contraction level of non-target muscles|_Reported_: N/A<br><br>_Controlled_: The process of exclusion of trials based on the amount of relaxation / contraction of other muscles is reported and sound. For instance, visual inspection of pre-stimulus EMG in muscles other than those being tested||
 |C6|C20, R15|Determination of optimal hotspot|_Reported_: The method of determination of optimal hotspot is described with sufficient detail to allow replication or is referenced<br><br>_Controlled_: Appropriate references (or justification with pilot data) are provided to justify hotspot determination method. If more than one muscle is evaluated, the hotspot has to be determined individually for each of the tested muscle||
 |C7|C21, R16|Time between MEP trials|_Reported_: The time between MEP trials is reported with sufficient details to allow replication<br><br>_Controlled_: Time between MEP trials should vary slightly from one trial to the other in order to prevent anticipation of TMS||
-|C8|C24, R19|Method to determine motor threshold|||
-|C9|C25, R20|Number of MEP measures made|||
-|C10|C28, R21|Method for determining MEP size during analysis|||
+|C8|C24, R19|Method to determine motor threshold|_Reported_: Presence of a statement explaining how motor threshold have been determined with sufficient detail to allow replication or referenced<br><br>_Controlled_: Appropriate references are provided to justify motor threshold determination method. If more than one muscle is evaluated, the motor threshold has to be determined individually for each of the tested muscle||
+|C9|C25, R20|Number of MEP measures made|_Reported_: The number of MEP measure in each condition is reported<br><br>_Controlled_: The number of MEP included in the analyses and the way excluded stimulations were managed is described. For instance, if x stimulation were not valid, were they retested or simply excluded from the analyses?||
+|C10|C28, R21|Method for determining MEP size during analysis|_Reported_: The method used to quantify MEP amplitude is described with sufficient detail to allow replication<br><br>_Controlled_: If the method is reported it is automatically controlled||
 |C11|C29|Size of unconditioned MEP|||
 
 ## D. Items for paired-pulse TMS studies
