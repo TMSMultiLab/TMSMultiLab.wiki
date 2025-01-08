@@ -65,9 +65,10 @@ Sources are referred to as C1...C20 for items coming from / used by [Chipchase e
 ||||||
 ||||||
 
-## Issues remaining
+## Issues remaining / development
 * In multi-experiment and/or multi-group studies, does the checklist apply to the experiment, group, or the whole article?
 * If a study only uses motor cortex stimulation to obtain a threshold, do they need to report all items in Section C?
 * Need examples of reporting at all levels
-* Need templates (eg Excel) for rating in meta-analysis
+* Need templates (eg Excel, html, json) for ratings in meta-analysis
 * Need templates for _generating methods sections_ (eg, like FSL fMRI software)
+* Need to align with NIBS-BIDS
