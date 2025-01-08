@@ -5,7 +5,7 @@ Sources are referred to as C1...C20 for items coming from / used by Chiphase et 
 ## Section A. Items for all TMS studies: Participants & Methods
 |Item|Sources|Description|Operational definition|Reliability|
 |-|-|-|-|-|
-|A1|C, R1|Age|||
+|A1|C, R1|Age|**Reported**: The age of the participants is reported<br>**Controlled**: If there are more than one group of participants the age of participants has been statistically compared between groups and is not significantly different<br>If there is only one group of participants, the controlled part of this criterion is not applicable (NA)||
 |A2|C, R2|Sex|||
 |A3|C, R3|Handedness|||
 |A4|C, R4|Neurological condition or pain|||
