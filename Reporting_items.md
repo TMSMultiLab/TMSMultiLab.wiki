@@ -9,14 +9,14 @@ Sources are referred to as C1...C20 for items coming from / used by Chiphase et 
 |A2|C, R2|Sex|**Reported**: The gender of the participants is reported<br><br>**Controlled**: If there are more than one group of participants the proportion of male and female has been statistically compared between groups and is not significantly different<br><br>If there is only one group of participants, the controlled part of this criterion is N/A||
 |A3|C, R3|Handedness|**Reported**: The handedness of participants is reported<br><br>**Controlled**: If there is more than one group of participants the proportion of right handed and left handed has been statistically compared between groups and is not significantly different<br><br>If there is only one group of participants, the controlled part of this criterion is N/A||
 |A4|C, R4|Neurological condition or pain|**Reported**: N/A<br><br>**Controlled**: A statement that participants with (neurological condition or neuroactive drugs) and (those with pain or musculoskeletal disorder) are excluded is written||
-|A5|C, R10|Coil geometry|||
-|A6|C, R11a|Coil orientation|||
-|A7|C, R11b|Direction of induced current|||
-|A8|C, R12a|Coil location|||
-|A9|C, R12b|Coil stability|||
-|A10|C, R13a|Stimulator brand|||
-|A11|C, R13b|Pulse shape|||
-|A12|C, R14|Stimulation intensity|||
+|A5|C, R10|Coil geometry|**Reported**: The coil geometry is reported with sufficient details to allow replication<br><br>**Controlled**: N/A unless the study has been performed in multiple centers. For multicenter studies, the same coil type has been used for all participants||
+|A6|C, R11a|Coil orientation|**Reported**: The coil orientation is reported with sufficient details to allow replication<br><br>**Controlled**: Use of a neuronavigation system in order to control the coil orientation||
+|A7|C, R11b|Direction of induced current|**Reported**: The direction of induced current in the brain is reported with sufficient details to allow replication<br><br>**Controlled**: Use of a neuronavigation system in order to control the coil orientation||
+|A8|C, R12a|Coil location|**Reported**: A sound method for ensuring coil location has been used with or without the use of a neuronavigation system. For instance, marking the stimulation location on subjects scalp is sufficient<br><br>**Controlled**: Use of a neuronavigation system in order to control the coil location||
+|A9|C, R12b|Coil stability|**Reported**: A sound method for ensuring coil stability has been used with or without the use of a neuronavigation system. For instance, marking the stimulation location on subjects scalp is sufficient<br><br>**Controlled**: Use of a neuronavigation system in order to control the coil stability||
+|A10|C, R13a|Stimulator brand|**Reported**: The type of stimulator used is reported<br><br>**Controlled**: N/A unless the study has been performed in multiple centers. For multicenter studies, the same stimulator type has been used for all participants||
+|A11|C, R13b|Pulse shape|**Reported**: The pulse shape used is reported<br><br>**Controlled**: N/A unless the study has been performed in multiple centers. For multicenter studies, the same pulse shape has been used for all participants||
+|A12|C, R14|Stimulation intensity|**Reported**: The stimulation intensity used is reported with sufficient details to allow replication<br><br>**Controlled**: The intensity of stimulation used is determined individually for each subject (eg, based on motor threshold or on a standardized targeted MEP size)||
 |A13|C, R16|Time between days of testing|||
 |A14|C, R17|Subject attention (arousal) during testing|||
 
@@ -28,8 +28,8 @@ Sources are referred to as C1...C20 for items coming from / used by Chiphase et 
 |B3|C, R7|Contraction level of target muscles|**Reported**: For experiments performed at rest, a method for insuring that the participant is relaxed (eg, visual EMG inspection, online EMG feedback) has been reported. For experiments performed during voluntary contraction, target EMG level (eg, %MVC) is described and visual feedback is given to the participant to achieve such contraction level<br><br>**Controlled**: The amount of EMG activity immediately before TMS stimulation (eg, RMS values) has been statistically compared between conditions and is not significantly different||
 |B4|C, R8|Prior motor activity of target muscles|**Reported**: N/A<br><br>**Controlled**: The level of motor activities performed between trials (for instance during breaks in the experiments) is controlled in a sound way. This should include at least the instructions about the level of activity wanted (most of the time "stay relaxed") during the experimental session. For experiments including the evaluation of both active and resting MEPs, the interval between and/or the order of the conditions should be reported and justified to avoid contamination of resting MEPs by prior active contraction||
 |B5|C, R9|Contraction level of non-target muscles|**Reported**: N/A<br><br>**Controlled**: The process of exclusion of trials based on the amount of relaxation / contraction of other muscles is reported and sound. For instance, visual inspection of pre-stimulus EMG in muscles other than those being tested||
-|B6|C, R15|Determination of optimal hotspot|||
-|B7|C, R16|Time between MEP trials|||
+|B6|C, R15|Determination of optimal hotspot|**Reported**: The method of determination of optimal hotspot is described with sufficient detail to allow replication or is referenced<br><br>**Controlled**: Appropriate references (or justification with pilot data) are provided to justify hotspot determination method. If more than one muscle is evaluated, the hotspot has to be determined individually for each of the tested muscle||
+|B7|C, R16|Time between MEP trials|**Reported**: The time between MEP trials is reported with sufficient details to allow replication<br><br>**Controlled**: Time between MEP trials should vary slightly from one trial to the other in order to prevent anticipation of TMS||
 |B8|C, R19|Method to determine motor threshold|||
 |B9|C, R20|Number of MEP measures made|||
 |B10|C, R21|Method for determining MEP size during analysis|||
