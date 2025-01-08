@@ -1,0 +1,20 @@
+For TMS studies to be reproducible over time and in different laboratories, the details of how the study was done need to be reported.
+
+These resources detail the TMS reporting tools that are available and how they have been developed.
+
+## Development of a TMS reporting checklist
+[Chipchase et al. (2012)](https://doi.org/10.1016/j.clinph.2012.05.003) developed a comprehensive reporting tool using web-based Delphi consensus methods.
+* two rounds of discussion and revision, with subject experts (78 invited, 42 responded)
+* aim was to reach agreement among experts on what are the important items to include
+* generated 13 items about participants, 24 about methods, and 2 about analysis
+* 5 responders tested the questionnaires before it was sent to experts for consensus
+* consensus process resulted in 11 items being removed
+* intermediate checklist included 8 participant, 21 methods, and 2 analysis items
+* 2 items with low agreement were removed to produce a final version with good agreement (Cronbach's alpha=0.88)
+
+This questionnaire has been well-used & cited (263 times at start of 2025), but has several limitations:
+* there was no formal testing of the final checklist
+* there are no operational definitions or details of how the items are to be scored
+* there was no assessment of inter-rater reliability
+
+[Rohel et al. (2021)](https://doi.org/10.1002/ejp.1746)
