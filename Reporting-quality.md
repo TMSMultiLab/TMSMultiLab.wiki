@@ -28,9 +28,6 @@ This questionnaire has been well-used & cited (263 times at start of 2025), but 
 
 ## Generalisation and further testing of TMS reporting checklist items
 [New work](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Reporting_items) by TMSMultiLab members aims to expand, improve, and generalise upon this prior work, in several ways:
-* separate items for different types of TMS study
-1. All TMS studies
-2. Motor studies
-3. SAI studies
+* separate items for different types of TMS study: a) All TMS studies b) Motor studies c) Protocol-specific studies (paired pulse, SAI, etc)
 * improve operational definitions further
 * test the checklist on a large body of TMS research papers (SAI meta-analysis) & with relatively non-expert assessors
