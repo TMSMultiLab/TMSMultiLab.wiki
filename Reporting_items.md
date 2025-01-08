@@ -1,4 +1,4 @@
-This page details work on [TMS reporting quality assessments](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Reporting-quality)
+This page details work on [TMS reporting quality assessments](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Reporting-quality).
 
 ## Items for all TMS studies
 |Item|Source|Name|Description|Operational definition|Reliability|
