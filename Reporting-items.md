@@ -67,4 +67,4 @@ Sources are referred to as C1...C20 for items coming from / used by Chiphase et 
 
 ## Issues remaining
 * In multi-experiment and/or multi-group studies, does the checklist apply to the experiment, group, or the whole article?
-* If a study only uses motor cortex stimulation to obtain an threshold, do they need to complete all items in Section B?
+* If a study only uses motor cortex stimulation to obtain a threshold, do they need to report all items in Section C?
