@@ -12,6 +12,8 @@ These resources detail the TMS reporting tools that are available and how they h
 * intermediate checklist included 8 participant, 21 methods, and 2 analysis items
 * 2 items with low agreement were removed to produce a final version with good agreement (Cronbach's alpha=0.88)
 
+<br>
+
 This questionnaire has been well-used & cited (263 times at start of 2025), but has several limitations:
 * the checklist focussed on TMS studies of the motor system, and needs revision to be applied to other domains
 * there was no formal testing of the final checklist
