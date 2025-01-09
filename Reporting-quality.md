@@ -23,11 +23,9 @@ This questionnaire has been well-used & cited (263 times at start of 2025), but 
 Some studies have assessed the overall reporting quality of studies:
 * Combined reporting & controlled % score: mean (SD) [range] 71.4 (7.6) [61.0,83.6] [Sivaramakrishnan & Subramanian 2023](https://doi.org/10.1177/15459683221146996)
 * 
-* 
 
-Some studies have assessed the inter-rater reliability of the checklist:
+Some studies have assessed the overall inter-rater reliability of the checklist (for individual items, see [here](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Reporting-items)):
 * Overall agreement between 3 raters: 84% [Choudhury et al. 2022](https://doi.org/10.1016/j.jpain.2022.04.012)
-* 
 * 
 
 ## Operational definition & testing of TMS reporting checklist items
