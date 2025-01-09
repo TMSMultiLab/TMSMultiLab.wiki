@@ -57,15 +57,15 @@ Examples are suggestions only!
 |C7|C21, R16|Time between MEP trials|Time between MEP trials is reported with sufficient detail to allow replication|Time between MEP trials should vary slightly from one trial to the other in order to prevent anticipation of TMS|R56<br>H21|R24|R67||
 |C8|C24, R19|Method to determine motor threshold|Statement explaining how motor threshold was determined with sufficient detail to allow replication, or referenced|Appropriate references provided to justify method. If 2+ muscles evaluated, threshold determined individually for each tested muscle|R83<br>H79|R32|R79||
 |C9|C25, R20|Number of MEP measures made|Number of MEP measures in each condition is reported|Number of MEPs included in the analyses and how excluded stimulations were managed is described.|R95<br>H42|R17|R69|If X stimulation were not valid, were they retested or excluded from analyses|
-|C10|C28, R21|Method for determining MEP size during analysis|Method described with sufficient detail to allow replication|If method is reported it is automatically controlled|R83<br>H79|R83|R87||
-|C11|C29|Size of unconditioned MEP|||-|-|-||
+|C10|C29, R21|Method for determining MEP size during analysis|Method described with sufficient detail to allow replication|If method is reported it is automatically controlled|R83<br>H79|R83|R87||
+|C11|C30|Size of unconditioned MEP|||-|-|-||
 
 ## D. Items for paired-pulse TMS studies
 |Item|Sources|Description|Operational definition<br>Reported|Operational definition<br>Controlled|Report<br>%|Control<br>%|Agree<br>%|Examples|
 |-|-|-|-|-|-|-|-|-|
-|D1|C25|Intensity of test pulse|||||||
-|D2|C26|Intensity of conditioning pulse|||||||
-|D3|C27|Inter-stimulus interval|||||||
+|D1|C26|Intensity of test pulse|||||||
+|D2|C27|Intensity of conditioning pulse|||||||
+|D3|C28|Inter-stimulus interval|||||||
 
 ## E. Items for SAI studies
 |Item|Sources|Description|Operational definition<br>Reported|Operational definition<br>Controlled|Report<br>%|Control<br>%|Agree<br>%|Examples|
