@@ -14,10 +14,10 @@ Examples are suggestions only!
 ## Section A. Items for all TMS studies: Participants
 |Item|Sources|Description|Operational definition: Reported|Operational definition: Controlled|Reliability|Examples|
 |-|-|-|-|-|-|-|
-|A1|C1, R1|Age|The age of the participants is reported|If there are more than one group of participants the age of participants has been statistically compared between groups and is not significantly different<br><br>N/A if there is only one group of participants||
-|A2|C2, R2|Gender|The gender of the participants is reported|If there are more than one group of participants the proportion of male and female has been statistically compared between groups and is not significantly different<br><br>N/A if there is only one group of participants||
-|A3|C3, R3|Handedness|The handedness of participants is reported|If there is more than one group of participants the proportion of right handed and left handed has been statistically compared between groups and is not significantly different<br><br>N/A if there is only one group of participants||
-|A4|C4|Prescribed medication||||.|
+|A1|C1, R1|Age|Participant age is reported|If more than one group of participants, the age of participants has been statistically compared between groups and is not significantly different<br><br>N/A if only one group of participants||
+|A2|C2, R2|Gender|Participant gender is reported|If more than one group of participants, the proportion of male and female has been statistically compared between groups and is not significantly different<br><br>N/A if only one group of participants||
+|A3|C3, R3|Handedness|Participant handedness is reported|If more than one group of participants, the proportion of right handed and left handed has been statistically compared between groups and is not significantly different<br><br>N/A if only one group of participants||
+|A4|C4|Prescribed medication|||||
 |A5|C5, R4b|CNS active drugs|N/A|Statement that participants with neuroactive drugs are excluded||
 |A6|C6, R4a|Neurological or psychiatric conditions|N/A|Statement that participants with neurological conditions are excluded||
 |A7|C7|Medical conditions||||
