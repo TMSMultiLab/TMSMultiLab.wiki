@@ -2,7 +2,7 @@ This page details work on [TMS reporting quality assessments](https://github.com
 
 ## Key
 * Operational definitions were first taken from Rohel et al. (2021) and have since been adapted by Szekely, Holmes, et al. (in progress)
-* Report %, Control % and Reliability stats are from Rohel et al. (2021) (40 articles assessed)
+* Report %, Control % and Agreement % stats are from Rohel et al. (2021) (40 articles assessed by 2 assessors)
 * N/A = not applicable
 * - = not assessed or no data
 
@@ -14,7 +14,7 @@ Sources are referred to as:
 Examples are suggestions only!
 
 ## Section A. Items for all TMS studies: Participants
-|Item|Sources|Description|Operational definition<br>Reported|Operational definition<br>Controlled|Report<br>%|Control<br>%|Reliability|Examples|
+|Item|Sources|Description|Operational definition<br>Reported|Operational definition<br>Controlled|Report<br>%|Control<br>%|Agree<br>%|Examples|
 |-|-|-|-|-|-|-|-|-|
 |A1|C1, R1|Age|Participant age is reported|If more than one group of participants, the age of participants has been statistically compared between groups and is not significantly different<br><br>N/A if only one group of participants|95|50|||
 |A2|C2, R2|Gender|Participant gender is reported|If more than one group of participants, the proportion of male and female has been statistically compared between groups and is not significantly different<br><br>N/A if only one group of participants|100|50|||
@@ -25,7 +25,7 @@ Examples are suggestions only!
 |A7|C7|Medical conditions|||-|-|||
 
 ## Section B. Items for all TMS studies: Methods
-|Item|Sources|Description|Operational definition<br>Reported|Operational definition<br>Controlled|Report<br>%|Control<br>%|Reliability|Examples|
+|Item|Sources|Description|Operational definition<br>Reported|Operational definition<br>Controlled|Report<br>%|Control<br>%|Agree<br>%|Examples|
 |-|-|-|-|-|-|-|-|-|
 |B1|C13, R10|Coil type (size & geometry)|_Reported_: The coil geometry is reported with sufficient details to allow replication<br><br>_Controlled_: N/A unless the study has been performed in multiple centers. For multicenter studies, the same coil type has been used for all participants|76|-|||
 |B2|C14, R11a|Coil orientation|_Reported_: The coil orientation is reported with sufficient details to allow replication<br><br>_Controlled_: Use of a neuronavigation system in order to control the coil orientation|71|15|||
@@ -39,7 +39,7 @@ Examples are suggestions only!
 |B10|C23, R17|Subject attention (arousal) during testing|_Reported_: N/A<br><br>_Controlled_: A sound method is presented in order to control subjects' attention during testing and reported with sufficient detail to allow replication. A task controlling attention (for instance: counting stimuli, detecting visual stimuli, pain rating after each block, etc) should be used when testing subjects at rest. When active TMS is evaluated, the presence of a target contraction to sustain with feedback is sufficient to control subjects' attention|-|61
 
 ## Section C. Items for motor studies: Participants & Methods
-|Item|Sources|Description|Operational definition<br>Reported|Operational definition<br>Controlled|Report<br>%|Control<br>%|Reliability|Examples|
+|Item|Sources|Description|Operational definition<br>Reported|Operational definition<br>Controlled|Report<br>%|Control<br>%|Agree<br>%|Examples|
 |-|-|-|-|-|-|-|-|-|
 |C1|C8, R5|History of specific motor activity|_Reported_: The proportion of participants with a significant history of repetitive motor activity is reported (for instance: musicians, athlete, video games, repetitive work)<br><br>_Controlled_: If there is more than one group of participants the proportion of participants performing repetitive motor activity has been statistically compared between groups and is not significantly different<br><br>If there is only one group of participants, the controlled part of this criterion is N/A|2|0|||
 |C2|C9, R6|Position & contact of EMG electrode|_Reported_:  The preparation procedure of EMG electrodes placement is described with sufficient details in order to allow replication. For intrinsic hand muscle, a statement that the electrodes were placed in a belly-tendon or belly-belly configuration is sufficient. For the other muscles, the exact configuration is reported. The citation of a recognised standard is sufficient<br><br>_Controlled_: Citations are provided in order to justify the EMG preparation method (SENIAM, ISEK, etc)|73|10|||
@@ -54,14 +54,14 @@ Examples are suggestions only!
 |C11|C29|Size of unconditioned MEP||-|-|||
 
 ## D. Items for paired-pulse TMS studies
-|Item|Sources|Description|Operational definition<br>Reported|Operational definition<br>Controlled|Report<br>%|Control<br>%|Reliability|Examples|
+|Item|Sources|Description|Operational definition<br>Reported|Operational definition<br>Controlled|Report<br>%|Control<br>%|Agree<br>%|Examples|
 |-|-|-|-|-|-|-|-|-|
 |D1|C25|Intensity of test pulse|||
 |D2|C26|Intensity of conditioning pulse|||
 |D3|C27|Inter-stimulus interval|||
 
 ## E. Items for SAI studies
-|Item|Sources|Description|Operational definition<br>Reported|Operational definition<br>Controlled|Report<br>%|Control<br>%|Reliability|Examples|
+|Item|Sources|Description|Operational definition<br>Reported|Operational definition<br>Controlled|Report<br>%|Control<br>%|Agree<br>%|Examples|
 |-|-|-|-|-|-|-|-|-|
 |E1|S1||||
 |E2|S2||||
@@ -69,7 +69,7 @@ Examples are suggestions only!
 ||||||
 
 ## F. Risk of bias
-|Item|Sources|Description|Operational definition<br>Reported|Operational definition<br>Controlled|Report<br>%|Control<br>%|Reliability|Examples|
+|Item|Sources|Description|Operational definition<br>Reported|Operational definition<br>Controlled|Report<br>%|Control<br>%|Agree<br>%|Examples|
 |-|-|-|-|-|-|-|-|-|
 ||||||
 ||||||
