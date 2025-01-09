@@ -33,50 +33,51 @@ Examples are suggestions only!
 |B4|C16a, R12a|Coil location|_Reported_: A sound method for ensuring coil location has been used with or without the use of a neuronavigation system. For instance, marking the stimulation location on subjects scalp is sufficient<br><br>_Controlled_: Use of a neuronavigation system in order to control the coil location|63|15|||
 |B5|C16b, R12b|Coil stability|Method for ensuring coil stability used with or without neuronavigation system. Marking the stimulation location on scalp is sufficient|Use of neuronavigation system to control coil stability|63|15|||
 |B6|C17, R13a|Stimulator|Type of stimulator is reported|N/A unless study performed in multiple centers, then: same stimulator type used for all participants|95|-|||
-|B7|C18, R14|Stimulation intensity|Stimulation intensity reported with sufficient detail to allow replication|Stimulation intensity is determined individually for each participant (eg, based on motor threshold or standardized targeted MEP size)|100|95|||
+|B7|C18, R14|Stimulation intensity|Stimulation intensity reported with sufficient detail to allow replication|Stimulation intensity is determined individually for each participant|100|95||eg, based on motor threshold or standardized targeted MEP size|
 |B8|C19, R13b|Pulse shape|Pulse shape used is reported|N/A unless study performed in multiple centers, then: same pulse shape used for all participants|-|-|||
 |B9|C22, R16|Time between days of testing|Time between days of testing reported with sufficient detail to allow replication|If more than one group of participants, time between days of testing should be the same between groups<br><br>N/A if only one group of participants<br><br>N/A if only one day of testing reported and controlled criteria are N/A|78|50|||
-|B10|C23, R17|Subject attention (arousal) during testing|N/A|Sound method to control subjects' attention during, reported with sufficient detail to allow replication. Task controlling attention (eg, counting stimuli, detecting visual stimuli, pain rating after each block) should be used when testing subjects at rest. When active TMS is evaluated, the presence of a target contraction to sustain with feedback is sufficient to control subjects' attention|-|61|||
+|B10|C23, R17|Subject attention (arousal) during testing|N/A|Sound method to control subjects' attention during, reported with sufficient detail to allow replication. Task controlling attention should be used when testing subjects at rest. When active TMS is evaluated, the presence of a target contraction to sustain with feedback is sufficient to control subjects' attention|-|61||eg, counting stimuli, detecting visual stimuli, pain rating after each block|
 
 ## Section C. Items for motor studies: Participants & Methods
 |Item|Sources|Description|Operational definition<br>Reported|Operational definition<br>Controlled|Report<br>%|Control<br>%|Agree<br>%|Examples|
 |-|-|-|-|-|-|-|-|-|
-|C1|C8, R5|History of specific motor activity|_Reported_: The proportion of participants with a significant history of repetitive motor activity is reported (for instance: musicians, athlete, video games, repetitive work)<br><br>_Controlled_: If there is more than one group of participants the proportion of participants performing repetitive motor activity has been statistically compared between groups and is not significantly different<br><br>If there is only one group of participants, the controlled part of this criterion is N/A|2|0|||
-|C2|C9, R6|Position & contact of EMG electrode|_Reported_:  The preparation procedure of EMG electrodes placement is described with sufficient details in order to allow replication. For intrinsic hand muscle, a statement that the electrodes were placed in a belly-tendon or belly-belly configuration is sufficient. For the other muscles, the exact configuration is reported. The citation of a recognised standard is sufficient<br><br>_Controlled_: Citations are provided in order to justify the EMG preparation method (SENIAM, ISEK, etc)|73|10|||
-|C3|C10, R7|Contraction level of target muscles|_Reported_: For experiments performed at rest, a method for insuring that the participant is relaxed (eg, visual EMG inspection, online EMG feedback) has been reported. For experiments performed during voluntary contraction, target EMG level (eg, %MVC) is described and visual feedback is given to the participant to achieve such contraction level<br><br>_Controlled_: The amount of EMG activity immediately before TMS stimulation (eg, RMS values) has been statistically compared between conditions and is not significantly different|61|17|||
-|C4|C11, R8|Prior motor activity of target muscles|_Reported_: N/A<br><br>_Controlled_: The level of motor activities performed between trials (for instance during breaks in the experiments) is controlled in a sound way. This should include at least the instructions about the level of activity wanted (most of the time "stay relaxed") during the experimental session. For experiments including the evaluation of both active and resting MEPs, the interval between and/or the order of the conditions should be reported and justified to avoid contamination of resting MEPs by prior active contraction|N/A|29|||
-|C5|C12, R9|Contraction level of non-target muscles|_Reported_: N/A<br><br>_Controlled_: The process of exclusion of trials based on the amount of relaxation / contraction of other muscles is reported and sound. For instance, visual inspection of pre-stimulus EMG in muscles other than those being tested|N/A|15|||
-|C6|C20, R15|Determination of optimal hotspot|_Reported_: The method of determination of optimal hotspot is described with sufficient detail to allow replication or is referenced<br><br>_Controlled_: Appropriate references (or justification with pilot data) are provided to justify hotspot determination method. If more than one muscle is evaluated, the hotspot has to be determined individually for each of the tested muscle|54|7|||
-|C7|C21, R16|Time between MEP trials|_Reported_: The time between MEP trials is reported with sufficient details to allow replication<br><br>_Controlled_: Time between MEP trials should vary slightly from one trial to the other in order to prevent anticipation of TMS|56|24|||
-|C8|C24, R19|Method to determine motor threshold|_Reported_: Presence of a statement explaining how motor threshold have been determined with sufficient detail to allow replication or referenced<br><br>_Controlled_: Appropriate references are provided to justify motor threshold determination method. If more than one muscle is evaluated, the motor threshold has to be determined individually for each of the tested muscle|83|32|||
-|C9|C25, R20|Number of MEP measures made|_Reported_: The number of MEP measure in each condition is reported<br><br>_Controlled_: The number of MEP included in the analyses and the way excluded stimulations were managed is described. For instance, if x stimulation were not valid, were they retested or simply excluded from the analyses?|95|17|||
-|C10|C28, R21|Method for determining MEP size during analysis|_Reported_: The method used to quantify MEP amplitude is described with sufficient detail to allow replication<br><br>_Controlled_: If the method is reported it is automatically controlled|83|83|||
-|C11|C29|Size of unconditioned MEP||-|-|||
+|C1|C8, R5|History of specific motor activity|Proportion of participants with a significant history of repetitive motor activity is reported (eg, musician, athlete, video games, repetitive work)|If >1 group of participants, proportion of participants performing repetitive motor activity statistically compared between groups and not significantly different<br><br>N/A if only one group of participants|2|0|||
+|C2|C9, R6|Position & contact of EMG electrode|Preparation & procedure of EMG electrode placement is described with sufficient detail to allow replication. For intrinsic hand muscle, statement that electrodes placed in belly-tendon or belly-belly configuration is sufficient. For other muscles, exact configuration required. Citation of recognised standards is sufficient|Citations provided to justify EMG preparation methods (SENIAM, ISEK, etc)|73|10|||
+|C3|C10, R7|Contraction level of target muscles|For experiments performed at rest, method reported for ensuring the participant is relaxed (eg, visual EMG inspection, online EMG feedback). For experiments performed during voluntary contraction, target EMG level (eg, %MVC) is described and feedback given to allow the participant to achieve the target contraction level|Level of EMG activity immediately before TMS (eg, RMS value) statistically compared between conditions and is not significantly different|61|17|||
+|C4|C11, R8|Prior motor activity of target muscles|N/A|Level of motor activities performed between trials (eg, during breaks in the experiments) is controlled. Includes at least instructions about the level of activity wanted (most of the time "stay relaxed") during the experiment. For experiments including the evaluation of both active and resting MEPs, the interval between and/or the order of the conditions should be reported and justified to avoid contamination of resting MEPs by prior active contraction|N/A|29|||
+|C5|C12, R9|Contraction level of non-target muscles|N/A|The process of excluding trials based on the level of relaxation / contraction of other muscles is reported and sound. For instance, visual inspection of pre-stimulus EMG in muscles other than those being tested|N/A|15|||
+|C6|C20, R15|Determination of optimal hotspot|Method described with sufficient detail to allow replication, or referenced|Appropriate reference or justification provided to justify method. If 2+ muscles evaluated, hotspot determined individually for each muscle|54|7|||
+|C7|C21, R16|Time between MEP trials|Time between MEP trials is reported with sufficient detail to allow replication|Time between MEP trials should vary slightly from one trial to the other in order to prevent anticipation of TMS|56|24|||
+|C8|C24, R19|Method to determine motor threshold|Statement explaining how motor threshold was determined with sufficient detail to allow replication, or referenced|Appropriate references provided to justify method. If 2+ muscles evaluated, threshold determined individually for each tested muscle|83|32|||
+|C9|C25, R20|Number of MEP measures made|Number of MEP measures in each condition is reported|Number of MEPs included in the analyses and how excluded stimulations were managed is described.|95|17||eg, if X stimulation were not valid, were they retested or excluded from analyses|
+|C10|C28, R21|Method for determining MEP size during analysis|Method described with sufficient detail to allow replication|If method is reported it is automatically controlled|83|83|||
+|C11|C29|Size of unconditioned MEP|||-|-|||
 
 ## D. Items for paired-pulse TMS studies
 |Item|Sources|Description|Operational definition<br>Reported|Operational definition<br>Controlled|Report<br>%|Control<br>%|Agree<br>%|Examples|
 |-|-|-|-|-|-|-|-|-|
-|D1|C25|Intensity of test pulse|||
-|D2|C26|Intensity of conditioning pulse|||
-|D3|C27|Inter-stimulus interval|||
+|D1|C25|Intensity of test pulse|||||||
+|D2|C26|Intensity of conditioning pulse|||||||
+|D3|C27|Inter-stimulus interval|||||||
 
 ## E. Items for SAI studies
 |Item|Sources|Description|Operational definition<br>Reported|Operational definition<br>Controlled|Report<br>%|Control<br>%|Agree<br>%|Examples|
 |-|-|-|-|-|-|-|-|-|
-|E1|S1||||
-|E2|S2||||
-|E3|S3||||
-||||||
+|E1|S1||||||||
+|E2|S2||||||||
+|E3|S3||||||||
+||||||||||
 
 ## F. Risk of bias
 |Item|Sources|Description|Operational definition<br>Reported|Operational definition<br>Controlled|Report<br>%|Control<br>%|Agree<br>%|Examples|
 |-|-|-|-|-|-|-|-|-|
-||||||
-||||||
-||||||
-||||||
+||||||||||
+||||||||||
+||||||||||
+||||||||||
 
 ## Issues remaining / development
+* Wording of criteria need updating, tightening-up
 * In multi-experiment and/or multi-group studies, does the checklist apply to the experiment, group, or the whole article?
 * If a study only uses motor cortex stimulation to obtain a threshold, do they need to report all items in Section C?
 * Need examples of reporting at all levels
