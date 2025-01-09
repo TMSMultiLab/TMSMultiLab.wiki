@@ -7,19 +7,19 @@ This page details work on [TMS reporting quality assessments](https://github.com
 Sources are referred to as:
 * C1...C20 are for items from / used by [Chipchase et al. (2012)](https://doi.org/10.1016/j.clinph.2012.05.003)
 * R1...R20 are from [Rohel et al. (2021)](https://doi.org/10.1002/ejp.1746)
-* S1..S20 are from Szekely, Holmes, et al. (in progress)
+* S1...S20 are from Szekely, Holmes, et al. (in progress)
 
 Examples are suggestions only!
 
 ## Section A. Items for all TMS studies: Participants
-|Item|Sources|Description|Operational definition|Reliability|Examples|
-|-|-|-|-|-|-|
-|A1|C1, R1|Age|_Reported_: The age of the participants is reported<br><br>_Controlled_: If there are more than one group of participants the age of participants has been statistically compared between groups and is not significantly different<br><br>If there is only one group of participants, the controlled part of this criterion is N/A||
-|A2|C2, R2|Gender|_Reported_: The gender of the participants is reported<br><br>_Controlled_: If there are more than one group of participants the proportion of male and female has been statistically compared between groups and is not significantly different<br><br>If there is only one group of participants, the controlled part of this criterion is N/A||
-|A3|C3, R3|Handedness|_Reported_: The handedness of participants is reported<br><br>_Controlled_: If there is more than one group of participants the proportion of right handed and left handed has been statistically compared between groups and is not significantly different<br><br>If there is only one group of participants, the controlled part of this criterion is N/A||
-|A4|C4|Prescribed medication||||
-|A5|C5, R4b|CNS active drugs|_Reported_: N/A<br><br>_Controlled_: A statement that participants with neuroactive drugs are excluded is written||
-|A6|C6, R4a|Neurological or psychiatric conditions|_Reported_: N/A<br><br>_Controlled_: A statement that participants with neurological conditions are excluded is written||
+|Item|Sources|Description|Operational definition: Reported|Operational definition: Controlled|Reliability|Examples|
+|-|-|-|-|-|-|-|
+|A1|C1, R1|Age|The age of the participants is reported|If there are more than one group of participants the age of participants has been statistically compared between groups and is not significantly different<br><br>N/A if there is only one group of participants||
+|A2|C2, R2|Gender|The gender of the participants is reported|If there are more than one group of participants the proportion of male and female has been statistically compared between groups and is not significantly different<br><br>N/A if there is only one group of participants||
+|A3|C3, R3|Handedness|The handedness of participants is reported|If there is more than one group of participants the proportion of right handed and left handed has been statistically compared between groups and is not significantly different<br><br>N/A if there is only one group of participants||
+|A4|C4|Prescribed medication||||.|
+|A5|C5, R4b|CNS active drugs|N/A|Statement that participants with neuroactive drugs are excluded||
+|A6|C6, R4a|Neurological or psychiatric conditions|N/A|Statement that participants with neurological conditions are excluded||
 |A7|C7|Medical conditions||||
 
 ## Section B. Items for all TMS studies: Methods
