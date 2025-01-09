@@ -1,6 +1,6 @@
 This page details work on [TMS reporting quality assessments](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Reporting-quality).
 
-## Key
+## Key to tables
 Operational definitions were first taken from [Rohel et al. (2021)](https://doi.org/10.1002/ejp.1746) and have since been adapted by Szekely, Holmes, et al. (in progress). The revision history of this adaptation is [here](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Reporting-items/_history).
 
 Report %, Control % and Agreement % stats are from different articles, in date order:
