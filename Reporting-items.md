@@ -1,7 +1,7 @@
 This page details work on [TMS reporting quality assessments](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Reporting-quality).
 
 ## Key
-* Operational definitions were first taken from [Rohel et al. (2021)](https://doi.org/10.1002/ejp.1746) and have since been adapted by Szekely, Holmes, et al. (in progress) - revision history one this page
+* Operational definitions were first taken from [Rohel et al. (2021)](https://doi.org/10.1002/ejp.1746) and have since been adapted by Szekely, Holmes, et al. (in progress). The revision history of this adaptation is given on this page.
 * Report %, Control % and Agreement % stats are from Rohel et al. (2021) (40 articles assessed by 2 assessors)
 * N/A = not applicable
 * - = not assessed or no data
