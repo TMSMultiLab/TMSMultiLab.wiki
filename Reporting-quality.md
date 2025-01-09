@@ -3,7 +3,7 @@ For TMS studies to be reproducible over time and in different laboratories, the 
 These resources detail the TMS reporting tools that are available and how they have been developed.
 
 ## Development of a TMS reporting checklist
-[Chipchase et al. (2012)](https://doi.org/10.1016/j.clinph.2012.05.003) developed a comprehensive reporting tool using web-based Delphi consensus methods.
+[Chipchase et al. 2012](https://doi.org/10.1016/j.clinph.2012.05.003) developed a comprehensive reporting tool using web-based Delphi consensus methods.
 * two rounds of discussion and revision, with subject experts (78 invited, 42 responded)
 * aim was to reach agreement among experts on what are the important items to include
 * generated 13 items about participants, 24 about methods, and 2 about analysis
@@ -20,8 +20,13 @@ This questionnaire has been well-used & cited (263 times at start of 2025), but 
 * there are no operational definitions or details of how the items are to be scored
 * there was no assessment of inter-rater reliability
 
+Some studies have assessed the inter-rater reliability of the checklist:
+* Overall agreement between 3 raters: 84% [Choudhury et al. 2022](https://doi.org/10.1016/j.jpain.2022.04.012)
+* 
+* 
+
 ## Operational definition & testing of TMS reporting checklist items
-[Rohel et al. (2021)](https://doi.org/10.1002/ejp.1746) implemented the Chipchase et al. checklist in a meta-analysis of 40 studies of the effect of pain on corticospinal excitability. As well as assessing inter-rater reliability between two raters, these authors developed operational definitions for how each item was to be assessed in practice:
+[Rohel et al. 2021](https://doi.org/10.1002/ejp.1746) implemented the Chipchase et al. checklist in a meta-analysis of 40 studies of the effect of pain on corticospinal excitability. As well as assessing inter-rater reliability between two raters, these authors developed operational definitions for how each item was to be assessed in practice:
 * combined Chipchase et al. (2021) items with their own pain assessment items, and [QualSyst](https://doi.org/10.7939/R37M04F16) items
 * developed operational definitions for all items
 * two authors independently rated all papers
