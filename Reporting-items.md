@@ -6,7 +6,7 @@ Operational definitions were first taken from [Rohel et al. (2021)](https://doi.
 Report %, Control % and Agreement % stats are from different articles, in date order:
 * R: from [Rohel et al. 2021](https://doi.org/10.1002/ejp.1746) (40 articles, 2 assessors)
 * H: from [Cherni et al. 2022](https://doi.org/10.3390/ijerph192315585) (19 articles, 2 assessors)
-* G: from [Gefferie et al. 2023](https://doi.org/10.1002/hbm.26260) (14 articles)
+* G: from [Gefferie et al. 2023](https://doi.org/10.1002/hbm.26260) (14 articles, 7 for some, 4 for some)
 * S: from [Sivaramakrishnan & Subramanian 2023](https://doi.org/10.1177/15459683221146996) (8 articles; 5 for paired-pulse items)
 * Z: from Szekely, Holmes, et al. (in progress) (40 articles, 2 assessors)
 
