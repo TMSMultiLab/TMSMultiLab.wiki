@@ -1,14 +1,14 @@
 This page details work on [TMS reporting quality assessments](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Reporting-quality).
 
 ## Key
-* Operational definitions were first taken from Rohel et al. (2021) and have since been adapted by Szekely, Holmes, et al. (in progress)
+* Operational definitions were first taken from [Rohel et al. (2021)](https://doi.org/10.1002/ejp.1746) and have since been adapted by Szekely, Holmes, et al. (in progress) - revision history one this page
 * Report %, Control % and Agreement % stats are from Rohel et al. (2021) (40 articles assessed by 2 assessors)
 * N/A = not applicable
 * - = not assessed or no data
 
 Sources are referred to as:
 * C1...C20 are for items from / used by [Chipchase et al. (2012)](https://doi.org/10.1016/j.clinph.2012.05.003)
-* R1...R20 are from [Rohel et al. (2021)](https://doi.org/10.1002/ejp.1746)
+* R1...R20 are from Rohel et al. (2021) 
 * S1...S20 are from Szekely, Holmes, et al. (in progress)
 
 Examples are suggestions only!
@@ -27,16 +27,16 @@ Examples are suggestions only!
 ## Section B. Items for all TMS studies: Methods
 |Item|Sources|Description|Operational definition<br>Reported|Operational definition<br>Controlled|Report<br>%|Control<br>%|Agree<br>%|Examples|
 |-|-|-|-|-|-|-|-|-|
-|B1|C13, R10|Coil type (size & geometry)|_Reported_: The coil geometry is reported with sufficient details to allow replication<br><br>_Controlled_: N/A unless the study has been performed in multiple centers. For multicenter studies, the same coil type has been used for all participants|76|-|||
-|B2|C14, R11a|Coil orientation|_Reported_: The coil orientation is reported with sufficient details to allow replication<br><br>_Controlled_: Use of a neuronavigation system in order to control the coil orientation|71|15|||
-|B3|C15, R11b|Direction of induced current|_Reported_: The direction of induced current in the brain is reported with sufficient details to allow replication<br><br>_Controlled_: Use of a neuronavigation system in order to control the coil orientation||
+|B1|C13, R10|Coil type (size & geometry)|Coil geometry reported in sufficient detail to allow replication|N/A unless study performed in multiple centers or with multiple coils, then: same coil type used for all participants|76|-|||
+|B2|C14, R11a|Coil orientation|Coil orientation reported with sufficient detail to allow replication|Use of neuronavigation system to control coil orientation|71|15|||
+|B3|C15, R11b|Direction of induced current|Direction of induced current in brain reported with sufficient detail to allow replication|Use of neuronavigation system to control coil orientation|-|-|||
 |B4|C16a, R12a|Coil location|_Reported_: A sound method for ensuring coil location has been used with or without the use of a neuronavigation system. For instance, marking the stimulation location on subjects scalp is sufficient<br><br>_Controlled_: Use of a neuronavigation system in order to control the coil location|63|15|||
-|B5|C16b, R12b|Coil stability|_Reported_: A sound method for ensuring coil stability has been used with or without the use of a neuronavigation system. For instance, marking the stimulation location on subjects scalp is sufficient<br><br>_Controlled_: Use of a neuronavigation system in order to control the coil stability|63|15|||
-|B6|C17, R13a|Stimulator|_Reported_: The type of stimulator used is reported<br><br>_Controlled_: N/A unless the study has been performed in multiple centers. For multicenter studies, the same stimulator type has been used for all participants|95|-|||
-|B7|C18, R14|Stimulation intensity|_Reported_: The stimulation intensity used is reported with sufficient details to allow replication<br><br>_Controlled_: The intensity of stimulation used is determined individually for each subject (eg, based on motor threshold or on a standardized targeted MEP size)|100|95|||
-|B8|C19, R13b|Pulse shape|_Reported_: The pulse shape used is reported<br><br>_Controlled_: N/A unless the study has been performed in multiple centers. For multicenter studies, the same pulse shape has been used for all participants||
-|B9|C22, R16|Time between days of testing|_Reported_: The time between days of testing is reported with sufficient details to allow replication<br><br>_Controlled_: If there is more than one group of participants, the time between days of testing should be the same between groups<br><br>If there is only one group of participants, the controlled criterion is N/A<br><br>If there is only one day of testing reported and controlled criteria are N/A|78|50|||
-|B10|C23, R17|Subject attention (arousal) during testing|_Reported_: N/A<br><br>_Controlled_: A sound method is presented in order to control subjects' attention during testing and reported with sufficient detail to allow replication. A task controlling attention (for instance: counting stimuli, detecting visual stimuli, pain rating after each block, etc) should be used when testing subjects at rest. When active TMS is evaluated, the presence of a target contraction to sustain with feedback is sufficient to control subjects' attention|-|61
+|B5|C16b, R12b|Coil stability|Method for ensuring coil stability used with or without neuronavigation system. Marking the stimulation location on scalp is sufficient|Use of neuronavigation system to control coil stability|63|15|||
+|B6|C17, R13a|Stimulator|Type of stimulator is reported|N/A unless study performed in multiple centers, then: same stimulator type used for all participants|95|-|||
+|B7|C18, R14|Stimulation intensity|Stimulation intensity reported with sufficient detail to allow replication|Stimulation intensity is determined individually for each participant (eg, based on motor threshold or standardized targeted MEP size)|100|95|||
+|B8|C19, R13b|Pulse shape|Pulse shape used is reported|N/A unless study performed in multiple centers, then: same pulse shape used for all participants|-|-|||
+|B9|C22, R16|Time between days of testing|Time between days of testing reported with sufficient detail to allow replication|If more than one group of participants, time between days of testing should be the same between groups<br><br>N/A if only one group of participants<br><br>N/A if only one day of testing reported and controlled criteria are N/A|78|50|||
+|B10|C23, R17|Subject attention (arousal) during testing|N/A|Sound method to control subjects' attention during, reported with sufficient detail to allow replication. Task controlling attention (eg, counting stimuli, detecting visual stimuli, pain rating after each block) should be used when testing subjects at rest. When active TMS is evaluated, the presence of a target contraction to sustain with feedback is sufficient to control subjects' attention|-|61|||
 
 ## Section C. Items for motor studies: Participants & Methods
 |Item|Sources|Description|Operational definition<br>Reported|Operational definition<br>Controlled|Report<br>%|Control<br>%|Agree<br>%|Examples|
