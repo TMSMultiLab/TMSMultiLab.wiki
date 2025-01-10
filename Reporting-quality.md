@@ -2,6 +2,8 @@ For TMS studies to be reproducible over time and in different laboratories, the 
 
 These resources provide the TMS methods and results information that need to be reported, along with the checklists and tools that are available and how they have been developed.
 
+This page provides an overview. A separate page details work on the main existing tool, by [Chipchase et al. 2012](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Reporting-checklist). Members of TMSMultiLab are working on developing a comprehensive [TMS reporting tool]((https://github.com/TMSMultiLab/TMSMultiLab/wiki/Reporting-tool).
+
 ## Development of a TMS reporting checklist
 [Chipchase et al. 2012](https://doi.org/10.1016/j.clinph.2012.05.003) developed a comprehensive reporting tool using web-based Delphi consensus methods.
 * two rounds of discussion and revision, with subject experts (78 invited, 42 responded)
@@ -37,7 +39,7 @@ Some studies have assessed the overall inter-rater reliability of the checklist 
 * inter-rater-reliability was assessed
 
 ## Generalisation and further testing of TMS reporting checklist items
-[New work](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Reporting-items) by TMSMultiLab members aims to expand, improve, and generalise upon this prior work, in several ways:
+[New work](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Reporting-tool) by TMSMultiLab members aims to expand, improve, and generalise upon this prior work, in several ways:
 * separate items for different types of TMS study: a) All TMS studies b) Motor studies c) Protocol-specific studies (paired pulse, SAI, etc)
 * improve operational definitions further
 * test the checklist on a large body of TMS research papers (SAI meta-analysis) & with relatively non-expert assessors
