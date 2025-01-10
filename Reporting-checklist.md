@@ -7,11 +7,11 @@ Operational definitions were first taken from [Rohel et al. (2021)](https://doi.
 
 Items, Report %, Control % and Agreement % stats are from different articles, in date order, with these codes:
 * C: from [Chipchase et al. (2012)](https://doi.org/10.1016/j.clinph.2012.05.003) (Delphi process)
-* R: from [Rohel et al. 2021](https://doi.org/10.1002/ejp.1746) (40 articles, 2 assessors)
-* H: from [Cherni et al. 2022](https://doi.org/10.3390/ijerph192315585) (19 articles, 2 assessors)
-* D: from [Desmons et al. 2023](https://doi.org/10.3389/fnins.2023.1180816) (44 studies, 2 assessors)
+* R: from [Rohel et al. 2021](https://doi.org/10.1002/ejp.1746) (40 articles; 2 assessors)
+* H: from [Cherni et al. 2022](https://doi.org/10.3390/ijerph192315585) (19 articles; 2 assessors)
+* D: from [Desmons et al. 2023](https://doi.org/10.3389/fnins.2023.1180816) (44 studies, 11 for paired-pulse; 2 assessors)
 * G: from [Gefferie et al. 2023](https://doi.org/10.1002/hbm.26260) (14 articles, 7 for some, 4 for some)
-* S: from [Sivaramakrishnan & Subramanian 2023](https://doi.org/10.1177/15459683221146996) (8 articles; 5 for paired-pulse items)
+* S: from [Sivaramakrishnan & Subramanian 2023](https://doi.org/10.1177/15459683221146996) (8 articles, 5 for paired-pulse items)
 
 **N/A** = not applicable
 
@@ -55,12 +55,12 @@ Items, Report %, Control % and Agreement % stats are from different articles, in
 |C22|R16, G13|Time between days of testing|Time between days of testing reported with sufficient detail to allow replication|If more than one group of participants, time between days of testing should be the same between groups<br><br>N/A if only one group of participants<br><br>N/A if only one day of testing reported and controlled criteria are N/A|R78<br>H100<br>D100<br>G100<br>S100|R50<br>-<br>-<br>-<br>S100|R87<br>-<br>-<br>-|
 |C23|R17|Subject attention (arousal) during testing|N/A|Sound method to control subjects' attention during, reported with sufficient detail to allow replication. Task controlling attention should be used when testing subjects at rest (eg, counting stimuli, detecting visual stimuli, pain rating after each block). When active TMS is evaluated, the presence of a target contraction to sustain with feedback is sufficient to control subjects' attention|-<br>H11<br>-<br>-<br>-|R61<br>-<br>D73<br>-<br>-|R64<br>-<br>-<br>-|
 |C24|R19|Method to determine motor threshold|Statement explaining how motor threshold was determined with sufficient detail to allow replication, or referenced|Appropriate references provided to justify method. If 2+ muscles evaluated, threshold determined individually for each tested muscle|R83<br>H79<br>D61<br>-<br>S100|R32<br>-<br>D21<br>-<br>S100|R79<br>-<br>-<br>-|
-|C25|R20, G27|Number of MEP measures made|Number of MEP measures in each condition is reported|Number of MEPs included in the analyses and how excluded stimulations were managed is described (eg if X stimulation were not valid, were they retested or excluded from analyses)|R95<br>H42<br>G71<br>S100|R17<br>-<br>-<br>S100|R69<br>-<br>-<br>-|
-|C26||Paired-pulse: Intensity of test pulse|||-<br>-<br>S100|-<br>-<br>S100|-<br>-<br>-|
+|C25|R20, G27|Number of MEP measures made|Number of MEP measures in each condition is reported|Number of MEPs included in the analyses and how excluded stimulations were managed is described (eg if X stimulation were not valid, were they retested or excluded from analyses)|R95<br>H42<br>D96<br>G71<br>S100|R17<br>-<br>D36<br>-<br>S100|R69<br>-<br>-<br>-|
+|C26||Paired-pulse: Intensity of test pulse|||-<br>-<br>D100<br>-<br>S100|-<br>-<br>D100<br>-<br>S100|-<br>-<br>-|
 |C27||Paired-pulse: Intensity of conditioning pulse|||-<br>-<br>S100|-<br>-<br>S100|-<br>-<br>-|
-|C28|G25|Paired-pulse: Inter-stimulus interval|||-<br>-<br>G100<br>S100|-<br>-<br>-<br>S100|-<br>-<br>-<br>-|
-|C29|R21|Method for determining MEP size during analysis|Method described with sufficient detail to allow replication|If method is reported it is automatically controlled|R83<br>H79<br>-<br>S100|R83<br>-<br>-<br>S100|R87<br>-<br>-<br>-|
-|C30||Size of unconditioned MEP|||-<br>-<br>-<br>S20|-<br>-<br>-<br>S20|-<br>-<br>-<br>-|
+|C28|G25|Paired-pulse: Inter-stimulus interval|||-<br>-<br>D100<br>G100<br>S100|-<br>-<br>-<br>-<br>S100|-<br>-<br>-<br>-|
+|C29|R21|Method for determining MEP size during analysis|Method described with sufficient detail to allow replication|If method is reported it is automatically controlled|R83<br>H79<br>D43<br>-<br>S100|R83<br>-<br>D41<br>-<br>S100|R87<br>-<br>-<br>-|
+|C30||Size of unconditioned MEP|||-<br>-<br>D100<br>-<br>S20|-<br>-<br>-<br>-<br>S20|-<br>-<br>-<br>-|
 ||G20|Coil click masking (auditory)|||G93|-|-|
 ||G22|Target|||G100|-|-|
 ||G23|Protocol (eg single vs double pulse)|||G100|-|-|
