@@ -9,37 +9,41 @@ Stage 3:
 Stage 4:
 
 ## Section A. Items for all TMS studies: Participants
-|Sources|Description|Operational definition<br>Reported|Operational definition<br>Controlled|Report<br>%|Control<br>%|Agree<br>%|Examples|
-|-|-|-|-|-|-|-|-|
+|Item|Description|Operational definition|Examples|Report<br>%|Control<br>%|Agree<br>%|
+|-|-|-|-|-|-|-|
+||||||||
+||||||||
 
 ## Section B. Items for all TMS studies: Methods
-|Item|Sources|Description|Operational definition<br>Reported|Operational definition<br>Controlled|Report<br>%|Control<br>%|Agree<br>%|Examples|
-|-|-|-|-|-|-|-|-|-|
+|Item|Description|Operational definition|Examples|Report<br>%|Control<br>%|Agree<br>%|
+|-|-|-|-|-|-|-|
+||||||||
+||||||||
 
-## Section C. Items for motor studies: Participants & Methods
-|Item|Sources|Description|Operational definition<br>Reported|Operational definition<br>Controlled|Report<br>%|Control<br>%|Agree<br>%|Examples|
-|-|-|-|-|-|-|-|-|-|
+## Section C. Items for motor thresholds
+|Item|Description|Operational definition|Examples|Report<br>%|Control<br>%|Agree<br>%|
+|-|-|-|-|-|-|-|
+||||||||
+||||||||
 
-## Section D. Items for paired-pulse TMS studies
-|Item|Sources|Description|Operational definition<br>Reported|Operational definition<br>Controlled|Report<br>%|Control<br>%|Agree<br>%|Examples|
-|-|-|-|-|-|-|-|-|-|
+## Section D. Items for MEP studies
+|Item|Description|Operational definition|Examples|Report<br>%|Control<br>%|Agree<br>%|
+|-|-|-|-|-|-|-|
+||||||||
+||||||||
+
+## Section E. Items for paired-pulse TMS studies
+|Item|Description|Operational definition|Examples|Report<br>%|Control<br>%|Agree<br>%|
+|-|-|-|-|-|-|-|
+||||||||
+||||||||
 
 
-## E. Items for SAI studies
-|Item|Sources|Description|Operational definition<br>Reported|Operational definition<br>Controlled|Report<br>%|Control<br>%|Agree<br>%|Examples|
-|-|-|-|-|-|-|-|-|-|
-|E1|Z1||||||||
-|E2|Z2||||||||
-|E3|Z3||||||||
-||||||||||
-
-## F. Risk of bias
-|Item|Sources|Description|Operational definition<br>Reported|Operational definition<br>Controlled|Report<br>%|Control<br>%|Agree<br>%|Examples|
-|-|-|-|-|-|-|-|-|-|
-||||||||||
-||||||||||
-||||||||||
-||||||||||
+## Section F. Items for SAI & PAS studies (paired-pulse peripheral-central)
+|Item|Description|Operational definition|Examples|Report<br>%|Control<br>%|Agree<br>%|
+|-|-|-|-|-|-|-|
+||||||||
+||||||||
 
 ## Issues remaining / development
 * Wording of criteria need updating, tightening-up
@@ -48,4 +52,5 @@ Stage 4:
 * Need examples of reporting at all levels
 * Need templates (eg Excel, html, json) for ratings in meta-analysis
 * Need templates for _generating methods sections_ (eg, like FSL fMRI software)
-* Need to align with NIBS-BIDS
+* Need to align with NIBS-BIDS (and perhaps Big-TMS Data)
+* Need to discuss or link to Risk of Bias, and other Quality aspects
