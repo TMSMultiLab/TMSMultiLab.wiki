@@ -23,7 +23,7 @@ This questionnaire has been well-used & cited (263 times at start of 2025), but 
 * there was no assessment of inter-rater reliability
 
 Some studies have assessed the overall reporting quality of studies:
-* Combined reporting & controlled % score: mean (SD) [range] 71.4 (7.6) [61.0,83.6] [Sivaramakrishnan & Subramanian 2023](https://doi.org/10.1177/15459683221146996)
+* Combined reporting & controlled % score: mean (SD) = 71.4 (7.6), range = [61.0,83.6] [Sivaramakrishnan & Subramanian 2023](https://doi.org/10.1177/15459683221146996)
 * 
 
 Some studies have assessed the overall inter-rater reliability of the checklist (for individual items, see [here](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Reporting-items)):
