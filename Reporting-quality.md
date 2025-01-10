@@ -7,7 +7,7 @@ This page provides an overview. A separate page details work on the main existin
 Members of TMSMultiLab are working on developing a comprehensive [TMS reporting tool](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS-Reporting-Tool).
 
 ## Development of a TMS reporting checklist
-[Chipchase et al. 2012](https://doi.org/10.1016/j.clinph.2012.05.003) developed a comprehensive reporting tool using web-based Delphi consensus methods.
+[Chipchase et al. 2012](https://doi.org/10.1016/j.clinph.2012.05.003) developed a reporting checklist for TMS studies of the motor system using web-based Delphi consensus methods.
 * two rounds of discussion and revision, with subject experts (78 invited, 42 responded)
 * aim was to reach agreement among experts on what are the important items to include
 * generated 13 items about participants, 24 about methods, and 2 about analysis
