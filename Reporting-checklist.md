@@ -14,6 +14,8 @@ Items, Report %, Control % and Agreement % stats are from different articles, in
 
 **N/A** = not applicable
 
+**NSD** = not significantly different
+
 **\-** = not assessed or no data
 
 <hr>
@@ -21,14 +23,14 @@ Items, Report %, Control % and Agreement % stats are from different articles, in
 ## Participants
 |Chipchase|Other|Description|Operational definition<br>Reported|Operational definition<br>Controlled|Report<br>%|Control<br>%|Agree<br>%|
 |-|-|-|-|-|-|-|-|
-|C1|R1, G1|Age|Participant age is reported|If more than one group of participants, the age of participants has been statistically compared between groups and is not significantly different<br><br>N/A if only one group of participants|R95<br>H100<br>G100<br>S100|R50<br>-<br>-<br>S100|R97<br>-<br>-<br>-|
-|C2|R2, G2|Gender|Participant gender is reported|If more than one group of participants, the proportion of male and female has been statistically compared between groups and is not significantly different<br><br>N/A if only one group of participants|R100<br>H95<br>G100<br>S100|R50<br>-<br>-<br>-|R92<br>-<br>-<br>-|
-|C3|R3, G3|Handedness|Participant handedness is reported|If more than one group of participants, the proportion of right handed and left handed has been statistically compared between groups and is not significantly different<br><br>N/A if only one group of participants|R63<br>H90<br>G86<br>S13|R50<br>-<br>-<br>S13|R85<br>-<br>-<br>-|
+|C1|R1, G1|Age|Participant age is reported|If 2+ groups, age has been statistically compared between groups & is not NSDbr><br>N/A if only one group of participants|R95<br>H100<br>G100<br>S100|R50<br>-<br>-<br>S100|R97<br>-<br>-<br>-|
+|C2|R2, G2|Gender|Participant gender is reported|If 2+ groups, proportion of male and female has been statistically compared between groups (eg, Chi-square test) and is NSD<br><br>N/A if 1 group|R100<br>H95<br>G100<br>S100|R50<br>-<br>-<br>-|R92<br>-<br>-<br>-|
+|C3|R3, G3|Handedness|Participant handedness is reported|If 2+ groups, proportion of right- & left-handed has been statistically compared between groups  (eg with Chi-square test) and is NSD<br><br>N/A if 1 group|R63<br>H90<br>G86<br>S13|R50<br>-<br>-<br>S13|R85<br>-<br>-<br>-|
 |C4|G4|Prescribed medication|||-<br>H5<br>G86<br>S38|-<br>-<br>-<br>S38|-<br>-<br>-<br>-|
 |C5|R4b|CNS active drugs|N/A|Statement that participants with neuroactive drugs are excluded|-<br>H90<br>-<br>S0|-<br>-<br>-<br>S0|-<br>-<br>-<br>-|
 |C6|R4a, G5|Neurological or psychiatric conditions|N/A|Statement that participants with neurological conditions are excluded|-<br>H90<br>G65<br>-|R49<br>-<br>-<br>-|R79<br>-<br>-<br>-|
 |C7||Medical conditions|||-<br>H26<br>-<br>S0|-<br>-<br>-<br>S0|-<br>-<br>-<br>-|
-|C8|R5|History of specific motor activity|Proportion of participants with a significant history of repetitive motor activity is reported (eg, musician, athlete, video games, repetitive work)|If >1 group of participants, proportion of participants performing repetitive motor activity statistically compared between groups and not significantly different<br><br>N/A if only one group of participants|R2<br>H0<br>-<br>-|R0<br>-<br>-<br>-|R97<br>-<br>-<br>-|
+|C8|R5|History of specific motor activity|Proportion of participants with a significant history of repetitive motor activity is reported (eg, musician, athlete, video games, repetitive work)|If 2+ groups, proportion of participants performing repetitive motor activity statistically compared between groups (eg with Chi-square test) and is NSD<br><br>N/A if 1 group|R2<br>H0<br>-<br>-|R0<br>-<br>-<br>-|R97<br>-<br>-<br>-|
 
 ## Methods
 |Chipchase|Other|Description|Operational definition<br>Reported|Operational definition<br>Controlled|Report<br>%|Control<br>%|Agree<br>%|
