@@ -9,7 +9,7 @@ Items, Report %, Control % and Agreement % stats are from different articles, in
 * C: from [Chipchase et al. (2012)](https://doi.org/10.1016/j.clinph.2012.05.003) (Delphi process)
 * R: from [Rohel et al. 2021](https://doi.org/10.1002/ejp.1746) (40 articles; 2 assessors)
 * H: from [Cherni et al. 2022](https://doi.org/10.3390/ijerph192315585) (19 articles; 2 assessors)
-* D: from [Desmons et al. 2023](https://doi.org/10.3389/fnins.2023.1180816) (44 studies, 11 for paired-pulse; 2 assessors)
+* D: from [Desmons et al. 2023](https://doi.org/10.3389/fnins.2023.1180816) (44 studies, 11 for paired-pulse; 2 assessors; agreement scores are Gwet's AC1 for reported_controlled)
 * G: from [Gefferie et al. 2023](https://doi.org/10.1002/hbm.26260) (14 articles, 7 for some, 4 for some)
 * S: from [Sivaramakrishnan & Subramanian 2023](https://doi.org/10.1177/15459683221146996) (8 articles, 5 for paired-pulse items)
 
@@ -24,14 +24,14 @@ Items, Report %, Control % and Agreement % stats are from different articles, in
 ## Participants
 |Chipchase|Other|Description|Operational definition<br>Reported|Operational definition<br>Controlled|Report<br>%|Control<br>%|Agree<br>%|
 |-|-|-|-|-|-|-|-|
-|C1|R1, G1|Age|Participant age is reported|If 2+ groups, age has been statistically compared between groups & is not NSDbr><br>N/A if only one group of participants|R95<br>H100<br>D96<br>G100<br>S100|R50<br>-<br>-<br>-<br>S100|R97<br>-<br>-<br>-|
-|C2|R2, G2|Gender|Participant gender is reported|If 2+ groups, proportion male & female statistically compared between groups (eg, Chi-square test) & is NSD<br><br>N/A if 1 group|R100<br>H95<br>D91<br>G100<br>S100|R50<br>-<br>-<br>-<br>-|R92<br>-<br>-<br>-|
-|C3|R3, G3|Handedness|Participant handedness is reported|If 2+ groups, proportion right- & left-handed statistically compared between groups  (eg, Chi-square test) & is NSD<br><br>N/A if 1 group|R63<br>H90<br>D52<br>G86<br>S13|R50<br>-<br>-<br>-<br>S13|R85<br>-<br>-<br>-|
-|C4|G4|Prescribed medication|||-<br>H5<br>-<br>G86<br>S38|-<br>-<br>D50<br>-<br>S38|-<br>-<br>-<br>-|
-|C5|R4b|CNS active drugs|N/A|Statement that participants with neuroactive drugs are excluded|-<br>H90<br>-<br>-<br>S0|-<br>-<br>-<br>-<br>S0|-<br>-<br>-<br>-|
-|C6|R4a, G5|Neurological or psychiatric conditions|N/A|Statement that participants with neurological conditions are excluded|-<br>H90<br>-<br>G65<br>-|R49<br>-<br>D71<br>-<br>-|R79<br>-<br>-<br>-|
-|C7||Medical conditions|||-<br>H26<br>-<br>-<br>S0|-<br>-<br>D96<br>-<br>S0|-<br>-<br>-<br>-|
-|C8|R5|History of specific motor activity|Proportion of participants with a significant history of repetitive motor activity is reported (eg, musician, athlete, video games, repetitive work)|If 2+ groups, proportion performing repetitive motor activity statistically compared between groups (eg, Chi-square test) & is NSD<br><br>N/A if 1 group|R2<br>H0<br>D7<br>-<br>-|R0<br>-<br>-<br>-<br>-|R97<br>-<br>-<br>-|
+|C1|R1, G1|Age|Participant age is reported|If 2+ groups, age has been statistically compared between groups & is not NSDbr><br>N/A if only one group of participants|R95<br>H100<br>D96<br>G100<br>S100|R50<br>-<br>-<br>-<br>S100|R97<br>-<br>D90_100<br>-<br>-|
+|C2|R2, G2|Gender|Participant gender is reported|If 2+ groups, proportion male & female statistically compared between groups (eg, Chi-square test) & is NSD<br><br>N/A if 1 group|R100<br>H95<br>D91<br>G100<br>S100|R50<br>-<br>-<br>-<br>-|R92<br>-<br>D90_100<br>-<br>-|
+|C3|R3, G3|Handedness|Participant handedness is reported|If 2+ groups, proportion right- & left-handed statistically compared between groups  (eg, Chi-square test) & is NSD<br><br>N/A if 1 group|R63<br>H90<br>D52<br>G86<br>S13|R50<br>-<br>-<br>-<br>S13|R85<br>-<br>D90_100<br>-<br>-|
+|C4|G4|Prescribed medication|||-<br>H5<br>-<br>G86<br>S38|-<br>-<br>D50<br>-<br>S38|-<br>-<br>D_60<br>-<br>-|
+|C5|R4b|CNS active drugs|N/A|Statement that participants with neuroactive drugs are excluded|-<br>H90<br>-<br>-<br>S0|-<br>-<br>-<br>-<br>S0|-<br>-<br>D100_100<br>-<br>-|
+|C6|R4a, G5|Neurological or psychiatric conditions|N/A|Statement that participants with neurological conditions are excluded|-<br>H90<br>-<br>G65<br>-|R49<br>-<br>D71<br>-<br>-|R79<br>-<br>D_70<br>-<br>-|
+|C7||Medical conditions|||-<br>H26<br>-<br>-<br>S0|-<br>-<br>D96<br>-<br>S0|-<br>-<br>D_50<br>-<br>-|
+|C8|R5|History of specific motor activity|Proportion of participants with a significant history of repetitive motor activity is reported (eg, musician, athlete, video games, repetitive work)|If 2+ groups, proportion performing repetitive motor activity statistically compared between groups (eg, Chi-square test) & is NSD<br><br>N/A if 1 group|R2<br>H0<br>D7<br>-<br>-|R0<br>-<br>-<br>-<br>-|R97<br>-<br>D90_100<br>-<br>-|
 
 ## Methods
 |Chipchase|Other|Description|Operational definition<br>Reported|Operational definition<br>Controlled|Report<br>%|Control<br>%|Agree<br>%|
