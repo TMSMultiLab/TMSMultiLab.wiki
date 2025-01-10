@@ -1,4 +1,6 @@
-This page details work on [TMS reporting quality assessments](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Reporting-quality).
+This page details past work on [TMS reporting quality assessments](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Reporting-quality). All the studies here have used the Chipchase et al. (2012) Reporting checklist. Some have added questions and operational definitions.
+
+The latest work on developing and testing a reporting checklist will appear here.
 
 ## Key to tables
 Operational definitions were first taken from [Rohel et al. (2021)](https://doi.org/10.1002/ejp.1746) and have since been adapted by Szekely, Holmes, et al. (in progress). The revision history of this adaptation is [here](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Reporting-items/_history).
@@ -8,7 +10,7 @@ Report %, Control % and Agreement % stats are from different articles, in date o
 * H: from [Cherni et al. 2022](https://doi.org/10.3390/ijerph192315585) (19 articles, 2 assessors)
 * G: from [Gefferie et al. 2023](https://doi.org/10.1002/hbm.26260) (14 articles, 7 for some, 4 for some)
 * S: from [Sivaramakrishnan & Subramanian 2023](https://doi.org/10.1177/15459683221146996) (8 articles; 5 for paired-pulse items)
-* Z: from Szekely, Holmes, et al. (in progress) (40 articles, 2 assessors)
+
 
 **N/A** = not applicable
 
