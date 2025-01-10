@@ -8,6 +8,8 @@ Stage 3:
 
 Stage 4:
 
+The following tables (work in progress!) provide an outline of different reporting sections relevant to different studies. They are intended to be modular.
+
 ## Section A: Participants & groups
 |Item|Description|Operational definition|Examples|Report<br>%|Control<br>%|Agree<br>%|
 |-|-|-|-|-|-|-|
