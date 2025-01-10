@@ -68,6 +68,9 @@ Many are available! The common shapes are round, figure-of-8, and double-cone.
 |Magventure|[RT-120](https://magventure.com/products/rt-120/)||Elliptical|120mm|Race-track|
 |Magventure|[RT-120-ii](https://magventure.com/products/rt-120-ii/)||Elliptical|120mm|Race-track|
 
+## Current direction
+You will need to know which direction the current flows in your coil. This is typically indicated on the coil, but can be incorrect! [Hehl & Cuypers 2023](https://doi.org/10.1016/j.brs.2023.04.002) present a simple way to check the current direction using a paperclip and a data-acquisition device.
+
 ## Pulse waveform
 Monophasic pulses vs biphasic pulses...
 
