@@ -9,6 +9,7 @@ Items, Report %, Control % and Agreement % stats are from different articles, in
 * C: from [Chipchase et al. (2012)](https://doi.org/10.1016/j.clinph.2012.05.003) (Delphi process)
 * R: from [Rohel et al. 2021](https://doi.org/10.1002/ejp.1746) (40 articles, 2 assessors)
 * H: from [Cherni et al. 2022](https://doi.org/10.3390/ijerph192315585) (19 articles, 2 assessors)
+* D: from [Desmons et al. 2023](https://doi.org/10.3389/fnins.2023.1180816) (44 studies, 2 assessors)
 * G: from [Gefferie et al. 2023](https://doi.org/10.1002/hbm.26260) (14 articles, 7 for some, 4 for some)
 * S: from [Sivaramakrishnan & Subramanian 2023](https://doi.org/10.1177/15459683221146996) (8 articles; 5 for paired-pulse items)
 
