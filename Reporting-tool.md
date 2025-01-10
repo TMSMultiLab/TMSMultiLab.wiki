@@ -8,38 +8,49 @@ Stage 3:
 
 Stage 4:
 
-## Section A. Items for all TMS studies: Participants
+## Section A: Participants & groups
 |Item|Description|Operational definition|Examples|Report<br>%|Control<br>%|Agree<br>%|
 |-|-|-|-|-|-|-|
 ||||||||
 ||||||||
 
-## Section B. Items for all TMS studies: Methods
+## Section B: Hardware & software
 |Item|Description|Operational definition|Examples|Report<br>%|Control<br>%|Agree<br>%|
 |-|-|-|-|-|-|-|
 ||||||||
 ||||||||
 
-## Section C. Items for motor thresholds
+## Section C: Thresholds
 |Item|Description|Operational definition|Examples|Report<br>%|Control<br>%|Agree<br>%|
 |-|-|-|-|-|-|-|
 ||||||||
 ||||||||
 
-## Section D. Items for MEP studies
+## Section D: Motor-evoked potentials
 |Item|Description|Operational definition|Examples|Report<br>%|Control<br>%|Agree<br>%|
 |-|-|-|-|-|-|-|
 ||||||||
 ||||||||
 
-## Section E. Items for paired-pulse TMS studies
+## Section E: Targets & neuronavigation
 |Item|Description|Operational definition|Examples|Report<br>%|Control<br>%|Agree<br>%|
 |-|-|-|-|-|-|-|
 ||||||||
 ||||||||
 
+## Section F: Paired-pulse studies
+|Item|Description|Operational definition|Examples|Report<br>%|Control<br>%|Agree<br>%|
+|-|-|-|-|-|-|-|
+||||||||
+||||||||
 
-## Section F. Items for SAI & PAS studies (paired-pulse peripheral-central)
+## Section G: Peripheral stimulation (SAI, LAI, PAS)
+|Item|Description|Operational definition|Examples|Report<br>%|Control<br>%|Agree<br>%|
+|-|-|-|-|-|-|-|
+||||||||
+||||||||
+
+## Section H: Tasks & behaviour
 |Item|Description|Operational definition|Examples|Report<br>%|Control<br>%|Agree<br>%|
 |-|-|-|-|-|-|-|
 ||||||||
