@@ -4,7 +4,7 @@ These resources provide the TMS methods and results information that need to be 
 
 This page provides an overview. A separate page details work on the main existing tool, by [Chipchase et al. 2012](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Reporting-checklist).
 
-Members of TMSMultiLab are working on developing a comprehensive [TMS reporting tool]((https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS-Reporting-Tool).
+Members of TMSMultiLab are working on developing a comprehensive [TMS reporting tool](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS-Reporting-Tool).
 
 ## Development of a TMS reporting checklist
 [Chipchase et al. 2012](https://doi.org/10.1016/j.clinph.2012.05.003) developed a comprehensive reporting tool using web-based Delphi consensus methods.
