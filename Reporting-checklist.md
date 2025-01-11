@@ -22,7 +22,7 @@ Items, Report %, Control % and Agreement % stats are from different articles, in
 <hr>
 
 ## Participants
-|Criterion & sources|Operational definition<br>Reported|Operational definition<br>Controlled|Reported<br>%|Control<br>%|Inter-rater agreement<br>%|
+|Criterion & sources|Operational definition<br>Reported|Operational definition<br>Controlled|Reported<br>%|Controlled<br>%|Inter-rater agreement<br>%|
 |-|-|-|-|-|-|
 |**Age**<br><br>C1<br>R1<br>G1|Participant age is reported|If 2+ groups, age has been statistically compared between groups & is not NSDbr><br>N/A if only one group of participants|R95<br>H100<br>D96<br>G100<br>S100|R50<br>-<br>-<br>-<br>S100|R97<br>-<br>D90_100<br>-<br>-|
 |**Gender**<br><br>C2<br>R2<br>G2|Participant gender is reported|If 2+ groups, proportion male & female statistically compared between groups (eg, Chi-square test) & is NSD<br><br>N/A if 1 group|R100<br>H95<br>D91<br>G100<br>S100|R50<br>-<br>-<br>-<br>-|R92<br>-<br>D90_100<br>-<br>-|
@@ -34,7 +34,7 @@ Items, Report %, Control % and Agreement % stats are from different articles, in
 |**History of specific motor activity**<br><br>C8<br>R5|Proportion of participants with a significant history of repetitive motor activity is reported (eg, musician, athlete, video games, repetitive work)|If 2+ groups, proportion performing repetitive motor activity statistically compared between groups (eg, Chi-square test) & is NSD<br><br>N/A if 1 group|R2<br>H0<br>D7<br>-<br>-|R0<br>-<br>-<br>-<br>-|R97<br>-<br>D90_100<br>-<br>-|
 
 ## Methods
-|Criterion & sources|Operational definition<br>Reported|Operational definition<br>Controlled|Reported<br>%|Control<br>%|Inter-rater agreement<br>%|
+|Criterion & sources|Operational definition<br>Reported|Operational definition<br>Controlled|Reported<br>%|Controlled<br>%|Inter-rater agreement<br>%|
 |-|-|-|-|-|-|
 |**Position & contact of EMG electrode**<br><br>C9<br>R6|Preparation & procedure of EMG electrode placement is described with sufficient detail to allow replication. For intrinsic hand muscle, statement that electrodes placed in belly-tendon or belly-belly configuration is sufficient. For other muscles, exact configuration required. Citation of recognised standards is sufficient|Citations provided to justify EMG preparation methods (SENIAM, ISEK, etc)|R73<br>H58<br>D82<br>-<br>S63|R10<br>-<br>D30<br>-<br>S63|R87<br>-<br>D80_70<br>-<br>-|
 |**Contraction level of target muscles**<br><br>C10<br>R7|For experiments performed at rest, method reported for ensuring the participant is relaxed (eg, visual EMG inspection, online EMG feedback). For experiments performed during voluntary contraction, target EMG level (eg, %MVC) is described and feedback given to allow the participant to achieve the target contraction level|Level of EMG activity immediately before TMS (eg, RMS value) statistically compared between conditions and is not significantly different|R61<br>H79<br>D61<br>-<br>S100|R17<br>-<br>D34<br>-<br>S100|R69<br>-<br>D60_60<br>-<br>-|
