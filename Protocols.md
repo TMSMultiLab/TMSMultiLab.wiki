@@ -5,7 +5,8 @@ A table of commonly-used protocols and links to further resources.
 |-|-|-|-|
 |1|motor-evoked potentials||[Osnabruegge et al 2023](https://doi.org/10.3389/fnhum.2023.1237712)|
 |1|motor mapping|||
-|1|[Thresholds](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Thresholds): RMT<br>AMT|||
+|1|[Thresholds](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Thresholds): Resting motor threshold (RMT)|||
+|1|[Thresholds](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Thresholds): Active motor threshold (AMT)|||
 |1|[Recruitment](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Recruitment)|||
 |1|[Silent period](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Silent-periods)|||
 |1|[Ipsilateral MEPs](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Ipsilateral-motor-evoked-potentials-(iMEPs))|||
