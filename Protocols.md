@@ -16,8 +16,8 @@ A table of commonly-used protocols and links to further resources.
 |2|[Afferent conditioning (SAI, SAF, LAI)](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Afferent-conditioning)|||
 |3|Triple-pulse stimulation|||
 |4|Quadripulse, QPS|||
-|5+|rTMS||[Kanig-c-et-al-2023](https://doi.org/10.3389/fnhum.2023.1237713)|
-|15+|theta-burst stimulation||[Kanig-c-et-al-2023](https://doi.org/10.3389/fnhum.2023.1237713)|
+|5+|rTMS|[Kanig-c-et-al-2023](https://doi.org/10.3389/fnhum.2023.1237713)||
+|15+|theta-burst stimulation|[Kanig-c-et-al-2023](https://doi.org/10.3389/fnhum.2023.1237713)||
 
 
 
