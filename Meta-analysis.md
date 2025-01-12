@@ -1,5 +1,5 @@
 ## Meta-analyses & systematic reviews on TMS topics include...
-(A list of some systematic reviews & meta-analyses in TMS topics, most recent first)
+(A list of some systematic reviews & meta-analyses in TMS topics, ordered by year (descending) and first author surname (ascending))
 
 |Topic|Study|Measure|Results|Conclusions|
 |---|---|---|---|---|
