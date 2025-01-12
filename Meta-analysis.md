@@ -6,6 +6,7 @@
 |TMS near M1, during natural movement|[Holmes et al. 2024](https://doi.org/10.1152/jn.00369.2023)|Location of TMS|>50 experiments have applied TMS near M1 (within ~7cm) during natural movement<br>Only 2 studies reported EMG data, both showed MEPs were evoked|Natural movement lowers corticospinal threshold<br>TMS within ~55mm of M1 may induce MEPs during natural movement|
 |TMS in non-human primates|[de Lima-Pardini et al 2023](https://doi.org/10.1016/j.neubiorev.2023.105273)||||
 |Corticomotor control of low back muscle|[Desmons et al. 2023](http://172.29.163.177/nb_article.php?article=62692)||||
+|Test-retest reliability of rTMS protocols|[Kanig-c-et-al-2023](https://doi.org/10.3389/fnhum.2023.1237713)||||
 |Reliability of MEPs in hand muscles|[Osnabruegge et al 2023](https://doi.org/10.3389/fnhum.2023.1237712)||||
 |S1-hand location|[Holmes & Tamè, 2019](https://doi.org/10.1152/jn.00614.2018)|TMS Location|Majority of studies use M1-hand to locate S1-hand<br>Most common is 2cm posterior to M1-hand|Despite prevalence, heuristic is incorrect: S1-hand is ~2cm lateral to M1-hand|
 |TMS measures after stroke|[McDonnell & Stinear 2017](https://doi.org/10.1016/j.brs.2017.03.008)||||
