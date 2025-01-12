@@ -1,25 +1,25 @@
 A table of commonly-used protocols and links to further resources.
 
 ## Single-coil protocols
-|Pulses|Protocol|Meta-analysis|Reliability|
+|Pulses|Protocol|Systematic review<br>& Meta-analysis|Reliability|
 |-|-|-|-|
 |1|motor-evoked potentials||[Osnabruegge et al 2023](https://doi.org/10.3389/fnhum.2023.1237712)|
 |1|motor mapping|||
 |1|[Thresholds](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Thresholds): Resting motor threshold (RMT)|||
 |1|[Thresholds](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Thresholds): Active motor threshold (AMT)|||
-|1|[Recruitment](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Recruitment)|||
+|1|[Recruitment](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Recruitment)||[Presland et al. 2023](https://doi.org/10.1111/ejn.15868)|
 |1|[Silent period](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Silent-periods)|||
 |1|[Ipsilateral MEPs](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Ipsilateral-motor-evoked-potentials-(iMEPs))|||
-|2|SICI|||
-|2|SICF|||
-|2|LICI|||
+|2|Short-latency intracortical inhibition, SICI||[Presland et al. 2023](https://doi.org/10.1111/ejn.15868)|
+|2|Short-latency intracortical facilitation, SICF||[Presland et al. 2023](https://doi.org/10.1111/ejn.15868)|
+|2|Long-latency intracortical inhibition, LICI||[Presland et al. 2023](https://doi.org/10.1111/ejn.15868)|
 |2|I-wave facilitation|||
 |2|[Afferent conditioning (SAI, SAF, LAI)](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Afferent-conditioning)|||
+|2|Paired associate stimulation, PAS|[Alder et al. 2019](https://doi.org/10.3389/fnins.2019.00895)||
 |3|Triple-pulse stimulation|||
 |4|Quadripulse, QPS|||
 |5+|rTMS|[Kanig-c-et-al-2023](https://doi.org/10.3389/fnhum.2023.1237713)||
 |15+|theta-burst stimulation|[Kanig-c-et-al-2023](https://doi.org/10.3389/fnhum.2023.1237713)||
-
 
 ## Dual-coil protocols
 |Pulses|Protocol|Meta-analysis|Reliability|
