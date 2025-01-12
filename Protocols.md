@@ -21,8 +21,8 @@ A table of commonly-used protocols and links to further resources.
 |15+|theta-burst stimulation|[Kanig-c-et-al-2023](https://doi.org/10.3389/fnhum.2023.1237713)||
 
 
-
 ## Dual-coil protocols
 |Pulses|Protocol|Meta-analysis|Reliability|
 |-|-|-|-|
+|2|PMd-M1 connectivity (within-hemisphere)||[Heemels et al. 2024](https://doi.org/10.1016/j.clinph.2024.06.006)|
 |2|Inter-hemispheric inhibition (IHI)|||
