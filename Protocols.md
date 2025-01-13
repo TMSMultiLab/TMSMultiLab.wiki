@@ -12,6 +12,9 @@ A table of commonly-used protocols and links to methodological studies, systemat
 |1|[**Ipsilateral MEPs**](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Ipsilateral-motor-evoked-potentials-(iMEPs))||||
 |1|**Central motor conduction time**, CMCT||[Snow et al 2019](https://doi.org/10.1155/2019/6430596)||
 
+<br>
+<br>
+
 ## Single-coil, multi-pulse protocols
 |Pulses|Protocol|Methods|Systematic review<br>& Meta-analysis|Reliability|
 |-|-|-|-|-|
@@ -26,6 +29,9 @@ A table of commonly-used protocols and links to methodological studies, systemat
 |4|**Quadripulse**, QPS||||
 |5+|**rTMS**||[Kanig et al 2023](https://doi.org/10.3389/fnhum.2023.1237713)<br>[Bai et al 2022](https://doi.org/10.1186/s12984-022-00999-4)||
 |15+|**theta-burst stimulation**, TBS||[Kanig et al 2023](https://doi.org/10.3389/fnhum.2023.1237713)<br>[Bai et al 2022](https://doi.org/10.1186/s12984-022-00999-4)||
+
+<br>
+<br>
 
 ## Dual-coil protocols
 |Pulses|Protocol|Methods|Systematic review<br>& Meta-analysis|Reliability|
