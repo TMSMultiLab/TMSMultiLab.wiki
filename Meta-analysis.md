@@ -11,6 +11,7 @@
 |Test-retest reliability of rTMS protocols|[Kanig-c-et-al-2023](https://doi.org/10.3389/fnhum.2023.1237713)||||
 |Reliability of MEPs in hand muscles|[Osnabruegge et al 2023](https://doi.org/10.3389/fnhum.2023.1237712)||||
 |S1-hand location|[Holmes & Tamè, 2019](https://doi.org/10.1152/jn.00614.2018)|TMS Location|Majority of studies use M1-hand to locate S1-hand<br>Most common is 2cm posterior to M1-hand|Despite prevalence, heuristic is incorrect: S1-hand is ~2cm lateral to M1-hand|
+|rTMS in tinnitus|[Schoisswohl et al 2019](https://doi.org/10.1038/s41598-019-48750-9)||||
 |Number of trials needed for MEPs|[Cavaleri et al 2017](https://doi.org/10.1186/s13643-017-0440-8)||||
 |TMS measures after stroke|[McDonnell & Stinear 2017](https://doi.org/10.1016/j.brs.2017.03.008)||||
 |Continuous theta burst|[Chung et al. 2016](https://doi.org/10.1016/j.neubiorev.2016.01.008)|MEP amplitude|SMD=-0.90 {-1.08,-0.71}<br>after trim-and-fill, SMD=-0.48 {-0.56,-0.40}<br>Bayesian SMD=-0.68|Significant decrease in MEP amplitude<br>largest studies show no effect<br>strong publication bias|
