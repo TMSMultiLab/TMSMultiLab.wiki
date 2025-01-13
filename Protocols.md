@@ -11,7 +11,7 @@ A table of commonly-used protocols and links to systematic reviews, meta-analyse
 |1|[Silent period](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Silent-periods)|||[Houde et al 2018](https://doi.org/10.3389/fnagi.2018.00379)|
 |1|[Ipsilateral MEPs](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Ipsilateral-motor-evoked-potentials-(iMEPs))||||
 |1|Central motor conduction time, CMCT||[Snow et al 2019](https://doi.org/10.1155/2019/6430596)||
-|2|Short-latency intracortical inhibition, SICI|||[Presland et al. 2023](https://doi.org/10.1111/ejn.15868)|
+|2|Short-latency intracortical inhibition, SICI|[Pantovic et al 2023](https://doi.org/10.3390/bioengineering10111278)||[Presland et al. 2023](https://doi.org/10.1111/ejn.15868)|
 |2|Short-latency intracortical facilitation, SICF|||[Presland et al. 2023](https://doi.org/10.1111/ejn.15868)|
 |2|Long-latency intracortical inhibition, LICI|||[Presland et al. 2023](https://doi.org/10.1111/ejn.15868)|
 |2|I-wave facilitation||||
