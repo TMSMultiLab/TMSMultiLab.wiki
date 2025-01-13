@@ -16,12 +16,12 @@ A table of commonly-used protocols and links to systematic reviews, meta-analyse
 |2|Long-latency intracortical inhibition, LICI|||[Presland et al. 2023](https://doi.org/10.1111/ejn.15868)|
 |2|I-wave facilitation||||
 |2|[Afferent conditioning (SAI, SAF, LAI)](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Afferent-conditioning)||[Snow et al 2019](https://doi.org/10.1155/2019/6430596)||
-|2|Paired associate stimulation, PAS||[Alder et al. 2019](https://doi.org/10.3389/fnins.2019.00895)||
+|2|Paired associate stimulation, PAS||[Alder et al. 2019](https://doi.org/10.3389/fnins.2019.00895)<br>[Kanig et al 2023](https://doi.org/10.3389/fnhum.2023.1237713)||
 |2|Endogenous paired associate stimulation, ePAS|[Alder et al. 2021](https://doi.org/10.3390/brainsci11020224)|||
 |3|Triple-pulse stimulation||||
 |4|Quadripulse, QPS||||
-|5+|rTMS||[Kanig-c-et-al-2023](https://doi.org/10.3389/fnhum.2023.1237713)||
-|15+|theta-burst stimulation||[Kanig-c-et-al-2023](https://doi.org/10.3389/fnhum.2023.1237713)||
+|5+|rTMS||[Kanig et al 2023](https://doi.org/10.3389/fnhum.2023.1237713)||
+|15+|theta-burst stimulation||[Kanig et al 2023](https://doi.org/10.3389/fnhum.2023.1237713)||
 
 ## Dual-coil protocols
 |Pulses|Protocol|Methods|Systematic review<br>& Meta-analysis|Reliability|
