@@ -1,4 +1,4 @@
-A table of commonly-used protocols and links to systematic reviews, meta-analyses, and reliability studies.
+A table of commonly-used protocols and links to methodological studies, systematic reviews & meta-analyses, and reliability studies.
 
 ## Single-coil protocols
 |Pulses|Protocol|Methods|Systematic review<br>& Meta-analysis|Reliability|
