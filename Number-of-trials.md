@@ -9,6 +9,8 @@
 
 [Bastani & Jaberzadeh 2012](https://doi.org/10.1371/journal.pone.0047582) - ICC; recommend at least 10 (of 15 trials)
 
+[Cavalieri et al. 2017](https://doi.org/10.1155/2017/6328569) - ICC with 1-5 trials
+
 [Cavalieri et al. 2017](https://doi.org/10.1186/s13643-017-0440-8) - systematic review & meta-analysis
 
 [Hashemirad et al. 2017](https://doi.org/10.15412/J.BCN.03080106) - ICC, recommend removing first 3-5 trials
