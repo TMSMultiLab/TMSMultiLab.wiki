@@ -5,10 +5,10 @@ A table of commonly-used protocols and links to systematic reviews, meta-analyse
 |-|-|-|-|
 |1|motor-evoked potentials|[Siow et al 2019](https://doi.org/10.3389/fneur.2019.00967)<br>[Snow et al 2019](https://doi.org/10.1155/2019/6430596)|[Osnabruegge et al 2023](https://doi.org/10.3389/fnhum.2023.1237712)<br>[Vaseghi et al 2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4741267/)|
 |1|motor mapping||[Sondergaard et al 2021](https://doi.org/10.3389/fnins.2021.709368)|
-|1|[Thresholds](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Thresholds): Resting motor threshold (RMT)|[Rosso & Lamy 2018](https://doi.org/10.3389/fneur.2018.01020)||
+|1|[Thresholds](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Thresholds): Resting motor threshold (RMT)|[Rosso & Lamy 2018](https://doi.org/10.3389/fneur.2018.01020)|[Houde et al 2018](https://doi.org/10.3389/fnagi.2018.00379)|
 |1|[Thresholds](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Thresholds): Active motor threshold (AMT)|||
 |1|[Recruitment](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Recruitment)||[Presland et al. 2023](https://doi.org/10.1111/ejn.15868)|
-|1|[Silent period](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Silent-periods)|||
+|1|[Silent period](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Silent-periods)||[Houde et al 2018](https://doi.org/10.3389/fnagi.2018.00379)|
 |1|[Ipsilateral MEPs](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Ipsilateral-motor-evoked-potentials-(iMEPs))|||
 |1|Central motor conduction time, CMCT|[Snow et al 2019](https://doi.org/10.1155/2019/6430596)||
 |2|Short-latency intracortical inhibition, SICI||[Presland et al. 2023](https://doi.org/10.1111/ejn.15868)|
