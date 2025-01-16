@@ -8,9 +8,14 @@ Meetings will be recorded and posted online (probably YouTube) - as a record and
 
 The GitHub wiki will be updated to reflect the discussion and outcome of meetings.
 
-|Date|Time|Topic|Host|Links|
+## Next Meeting
+|Date|Time|Topic(s)|Host|Links|
 |-|-|-|-|-|
-|31 January  2025|14:00 GMT|Introduction: TMSMultiLab, [TMS@40](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40), GitHub basics|[@TheHandLab](https://github.com/TheHandLab)||
+|31 January  2025|14:00 GMT|Introduction (15mins): TMSMultiLab, [TMS@40](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)<br>GitHub basics (5mins)<br>Discussion (15mins)<br>Project proposal (10mins)|[@TheHandLab](https://github.com/TheHandLab)||
+
+## Future Meetings
+|Date|Time|Topic(s)|Host|Links|
+|-|-|-|-|-|
 |28 February 2025|14:00 GMT|Workshop update & topics, GitHub++|||
 |28 March 2025|14:00 GMT|Workshop update & discussion: how to make it work|||
 |23-25 April 2025|-|**TMS@40 Workshop**|||
@@ -22,6 +27,10 @@ The GitHub wiki will be updated to reflect the discussion and outcome of meeting
 |31 October 2025||...topic needed...|||
 |28 November 2025||...topic needed...|||
 |December 2025 - No meeting||Merry Christmas|||
+
+## Past Meetings
+|Date|Time|Topic(s)|Host|Links|
+|-|-|-|-|-|
 
 Topics can be anything. For example we could focus on one method, one page on the wiki, or one piece of code. Suggestions for topics so far include:
 
