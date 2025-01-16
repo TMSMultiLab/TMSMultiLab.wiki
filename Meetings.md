@@ -9,7 +9,7 @@ Meetings may be recorded and and documents or slides will be posted or linked on
 ## Next Meeting
 |Date|Time|Topic(s)|Host|Links|
 |-|-|-|-|-|
-|31 January  2025|14:00 GMT|Introduction (15mins): TMSMultiLab, [TMS@40](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)<br>GitHub basics (5mins)<br>Discussion (15mins)<br>Project proposal (10mins)|[@TheHandLab](https://github.com/TheHandLab)||
+|31 January  2025|14:00 GMT|Introduction (15mins): TMSMultiLab, [TMS@40](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)<br><br>GitHub basics (5mins)<br><br>Discussion (15mins)<br><br>Project proposal (10mins)|[@TheHandLab](https://github.com/TheHandLab)||
 
 ## Future Meetings
 |Date|Time|Topic(s)|Host|Links|
