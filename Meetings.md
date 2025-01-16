@@ -1,12 +1,10 @@
 TMSMultiLab will meet on the last Friday of each month for 45 minutes, starting in January 2025.
 
-Some of these meetings could become day-long hackathons, with attendees working on a task and/or writing a paper.
+Some of these meetings could become (or lead-to) day-long hackathons, with attendees working on a task and/or writing a paper.
 
-The (proposed) schedule of meetings is below. Zoom links will be sent to members before the meeting, via github.
+The schedule of meetings is below. Zoom links will be sent to members before the meeting, via the [Github Team](https://github.com/orgs/TMSMultiLab/teams/meetings).
 
-Meetings will be recorded and posted online (probably YouTube) - as a record and a resource.
-
-The GitHub wiki will be updated to reflect the discussion and outcome of meetings.
+Meetings may be recorded and and documents or slides will be posted or linked on these pages - as a record and resource.
 
 ## Next Meeting
 |Date|Time|Topic(s)|Host|Links|
