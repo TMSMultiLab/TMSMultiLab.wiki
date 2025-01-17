@@ -30,6 +30,7 @@ Meetings may be recorded and and documents or slides will be posted or linked on
 |Date|Time|Topic(s)|Host|Links|
 |-|-|-|-|-|
 
+## Topics
 Topics can be anything. For example we could focus on one method, one page on the wiki, or one piece of code. Suggestions for topics so far include:
 
 ### Participants
