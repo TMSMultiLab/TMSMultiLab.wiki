@@ -6,7 +6,7 @@ The [latest work](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS-Reporting-
 
 ## TMS reporting over time
 ![](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Reporting/Chipchase_study_reporting.png)
-_The proportion of TMS studies which Report (in red), or Control (in blue), across all 30 items of Chipchase's (2012) checklist. Year is on the x-axis of all panels. The top two panels show all individual studies (dots) with a best-fit linear regression (solid line), 95% confidence interval (broken lines), and R<sup>2</sup>. The lower two panels show the means (squares) and 95% confidence intervals (vertical lines) for data across articles published in each year._
+_The proportion of TMS studies which Report (in red), or Control (in blue), across all 30 items of Chipchase's (2012) checklist. Year is on the x-axis of all panels, and the proportion of criteria that each study meets is on all y-axes. The top two panels show all individual studies (dots) with a best-fit linear regression (solid line), 95% confidence interval (broken lines), and R<sup>2</sup>. The lower two panels show the means (squares) and 95% confidence intervals (vertical lines) for data across articles published in each year._
 
 ## TMS reporting per Checklist item
 ![](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Reporting/Chipchase_item_reporting.png)
