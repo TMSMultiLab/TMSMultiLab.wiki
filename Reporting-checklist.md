@@ -1,6 +1,6 @@
 This page details past work on [TMS reporting quality assessments](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Reporting-quality). All the studies here are based on the [Chipchase et al. (2012)](https://doi.org/10.1016/j.clinph.2012.05.003) reporting checklist. Some have added questions and operational definitions.
 
-The [latest work](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS-Reporting-Tool) on developing and testing a reporting checklist is in progress.
+The [latest work](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS-Reporting-Tool) on developing and testing a reporting checklist is in progress. The data and figures come from code in the the [Reporting folder](https://github.com/TMSMultiLab/TMSMultiLab/tree/main/Reporting).
 
 ## TMS reporting over time
 <img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Reporting/Chipchase_study_reporting.png width=1200px>
