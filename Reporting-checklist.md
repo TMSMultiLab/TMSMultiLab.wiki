@@ -1,6 +1,6 @@
 This page details past work on [TMS reporting quality assessments](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Reporting-quality). All the data here are from meta-analyses which have used the [Chipchase et al. (2012)](https://doi.org/10.1016/j.clinph.2012.05.003) reporting checklist to assess the studies included in their meta-analysis. Some of these meta-analyses have added questions and operational definitions to the Checklist.
 
-The data and figures come from code in the the [Reporting folder](https://github.com/TMSMultiLab/TMSMultiLab/tree/main/Reporting).
+The data and figures come from .csv files and matlab code in the the [Reporting folder](https://github.com/TMSMultiLab/TMSMultiLab/tree/main/Reporting).
 
 The [latest work](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS-Reporting-Tool) on developing and testing a reporting checklist is in progress.
 
