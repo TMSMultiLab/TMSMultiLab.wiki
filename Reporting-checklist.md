@@ -3,18 +3,20 @@ This page details past work on [TMS reporting quality assessments](https://githu
 The [latest work](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS-Reporting-Tool) on developing and testing a reporting checklist is in progress.
 
 ## Key to tables
-Operational definitions were first taken from [Rohel et al. (2021)](https://doi.org/10.1002/ejp.1746) and are abbreviated in these tables.
-
 Which checklist items are used in different articles is indicated with these codes:
 * C: from [Chipchase et al. (2012)](https://doi.org/10.1016/j.clinph.2012.05.003) (Delphi process)
 * R: from [Rohel et al. 2021](https://doi.org/10.1002/ejp.1746)
 * G: from [Gefferie et al. 2023](https://doi.org/10.1002/hbm.26260)
+
+Operational definitions were first taken from [Rohel et al. (2021)](https://doi.org/10.1002/ejp.1746) and are abbreviated in these tables.
 
 **N/A** = not applicable
 
 **NSD** = not significantly different
 
 **\-** = not assessed or no data
+
+The percentages of studies Reporting and Controlling come from a meta-review of 30 meta-analyses reporting 650 studies. See the [Reporting folder](https://github.com/TMSMultiLab/TMSMultiLab/tree/main/Reporting) for the data and matlab analysis code.
 
 <hr>
 
