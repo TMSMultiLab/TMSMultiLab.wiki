@@ -10,7 +10,7 @@ The [latest work](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS-Reporting-
 _The proportion of TMS studies which Report (in red), or Control (in blue), across all 30 items of Chipchase's (2012) checklist. Year is on the x-axis of all panels. The top two panels show all individual studies (dots) with a best-fit linear regression (solid line), 95% confidence interval (broken lines), and R<sup>2</sup>. The lower two panels show the means (squares) and 95% confidence intervals (vertical lines) for data across articles published in each year._
 
 ## TMS reporting per Checklist item
-<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Reporting/Chipchase_item_reporting.png width=1200px>
+<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Reporting/Chipchase_item_reporting.png>
 
 _The proportion of TMS studies which Report (in red), or Control (in blue) for each of the 30 items of Chipchase's (2012) checklist separately. Item number (1-30) is on the x-axis. Data shows the mean (circle) and the bootstrapped 95% confidence intervals (vertical lines) across all studies. Items 1-8 are for Participant factors; 9-25 are Method factors; 26-28 apply to Paired-pulse TMS studies only; 29-30 are Analysis factors._
 
