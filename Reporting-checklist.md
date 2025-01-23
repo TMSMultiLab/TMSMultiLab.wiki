@@ -16,7 +16,7 @@ Operational definitions were first taken from [Rohel et al. (2021)](https://doi.
 
 **\-** = not assessed or no data
 
-The percentages of studies Reporting and Controlling come from a meta-review of 32 meta-analyses reporting 681 studies. See the [Reporting folder](https://github.com/TMSMultiLab/TMSMultiLab/tree/main/Reporting) for the data and matlab analysis code.
+The percentages of studies Reporting and Controlling come from a meta-review of 32 meta-analyses reporting 681 studies. See the [Reporting folder](https://github.com/TMSMultiLab/TMSMultiLab/tree/main/Reporting) for the data and matlab analysis code. Numbers are means and {bootstrapped 95% confidence intervals}.
 
 <hr>
 
