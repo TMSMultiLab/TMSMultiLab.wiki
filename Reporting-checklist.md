@@ -2,6 +2,11 @@ This page details past work on [TMS reporting quality assessments](https://githu
 
 The [latest work](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS-Reporting-Tool) on developing and testing a reporting checklist is in progress.
 
+## TMS reporting over time
+<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Reporting/Chipchase_study_reporting.png width=1200px>
+
+_The proportion of TMS studies which Report (in red), or Control (in blue) for the 30 items of Chipchase's (2012) checklist. Year is on the x-axis of all graphs. The top two panels show all individual studies (dots) with a best-fit linear regression (solid line), 95% confidence interval (broken lines), and R<sup>2</sup>. The lower two panels show the means (squares) and 95% confidence intervals (vertical lines) for data across articles published in each year._
+
 ## Key to tables
 Which checklist items are used in different articles is indicated with these codes:
 * C: from [Chipchase et al. (2012)](https://doi.org/10.1016/j.clinph.2012.05.003) (Delphi process)
