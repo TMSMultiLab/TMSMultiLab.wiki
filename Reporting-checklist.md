@@ -12,7 +12,9 @@ _The proportion of TMS studies which Report (in red), or Control (in blue), acro
 
 _The proportion of TMS studies which Report (in red), or Control (in blue) for each of the 30 items of Chipchase's (2012) checklist separately. Item number (1-30) is on the x-axis. Data shows the mean (circle) and the bootstrapped 95% confidence intervals (vertical lines) across all studies. Items 1-8 are for Participant factors; 9-25 are Method factors; 26-28 apply to Paired-pulse TMS studies only; 29-30 are Analysis factors._
 
-## Key to tables
+## Checklist items
+
+### Key to tables
 Which checklist items are used in different articles is indicated with these codes:
 * C: from [Chipchase et al. (2012)](https://doi.org/10.1016/j.clinph.2012.05.003) (Delphi process)
 * R: from [Rohel et al. 2021](https://doi.org/10.1002/ejp.1746)
@@ -64,7 +66,7 @@ The percentages of studies Reporting and Controlling come from a meta-review of 
 |**Method to determine motor threshold**<br><br>C24<br>R19|Statement explaining how motor threshold was determined with sufficient detail to allow replication, or referenced|Appropriate references provided to justify method. If 2+ muscles evaluated, threshold determined individually for each tested muscle|**73.6**<br><br>{69,&nbsp;77.8}| **46.3**<br><br>{37.3,&nbsp;55.5}||
 |**Number of MEP measures made**<br><br>C25<br>R20, G27|Number of MEP measures in each condition is reported|Number of MEPs included in the analyses and how excluded stimulations were managed is described (eg if X stimulation were not valid, were they retested or excluded from analyses)|**62.8**<br><br>{57.9,&nbsp;67.6}| **42.7**<br><br>{33.6,&nbsp;51.8}||
 
-## Paired-pulse studies only
+## Paired-pulse
 |Criterion & sources|Operational definition<br>Reported|Operational definition<br>Controlled|Reported<br>%|Controlled<br>%|Inter-rater agreement<br>%|
 |-|-|-|-|-|-|
 |**Paired-pulse: Intensity of test pulse**<br><br>C26|||**36.1**<br><br>{29,&nbsp;43.2}| **12.7**<br><br>{7.46,&nbsp;18.7}||
