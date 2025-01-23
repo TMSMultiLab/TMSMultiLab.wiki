@@ -21,16 +21,16 @@ The percentages of studies Reporting and Controlling come from a meta-review of 
 <hr>
 
 ## Participants
-|Criterion & sources|Operational definition<br>Reported|Operational definition<br>Controlled|Reported<br>%|Controlled<br>%|Inter-rater agreement<br>%|
+|Criterion & sources|Operational definition<br>Reported|Operational definition<br>Controlled|%&nbsp;Reported<br>Mean<br>{95%CI}|%&nbsp;Controlled<br>Mean<br>{95%CI}|%&nbsp;Inter-rater agreement|
 |-|-|-|-|-|-|
-|**Age**<br><br>C1<br>R1<br>G1|Participant age is reported|If 2+ groups, age has been statistically compared between groups & is not NSD<br><br>N/A if only 1 group|||.|
-|**Gender**<br><br>C2<br>R2<br>G2|Participant gender is reported|If 2+ groups, proportion male & female statistically compared between groups (eg, Chi-square test) & is NSD<br><br>N/A if 1 group|||.|
-|**Handedness**<br><br>C3<br>R3<br>G3|Participant handedness is reported|If 2+ groups, proportion right- & left-handed statistically compared between groups  (eg, Chi-square test) & is NSD<br><br>N/A if 1 group|||.|
-|**Prescribed medication**<br><br>C4<br>G4|||||.|
-|**CNS active drugs**<br><br>C5<br>R4b|N/A|Statement that participants with neuroactive drugs are excluded|||.|
-|**Neurological or psychiatric conditions**<br><br>C6<br>R4a<br>G5|N/A|Statement that participants with neurological conditions are excluded|||.|
-|**Medical conditions**<br><br>C6|||||.|
-|**History of specific motor activity**<br><br>C8<br>R5|Proportion of participants with a significant history of repetitive motor activity is reported (eg, musician, athlete, video games, repetitive work)|If 2+ groups, proportion performing repetitive motor activity statistically compared between groups (eg, Chi-square test) & is NSD<br><br>N/A if 1 group|||.|
+|**Age**<br><br>C1<br>R1<br>G1|Participant age is reported|If 2+ groups, age has been statistically compared between groups & is not NSD<br><br>N/A if only 1 group|**89.6**<br><br>{86.5, 92.6}| **28.7**<br><br>{20, 38.9}||
+|**Gender**<br><br>C2<br>R2<br>G2|Participant gender is reported|If 2+ groups, proportion male & female statistically compared between groups (eg, Chi-square test) & is NSD<br><br>N/A if 1 group|**90**<br><br>{87, 92.8}| **12.9**<br><br>{4.84, 21}||
+|**Handedness**<br><br>C3<br>R3<br>G3|Participant handedness is reported|If 2+ groups, proportion right- & left-handed statistically compared between groups  (eg, Chi-square test) & is NSD<br><br>N/A if 1 group|**51.4**<br><br>{45.8, 57}| **43.1**<br><br>{31.9, 54.2}||
+|**Prescribed medication**<br><br>C4<br>G4|||**28.6**<br><br>{23, 34.3}| **7.59**<br><br>{3.8, 12}||
+|**CNS active drugs**<br><br>C5<br>R4b|N/A|Statement that participants with neuroactive drugs are excluded|**40.4**<br><br>{34.5, 46.3}| **19**<br><br>{8.62, 29.3}||
+|**Neurological or psychiatric conditions**<br><br>C6<br>R4a<br>G5|N/A|Statement that participants with neurological conditions are excluded|**54**<br><br>{46.6, 60.8}| **41.9**<br><br>{32.4, 51.4}||
+|**Medical conditions**<br><br>C6|||**55.5**<br><br>{49.4, 61.6}| **37.5**<br><br>{27.3, 47.7}||
+|**History of specific motor activity**<br><br>C8<br>R5|Proportion of participants with a significant history of repetitive motor activity is reported (eg, musician, athlete, video games, repetitive work)|If 2+ groups, proportion performing repetitive motor activity statistically compared between groups (eg, Chi-square test) & is NSD<br><br>N/A if 1 group|**18.6**<br><br>{14.2, 23.4}| **2.78**<br><br>{0, 6.94}||
 
 ## Methods
 |Criterion & sources|Operational definition<br>Reported|Operational definition<br>Controlled|Reported<br>%|Controlled<br>%|Inter-rater agreement<br>%|
