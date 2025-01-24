@@ -13,8 +13,9 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 1. Making your membership of TMSMultiLab public (https://github.com/orgs/TMSMultiLab/people)
 2. Adding your name, github username, and ORCID (if you have one) to the table below
 3. For your photo to appear, add your [gravatar](https://gravatar.com/) image to your GitHub account, then add the user number from the URL of the image to the URL on this page. eg, <code>(.../u/123456789?size=64)</code> (or you can upload an image to your github profile and link to that)
-4. Indicating if you wish to attend the [monthly meeting](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings) (last Friday, 14h GMT) / practical sessions [13-16h on Day 1, ~45mins each of: a) BEST toolbox, b) HandLab sensory/motor c) MagVenture]
-5. If you've been allocated a poster, add the title here - you can edit it any time
+4. If you've been allocated a poster, add the title here - you can edit it any time
+
+The codes for Practicals (1,2,3), Day 1 (A.. G), and Day 2 (α.. θ) are the Groups you've been allocated to.
 
 |Avatar<br>& Name|IDs|Institution|Practical|Day&nbsp;1|Day&nbsp;2|Poster**|
 |-|-|-|-|-|-|-|
@@ -65,10 +66,6 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 |||||||| 
 ||||||||
 ||||||||
-
-\* please add 'yes' if you wish to be added to the [monthly meeting](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings) mailing list
-
-** if you have been allocated a poster presentation, please enter/edit your provisional title here
 
 TBC: To be confirmed (all titles are provisional)
 
