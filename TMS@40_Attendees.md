@@ -1,3 +1,13 @@
+## keynote speakers
+|Name|IDs|Institution|Presentation|
+|-|-|-|-|
+|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Barker_Anthony.png height=96><br>**Anthony Barker**||<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoSheffield.png" alt="University of Sheffield">|**TMS - History, Basic Principles, Strengths and Limitations**|
+|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Bortoletto_Marta.png height=96><br>**Marta Bortoletto**|[OrcID](https://orcid.org/0000-0002-8489-8043)|[<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/IRCCS.png" alt="IRCCS">](https://www.cognitiveneuroscience.it) IRCCS|**T4TE: A collaborative effort for understanding Validity and Robustness of TMS-EEG measures**|
+|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Hartwigsen_Gesa.png height=96><br>**Gesa Hartwigsen**|[OrcID](https://orcid.org/0000-0002-8084-1330)|[<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/MaxPlanck.png" alt="Max Planck Institute for Human Cognitive and Brain Sciences">](https://www.cbs.mpg.de/2038497/hartwigsen)|**Inferring Causality from Non-Invasive Brain Stimulation: Promises, Pitfalls, and Potential Solutions**|
+|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Pennington_Charlotte.png height=96><br>**Charlotte Pennington**|[OrcID](https://orcid.org/0000-0002-5259-642X)|[<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/AstonU.png" alt="Aston University">](https://research.aston.ac.uk/en/persons/charlotte-rebecca-pennington)|**The expert in anything was once a beginner: Open Science in TMS research**|
+
+## Attendees
+
 Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40) will need to edit these github pages. When your place at TMS@40 is offered, please confirm your attendance by:
 
 1. Making your membership of TMSMultiLab public (https://github.com/orgs/TMSMultiLab/people)
@@ -61,15 +71,6 @@ Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wi
 ** if you have been allocated a poster presentation, please enter/edit your provisional title here
 
 TBC: To be confirmed (all titles are provisional)
-
-## keynote speakers
-|Name|IDs|Institution|Meetings* / Practical?|Groups<br>Day1/Day2|Presentation|
-|-|-|-|-|-|-|
-|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Barker_Anthony.png height=64><br>Anthony Barker||<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoSheffield.png" alt="University of Sheffield">|||TMS - History, Basic Principles, Strengths and Limitations|
-|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Bortoletto_Marta.png height=64><br>Marta Bortoletto|[OrcID](https://orcid.org/0000-0002-8489-8043)|[<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/IRCCS.png" alt="IRCCS">](https://www.cognitiveneuroscience.it) IRCCS|||T4TE: A collaborative effort for understanding Validity and Robustness of TMS-EEG measures|
-|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Hartwigsen_Gesa.png height=64><br>Gesa Hartwigsen|[OrcID](https://orcid.org/0000-0002-8084-1330)|[<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/MaxPlanck.png" alt="Max Planck Institute for Human Cognitive and Brain Sciences">](https://www.cbs.mpg.de/2038497/hartwigsen)|||Inferring Causality from Non-Invasive Brain Stimulation: Promises, Pitfalls, and Potential Solutions|
-|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Pennington_Charlotte.png height=64><br>Charlotte Pennington|[OrcID](https://orcid.org/0000-0002-5259-642X)|[<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/AstonU.png" alt="Aston University">](https://research.aston.ac.uk/en/persons/charlotte-rebecca-pennington)|||The expert in anything was once a beginner: Open Science in TMS research|
-
 
 ## organisers
 |Name|IDs|Institution|Meetings* / Practical?|Groups<br>Day1/Day2|Poster**|
