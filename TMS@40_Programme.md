@@ -1,5 +1,7 @@
 ## Draft programme
-Apart from the days and the start and end times, the below details are likely to change, so please refresh your browser and only rely on the latest version here:
+Apart from the days and the start and end times, the below details are likely to change, so please refresh your browser and only rely on the latest version here.
+
+Back to [the Workshop](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)
 
 |Day|Time|Activity|Location|
 |---|---|---|---|
