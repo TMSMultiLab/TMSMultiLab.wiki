@@ -20,8 +20,8 @@ The codes for Practicals (1,2,3), Day 1 (A.. G), and Day 2 (α.. θ) are the Gro
 |Avatar<br>& Name|IDs|Institution|Practical|Day&nbsp;1|Day&nbsp;2|Poster**|
 |-|-|-|-|-|-|-|
 |![](https://avatars.githubusercontent.com/u/46323919?size=64)<br>Umair Hassan|[GitHub](https://github.com/umair-hassan) [OrcID](https://orcid.org/0000-0001-8245-0061)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/StanfordU.png" alt="Stanford University">|-|A|ε|The BEST toolbox|
-|![](https://avatars.githubusercontent.com/u/?size=64)<br>Caitlin Smith|[GitHub](https://github.com/ppzcs2) [OrcID](https://orcid.org/0000-0002-2189-3288)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoNottingham.png" alt="University of Nottingham">|-|B|θ|Phase-locked TBS on cortical excitability (TBC)|
-|![](https://avatars.githubusercontent.com/u/?size=64)<br>Isabel Farr|[GitHub](https://github.com/isabelfarr) [OrcID](https://orcid.org/0000-0002-7755-8497)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoNottingham.png" alt="University of Nottingham">|-|C|ε|M1-M1 interactions using dual coil TMS (TBC)|
+|![](https://avatars.githubusercontent.com/u/?size=64)<br>Caitlin Smith|[GitHub](https://github.com/ppzcs2) [OrcID](https://orcid.org/0000-0002-2189-3288)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoNottingham.png" alt="University of Nottingham">|-|B|θ|Phase-locked TBS on cortical excitability|
+|![](https://avatars.githubusercontent.com/u/?size=64)<br>Isabel Farr|[GitHub](https://github.com/isabelfarr) [OrcID](https://orcid.org/0000-0002-7755-8497)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoNottingham.png" alt="University of Nottingham">|-|C|ε|M1-M1 interactions using dual coil TMS|
 |![](https://avatars.githubusercontent.com/u/1667779?size=64)<br>Pradeep Dheerendra|[GitHub](https://github.com/pd2) [OrcID](https://orcid.org/0000-0002-1575-154X)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoGlasgow.png" alt="University of Glasgow">|3|C|γ||
 |![](https://avatars.githubusercontent.com/u/?size=64)<br>Maryam Hussain|[GitHub](https://github.com/maryamhussain31) [OrcID](https://orcid.org/0000-0001-5547-9889)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoManchester.png" alt="University of Manchester">|1|B|ζ||
 |![](https://avatars.githubusercontent.com/u/?size=64)<br>Nick Davis|[GitHub](https://github.com/nickjdavis) [OrcID](https://orcid.org/0000-0001-7630-2097)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/MMU.png" alt="Manchester Metropolitan University">|-|F|β|TMS meta-analysis|
@@ -55,7 +55,7 @@ The codes for Practicals (1,2,3), Day 1 (A.. G), and Day 2 (α.. θ) are the Gro
 |![](https://avatars.githubusercontent.com/u/?size=64)<br>Alekhya Mandali|[GitHub](https://github.com/alekhyamandali) [OrcID](https://orcid.org/0000-0001-9206-7613)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoSheffield.png" alt="University of Sheffield">|1|F|α|Modulating uncertainty based decision making by targeting right-ventrolateral prefrontal cortex|
 |![](https://avatars.githubusercontent.com/u/?size=64)<br>Yi Hao|[GitHub](https://github.com/haoyi92) [OrcID](https://orcid.org/0009-0009-7581-6913)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoLiverpool.png" alt="University of Liverpool">|2|G|η||
 |![](https://avatars.githubusercontent.com/u/?size=64)<br>Louisa Gwynne|[GitHub](https://github.com/LouisaG98)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoKent.png"  alt="University of Kent">|2|F|θ|Understanding the neural processes of pain and touch with TMS|
-|![](https://avatars.githubusercontent.com/u/?size=64)<br>Anna-Lisa Schuler|[GitHub](https://github.com/anna-lisa-vibes) [OrcID](https://orcid.org/0000-0003-0959-280X)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/MaxPlanck.png" alt="Max Planck Institute for Human Cognitive and Brain Sciences">|-|H|ζ|Interleaved TMS-fMRI to study semantic processing (TBC)|
+|![](https://avatars.githubusercontent.com/u/?size=64)<br>Anna-Lisa Schuler|[GitHub](https://github.com/anna-lisa-vibes) [OrcID](https://orcid.org/0000-0003-0959-280X)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/MaxPlanck.png" alt="Max Planck Institute for Human Cognitive and Brain Sciences">|-|H|ζ|Interleaved TMS-fMRI to study semantic processing|
 |![](https://avatars.githubusercontent.com/u/?size=64)<br>Kiranpreet Gill|[GitHub](https://github.com/k-gill-2) [OrcID]( https://orcid.org/0009-0000-3628-4234)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoBirmingham.png" alt="University of Birmingham">|-|C|γ||
 |Shanelle Chan|[GitHub](https://github.com/shanelle-chan)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoBirmingham.png" alt="University of Birmingham">|1|A|β|||
 |![](https://avatars.githubusercontent.com/u/191361297?size=64)<br>Roisin McMackin|[GitHub](https://github.com/RMcM-Physiol) [OrcID](https://orcid.org/0000-0002-9223-2241)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoDublinTrinityCollege.png" alt="Trinity College, The University of Dublin">|3|E|η|Lurking variables affecting paired pulse TMS measurements|
@@ -66,8 +66,6 @@ The codes for Practicals (1,2,3), Day 1 (A.. G), and Day 2 (α.. θ) are the Gro
 |||||||| 
 ||||||||
 ||||||||
-
-TBC: To be confirmed (all titles are provisional)
 
 ## organisers
 |Name|IDs|Institution|Meetings* / Practical?|Groups<br>Day1/Day2|Poster**|
