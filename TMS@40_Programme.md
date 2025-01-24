@@ -13,7 +13,7 @@ Apart from the days and the start and end times, the below details are likely to
 |Weds|16:00|Registration; posters up|Atrium|
 |Weds|16:45|Introduction (NH)|LT2|
 |Weds|17:00|Keynote 1: Professor Anthony Barker, "TMS - History, Basic Principles, Strengths and Limitations" Chair: TBA|LT2|
-|Weds|17:45|Response 1: TBA |LT2|
+|Weds|18:00|Response 1: TBA |LT2|
 |Weds|18:30|Drinks reception|Atrium|
 |Weds|19:30|Social event|Off-site|
 |---|---|---|---|
