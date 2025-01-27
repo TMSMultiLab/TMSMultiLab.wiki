@@ -1,10 +1,12 @@
 Several other TMS-focused multi-laboratory collaborations exist!
 
-[The Big TMS Data Collaboration](https://www.bigtmsdata.com/)
-
 [Team for TMS-EEG (t4te)](https://www.t4te.org/)
 
 [NonInvasive Brain Stimulation-Brain Imaging Data Structure](https://github.com/GiacomoBert/NIBS-BIDS)
+
+[ENIGMA neuromodulation working group](https://doi.org/10.1016/j.brs.2024.12.1477)
+
+[The Big TMS Data Collaboration](https://www.bigtmsdata.com/)
 
 How TMSMultiLab fits in with these other initiatives will evolve, but below are two ways of viewing the 'ecosystem':
 
