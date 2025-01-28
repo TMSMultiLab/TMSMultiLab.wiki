@@ -5,14 +5,13 @@ Back to [the Workshop](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)
 
 |Day|Time|Activity|Location|
 |---|---|---|---|
-|Weds|10:00|Arrival, reception, IT debugging, setup|Atrium|
-|Weds|13:00|Practical 1 |Lab 222<br>TBA<br>Atrium|
-|Thur|13:45|Break|Atrium|
-|Weds|14:00|Practical 2 |Lab 222<br>TBA<br>Atrium|
-|Thur|14:45|Break|Atrium|
-|Weds|15:00|Practical 3 |Lab 222<br>TBA<br>Atrium|
-|Thur|15:45|Break|Atrium|
-|Weds|16:00|Registration; posters up|Atrium|
+|Weds|10:00|NeuroMod Meeting|Atrium, The Cube, Lab 222|
+|Weds|13:00+|Arrival, Registration, Posters up|Atrium|
+|Weds|13:30|Practical 1 |Lab 222<br>TBA<br>Atrium|
+|Thur|14:15|Break|Atrium|
+|Weds|14:30|Practical 2 |Lab 222<br>TBA<br>Atrium|
+|Thur|15:15|Break|Atrium|
+|Weds|15:30|Practical 3 |Lab 222<br>TBA<br>Atrium|
 |Weds|16:45|Introduction (NH)|LT2|
 |Weds|17:00|Keynote 1: Professor Anthony Barker, "TMS - History, Basic Principles, Strengths and Limitations" Chair: TBA|LT2|
 |Weds|18:00|Response 1: TBA |LT2|
