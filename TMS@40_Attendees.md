@@ -1,4 +1,4 @@
-## keynote speakers
+## Keynote Speakers
 |Name|IDs|Institution|Presentation|
 |-|-|-|-|
 |<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Barker_Anthony.png height=96><br>**Anthony Barker**||<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoSheffield.png" alt="University of Sheffield">|**TMS - History, Basic Principles, Strengths and Limitations**|
