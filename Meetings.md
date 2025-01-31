@@ -7,10 +7,6 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 Meetings may be recorded and and documents or slides will be posted or linked on these pages - as a record and resource.
 
 ## Next Meeting
-|Date|Time|Topic(s)|Host|Links|
-|-|-|-|-|-|
-|31 January  2025|14:00 GMT|Introduction (15mins): TMSMultiLab, [TMS@40](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)<br><br>GitHub basics (5-10mins)<br><br>Discussion (15mins)<br><br>Project proposal (5-10mins)|[@TheHandLab](https://github.com/TheHandLab)|[Presentation](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Meetings/2025_01_31_TMSMultiLab_Intro.pptx)|
-
 ## Future Meetings
 |Date|Time|Topic(s)|Host|Links|
 |-|-|-|-|-|
@@ -27,8 +23,11 @@ Meetings may be recorded and and documents or slides will be posted or linked on
 |December 2025 - No meeting||Merry Christmas|||
 
 ## Past Meetings
+
+## January 2025
 |Date|Time|Topic(s)|Host|Links|
 |-|-|-|-|-|
+|31 January  2025|14:00 GMT|Introduction (15mins): TMSMultiLab, [TMS@40](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)<br><br>GitHub basics (5-10mins)<br><br>Discussion (15mins)<br><br>Project proposal (5-10mins)|[@TheHandLab](https://github.com/TheHandLab)|[Presentation](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Meetings/2025_01_31_TMSMultiLab_Intro.pptx)|
 
 ## Topics
 Topics can be anything. For example we could focus on one method, one page on the wiki, or one piece of code. Suggestions for topics so far include:
