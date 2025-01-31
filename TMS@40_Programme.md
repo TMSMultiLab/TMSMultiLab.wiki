@@ -5,7 +5,7 @@ Back to [the Workshop](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)
 
 |Day|Time|Activity|Location|
 |---|---|---|---|
-|Weds|10:00|NeuroMod Meeting|Atrium, The Cube, Lab 222|
+|Weds|10:00|NeuroMod Meeting (private, sorry!)|Atrium, The Cube, Lab 222|
 |Weds|13:00+|Arrival, Registration, Posters up|Atrium|
 |Weds|13:30|Practical 1 |Lab 222<br>TBA<br>Atrium|
 |Thur|14:15|Break|Atrium|
