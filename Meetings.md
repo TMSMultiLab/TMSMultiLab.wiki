@@ -9,7 +9,7 @@ Meetings may be recorded and and documents or slides will be posted or linked on
 ## Next Meeting
 |Date|Time|Topic(s)|Host|Links|
 |-|-|-|-|-|
-|28 February 2025|14:00 GMT|GitHub Guide<br><br>Workshop topic discussion|[@TheHandLab](https://github.com/TheHandLab)|Zoom link to follow|
+|28 February 2025|14:00 GMT|GitHub guide (10-15 mins)<br><br>Workshop topic discussion (30 mins)|[@TheHandLab](https://github.com/TheHandLab)|Zoom link to follow|
 
 ## Future Meetings
 |Date|Time|Topic(s)|Host|Links|
