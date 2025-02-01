@@ -35,6 +35,16 @@ Meetings may be recorded and and documents or slides will be posted or linked on
 ## Topics
 Topics can be anything. For example we could focus on one method, one page on the wiki, or one piece of code. Suggestions for topics so far include:
 
+### Basic TMS methods
+* Finding the 'hotspot'
+* Estimating (motor, visual, other) thresholds
+* Threshold-tracking (PEST, adaptive) versus other methods (relative frequency, constant)
+* Number of trials, statistical power
+
+### Training
+* What and how should we be training TMS researchers?
+* What counts as 'trained' for (eg) safety and ethics
+
 ### Participants
 * What demographic variables should we measure?
 * What biometric variables should we measure? (head size/shape, height, weight, arm length...)
@@ -42,8 +52,15 @@ Topics can be anything. For example we could focus on one method, one page on th
 * Participant screening questionnaires - harmonise across labs?
 * Procedures for dealing with & reporting adverse effects, side-effects (eg, faint, headache; flowcharts, procedures, ethics approval)
 
+### Motor TMS methods
+* Which method of setting TMS intensity? relative to thresholds? relative to the maximum response size?
+* Intensity in paired-pulse methods
+
+### Non-Motor TMS methods
+* How (or whether) to transfer protocols and findings from motor TMS to non-motor (cognitive, clinical) TMS
+
 ### Electromyography processing
-* Hardware settings, de-noising your experiment
+* Hardware settings, filtering, de-noising your experiment
 * Artefact removal (removing bad things from raw data)
 * Motor-evoked-potential (MEP) pre-processing (filtering or 'cleaning', noisy baselines)
 * MEP analysis (extracting amplitude, latency and waveform)
