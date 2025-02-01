@@ -32,7 +32,7 @@ Meetings may be recorded and and documents or slides will be posted or linked on
 |-|-|-|-|-|
 |31 January  2025|14:00 GMT|Introduction (15mins): TMSMultiLab, [TMS@40](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)<br><br>Discussion (15mins)<br><br>Project proposal (5-10mins)|[@TheHandLab](https://github.com/TheHandLab)|[Presentation](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Meetings/2025_01_31_TMSMultiLab_Intro.pptx)<br><br>[Notes](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Meetings/2025_01_Notes.md)|
 
-## Topics
+## Possible topics
 Topics can be anything. For example we could focus on one method, one page on the wiki, or one piece of code. Suggestions for topics so far include:
 
 ### Basic TMS methods
