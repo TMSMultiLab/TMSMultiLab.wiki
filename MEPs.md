@@ -18,7 +18,11 @@ The following illustrate a range of MEPs recorded from different muscles:
 [hand, arm, shoulder, leg MEPs]
 
 ## Stimulation
+
+### TMS Intensity
+
 ### Cortical
+
 ### Sub-cortical
 
 ### Peripheral
