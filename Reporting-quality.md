@@ -40,6 +40,9 @@ Some studies have assessed the overall inter-rater reliability of the checklist 
 * third author was consulted if consensus was not reached
 * inter-rater-reliability was assessed
 
+## Controlling participant-specific factors to reduce variability
+[Pellegrini et al. 2020](https://doi.org/10.1089/brain.2019.0715) systematically reviewed 84 TMS studies of the corticospinal motor system and recommended reporting and/or controlling for a number of participant-specific factors. [More details here](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Reporting-participants).
+
 ## Generalisation and further testing of TMS reporting checklist items
 [New work](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS-Reporting-Tool) by TMSMultiLab members aims to expand, improve, and generalise upon this prior work, in several ways:
 * separate items for different types of TMS study: a) All TMS studies b) Motor studies c) Protocol-specific studies (paired pulse, SAI, etc)
