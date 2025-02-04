@@ -13,12 +13,12 @@ Back to [the Workshop](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)
 |Weds|15:30||Practical 3 |Lab 222<br>TBA<br>Atrium|
 |Weds|16:15||Arrival, Registration, Posters up|Atrium|
 |Weds|16:45|![](https://avatars.githubusercontent.com/u/11017354?size=96)<br>Nick Holmes|Introduction (NH)|LT2|
-|Weds|17:00|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Barker_Anthony.png height=96><br>**Professor Anthony Barker**|**Keynote 1<br><br>"TMS - History, Basic Principles, Strengths and Limitations" Chair: TBA**|LT2|
+|Weds|17:00|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Barker_Anthony.png height=96><br>**Professor Anthony Barker**|**Keynote 1<br><br>"TMS - History, Basic Principles, Strengths and Limitations"<br><br>Chair: TBA**|LT2|
 |Weds|18:00|**![](https://avatars.githubusercontent.com/u/?size=64)<br>Anna-Lisa Schuler**|**Response**|LT2|
 |Weds|18:30||Drinks reception|Atrium|
 |Weds|19:30||Social event|Off-site|
 |---|---|---|---|---|
-|Thur|09:00|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Bortoletto_Marta.png height=96><br>**Dr Marta Bortoletto**|**Keynote 2<br><br>"T4TE: A collaborative effort for understanding Validity and Robustness of TMS-EEG measures" Chair: TBA**|LT2|
+|Thur|09:00|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Bortoletto_Marta.png height=96><br>**Dr Marta Bortoletto**|**Keynote 2<br><br>"T4TE: A collaborative effort for understanding Validity and Robustness of TMS-EEG measures"<br><br>Chair: TBA**|LT2|
 |Thur|09:45|TBA|Response 2 |LT2|
 |Thur|10:30|TBA|Introduction: Reaching consensus|LT2|
 |Thur|11:00||Hackathon 1|Various|
@@ -31,7 +31,7 @@ Back to [the Workshop](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)
 |Thur|15:00||Hackathon 4|Various|
 |Thur|15:45||Poster swap|Atrium|
 |Thur|16:00|TBA|Summaries, discussion, voting!|LT2|
-|Thur|17:00|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Hartwigsen_Gesa.png height=96><br>**Professor Gesa Hartwigsen**|**Keynote 3<br><br>"Inferring Causality from Non-Invasive Brain Stimulation: Promises, Pitfalls, and Potential Solutions" Chair: TBA**|LT2|
+|Thur|17:00|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Hartwigsen_Gesa.png height=96><br>**Professor Gesa Hartwigsen**|**Keynote 3<br><br>"Inferring Causality from Non-Invasive Brain Stimulation: Promises, Pitfalls, and Potential Solutions"<br><br>Chair: TBA**|LT2|
 |Thur|17:45|**![](https://avatars.githubusercontent.com/u/?size=64)<br>Louisa Gwynne**|**Response**|LT2|
 |Thur|18:30||Drinks reception|Atrium|
 |Thur|19:30||Social event|Off-site|
