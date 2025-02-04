@@ -12,6 +12,13 @@ _The proportion of Checklist criteria Reported (in red), or Controlled (in blue)
 ![](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Reporting/Chipchase_item_reporting.png)
 _The proportion of 681 TMS studies which Report (in red), or Control (in blue) each of the 30 items of Chipchase's (2012) checklist separately. Item number (1-30) is on the x-axis. Data shows the mean (circle) and the bootstrapped 95% confidence intervals (vertical lines) across all studies. Items 1-8 are for Participant factors; 9-25 are Method factors; 26-28 apply to Paired-pulse TMS studies only; 29-30 are Analysis factors._
 
+## TMS reporting in different journals
+![](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Reporting/Chipchase_study_reporting_journals.png)
+_The proportion of criteria reported, for 126 TMS studies across the four most-commonly assessed journals (plus 'Other' articles not (yet) published in journals. There are no clear differences between journals, even for the journal that published the Chipchase et al. (2012) checklist (Clinical Neurophysiology)._
+
+![](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Reporting/Chipchase_study_reporting_journal_means.png)
+_The mean proportions of criteria reported, for the 25 most-commonly assessed journals (plus 'Other' articles not (yet) published in journals. Data are mean (filled circles) and 95% confidence intervals (lines)._
+
 ## Checklist items
 
 ### Key to tables
