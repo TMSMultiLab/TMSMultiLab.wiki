@@ -12,9 +12,9 @@ Back to [the Workshop](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)
 |Thur|15:15||Break|Atrium|
 |Weds|15:30||Practical 3 |Lab 222<br>TBA<br>Atrium|
 |Weds|16:15||Arrival, Registration, Posters up|Atrium|
-|Weds|16:45||Introduction (NH)|LT2|
+|Weds|16:45|![](https://avatars.githubusercontent.com/u/11017354?size=96)<br>Nick Holmes|Introduction (NH)|LT2|
 |Weds|17:00|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Barker_Anthony.png height=96><br>**Professor Anthony Barker**|**Keynote 1<br><br>"TMS - History, Basic Principles, Strengths and Limitations" Chair: TBA**|LT2|
-|Weds|18:00||Response 1: TBA |LT2|
+|Weds|18:00|**![](https://avatars.githubusercontent.com/u/?size=64)<br>Anna-Lisa Schuler**|**Response**|LT2|
 |Weds|18:30||Drinks reception|Atrium|
 |Weds|19:30||Social event|Off-site|
 |---|---|---|---|---|
@@ -32,7 +32,7 @@ Back to [the Workshop](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)
 |Thur|15:45||Poster swap|Atrium|
 |Thur|16:00||Summaries, discussion, voting! Chair: TBA|LT2|
 |Thur|17:00|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Hartwigsen_Gesa.png height=96><br>**Professor Gesa Hartwigsen**|**Keynote 3<br><br>"Inferring Causality from Non-Invasive Brain Stimulation: Promises, Pitfalls, and Potential Solutions" Chair: TBA**|LT2|
-|Thur|17:45||Response 3: TBA |LT2|
+|Thur|17:45|**![](https://avatars.githubusercontent.com/u/?size=64)<br>Louisa Gwynne**|**Response**|LT2|
 |Thur|18:30||Drinks reception|Atrium|
 |Thur|19:30||Social event|Off-site|
 |---|---|---|---|---|
