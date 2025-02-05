@@ -47,11 +47,11 @@ PROPORTION LEFT-HANDED, mean(SD): 0.0256 (0.0832), range 0:1
 NERVE INTENSITY, mean(SD), mA: 14.3 (20.3), range 0.42:93
 
 ## Distribution of mean N20 latencies
-![](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Metaanalysis/SAI_meta_N20M_dist.png)
+![](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Metaanalysis/SAI/SAI_meta_N20M_dist.png)
 N20 LATENCY, mean(SD), ms: 20.1 (2.35), range 15.9:33.8
 
 ## Distribution of mean RMT
-![](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Metaanalysis/SAI_meta_RMTM_dist.png)
+![](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Metaanalysis/SAI/SAI_meta_RMTM_dist.png)
 RMT, mean(SD), %MSO: 48.9 (8.57), range 35:83.6
 
 ## Distribution of trials per condition
