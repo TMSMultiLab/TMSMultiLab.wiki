@@ -1,5 +1,7 @@
 # How many trials per condition do you need in MEP studies?
 
+[Nuyts et al. 2025](https://doi.org/10.1016/j.clinph.2024.12.009)
+
 [Amman et al. 2020](https://doi.org/10.1038/s41598-020-77383-6) - it depends on many factors. These authors present a statistical framework for making decisions, along with an experiment with 100 trials in each of N=20 participants. Mathematical analysis shows that a number of previous papers using a confidence interval method (see below) do not provide a useful criterion (because of circularity).
 
 ## Z-scores
