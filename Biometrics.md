@@ -17,7 +17,7 @@ Perhaps the most-used SEP in TMS is the N20 potential, named after the time in m
 
 Many hundreds or thousands of studies have used the N20 potential to guide the timing of TMS pulses to the brain. For example, the [short-and long-latency afferent inhibition](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Afferent-conditioning) (SAI, LAI) and paired associate stimulation (PAS) [protocols](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Protocols) rely on accurate N20 timing.
 
-The latency of the N20 potential is closely related to a participant's height, sex, and age. [Allison et al. 1983](https://doi.org/10.1016/0013-4694(83)90272-9) measured up to 12 different SEP components in 286 participants, and found regression equations linking sex, age, and height to the expected latencies. For N20, the following equations apply:
+The latency of the N20 potential is closely related to a participant's height, sex, and age. [Allison et al. 1983](https://doi.org/10.1016/0013-4694(83)90272-9) measured up to 12 different SEP components in 286 participants, and found regression equations linking sex, age, and height to the expected latencies. For N20, they used the following equations:
 
 Males: <code>N20 Latency (ms) = 0.0444\*AGE(years) + 0.0542\*HEIGHT(cm) + 8.541</code>
 
@@ -25,7 +25,12 @@ Females: <code>N20 Latency (ms) = 0.0314\*AGE(years) + 0.0633\*HEIGHT(cm) + 7.01
 
 Children (under 18 years): <code>N20 Latency (ms) = 0.2571\*AGE(years) + 14.50</code>
 
-Data extracted from Allison et al. (1983), Figure 4, 5, and 6, and code to analyse it are in the [BioMetrics folder](https://github.com/TMSMultiLab/TMSMultiLab/tree/main/BioMetrics). From the published data, 17 unique individuals could be identified - correlations between the variables for these 17 people are illustrated here:
+Data extracted from Allison et al. (1983), Figure 4, 5, and 6, and code to analyse it are in the [BioMetrics folder](https://github.com/TMSMultiLab/TMSMultiLab/tree/main/BioMetrics). The Figure below shows data separated by male and female participants (but with children and adults pooled together, unlike in the original paper). Log(age) leads to better linear fits (higher R<sup>2</sup>) of latency versus age for 21 out of 22 plots examined.
+
+![](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/BioMetrics/data/allison-t_1983-N20.png)
+_Figure 1. Correlations between N20 latency and age, for males (top, blue) and females (bottom, red) separately, and with linear age (bottom) and log(age) (top) as a linear predictor. 21/22 fits examined were better with log(age) on the x-axis._
+
+From the published data, 17 unique individuals could be identified - correlations between the variables for these 17 people are illustrated here:
 
 ![](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/BioMetrics/data/allison-t_1983_correls.png)
-_Figure shows correlations between height and five SEP component latencies, for 17 distinct individuals identified from the full dataset of N=286. Each graph shows component latency in ms on the x-axis, and height in cm (top row) or latency in ms on the y-axis. Males and females have not been separated. All variables are highly correlated with each other. Correlations improve once arm (proportionally longer in males) and shoulders (proportionally wider in males) are no longer relevant - ie, for all potentials later than N10 (Erb's point)._
+_Figure 2. Correlations between height and five SEP component latencies, for 17 distinct individuals identified from the full dataset of N=286. Each graph shows component latency in ms on the x-axis, and height in cm (top row) or latency in ms on the y-axis. Males and females have not been separated. All variables are highly correlated with each other. Correlations improve once arm (proportionally longer in males) and shoulders (proportionally wider in males) are no longer relevant - ie, for all potentials later than N10 (Erb's point)._
