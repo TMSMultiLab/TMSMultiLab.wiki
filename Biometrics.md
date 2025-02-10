@@ -25,7 +25,7 @@ Females: <code>N20 Latency (ms) = 0.0314\*AGE(years) + 0.0633\*HEIGHT(cm) + 7.01
 
 Children (under 18 years): <code>N20 Latency (ms) = 0.2571\*AGE(years) + 14.50</code>
 
-Data extracted from Allison et al. (1983), Figure 4, 5, and 6, and code to analyse it are in the [BioMetrics folder](https://github.com/TMSMultiLab/TMSMultiLab/tree/main/BioMetrics). From the published data, 17 unique individuals could be identified - correlations between these variables are illustrated here:
+Data extracted from Allison et al. (1983), Figure 4, 5, and 6, and code to analyse it are in the [BioMetrics folder](https://github.com/TMSMultiLab/TMSMultiLab/tree/main/BioMetrics). From the published data, 17 unique individuals could be identified - correlations between the variables for these 17 people are illustrated here:
 
 ![](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/BioMetrics/data/allison-t_1983_correls.png)
 _Figure shows correlations between height and five SEP component latencies, for 17 distinct individuals identified from the full dataset of N=286. Each graph shows component latency in ms on the x-axis, and height in cm (top row) or latency in ms on the y-axis. Males and females have not been separated. All variables are highly correlated with each other. Correlations improve once arm (proportionally longer in males) and shoulders (proportionally wider in males) are no longer relevant - ie, for all potentials later than N10 (Erb's point)._
