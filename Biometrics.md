@@ -25,7 +25,7 @@ Females: <code>N20 Latency (ms) = 0.0314\*AGE(years) + 0.0633\*HEIGHT(cm) + 7.01
 
 Children (under 18 years): <code>N20 Latency (ms) = 0.2571\*AGE(years) + 14.50</code>
 
-Data extracted from Allison et al. (1983), Figure 4, 5, and 6, and code to analyse it are in the [BioMetrics folder](https://github.com/TMSMultiLab/TMSMultiLab/tree/main/BioMetrics). The Figure below shows data separated by male and female participants (but with children and adults pooled together, unlike in the original paper). Log(age) leads to better linear fits (higher R<sup>2</sup>) of latency versus age for 21 out of 22 plots examined.
+Data extracted from Allison et al. (1983), Figure 4, 5, and 6, and code to analyse it are in the [BioMetrics folder](https://github.com/TMSMultiLab/TMSMultiLab/tree/main/BioMetrics). The Figure below shows data separated by male and female participants (but with children and adults pooled together, unlike in the original paper). Log(age) leads to better linear fits (higher R<sup>2</sup>) of latency versus age for 21 out of 22 plots examined. Better fits will (almost certainly) result from including arm length, height, log(age), & sex as predictors.
 
 ![](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/BioMetrics/data/allison-t_1983-N20.png)
 _Figure 1. Correlations between N20 latency and age, for males (top, blue) and females (bottom, red) separately, and with linear age (bottom) and log(age) (top) as a linear predictor. 21/22 fits examined were better with log(age) on the x-axis._
