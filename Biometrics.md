@@ -1,8 +1,8 @@
 # BioMetric variables in TMS
 
-People are different shapes and sizes. Between-person variation in height will likely explain a very high proportion of variance in, for example, MEP latency and MEP amplitude (because taller people have larger muscles, longer nerves, and nerve conduction velocity is relatively constant). If the nerves and brain degenerate, so will the relationships between body size and TMS parameters.
+People are different shapes and sizes. Between-person variation in height will likely explain a very high proportion of variance in, for example, MEP latency and MEP amplitude (because taller people have larger muscles, longer nerves, and nerve conduction velocity is relatively constant across healthy people). If the nerves and brain degenerate, so will the relationships between body size and TMS parameters.
 
-This section of the wiki is devoted to summarising relationships between the body and the brain in TMS studies.
+This section of the wiki summarises relationships between the body and the brain in TMS studies.
 
 ## Motor-evoked potentials
 
@@ -15,11 +15,11 @@ Many hundreds or thousands of studies have used the N20 potential to guide the t
 
 The latency of the N20 potential is closely related to a participant's height, sex, and age. [Allison et al. 1983](https://doi.org/10.1016/0013-4694(83)90272-9) measured up to 12 different SEP components in 286 participants, and found regression equations linking sex, age, and height to the expected latencies. For N20, the following equations apply:
 
-Males: <code>N20 Latency (ms) = 0.0444*AGE(years) + 0.0542*HEIGHT(cm) + 8.541</code>
+Males: <code>N20 Latency (ms) = 0.0444\*AGE(years) + 0.0542\*HEIGHT(cm) + 8.541</code>
 
-Females: <code>N20 Latency (ms) = 0.0314*AGE(years) + 0.0633*HEIGHT(cm) + 7.012</code>
+Females: <code>N20 Latency (ms) = 0.0314\*AGE(years) + 0.0633\*HEIGHT(cm) + 7.012</code>
 
-Children (under 18 years): <code>N20 Latency (ms) = 0.2571*AGE(years) + 14.50</code>
+Children (under 18 years): <code>N20 Latency (ms) = 0.2571\*AGE(years) + 14.50</code>
 
 Data extracted from Allison et al. (1983), Figure 4, 5, and 6, and code to analyse it are in the [BioMetrics folder](https://github.com/TMSMultiLab/TMSMultiLab/tree/main/BioMetrics). From the published data, 17 unique individuals could be identified - correlations between these variables are illustrated here:
 
