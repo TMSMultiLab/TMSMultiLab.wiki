@@ -17,7 +17,7 @@ Perhaps the most-used SEP in TMS is the N20 potential, named after the time in m
 
 Many hundreds or thousands of studies have used the N20 potential to guide the timing of TMS pulses to the brain. For example, the [short-and long-latency afferent inhibition](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Afferent-conditioning) (SAI, LAI) and paired associate stimulation (PAS) [protocols](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Protocols) rely on accurate N20 timing.
 
-The latency of the N20 potential is closely related to a participant's height, sex, and age. [Allison et al. 1983](https://doi.org/10.1016/0013-4694(83)90272-9) measured up to 12 different SEP components in 286 participants, and found regression equations linking sex, age, and height to the expected latencies. For N20, they used the following equations:
+The latency of the N20 potential is closely related to a participant's arm length, shoulder-width, height, sex, & age. [Allison et al. 1983](https://doi.org/10.1016/0013-4694(83)90272-9) measured up to 12 different SEP components in 286 participants, and reported regression equations linking sex, age, and height to the expected latencies. For N20, they used the following equations:
 
 Males: <code>N20 Latency (ms) = 0.0444\*AGE(years) + 0.0542\*HEIGHT(cm) + 8.541</code>
 
