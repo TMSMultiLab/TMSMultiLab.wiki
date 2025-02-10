@@ -9,7 +9,7 @@ This section of the wiki summarises relationships between the body and the brain
 ## Peripheral nerve stimulation
 Following electrical stimulation of a peripheral nerve (or skin), somatosensory evoked potentials (SEPs) can be measured at all levels of the nervous system, from the peripheral nerve up to the spine, brainstem, somatosensory cortex and beyond.
 
-Perhaps the most-used SEP is the N20 potential, named after the time in ms that the somatosensory cortex begins to process signals arriving after a strong electrical stimulus applied, typically, to the median nerve at the wrist.
+Perhaps the most-used SEP in TMS is the N20 potential, named after the time in ms that the somatosensory cortex begins to process signals arriving after a strong electrical stimulus applied, typically, to the median nerve at the wrist.
 
 Many hundreds or thousands of studies have used the N20 potential to guide the timing of TMS pulses to the brain. For example, the [short-and long-latency afferent inhibition](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Afferent-conditioning) (SAI, LAI) and paired associate stimulation (PAS) [protocols](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Protocols) rely on accurate N20 timing.
 
