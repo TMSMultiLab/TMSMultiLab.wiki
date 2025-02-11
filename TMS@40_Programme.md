@@ -14,11 +14,11 @@ Back to [the Workshop](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)
 |Weds|16:15||Arrival, Registration, Posters up|Atrium|
 |Weds|16:45|![](https://avatars.githubusercontent.com/u/11017354?size=96)<br>Nick Holmes|Introduction (NH)|LT2|
 |Weds|17:00|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Barker_Anthony.png height=96><br>**Professor Anthony Barker**|**Keynote 1<br><br>"TMS - History, Basic Principles, Strengths and Limitations"<br><br>Chair: TBA**|LT2|
-|Weds|18:00|![](https://avatars.githubusercontent.com/u/?size=64)<br>**Anna-Lisa Schuler**|**Response**|LT2|
+|Weds|18:00|![](https://avatars.githubusercontent.com/u/?size=64)<br>**Dr Anna-Lisa Schuler**|**Response**|LT2|
 |Weds|18:30||Drinks reception|Atrium|
 |Weds|19:30||Social event|Off-site|
 |---|---|---|---|---|
-|Thur|09:00|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Bortoletto_Marta.png height=96><br>**Dr Marta Bortoletto**|**Keynote 2<br><br>"T4TE: A collaborative effort for understanding Validity and Robustness of TMS-EEG measures"<br><br>Chair: Elizabeth Michael**|LT2|
+|Thur|09:00|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Bortoletto_Marta.png height=96><br>**Dr Marta Bortoletto**|**Keynote 2<br><br>"T4TE: A collaborative effort for understanding Validity and Robustness of TMS-EEG measures"<br><br>Chair: Dr Elizabeth Michael**|LT2|
 |Thur|09:45|![](https://avatars.githubusercontent.com/u/?size=64)<br>**Isabel Farr**|**Response**|LT2|
 |Thur|10:30|TBA|Introduction: Reaching consensus|LT2|
 |Thur|11:00||Hackathon 1|Various|
@@ -37,7 +37,7 @@ Back to [the Workshop](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)
 |Thur|19:30||Social event|Off-site|
 |---|---|---|---|---|
 |Fri|09:00|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Pennington_Charlotte.png height=96><br>**Dr Charlotte Pennington**|**Keynote 4<br><br>"The expert in anything was once a beginner: Open Science in TMS research"<br><br>Chair: Caitlin Smith**|LT2|
-|Fri|09:45|TBA|**Response**|LT2|
+|Fri|09:45|![](https://avatars.githubusercontent.com/u/191361297?size=96)<br>**Dr Roisin McMackin**|**Response**|LT2|
 |Fri|10:30|TBA|Introduction: Writing the paper|LT2|
 |Fri|10:45||Hackathon 5|Various|
 |Fri|11:30||Poster session 2: (#19-#36)|Atrium|
