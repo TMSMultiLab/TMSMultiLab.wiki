@@ -27,7 +27,7 @@ Which checklist items are used in different articles is indicated with these cod
 * R: from [Rohel et al. 2021](https://doi.org/10.1002/ejp.1746)
 * G: from [Gefferie et al. 2023](https://doi.org/10.1002/hbm.26260)
 
-Operational definitions were first taken from [Rohel et al. (2021)](https://doi.org/10.1002/ejp.1746) and are abbreviated in these tables.
+Operational definitions were first taken from [Rohel et al. (2021)](https://doi.org/10.1002/ejp.1746) and are abbreviated in these tables. Inter-rater reliabilities are also taken from Rohel et al. (2021), who reported Gwet's AC1 across 41 studies.
 
 **N/A** = not applicable
 
@@ -40,19 +40,19 @@ The percentages of studies Reporting and Controlling come from a meta-review of 
 <hr>
 
 ## Participants
-|Criterion & sources|Operational definition<br>Reported|Operational definition<br>Controlled|%&nbsp;Reported<br>Mean<br>{95%CI}|%&nbsp;Controlled<br>Mean<br>{95%CI}|%&nbsp;Inter-rater agreement|
+|Criterion & sources|Operational definition<br>Reported|Operational definition<br>Controlled|%&nbsp;Reported<br>Mean<br>{95%CI}|%&nbsp;Controlled<br>Mean<br>{95%CI}|Inter-rater agreement<br>Gwet's AC1<br>{95%CI}|
 |-|-|-|-|-|-|
-|**Age**<br><br>C1<br>R1<br>G1|Participant age is reported|If 2+ groups, age has been statistically compared between groups & is not NSD<br><br>N/A if only 1 group|**89.6**<br><br>{86.5,&nbsp;92.6}| **28.7**<br><br>{20,&nbsp;38.9}||
-|**Gender**<br><br>C2<br>R2<br>G2|Participant gender is reported|If 2+ groups, proportion male & female statistically compared between groups (eg, Chi-square test) & is NSD<br><br>N/A if 1 group|**90**<br><br>{87,&nbsp;92.8}| **12.9**<br><br>{4.84,&nbsp;21}||
-|**Handedness**<br><br>C3<br>R3<br>G3|Participant handedness is reported|If 2+ groups, proportion right- & left-handed statistically compared between groups  (eg, Chi-square test) & is NSD<br><br>N/A if 1 group|**51.4**<br><br>{45.8,&nbsp;57}| **43.1**<br><br>{31.9,&nbsp;54.2}||
+|**Age**<br><br>C1<br>R1<br>G1|Participant age is reported|If 2+ groups, age has been statistically compared between groups & is not NSD<br><br>N/A if only 1 group|**89.6**<br><br>{86.5,&nbsp;92.6}|**28.7**<br><br>{20,&nbsp;38.9}|**0.97**<br><br>{0.92,1.00}|
+|**Gender**<br><br>C2<br>R2<br>G2|Participant gender is reported|If 2+ groups, proportion male & female statistically compared between groups (eg, Chi-square test) & is NSD<br><br>N/A if 1 group|**90**<br><br>{87,&nbsp;92.8}| **12.9**<br><br>{4.84,&nbsp;21}|**0.92**<br><br>{0.82,1.00}|
+|**Handedness**<br><br>C3<br>R3<br>G3|Participant handedness is reported|If 2+ groups, proportion right- & left-handed statistically compared between groups  (eg, Chi-square test) & is NSD<br><br>N/A if 1 group|**51.4**<br><br>{45.8,&nbsp;57}| **43.1**<br><br>{31.9,&nbsp;54.2}|**0.79**<br><br>{0.62,0.95}|
 |**Prescribed medication**<br><br>C4<br>G4|||**28.6**<br><br>{23,&nbsp;34.3}| **7.59**<br><br>{3.8,&nbsp;12}||
 |**CNS active drugs**<br><br>C5<br>R4b|N/A|Statement that participants with neuroactive drugs are excluded|**40.4**<br><br>{34.5,&nbsp;46.3}| **19**<br><br>{8.62,&nbsp;29.3}||
-|**Neurological or psychiatric conditions**<br><br>C6<br>R4a<br>G5|N/A|Statement that participants with neurological conditions are excluded|**54**<br><br>{46.6,&nbsp;60.8}| **41.9**<br><br>{32.4,&nbsp;51.4}||
+|**Neurological or psychiatric conditions**<br><br>C6<br>R4a<br>G5|N/A|Statement that participants with neurological conditions are excluded|**54**<br><br>{46.6,&nbsp;60.8}| **41.9**<br><br>{32.4,&nbsp;51.4}|**0.59**<br><br>{0.33,0.86}|
 |**Medical conditions**<br><br>C6|||**55.5**<br><br>{49.4,&nbsp;61.6}| **37.5**<br><br>{27.3,&nbsp;47.7}||
-|**History of specific motor activity**<br><br>C8<br>R5|Proportion of participants with a significant history of repetitive motor activity is reported (eg, musician, athlete, video games, repetitive work)|If 2+ groups, proportion performing repetitive motor activity statistically compared between groups (eg, Chi-square test) & is NSD<br><br>N/A if 1 group|**18.6**<br><br>{14.2,&nbsp;23.4}| **2.78**<br><br>{0,&nbsp;6.94}||
+|**History of specific motor activity**<br><br>C8<br>R5|Proportion of participants with a significant history of repetitive motor activity is reported (eg, musician, athlete, video games, repetitive work)|If 2+ groups, proportion performing repetitive motor activity statistically compared between groups (eg, Chi-square test) & is NSD<br><br>N/A if 1 group|**18.6**<br><br>{14.2,&nbsp;23.4}| **2.78**<br><br>{0,&nbsp;6.94}|**0.97**<br><br>{0.92,1.00}|
 
 ## Methods
-|Criterion & sources|Operational definition<br>Reported|Operational definition<br>Controlled|Reported<br>%|Controlled<br>%|Inter-rater agreement<br>%|
+|Criterion & sources|Operational definition<br>Reported|Operational definition<br>Controlled|Reported<br>%|Controlled<br>%|Inter-rater agreement<br>Gwet's AC1<br>{95%CI}|
 |-|-|-|-|-|-|
 |**Position & contact of EMG electrode**<br><br>C9<br>R6|Preparation & procedure of EMG electrode placement is described with sufficient detail to allow replication. For intrinsic hand muscle, statement that electrodes placed in belly-tendon or belly-belly configuration is sufficient. For other muscles, exact configuration required. Citation of recognised standards is sufficient|Citations provided to justify EMG preparation methods (SENIAM, ISEK, etc)|**80.9**<br><br>{76.2,&nbsp;85}| **39.9**<br><br>{30.9,&nbsp;49.1}||
 |**Contraction level of target muscles**<br><br>C10<br>R7|For experiments performed at rest, method reported for ensuring the participant is relaxed (eg, visual EMG inspection, online EMG feedback). For experiments performed during voluntary contraction, target EMG level (eg, %MVC) is described and feedback given to allow the participant to achieve the target contraction level|Level of EMG activity immediately before TMS (eg, RMS value) statistically compared between conditions and is not significantly different|**73.4**<br><br>{68.4,&nbsp;78.2}| **32.1**<br><br>{23.9,&nbsp;41.3}||
@@ -74,14 +74,14 @@ The percentages of studies Reporting and Controlling come from a meta-review of 
 |**Number of MEP measures made**<br><br>C25<br>R20, G27|Number of MEP measures in each condition is reported|Number of MEPs included in the analyses and how excluded stimulations were managed is described (eg if X stimulation were not valid, were they retested or excluded from analyses)|**62.8**<br><br>{57.9,&nbsp;67.6}| **42.7**<br><br>{33.6,&nbsp;51.8}||
 
 ## Paired-pulse
-|Criterion & sources|Operational definition<br>Reported|Operational definition<br>Controlled|Reported<br>%|Controlled<br>%|Inter-rater agreement<br>%|
+|Criterion & sources|Operational definition<br>Reported|Operational definition<br>Controlled|Reported<br>%|Controlled<br>%|Inter-rater agreement<br>Gwet's AC1<br>{95%CI}|
 |-|-|-|-|-|-|
 |**Paired-pulse: Intensity of test pulse**<br><br>C26|||**36.1**<br><br>{29,&nbsp;43.2}| **12.7**<br><br>{7.46,&nbsp;18.7}||
 |**Paired-pulse: Intensity of conditioning pulse**<br><br>C27|||**36.3**<br><br>{29.1,&nbsp;43.4}| **13.4**<br><br>{8.21,&nbsp;19.4}||
 |**Paired-pulse: Inter-stimulus interval**<br><br>C28<br>G25|||**36.4**<br><br>{29.4,&nbsp;43.3}| **4.88**<br><br>{1.63,&nbsp;8.94}||
 
 ## Analysis
-|Criterion & sources|Operational definition<br>Reported|Operational definition<br>Controlled|Reported<br>%|Controlled<br>%|Inter-rater agreement<br>%|
+|Criterion & sources|Operational definition<br>Reported|Operational definition<br>Controlled|Reported<br>%|Controlled<br>%|Inter-rater agreement<br>Gwet's AC1<br>{95%CI}|
 |-|-|-|-|-|-|
 |**Method for determining MEP size during analysis**<br><br>C29<br>R21|Method described with sufficient detail to allow replication|If method is reported it is automatically controlled|**74.3**<br><br>{69.8,&nbsp;78.8}| **73.9**<br><br>{65.5,&nbsp;81.8}||
 |**Size of unconditioned MEP**<br><br>C30|||**55.7**<br><br>{50.2,&nbsp;61.3}| **40**<br><br>{26.7,&nbsp;53.3}||
