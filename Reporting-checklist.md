@@ -48,7 +48,7 @@ The percentages of studies Reporting and Controlling come from a meta-review of 
 |**Prescribed medication**<br><br>C4<br>G4|||**28.6**<br><br>{23,&nbsp;34.3}| **7.59**<br><br>{3.8,&nbsp;12}|-|
 |**CNS active drugs**<br><br>C5<br>R4b|N/A|Statement that participants with neuroactive drugs are excluded|**40.4**<br><br>{34.5,&nbsp;46.3}| **19**<br><br>{8.62,&nbsp;29.3}|-|
 |**Neurological or psychiatric conditions**<br><br>C6<br>R4a<br>G5|N/A|Statement that participants with neurological conditions are excluded|**54**<br><br>{46.6,&nbsp;60.8}| **41.9**<br><br>{32.4,&nbsp;51.4}|**0.59**<br><br>{0.33,&nbsp;0.86}|
-|**Medical conditions**<br><br>C6|||**55.5**<br><br>{49.4,&nbsp;61.6}| **37.5**<br><br>{27.3,&nbsp;47.7}|-|
+|**Medical conditions**<br><br>C7|||**55.5**<br><br>{49.4,&nbsp;61.6}| **37.5**<br><br>{27.3,&nbsp;47.7}|-|
 |**History of specific motor activity**<br><br>C8<br>R5|Proportion of participants with a significant history of repetitive motor activity is reported (eg, musician, athlete, video games, repetitive work)|If 2+ groups, proportion performing repetitive motor activity statistically compared between groups (eg, Chi-square test) & is NSD<br><br>N/A if 1 group|**18.6**<br><br>{14.2,&nbsp;23.4}| **2.78**<br><br>{0,&nbsp;6.94}|**0.97**<br><br>{0.92,&nbsp;1.00}|
 
 ## Methods
