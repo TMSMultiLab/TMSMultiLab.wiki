@@ -31,7 +31,7 @@ Back to [the Workshop](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)
 |Thur|15:00||Hackathon 4|Various|
 |Thur|15:45||Poster swap|Atrium|
 |Thur|16:00|TBA|Summaries, discussion, voting!|LT2|
-|Thur|17:00|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Hartwigsen_Gesa.png height=96><br>**Professor Gesa Hartwigsen**|**Keynote 3<br><br>"Inferring Causality from Non-Invasive Brain Stimulation: Promises, Pitfalls, and Potential Solutions"<br><br>Chair: TBA**|LT2|
+|Thur|17:00|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Hartwigsen_Gesa.png height=96><br>**Professor Gesa Hartwigsen**|**Keynote 3<br><br>"Inferring Causality from Non-Invasive Brain Stimulation: Promises, Pitfalls, and Potential Solutions"<br><br>Chair: Maggie Szymanska**|LT2|
 |Thur|17:45|![](https://avatars.githubusercontent.com/u/?size=64)<br>**Louisa Gwynne**|**Response**|LT2|
 |Thur|18:30||Drinks reception|Atrium|
 |Thur|19:30||Social event|Off-site|
