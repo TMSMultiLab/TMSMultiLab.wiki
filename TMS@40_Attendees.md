@@ -64,7 +64,7 @@ The codes for Practicals (1,2,3), Day 1 (A.. G), and Day 2 (α.. θ) are the Gro
 |![](https://avatars.githubusercontent.com/u/87538573?size=64)<br>Brent Vernaillen|[GitHub](https://github.com/BrentVernaillen) [OrcID](https://orcid.org/0000-0002-1286-2666)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UGent.png" alt="Ghent University">|3|F|ζ|Boosting Adaptation: The Effect of Disruptive Stimulation of Bilateral DLPFC in Implicit Multi-Structure Statistical Learning|
 |Maggie Szymanska|[GitHub](https://github.com/MaggieSzym)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoCambridge.png" alt="University of Cambridge">|2|E|ε|Investigating phantom sensations using TMS and EMG|
 |Daniel Fray|[GitHub](https://github.com/d-fray)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoHertfordshire.png" alt="University of Hertfordshire">|-|H|θ||
-JeYoung Jung|[GitHub](https://github.com/pshyky)|[OrcID](https://orcid.org/0000-0003-3739-7331)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoNottingham.png" alt="University of Nottingham">|
+JeYoung Jung|[GitHub](https://github.com/pshyky) [OrcID](https://orcid.org/0000-0003-3739-7331)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoNottingham.png" alt="University of Nottingham">|
 |||||||| 
 ||||||||
 
