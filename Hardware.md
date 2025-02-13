@@ -26,6 +26,7 @@ To get started, you will need a machine and a coil. The relative power and focal
 |Mag&More|PowerMAG EEG 100|||
 |Mag&More|PowerMAG ppTMS|||
 |Mag&More|PowerMAG QPS|||
+|Nexstim||||
 
 ## Coils
 Many are available! The common shapes are round, figure-of-8, and double-cone.
