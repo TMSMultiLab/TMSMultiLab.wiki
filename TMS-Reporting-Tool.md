@@ -1,4 +1,4 @@
-This page details the work on developing and testing a new TMS reporting checklist by Szekely, Holmes, et al. (in progress)
+This page details the work on developing and testing a new TMS reporting checklist by Szekely, Holmes, et al. (in progress - details are extremely likely to change, so don't cite!)
 
 Stage 1:
 
@@ -8,7 +8,7 @@ Stage 3:
 
 Stage 4:
 
-The following tables (work in progress!) provide an outline of different reporting sections relevant to different studies. They are intended to be modular.
+The tables provide an outline of different reporting sections relevant to different studies. They are intended to be modular.
 
 ## Section A: Participants & groups
 |Item|Description|Operational definition|Examples|Report<br>%|Control<br>%|Agree<br>%|
