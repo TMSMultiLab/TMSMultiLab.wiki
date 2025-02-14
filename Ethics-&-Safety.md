@@ -32,6 +32,13 @@ Risk Assessment Forms: [Example #1]; [Example #2]; [Example #3](https://github.c
 ## Side-effects
 [Example #1] [Example #2] [Example #3](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Screening_3_FollowUp.odt)
 
+### How to deal with side-effects during a TMS session
+If a participant reports discomfort, what should we do and when?
+
+Eg, report a headache, faintness, nausea
+
+- would be good to have a flowchart / to deal with these issues
+
 ## Adverse events
 Not all adverse events of TMS are publishable (due to, e.g., editorial policy).
 
