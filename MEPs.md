@@ -63,6 +63,8 @@ Whether any pre-processing of the EMG data is required before measuring MEPs may
 ### Toolboxes
 [Nguyen et al., 2025](https://doi.org/10.3389/fnins.2024.1415257) - [MEPFeatX github](https://github.com/NeuromodulationUEF/MEPFeatX)
 
+[Milardovich et al., 2023](https://doi.org/10.1038/s41598-023-34801-9) - DELMEP (deep learning)
+
 [Skelly et al., 2020](https://doi.org/10.1016/j.brs.2020.09.012) - MEP-ART
 
 [Giridharan et al., 2019](https://doi.org/10.3389/fninf.2019.00008) - Motometrics (recruitment curves)
@@ -77,6 +79,8 @@ Whether any pre-processing of the EMG data is required before measuring MEPs may
 Perhaps the simplest approach is to define a temporal window (see Latency, below), and measure the maximum & minimum EMG signals within that window. The MEP amplitude is then just Max-Min. Unless there is a good reason to exclude data (e.g., technical failure), you should perform this analysis for all epochs, not just those in which you believe an MEP occurred.
 
 ### [MEP Latency](https://github.com/TMSMultiLab/TMSMultiLab/wiki/MEP-latency)
+
+[Bigoni et al., 2022](https://doi.org/10.1088/1741-2552/ac636c)
 
 ### Area under the curve
 ### Model-based analysis
