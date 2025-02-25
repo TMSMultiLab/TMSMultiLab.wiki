@@ -80,8 +80,6 @@ Perhaps the simplest approach is to define a temporal window (see Latency, below
 
 ### [MEP Latency](https://github.com/TMSMultiLab/TMSMultiLab/wiki/MEP-latency)
 
-[Bigoni et al., 2022](https://doi.org/10.1088/1741-2552/ac636c)
-
 ### Area under the curve
 ### Model-based analysis
 
