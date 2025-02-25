@@ -69,7 +69,7 @@ Whether any pre-processing of the EMG data is required before measuring MEPs may
 
 [Jackson & Greenhouse, 2019](https://doi.org/10.3389/fnins.2024.1415257) - VETA
 
-[Mullins and Hanlon, 2016](https://doi.org/10.3389/fnins.2024.1415257/full#ref7)) - MAVIN
+[Mullins and Hanlon, 2016](https://doi.org/10.3389/fnins.2024.1415257) - MAVIN
 
 [Harquel et al., 2016](https://hal.archives-ouvertes.fr/hal-01390016) - CortExTool
 
