@@ -63,13 +63,13 @@ Whether any pre-processing of the EMG data is required before measuring MEPs may
 ### Toolboxes
 [Nguyen et al., 2025](https://doi.org/10.3389/fnins.2024.1415257) - [MEPFeatX github](https://github.com/NeuromodulationUEF/MEPFeatX)
 
-[Skelly et al., 2020](https://doi.org/10.3389/fnins.2024.1415257) - MEP-ART
+[Skelly et al., 2020](https://doi.org/10.1016/j.brs.2020.09.012) - MEP-ART
 
 [Giridharan et al., 2019](https://doi.org/10.3389/fninf.2019.00008) - Motometrics (recruitment curves)
 
-[Jackson & Greenhouse, 2019](https://doi.org/10.3389/fnins.2024.1415257) - VETA
+[Jackson & Greenhouse, 2019](https://doi.org/10.3389/fnins.2019.00975) - VETA
 
-[Mullins and Hanlon, 2016](https://doi.org/10.3389/fnins.2024.1415257) - MAVIN
+[Mullins and Hanlon, 2016](https://doi.org/10.1016/j.brs.2015.11.009) - MAVIN
 
 [Harquel et al., 2016](https://hal.archives-ouvertes.fr/hal-01390016) - CortExTool
 
