@@ -5,6 +5,8 @@ If you are using MEPs in your research, you need to know what they are, when and
 
 [image of artefact versus MEP]
 
+Do we need more standardisation? [Valente et al. 2024](https://doi.org/10.3389/fnhum.2024.1488438)
+
 ## MEPs from different muscles
 'Textbook' MEPs, or those that appear in papers, are often very beautiful, single-phase, simple events. In reality, a wide range of sizes and shapes will be measured, depending on a number of factors, likely including:
 * Muscle
