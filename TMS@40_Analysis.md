@@ -4,4 +4,10 @@ What meta-data, pre-processing, summary, & group statistical analyses are approp
 
 How can we incentivise fully-open sharing of data & code?
 
+<hr>
+
+We need TWO separate (sets of) sub-themes, so that the two groups are working mostly independently
+
+<hr>
+
 ideas for the next meeting here...
