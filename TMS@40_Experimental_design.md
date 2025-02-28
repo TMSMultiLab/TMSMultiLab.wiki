@@ -1,34 +1,37 @@
 How to design TMS experiments in psychology (awake behaving humans)
 
-## What's the question..?
-- How to choose a protocol?
+## Theoretical
+- What question we are trying to answer..?
+- How to choose a protocol that best answers the question?
 
-## Controls
-- site
-- conditions
-- sham vs. active
-- measures of annoyance (on/offline; timing)
-- single/double blinding, who's holding the coil
+## Control conditions
+- control site
+- control conditions
+- sham vs. active control
+- measurement of annoyance (matters differently for: online vs offline; different TMS timings)
+- single-blinding: how to ensure it
+- double-blinding of who's holding the coil - is it possible or desirable?
 
 ## Type of stimulation
-- offline vs. online
-- bursts vs. single
+- offline vs. online - what kind of questions can it answer?
+- bursts vs. single - what are relevant psychological consequences here?
 
 ## Stimulation parameters
 - intensity (relative to thresholds (twitch vs EMG), or fixed; when you don't have EMG)?
 - e-Field modelling
+- intervals between TMS pulses
 
 ## TMS timing relative to:
 - stimulus / response
-- pilot timings, or another way?
+- start by piloting timings, or is there a principled way to choose?
 
 ## Debriefing
-- tolerance
-- side effects
-- can you detect the sham?
+- tolerance for the stimulation
+- side effects - standard questionnaire?
+- detection of the sham? did blinding work?
 
-## Start with a real question, then design experiment around it
+## One approach is to start with a real question, then design an experiment around it
 
-## How do we generalise M1(/V1) protocols beyond these areas?
+## How do we generalize M1(/V1) protocols beyond these brain areas?
 
-## If we don't have MRI scans for e-field / neuronavigation
+## What do we do if we don't have MRI scans for e-field / neuronavigation?
