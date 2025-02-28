@@ -43,6 +43,7 @@ Topics can be anything. For example we could focus on one method, one page on th
 
 ### Participants
 * What demographic variables should we measure?
+* Sample size 
 * What biometric variables should we measure? (head size/shape, height, weight, arm length...)
 * Can we build normative databases of these biometric variables
 * Participant screening questionnaires - harmonise across labs?
