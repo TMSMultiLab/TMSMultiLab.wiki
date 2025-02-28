@@ -35,11 +35,11 @@ Three themes will be worked on, chosen to represent the principal ways in which 
 
 **[Experimental design](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Experimental_design)**: What constraints apply to TMS experimental design, what are the trade-offs, pros, & cons of each? What is essential & what is desirable?
 
-**Analysis**: How should data from TMS experiments be analysed? What meta-data, pre-processing, summary, & group statistical analyses are appropriate? How can we incentivise fully-open sharing of data & code?
+**[Analysis](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Analysis)**: How should data from TMS experiments be analysed? What meta-data, pre-processing, summary, & group statistical analyses are appropriate? How can we incentivise fully-open sharing of data & code?
 
-**Reproducibility**: How can we enhance the reproducibility of TMS work within labs & between labs? What are the challenges? What does a cumulative, theory-driven science of TMS look like?
+**[Reproducibility](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Reproducibility)**: How can we enhance the reproducibility of TMS work within labs & between labs? What are the challenges? What does a cumulative, theory-driven science of TMS look like?
 
-A fourth theme will focus on **Implementation** - how can we best ensure that TMS methods improve, that guidance is implemented, that consensus is put into practice?
+A fourth theme will focus on **[Implementation](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Implementation)** - how can we best ensure that TMS methods improve, that guidance is implemented, that consensus is put into practice?
 
 Across all themes, we will focus on how TMS can best be used to answer questions in Experimental Psychology, in each of our experiments and over the next 40 years.
 
