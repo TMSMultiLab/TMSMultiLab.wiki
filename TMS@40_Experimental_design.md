@@ -4,9 +4,16 @@ What constraints apply to TMS experimental design, what are the trade-offs, pros
 
 What is essential & what is desirable?
 
+<hr>
+One way to organise the hackathon is to take an idea for a study and to design a range of TMS methods to test it.
 
+eg, "how do the frontal eye fields control covert orienting of attention?". Design the following studies:
 
+- repetitive TMS to interfere with global FEF function
+- single-pulse TMS to interfere with FEF on single trials
+- ...
 
+<hr>
 ## Theoretical
 - What kind of question are we trying to answer?
 - How to choose a protocol that best answers the question?
@@ -46,6 +53,3 @@ What is essential & what is desirable?
 - tolerance for the stimulation
 - side effects - standard questionnaire?
 - detection of the sham? did blinding work?
-
-## One approach is to start with a real question, then design an experiment around it
-
