@@ -13,7 +13,7 @@ How to design TMS experiments in psychology
 - bursts vs. single
 
 ## Stimulation parameters
-- intensity
+- intensity (relative to thresholds (twitch vs EMG), or fixed; when you don't have EMG)?
 - e-Field modelling
 
 ## TMS timing relative to:
