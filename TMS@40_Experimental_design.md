@@ -14,6 +14,7 @@ eg, "how do the frontal eye fields control covert orienting of attention?". Desi
 - ...
 
 <hr>
+
 ## Theoretical
 - What kind of question are we trying to answer?
 - How to choose a protocol that best answers the question?
@@ -26,20 +27,22 @@ eg, "how do the frontal eye fields control covert orienting of attention?". Desi
 - single-blinding: how to ensure it
 - double-blinding of who's holding the coil - is it possible or desirable?
 
-## Type of stimulation
+## Stimulation type
 - offline vs. online - what kind of questions can it answer?
 - bursts vs. single - are there psychological/behavioural consequences of this choice?
 
-## Stimulation parameters
-- Timing - timing of TMS relative to a stimulus will change reaction times to that stimulus
-- Intervals between TMS pulses
+## Stimulation details
+- Timing - timing of TMS relative to a stimulus will change reaction times to that stimulus...
+- Intervals between TMS pulses - can subjects predict the next TMS pulse?
+- Block- versus event-related - does TMS work on individual trial, or whole blocks of trials?
 
 ## TMS timing relative to:
-- stimulus / response
-- start by piloting timings, or is there a principled way to choose?
+- Stimulus - when does a TMS pulse interfere? Before the stimulus is processed by a brain area, during, or after?
+- Response - when can we interfere with a brain area's response - before or during?
+- Should we start by piloting TMS timings, or is there a principled way to choose?
 
 ## M1 vs. rest of brain
-- Majority of psychology TMS studies (likely) do not stimulate M1, so how do we generalize M1 protocols?
+- Majority of psychology TMS studies (likely) do *not* stimulate M1, so how do we generalize M1 protocols?
 
 ## EMG vs. no EMG
 - Majority of psychology TMS studies do *not* measure EMG, so how do we adapt the methods
