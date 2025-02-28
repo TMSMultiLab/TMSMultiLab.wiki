@@ -1,0 +1,28 @@
+How to design TMS experiments in psychology
+
+## What's the question..?
+- How to choose a protocol?
+
+## Controls
+- site
+- conditions
+- sham vs. active
+
+## Type of stimulation
+- offline vs. online
+- bursts vs. single
+
+## Stimulation parameters
+- intensity
+- e-Field modelling
+
+## TMS timing relative to:
+- stimulus / response
+- pilot timings, or another way?
+
+## Start with a real question, then design experiment around it
+
+## How do we generalise M1(/V1) protocols beyond these areas?
+
+## If we don't have MRI scans for e-field / neuronavigation
+
