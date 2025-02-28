@@ -1,11 +1,14 @@
-How should we design TMS experiments in psychology, or whenever we have awake behaving humans?
+How should we design TMS experiments in psychology (or whenever we have awake behaving humans)?
 
 What constraints apply to TMS experimental design, what are the trade-offs, pros, & cons of each?
 
 What is essential & what is desirable?
 
+
+
+
 ## Theoretical
-- What question we are trying to answer..?
+- What kind of question are we trying to answer?
 - How to choose a protocol that best answers the question?
 
 ## Control conditions
@@ -18,16 +21,26 @@ What is essential & what is desirable?
 
 ## Type of stimulation
 - offline vs. online - what kind of questions can it answer?
-- bursts vs. single - what are relevant psychological consequences here?
+- bursts vs. single - are there psychological/behavioural consequences of this choice?
 
 ## Stimulation parameters
-- intensity (relative to thresholds (twitch vs EMG), or fixed; when you don't have EMG)?
-- e-Field modelling
-- intervals between TMS pulses
+- Timing - timing of TMS relative to a stimulus will change reaction times to that stimulus
+- Intervals between TMS pulses
 
 ## TMS timing relative to:
 - stimulus / response
 - start by piloting timings, or is there a principled way to choose?
+
+## M1 vs. rest of brain
+- Majority of psychology TMS studies (likely) do not stimulate M1, so how do we generalize M1 protocols?
+
+## EMG vs. no EMG
+- Majority of psychology TMS studies do *not* measure EMG, so how do we adapt the methods
+- Intensity (set relative to thresholds like twitch vs, MEP, or fixed? what to do when you don't have EMG?
+
+## MRI vs. no MRI
+- Majority of psychology TMS studies do *not* use MRI scans, so how do we adapt the methods?
+- e-Field modelling without individual MRI - is it useful?
 
 ## Debriefing
 - tolerance for the stimulation
@@ -36,6 +49,3 @@ What is essential & what is desirable?
 
 ## One approach is to start with a real question, then design an experiment around it
 
-## How do we generalize M1(/V1) protocols beyond these brain areas?
-
-## What do we do if we don't have MRI scans for e-field / neuronavigation?
