@@ -22,6 +22,7 @@ We need TWO separate (sets of) sub-themes, so that the two groups are working mo
 ## Theoretical
 - What kind of question are we trying to answer?
 - How to choose a protocol that best answers the question?
+- How to deal with sample size and real resources?
 
 ## Control conditions
 - control site
