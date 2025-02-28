@@ -4,4 +4,8 @@ What are the challenges?
 
 What does a cumulative, theory-driven science of TMS look like?
 
-...
+<hr>
+
+We need TWO separate (sets of) sub-themes, so that the two groups are working mostly independently
+
+<hr>
