@@ -33,7 +33,7 @@ Over the workshop you will take part in 8 hackathon sessions, one on each of fou
 ## Themes
 Three themes will be worked on, chosen to represent the principal ways in which Experimental Psychology may contribute to TMS research:
 
-**Experimental design**: What constraints apply to TMS experimental design, what are the trade-offs, pros, & cons of each? What is essential & what is desirable?
+**[Experimental design](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Experimental_design)**: What constraints apply to TMS experimental design, what are the trade-offs, pros, & cons of each? What is essential & what is desirable?
 
 **Analysis**: How should data from TMS experiments be analysed? What meta-data, pre-processing, summary, & group statistical analyses are appropriate? How can we incentivise fully-open sharing of data & code?
 
