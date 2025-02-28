@@ -1,4 +1,8 @@
-How to design TMS experiments in psychology (awake behaving humans)
+How should we design TMS experiments in psychology, or whenever we have awake behaving humans?
+
+What constraints apply to TMS experimental design, what are the trade-offs, pros, & cons of each?
+
+What is essential & what is desirable?
 
 ## Theoretical
 - What question we are trying to answer..?
