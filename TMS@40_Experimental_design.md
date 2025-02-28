@@ -15,6 +15,10 @@ eg, "how do the frontal eye fields control covert orienting of attention?". Desi
 
 <hr>
 
+We need TWO separate (sets of) sub-themes, so that the two groups are working mostly independently
+
+<hr>
+
 ## Theoretical
 - What kind of question are we trying to answer?
 - How to choose a protocol that best answers the question?
