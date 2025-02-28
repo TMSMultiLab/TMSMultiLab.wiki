@@ -7,7 +7,7 @@ It aims to share resources, reach consensus & encourage best practice in TMS res
 
 To contribute, you will need a github account, then you can request access by emailing your github username to npholmes@neurobiography.info. GitHub is designed for many user to collaborate on developing software. See the [GitHub community guidelines](https://docs.github.com/en/site-policy/github-terms/github-community-guidelines).
 
-To get started, see some [very basic help here](https://github.com/TMSMultiLab/TMSMultiLab/wiki/How-to-edit-the-git-pages).
+To get started, see some [very basic help here](https://github.com/TMSMultiLab/TMSMultiLab/wiki/How-to-edit-the-git-pages), and this [guide to Markdown](https://bookdown.org/yihui/rmarkdown/).
 
 To refer to these resources, please use: "TMSMultiLab (https://github.com/TMSMultiLab/TMSMultiLab/wiki)"
 
