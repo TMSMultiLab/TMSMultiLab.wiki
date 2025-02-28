@@ -8,6 +8,7 @@ How to design TMS experiments in psychology (awake behaving humans)
 - conditions
 - sham vs. active
 - measures of annoyance (on/offline; timing)
+- single/double blinding, who's holding the coil
 
 ## Type of stimulation
 - offline vs. online
