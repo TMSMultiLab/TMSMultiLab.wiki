@@ -5,7 +5,7 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 ## Next Meeting
 |Date|Time|Topic(s)|Host|Links|
 |-|-|-|-|-|
-|28 February 2025|14:00 GMT|GitHub guide (10-15 mins)<br><br>Workshop topic discussion (30 mins)|[@TheHandLab](https://github.com/TheHandLab)|Zoom link to follow|
+|28 February 2025|14:00 GMT|GitHub guide: [Basics](https://github.com/TMSMultiLab/TMSMultiLab/wiki/How-to-edit-the-git-pages), [Cloning](https://github.com/TMSMultiLab/TMSMultiLab), Pipelines (10-15 mins)<br><br>Workshop topic discussion (30 mins)|[@TheHandLab](https://github.com/TheHandLab)|Zoom link to follow|
 
 ## Future Meetings
 |Date|Time|Topic(s)|Host|Links|
