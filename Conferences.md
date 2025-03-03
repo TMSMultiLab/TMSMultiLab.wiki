@@ -4,6 +4,7 @@ Links to and information about meetings focussed on TMS (and other non-invasive 
 |-|-|-|-|
 |[TMS at 40](https://brainbox-initiative.com/workshops/tms-xl-celebrating-40-years-of-innovation-and-advancing-frontiers-in-transcranial-magnetic-stimulation)|September 08 2025|Queen Square, London||
 |[The experimental psychology of TMS: The next 40 years (TMS@40)](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)|April 23-25, 2025|University of Birmingham (UK)|The first TMSMultiLab workshop. [Details](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)|
+|Advances in non-invasive brain stimulation|Mar 10-11 2025|University of Nottingham (UK)||
 |[6th International Brain Stimulation Conference](https://www.elsevier.com/events/conferences/all/international-brain-stimulation-conference)|February 23-26, 2025|Kobe (Japan)||
 |[4th Transcranial Brain Stimulation in Cognitive Neuroscience Workshop](https://event.unitn.it/tbs-cnw/)|November 29-30, 2024|Trento University, Rovereto (Italy)|([TMSMultiLab talk](https://drive.google.com/file/d/1-8OKU6220fwzZ98SsnXEDZlUkpNOo9_H/view?usp=drive_link))|
 |[BrainBox 8](https://brainbox-initiative.com/conference/2024)|September 19-20, 2024|London (UK)||
