@@ -9,6 +9,4 @@ Aims of the response include:
 - Provide a practical view on what works
 - Personal perspective different from senior perspective
 
-Example of a conference where there is a big debate:
-
-questions are difficult to answer, PI's assigned to teams.
+Example of a conference where there is a big debate: Questions are difficult to answer, PI's assigned to teams. e.g.: 'are single drugs better than a cocktail of drugs' (for a disease). idea is to give both sides a perspective on a topic.
