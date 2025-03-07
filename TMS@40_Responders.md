@@ -8,3 +8,7 @@ Aims of the response include:
 - Produce a bullet-point list of topics for discussion
 - Provide a practical view on what works
 - Personal perspective different from senior perspective
+
+Example of a conference where there is a big debate:
+
+questions are difficult to answer, PI's assigned to teams.
