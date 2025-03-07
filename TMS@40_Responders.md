@@ -8,5 +8,7 @@ Aims of the response include:
 - Produce a bullet-point list of topics for discussion
 - Provide a practical view on what works
 - Personal perspective different from senior perspective
+- Act as a bridge between the keynote and the audience
+- Encourage the audience to ask questions
 
 Example of a conference where there is a big debate: Questions are difficult to answer, PI's assigned to teams. e.g.: 'are single drugs better than a cocktail of drugs' (for a disease). idea is to give both sides a perspective on a topic.
