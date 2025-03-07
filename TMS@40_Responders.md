@@ -17,3 +17,4 @@ Example of a conference where there is a big debate: Questions are difficult to 
 ## Chairing
 - Direct audience questions by, eg, asking those without TMS experience
 - Don't need to be questions, can be sharing experience rather than asking
+- Who gets the ball rolling asking questions - a more confident question, perhaps have a colleague in the audience ready to ask
