@@ -13,3 +13,7 @@ Aims of the response include:
 - Questions for curiousity rather than necessarily academic discussion
 
 Example of a conference where there is a big debate: Questions are difficult to answer, PI's assigned to teams. e.g.: 'are single drugs better than a cocktail of drugs' (for a disease). idea is to give both sides a perspective on a topic.
+
+## Chairing
+- Direct audience questions by, eg, asking those without TMS experience
+- Don't need to be questions, can be sharing experience rather than asking
