@@ -19,3 +19,6 @@ Careful measurement of the location of anatomical landmarks in the 10-20 system 
 
 ## Softaxic
 [expert needed!]
+
+## NaviNIBS
+[Umair Hassan]
