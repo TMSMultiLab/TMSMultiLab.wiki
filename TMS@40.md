@@ -43,6 +43,14 @@ A fourth theme will focus on **[Implementation](https://github.com/TMSMultiLab/T
 
 Across all themes, we will focus on how TMS can best be used to answer questions in Experimental Psychology, in each of our experiments and over the next 40 years.
 
+## Posters
+There will be two poster sessions, with space for 18 posters at each one:
+
+|Session|Poster numbers|Put poster up|Dedicated presentation time|Take poster down|
+|-|-|-|-|-|
+|1|1-18|Wednesday PM|**Thursday 13:00-14:00**|Thursday 15:45|
+|2|19-36|Thursday 15:45|**Friday 11:30-12:30**|Friday PM|
+
 ## Preparation and reading
 To achieve the aims of the workshop - to reach consensus on the experimental psychology of TMS & to draft a consensus paper - you should prepare so that you can 'hit the ground running' when you arrive. Please do as much of the following before you arrive. Get in touch if you do not have free access to the readings.
 
