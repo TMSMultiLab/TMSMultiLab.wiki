@@ -1,3 +1,5 @@
+Themes of the [TMS@40 Workshop](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40#themes)
+
 How should we design TMS experiments in psychology (or whenever we have awake behaving humans)?
 
 What constraints apply to TMS experimental design, what are the trade-offs, pros, & cons of each?
