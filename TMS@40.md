@@ -44,7 +44,7 @@ A fourth theme will focus on **[Implementation](https://github.com/TMSMultiLab/T
 Across all themes, we will focus on how TMS can best be used to answer questions in Experimental Psychology, in each of our experiments and over the next 40 years.
 
 ## Posters
-There will be two poster sessions, with space for 18 posters at each one.
+There will be two poster sessions, with space for 18 posters at each one. There are 9 available spaces for posters, if anyone would like (or needs!) to present one - email Nick.
 
 |Session|Poster numbers|Put poster up|Dedicated presentation time|Take poster down|
 |-|-|-|-|-|
