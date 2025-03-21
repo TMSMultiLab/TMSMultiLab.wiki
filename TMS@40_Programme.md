@@ -5,13 +5,12 @@ Back to [the Workshop](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)
 
 |Day|Time|People|Activity|Location|
 |-|-|-|-|-|
-|Weds|13:00+||Arrival, Registration, Posters up|Atrium|
-|Weds|13:30||Practical 1 |Lab 222<br>TBA<br>Atrium|
-|Thur|14:15||Break|Atrium|
-|Weds|14:30||Practical 2 |Lab 222<br>TBA<br>Atrium|
-|Thur|15:15||Break|Atrium|
-|Weds|15:30||Practical 3 |Lab 222<br>TBA<br>Atrium|
-|Weds|16:15||Arrival, Registration, Posters up|Atrium|
+|Weds|12:00+||Arrival, Registration, Posters up|Atrium|
+|Weds|13:00||Practical 1 |Lab 222 (Grp1)<br>Atrium (Grp2)|
+|Weds|13:40||Practical 2 |Lab 222 (Grp2)<br>Atrium (Grp3)|
+|Weds|14:20||Practical 3 |Lab 222 (Grp3)<br>Atrium (Grp1)|
+|Weds|15:00||Practical lecture: The BEST toolbox (Groups 1-3)|LT2|
+|Weds|16:00||Arrival, Registration, Posters up|Atrium|
 |Weds|16:45|![](https://avatars.githubusercontent.com/u/11017354?size=96)<br>Nick Holmes|Introduction (NH)|LT2|
 |Weds|17:00|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Barker_Anthony.png height=96><br>**Professor Anthony Barker**|**Keynote 1<br><br>"TMS - History, Basic Principles, Strengths and Limitations"<br><br>Chair: TBA**|LT2|
 |Weds|18:00|![](https://avatars.githubusercontent.com/u/?size=64)<br>**Dr Anna-Lisa Schuler**|**Response**|LT2|
