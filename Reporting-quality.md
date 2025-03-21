@@ -4,7 +4,7 @@ These resources provide the TMS methods and results information that need to be 
 
 This page provides an overview. A [separate page](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Reporting-checklist) details work on the main existing tool, by [Chipchase et al. 2012](https://doi.org/10.1016/j.clinph.2012.05.003).
 
-Members of TMSMultiLab are working on developing a comprehensive [TMS reporting tool](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS-Reporting-Tool).
+Members of TMSMultiLab are working on developing a comprehensive [TMS Reporting Assessment Tool](https://tms-rat.org/).
 
 ## Development of TMS reporting checklists
 [Chipchase et al. 2012](https://doi.org/10.1016/j.clinph.2012.05.003) developed a reporting checklist for TMS studies of the motor system using web-based Delphi consensus methods.
