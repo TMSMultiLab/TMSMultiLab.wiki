@@ -5,7 +5,7 @@ Back to [the Workshop](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)
 
 |Day|Time|People|Activity|Location|
 |-|-|-|-|-|
-|Weds|12:00+||Arrival, Registration, Posters up|Atrium|
+|Weds|13:00||Arrival, Registration, Posters up|Atrium|
 |Weds|13:00||Practical 1 |Lab 222 (Grp1)<br>Atrium (Grp2)|
 |Weds|13:40||Practical 2 |Lab 222 (Grp2)<br>Atrium (Grp3)|
 |Weds|14:20||Practical 3 |Lab 222 (Grp3)<br>Atrium (Grp1)|
