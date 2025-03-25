@@ -6,9 +6,9 @@ Back to [the Workshop](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)
 |Day|Time|People|Activity|Location|
 |-|-|-|-|-|
 |Weds|13:00||Arrival, Registration, Posters up|Atrium|
-|Weds|13:00||Practical 1 |Lab 222 (Grp1)<br>Atrium (Grp2)|
-|Weds|13:40||Practical 2 |Lab 222 (Grp2)<br>Atrium (Grp3)|
-|Weds|14:20||Practical 3 |Lab 222 (Grp3)<br>Atrium (Grp1)|
+|Weds|13:00||Practical A |Lab&nbsp;222&nbsp;(Grp1)<br>Atrium&nbsp;(Grp2)<br>[TBA&nbsp;(Grp3)]|
+|Weds|13:40||Practical B |Lab&nbsp;222&nbsp;(Grp2)<br>Atrium&nbsp;(Grp3)<br>[TBA&nbsp;(Grp1)]|
+|Weds|14:20||Practical C |Lab&nbsp;222&nbsp;(Grp3)<br>Atrium&nbsp;(Grp1)<br>[TBA&nbsp;(Grp2)]|
 |Weds|15:00|![](https://avatars.githubusercontent.com/u/46323919?size=96)<br>Umair Hassan|Practical lecture: The BEST toolbox|LT2 (Grps 1-3)|
 |Weds|16:00||Arrival, Registration, Posters up|Atrium|
 |Weds|16:45|![](https://avatars.githubusercontent.com/u/11017354?size=96)<br>Nick Holmes|Introduction (NH)|LT2|
