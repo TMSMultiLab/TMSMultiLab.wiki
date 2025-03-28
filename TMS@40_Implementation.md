@@ -18,6 +18,10 @@ What should TMSMultiLab do next?
 - wiki is easier
 - forum; learn most from forum (eg psychopy) - discourse is most user-friendly
 
+## tips 'n' tricks
+- exchange tips in a session, discussion [will be in practical session]
+- rapid fire 3-min presentation -> then follow-up
+
 <hr>
 
 We need TWO separate (sets of) sub-themes, so that the two groups are working mostly independently
