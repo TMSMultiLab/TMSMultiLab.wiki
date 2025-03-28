@@ -21,12 +21,24 @@ How to reach consensus...
 - participant annoyance/discomfort
 - e-field model parameters
 - TMS intensity
+- fatigue, time-of-day, sleep (FB)
+- how to relax(!)
+- caffeine
+- posture; supine vs sitting up
+
+## parameters
+- fixation vs free-view
+- eyes closed vs open [no change? - RMcM]
 
 ## What can go wrong...
 - coil movement, robot/non; how to use coil position as covariate / thresholds
 - pulses at different times, Ps respond at/after last pulse in train; Ps wait/change behaviour
 - how does TMS change the behaviour we're trying to measure (regardless of brain area!)
-- low/high intensity | randomness of TMS - better or worse
+- low/high intensity | randomness | timing of TMS - better or worse
+
+## tips n tricks
+- exchange tips in a session, discussion [will be in practical session]
+- rapid fire 3-min presentation 
 
 ## Capturing change over time
 - dynamics
