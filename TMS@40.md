@@ -1,7 +1,7 @@
 # The experimental psychology of TMS: The next 40 years
 This free three-day workshop, funded by the [Experimental Psychology Society](https://eps.ac.uk), will take place on 23rd - 25th April 2025 at the [University of Birmingham](https://www.birmingham.ac.uk). It is organised by members of TMSMultiLab. All details will appear here. 
 
-[Programme](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Programme) - [Venues](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40#Venues) - [Themes](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40#Themes) - [Posters](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40#Posters) - [Attendees (& poster titles)](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Attendees)
+[Programme](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Programme) - [Venues](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40#Venues) - [Themes](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40#Themes) - [Hackathons](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Hackathons) - [Posters](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40#Posters) - [Attendees (& poster titles)](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Attendees)
 
 ## Aims
 1. Draft a paper: "The experimental psychology of transcranial magnetic stimulation: A consensus paper"
@@ -22,13 +22,6 @@ The meeting follows a non-traditional format, loosely described as a [**hackatho
 * There will be **social events** (dinner + drinks) on the evenings of Days 1 & 2
 
 To make this workshop a success, you are invited to contribute actively to the hackathons & the aims of the workshop as a whole. You can contribute by writing, editing, speaking, chairing discussions or feeding back at plenary sessions. Ideally, you will contribute in all these different ways at different times.
-
-## Hackathons
-For each hackathon session you will be grouped with 4-5 other attendees at a large table. You will have a facilitator to outline the aims of the session & provide guidance where needed.
-
-Each hackathon will last 60 minutes, during which you will receive a briefing (~5 minutes), review existing materials (~10 minutes), discuss the materials & decide what to revise &/or contribute (~15 minutes), & complete the main tasks of reaching consensus on & updating or writing materials (~20 minutes). In the final 5-10 minutes you will write briefing notes for the following group.
-
-Over the workshop you will take part in 8 hackathon sessions, one on each of four themes, across Day 1 (material generation) & Day 2 (writing). In total, attendees will make over 400 hours' contributions to the generation of guidance materials for TMS researchers.
 
 ## Themes
 Three themes will be worked on, chosen to represent the principal ways in which Experimental Psychology may contribute to TMS research:
