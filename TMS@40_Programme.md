@@ -15,7 +15,7 @@ Back to [the Workshop](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)
 |Weds|17:00|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Barker_Anthony.png height=96><br>**Anthony Barker**|**Keynote 1<br><br>"TMS - History, Basic Principles, Strengths and Limitations"<br><br>Chair: TBA**|LT2|
 |Weds|18:00|![](https://avatars.githubusercontent.com/u/?size=64)<br>**Anna-Lisa Schuler**|**Response**|LT2|
 |Weds|18:30|All|**Drinks reception**|Atrium|
-|Weds|19:30|All|**Social events - freestyle!** (i.e., there is nothing formal planned)|Off-site|
+|Weds|19:30|All|**Social events - freestyle!**<br>(i.e., there is nothing formal planned)|Off-site|
 |---|---|---|---|---|
 |Thur|09:00|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Bortoletto_Marta.png height=96><br>**Marta Bortoletto**|**Keynote 2<br><br>"T4TE: A collaborative effort for understanding Validity and Robustness of TMS-EEG measures"<br><br>Chair: Elizabeth Michael**|LT2|
 |Thur|09:45|![](https://avatars.githubusercontent.com/u/?size=64)<br>**Isabel Farr**|**Response**|LT2|
