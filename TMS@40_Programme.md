@@ -19,7 +19,7 @@ Back to [the Workshop](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)
 |---|---|---|---|---|
 |Thur|09:00|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Bortoletto_Marta.png height=96><br>**Marta Bortoletto**|**Keynote 2<br><br>"T4TE: A collaborative effort for understanding Validity and Robustness of TMS-EEG measures"<br><br>Chair: Elizabeth Michael**|LT2|
 |Thur|09:45|![](https://avatars.githubusercontent.com/u/?size=64)<br>**Isabel Farr**|**Response**|LT2|
-|Thur|10:30|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Nuttall_Helen.png height=96><br>**Helen Nuttall**|[GitHub](https://github.com/henuttall)|Introduction: Reaching consensus|LT2|
+|Thur|10:30|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Nuttall_Helen.png height=96><br>**Helen Nuttall**|Introduction: Reaching consensus|LT2|
 |Thur|11:00||Hackathon 1|Various|
 |Thur|11:45||Break|Atrium|
 |Thur|12:00||Hackathon 2|Various|
@@ -29,20 +29,20 @@ Back to [the Workshop](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)
 |Thur|14:45||Break|Atrium|
 |Thur|15:00||Hackathon 4|Various|
 |Thur|15:45||Poster swap|Atrium|
-|Thur|16:00|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Valyear_Ken.png height=96><br>**Ken Valyear** &amp; <img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Tame_Luigi.png height=94><br>Luigi Tamè|[GitHub](https://github.com/LuigiTame)|Summaries, discussion, voting!|LT2|
-|Thur|17:00|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Hartwigsen_Gesa.png height=96><br>**Professor Gesa Hartwigsen**|**Keynote 3<br><br>"Inferring Causality from Non-Invasive Brain Stimulation: Promises, Pitfalls, and Potential Solutions"<br><br>Chair: Maggie Szymanska**|LT2|
+|Thur|16:00|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Valyear_Ken.png height=96><br>**Ken Valyear**<br>&amp;<br><img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Tame_Luigi.png height=94><br>**Luigi Tamè**|[GitHub](https://github.com/LuigiTame)|Summaries, discussion, voting!|LT2|
+|Thur|17:00|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Hartwigsen_Gesa.png height=96><br>**Gesa Hartwigsen**|**Keynote 3<br><br>"Inferring Causality from Non-Invasive Brain Stimulation: Promises, Pitfalls, and Potential Solutions"<br><br>Chair: Maggie Szymanska**|LT2|
 |Thur|17:45|![](https://avatars.githubusercontent.com/u/?size=64)<br>**Louisa Gwynne**|**Response**|LT2|
 |Thur|18:30||Drinks reception|Atrium|
 |Thur|19:30||Social event|Off-site|
 |---|---|---|---|---|
-|Fri|09:00|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Pennington_Charlotte.png height=96><br>**Dr Charlotte Pennington**|**Keynote 4<br><br>"The expert in anything was once a beginner: Open Science in TMS research"<br><br>Chair: Caitlin Smith**|LT2|
-|Fri|09:45|![](https://avatars.githubusercontent.com/u/191361297?size=96)<br>**Dr Roisin McMackin**|**Response**|LT2|
-|Fri|10:30|TBA|Introduction: Writing the paper|LT2|
+|Fri|09:00|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Pennington_Charlotte.png height=96><br>**Charlotte Pennington**|**Keynote 4<br><br>"The expert in anything was once a beginner: Open Science in TMS research"<br><br>Chair: Caitlin Smith**|LT2|
+|Fri|09:45|![](https://avatars.githubusercontent.com/u/191361297?size=96)<br>**Roisin McMackin**|**Response**|LT2|
+|Fri|10:30|![](https://avatars.githubusercontent.com/u/110034439?size=64)<br>**Mimma Veniero**|Introduction: Writing the paper|LT2|
 |Fri|10:45||Hackathon 5|Various|
 |Fri|11:30||Poster session 2: (Numbers #19 to #36)|Atrium|
 |Fri|12:30||Lunch|Atrium|
 |Fri|13:00||Hackathon 6|Various|
 |Fri|13:45||Break|Atrium|
 |Fri|14:00||Hackathon 7|Various|
-|Fri|14:45|TBA|Summaries, discussion, what's next..?|LT2|
+|Fri|14:45|![](https://avatars.githubusercontent.com/u/11017354?size=96)<br>**Nick Holmes**|Summaries, discussion, what's next..?|LT2|
 |Fri|15:30||**END!**|LT2|
