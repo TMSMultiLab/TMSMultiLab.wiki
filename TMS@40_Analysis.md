@@ -14,7 +14,19 @@ We need TWO separate (sets of) sub-themes, so that the two groups are working mo
 
 ideas for the next meeting here...
 
-How to reach consensus
+How to reach consensus...
+
+## Covariates to include in your models
+- sham effectiveness/detection
+- participant annoyance/discomfort
+- e-field model parameters
+- TMS intensity
+
+## What can go wrong...
+- coil movement, robot/non; how to use coil position as covariate / thresholds
+- pulses at different times, Ps respond at/after last pulse in train; Ps wait/change behaviour
+- how does TMS change the behaviour we're trying to measure (regardless of brain area!)
+- low/high intensity | randomness of TMS - better or worse
 
 ## Capturing change over time
 - dynamics
