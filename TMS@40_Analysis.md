@@ -49,6 +49,7 @@ How to reach consensus...
 - relative to M-wave
 
 ## Pre-processing of (EMG) data
+- [Zschorlich et al. (2021)](https://doi.org/10.3390/brainsci11091118)
 - cleaning
 - thresholds for rejection
 - baseline criteria
