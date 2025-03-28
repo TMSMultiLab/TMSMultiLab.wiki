@@ -23,7 +23,7 @@ How to reach consensus...
 - TMS intensity
 - fatigue, time-of-day, sleep (FB)
 - how to relax(!)
-- caffeine
+- caffeine, recreational substances [Turco et al. 2020](https://doi.org/10.3390/brainsci10100751)
 - posture; supine vs sitting up
 - experience of the subject
 
