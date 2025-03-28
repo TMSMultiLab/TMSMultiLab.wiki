@@ -25,6 +25,7 @@ How to reach consensus...
 - how to relax(!)
 - caffeine
 - posture; supine vs sitting up
+- experience of the subject
 
 ## parameters
 - fixation vs free-view
