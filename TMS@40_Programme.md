@@ -39,7 +39,7 @@ Back to [the Workshop](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)
 |18:30|All|**Drinks reception**|Atrium|
 |19:30|All|**Social dinner - details TBA**|Off-site|
 
-## Day 3: Friday 24th April 2025
+## Day 3: Friday 25th April 2025
 |Time|People|Activity|Location|
 |---|---|---|---|
 |09:00|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Pennington_Charlotte.png height=96><br>**Charlotte Pennington**|**Keynote 4<br><br>"The expert in anything was once a beginner: Open Science in TMS research"<br><br>Chair: Caitlin Smith**|LT2|
