@@ -37,7 +37,7 @@ Back to [the Workshop](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)
 |---|---|---|---|---|
 |Fri|09:00|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Pennington_Charlotte.png height=96><br>**Charlotte Pennington**|**Keynote 4<br><br>"The expert in anything was once a beginner: Open Science in TMS research"<br><br>Chair: Caitlin Smith**|LT2|
 |Fri|09:45|![](https://avatars.githubusercontent.com/u/191361297?size=96)<br>**Roisin McMackin**|**Response**|LT2|
-|Fri|10:30|![](https://avatars.githubusercontent.com/u/110034439?size=64)<br>**Mimma Veniero**|**Introduction: Writing the paper**|LT2|
+|Fri|10:30|![](https://avatars.githubusercontent.com/u/110034439?size=96)<br>**Mimma Veniero**|**Introduction: Writing the paper**|LT2|
 |Fri|10:45||Hackathon 5|Various|
 |Fri|11:30||**Poster session 2** (Numbers #19 to #36)|Atrium|
 |Fri|12:30||Lunch|Atrium|
