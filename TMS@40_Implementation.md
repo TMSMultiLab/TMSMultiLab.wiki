@@ -7,14 +7,18 @@ How can we ensure that guidance is implemented?
 That consensus is put into practice?
 
 What should TMSMultiLab do next?
-- Meetings?
+- Sharing
+- Meetings
 - Hackathons (online vs. in person)
 - Formalise the organisation (elect officers...)
+- Disseminate at other events -> TMS-interested; SIPS; symposia in other meetings
+- satellite meetings at other workshops
+- headlines to share after the workshop -> package into **videos**, other multimedia (some social media)
+- MSc, BSc -> intimidating for junior scientists ("github" too code-y)
+- wiki is easier
 
 <hr>
 
 We need TWO separate (sets of) sub-themes, so that the two groups are working mostly independently
 
 <hr>
-
-ideas for the next meeting here...
