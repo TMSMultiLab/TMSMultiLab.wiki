@@ -3,35 +3,35 @@ Abstracts and further details for posters presented at the [TMS@40 Workshop](htt
 |No.|Title|Author(s)|Abstract|Links|
 |-|-|-|-|-|
 |1.|||||
-|2.|||||
-|3.|||||
-|4.|||||
-|5.|||||
-|6.|||||
-|7.|||||
-|8.|||||
-|9.|||||
-|10.|||||
-|11.|||||
-|12.|||||
-|13.|||||
-|14.|||||
-|15.|||||
+|2.|Phase-locked TBS on cortical excitability|Caitlin Smith|||
+|3.|M1-M1 interactions using dual coil TMS|Isabel Farr|||
+|4.|TMS meta-analysis|Nick Davis|||
+|5.|Role of SMA in the preparation of chosen and unchosen responses using spTMS|N.Valentina Di Chiaro|||
+|6.|TMS-EEG and neurocognitive measures to predict antipsychotic treatment response in schizophrenia|Joshua Pearson|||
+|7.|Exploring Spatial Separation Perception: The Role of the Superior Parietal Lobule and Frontal Eye Field through TMS|Nico Biagi|||
+|8.|Study plan: Investigating the cortical control of multiple object handling using paired-pulse transcranial magnetic stimulation|Arran Reader|||
+|9.|The role of the right intraparietal sulcus in driving brain-wide focus on task-relevant information (concurrent TMS-fMRI)|Catriona Scrivener|||
+|10.|Identifying impulsivity problems in Parkinson’s: Corticomotor excitability and muscle bursting dynamics as markers of impaired impulse control|Aliya Warden|||
+|11.|Roles of Visual and Motor Cortices in Word Recognition|Brian Mathias|||
+|12.|Using TMS and PNS to probe cortical excitability changes following drug administration|Poly Frangou|||
+|13.|Characterising corticospinal excitability and intracortical inhibition across sleep spindle-phases with real-time EEG-triggered TMS|Friederike Breuer|||
+|14.|Transcranial magnetic stimulation reporting assessment tool (TMS-RAT)|Solya Szekely|||
+|15.|Interleaved TMS-fMRI to study semantic processing|Anna-Lisa Schuler|||
 |16.|||||
 |17.|||||
 |18.|||||
-|19.|||||
-|20.|||||
-|21.|||||
-|22.|||||
-|23.|||||
-|24.|||||
-|25.|||||
+|19.|Harmonising Brain Rhythms: control conditions for rhythmic TMS entrainment|Isabelle Woods Rogan|||
+|20.|Causal dynamics of task-relevant rule and stimulus processing in prefrontal cortex|Jade Jackson|||
+|21.|An investigation of the effects of α and β frequency neural entrainment using tACS on phase-aligned TMS-evoked corticospinal excitability|Kat Gialopsou|||
+|22.|Concurrent TMS-fMRI to validate use of e-field models in selecting individualised stimulation intensity|Elizabeth Michael|||
+|23.|Entraining alpha oscillations to facilitate auditory working memory: A TMS-EEG study|Jessica Pepper|||
+|24.|Modulating uncertainty based decision making by targeting right-ventrolateral prefrontal cortex|Alekhya Mandali|||
+|25.|Understanding the neural processes of pain and touch with TMS|Louisa Gwynne|||
 |26.|||||
-|27.|||||
-|28.|||||
-|29.|||||
-|30.|||||
+|27.|Lurking variables affecting paired pulse TMS measurements|Roisin McMackin|||
+|28.|Boosting Adaptation: The Effect of Disruptive Stimulation of Bilateral DLPFC in Implicit Multi-Structure Statistical Learning|Brent Vernaillen|||
+|29.|Investigating phantom sensations using TMS and EMG|Maggie Szymanska|||
+|30.|Rapid modulation of GABA levels in the anterior temporal lobe during semantic processing: a combined MRS, fMRI and cTBS study|JeYoung Jung|||
 |31.|||||
 |32.|||||
 |33.|||||
