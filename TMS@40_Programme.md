@@ -29,7 +29,7 @@ Back to [the Workshop](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)
 |Thur|14:45||Break|Atrium|
 |Thur|15:00||Hackathon 4|Various|
 |Thur|15:45||Poster swap|Atrium|
-|Thur|16:00|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Valyear_Ken.png height=96><br>**Ken Valyear**<br>&amp;<br><img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Tame_Luigi.png height=94><br>**Luigi Tamè**|[GitHub](https://github.com/LuigiTame)|**Summaries, discussion, voting!**|LT2|
+|Thur|16:00|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Valyear_Ken.png height=96><br>**Ken Valyear**<br>&amp;<br><img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Tame_Luigi.png height=94><br>**Luigi Tamè**|**Summaries, discussion, voting!**|LT2|
 |Thur|17:00|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Hartwigsen_Gesa.png height=96><br>**Gesa Hartwigsen**|**Keynote 3<br><br>"Inferring Causality from Non-Invasive Brain Stimulation: Promises, Pitfalls, and Potential Solutions"<br><br>Chair: Maggie Szymanska**|LT2|
 |Thur|17:45|![](https://avatars.githubusercontent.com/u/?size=64)<br>**Louisa Gwynne**|**Response**|LT2|
 |Thur|18:30||Drinks reception|Atrium|
