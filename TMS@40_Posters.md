@@ -1,6 +1,6 @@
 Abstracts and further details for posters
 
-|No.|Title|Authors|Abstract|Links|
+|No.|Title|Author(s)|Abstract|Links|
 |-|-|-|-|-|
 |1.|||||
 |2.|||||
