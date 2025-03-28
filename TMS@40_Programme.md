@@ -24,7 +24,7 @@ Back to [the Workshop](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)
 |Thur|11:45||Break|Atrium|
 |Thur|12:00||Hackathon 2|Various|
 |Thur|12:45||Lunch|Atrium|
-|Thur|13:00||Poster Session 1 (#1-#18)|Atrium|
+|Thur|13:00||Poster Session 1 (Numbers #1 to #18)|Atrium|
 |Thur|14:00||Hackathon 3|Various|
 |Thur|14:45||Break|Atrium|
 |Thur|15:00||Hackathon 4|Various|
@@ -39,7 +39,7 @@ Back to [the Workshop](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)
 |Fri|09:45|![](https://avatars.githubusercontent.com/u/191361297?size=96)<br>**Dr Roisin McMackin**|**Response**|LT2|
 |Fri|10:30|TBA|Introduction: Writing the paper|LT2|
 |Fri|10:45||Hackathon 5|Various|
-|Fri|11:30||Poster session 2: (#19-#36)|Atrium|
+|Fri|11:30||Poster session 2: (Numbers #19 to #36)|Atrium|
 |Fri|12:30||Lunch|Atrium|
 |Fri|13:00||Hackathon 6|Various|
 |Fri|13:45||Break|Atrium|
