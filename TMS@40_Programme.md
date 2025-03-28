@@ -24,7 +24,7 @@ Back to [the Workshop](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)
 |Thur|11:45|All|Break|Atrium|
 |Thur|12:00|All|[Hackathon 2](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Hackathons)|Various|
 |Thur|12:45|All|Lunch|Atrium|
-|Thur|13:00|Poster presenters 1|**Poster Session 1** ([Numbers #1 to #18](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Posters))|Atrium|
+|Thur|13:00|Poster presenters 1|[Poster Session 1](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Posters) (Numbers #1 to #18)|Atrium|
 |Thur|14:00|All|[Hackathon 3](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Hackathons)|Various|
 |Thur|14:45|All|Break|Atrium|
 |Thur|15:00|All|[Hackathon 4](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Hackathons)|Various|
@@ -39,7 +39,7 @@ Back to [the Workshop](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)
 |Fri|09:45|![](https://avatars.githubusercontent.com/u/191361297?size=96)<br>**Roisin McMackin**|**Response**|LT2|
 |Fri|10:30|![](https://avatars.githubusercontent.com/u/110034439?size=96)<br>**Mimma Veniero**|**Introduction: Writing the paper**|LT2|
 |Fri|10:45||[Hackathon 5](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Hackathons)|Various|
-|Fri|11:30|Poster presenters 2|**Poster session 2** ([Numbers #19 to #36](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Posters))|Atrium|
+|Fri|11:30|Poster presenters 2|[Poster session 2](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Posters) (Numbers #19 to #36)|Atrium|
 |Fri|12:30||Lunch|Atrium|
 |Fri|13:00||[Hackathon 6](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Hackathons)|Various|
 |Fri|13:45||Break|Atrium|
