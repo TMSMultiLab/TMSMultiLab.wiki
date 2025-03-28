@@ -9,17 +9,17 @@ Back to [the Workshop](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)
 |Weds|13:00||Practical A |Lab&nbsp;222&nbsp;(Grp1)<br>Atrium&nbsp;(Grp2)<br>G05&nbsp;(Grp3)|
 |Weds|13:40||Practical B |Lab&nbsp;222&nbsp;(Grp2)<br>Atrium&nbsp;(Grp3)<br>G05&nbsp;(Grp1)|
 |Weds|14:20||Practical C |Lab&nbsp;222&nbsp;(Grp3)<br>Atrium&nbsp;(Grp1)<br>G05&nbsp;(Grp2)|
-|Weds|15:00|![](https://avatars.githubusercontent.com/u/46323919?size=96)<br>Umair Hassan|Practical lecture: The BEST toolbox|LT2 (Grps 1-3)|
+|Weds|15:00|![](https://avatars.githubusercontent.com/u/46323919?size=96)<br>**Umair Hassan**|Practical lecture: The BEST toolbox|LT2 (Grps 1-3)|
 |Weds|16:00||Arrival, Registration, Posters up|Atrium|
-|Weds|16:45|![](https://avatars.githubusercontent.com/u/11017354?size=96)<br>Nick Holmes|Introduction (NH)|LT2|
-|Weds|17:00|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Barker_Anthony.png height=96><br>**Professor Anthony Barker**|**Keynote 1<br><br>"TMS - History, Basic Principles, Strengths and Limitations"<br><br>Chair: TBA**|LT2|
-|Weds|18:00|![](https://avatars.githubusercontent.com/u/?size=64)<br>**Dr Anna-Lisa Schuler**|**Response**|LT2|
+|Weds|16:45|![](https://avatars.githubusercontent.com/u/11017354?size=96)<br>**Nick Holmes**|Introduction (NH)|LT2|
+|Weds|17:00|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Barker_Anthony.png height=96><br>**Anthony Barker**|**Keynote 1<br><br>"TMS - History, Basic Principles, Strengths and Limitations"<br><br>Chair: TBA**|LT2|
+|Weds|18:00|![](https://avatars.githubusercontent.com/u/?size=64)<br>**Anna-Lisa Schuler**|**Response**|LT2|
 |Weds|18:30||Drinks reception|Atrium|
 |Weds|19:30||Social event|Off-site|
 |---|---|---|---|---|
-|Thur|09:00|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Bortoletto_Marta.png height=96><br>**Dr Marta Bortoletto**|**Keynote 2<br><br>"T4TE: A collaborative effort for understanding Validity and Robustness of TMS-EEG measures"<br><br>Chair: Dr Elizabeth Michael**|LT2|
+|Thur|09:00|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Bortoletto_Marta.png height=96><br>**Marta Bortoletto**|**Keynote 2<br><br>"T4TE: A collaborative effort for understanding Validity and Robustness of TMS-EEG measures"<br><br>Chair: Elizabeth Michael**|LT2|
 |Thur|09:45|![](https://avatars.githubusercontent.com/u/?size=64)<br>**Isabel Farr**|**Response**|LT2|
-|Thur|10:30|TBA|Introduction: Reaching consensus|LT2|
+|Thur|10:30|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Nuttall_Helen.png height=96><br>**Helen Nuttall**|[GitHub](https://github.com/henuttall)|Introduction: Reaching consensus|LT2|
 |Thur|11:00||Hackathon 1|Various|
 |Thur|11:45||Break|Atrium|
 |Thur|12:00||Hackathon 2|Various|
@@ -29,7 +29,7 @@ Back to [the Workshop](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)
 |Thur|14:45||Break|Atrium|
 |Thur|15:00||Hackathon 4|Various|
 |Thur|15:45||Poster swap|Atrium|
-|Thur|16:00|TBA|Summaries, discussion, voting!|LT2|
+|Thur|16:00|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Valyear_Ken.png height=96><br>**Ken Valyear** &amp; <img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Tame_Luigi.png height=94><br>Luigi Tamè|[GitHub](https://github.com/LuigiTame)|Summaries, discussion, voting!|LT2|
 |Thur|17:00|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Hartwigsen_Gesa.png height=96><br>**Professor Gesa Hartwigsen**|**Keynote 3<br><br>"Inferring Causality from Non-Invasive Brain Stimulation: Promises, Pitfalls, and Potential Solutions"<br><br>Chair: Maggie Szymanska**|LT2|
 |Thur|17:45|![](https://avatars.githubusercontent.com/u/?size=64)<br>**Louisa Gwynne**|**Response**|LT2|
 |Thur|18:30||Drinks reception|Atrium|
