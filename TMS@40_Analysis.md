@@ -13,3 +13,11 @@ We need TWO separate (sets of) sub-themes, so that the two groups are working mo
 <hr>
 
 ideas for the next meeting here...
+
+## Pre-processing of (EMG) data
+- cleaning
+- throwing away data
+- precontractions
+- filtering
+
+
