@@ -13,6 +13,7 @@ The workshop contains 8 hackathons, each 45-60 minutes. Each group will stay in 
 |G|Reproducibility 2|Implementation 2|Design 2|Analysis 2|
 |H|Implementation 2|Reproducibility 2|Analysis 2|Design 2|
 
+<hr>
 ## Day 3, Friday 25th April 2025: Writing the paper
 
 |Group|Hackathon 1<br>10:45-11:30|Hackathon 2<br>13:00-13:45|Hackathon 3<br>14:00-14:45|
