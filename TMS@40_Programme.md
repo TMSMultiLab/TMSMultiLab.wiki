@@ -12,7 +12,7 @@ Back to [the Workshop](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)
 |Weds|15:00|![](https://avatars.githubusercontent.com/u/46323919?size=96)<br>**Umair Hassan**|**Practical lecture: The BEST toolbox**|LT2 (Grps 1-3)|
 |Weds|16:00|All|Arrival, Registration, Posters up|Atrium|
 |Weds|16:45|![](https://avatars.githubusercontent.com/u/11017354?size=96)<br>**Nick Holmes**|**Introduction**|LT2|
-|Weds|17:00|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Barker_Anthony.png height=96><br>**Anthony Barker**|**Keynote 1<br><br>"TMS - History, Basic Principles, Strengths and Limitations"<br><br>Chair: TBA**|LT2|
+|Weds|17:00|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Barker_Anthony.png height=96><br>**Anthony Barker**|**Keynote 1<br><br>"TMS - History, Basic Principles, Strengths and Limitations"<br><br>Chair: Jessica Pepper**|LT2|
 |Weds|18:00|![](https://avatars.githubusercontent.com/u/?size=64)<br>**Anna-Lisa Schuler**|**Response**|LT2|
 |Weds|18:30|All|**Drinks reception**|Atrium|
 |Weds|19:30|All|**Social events - freestyle!**<br>(i.e., there is nothing formal planned)|Off-site|
