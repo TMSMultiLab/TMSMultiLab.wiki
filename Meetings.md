@@ -5,7 +5,7 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 ## Next Meeting
 |Date|Time|Topic(s)|Host|Links|
 |-|-|-|-|-|
-|28 March 2025|14:00 GMT|Workshop themes (~15mins each):<br>a) Analysis<br>b) Reproducibility<br>c) Implementation<br>d) How to make the workshop work?|[@TheHandLab](https://github.com/TheHandLab)|Zoom link to follow|
+|28 March 2025|14:00 GMT|Workshop themes (~15mins each):<br>a) [Analysis](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Analysis)<br>b) [Reproducibility](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Reproducibility)<br>c) [Implementation](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Implementation)<br>d) How to make the workshop work?|[@TheHandLab](https://github.com/TheHandLab)|Zoom link to follow|
 
 ## Future Meetings
 |Date|Time|Topic(s)|Host|Links|
