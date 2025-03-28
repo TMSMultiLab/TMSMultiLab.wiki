@@ -14,10 +14,24 @@ We need TWO separate (sets of) sub-themes, so that the two groups are working mo
 
 ideas for the next meeting here...
 
+How to reach consensus
+
+## Capturing change over time
+- dynamics
+- learning rate, dynamics
+- washout periods
+- relative to baseline
+- relative to M-wave
+
 ## Pre-processing of (EMG) data
 - cleaning
+- thresholds for rejection
+- baseline criteria
 - throwing away data
 - precontractions
-- filtering
+- filtering (bandpass, 10-500Hz most EMG energy), MEPS (at last 1000) 2000 Hz)
 
+## Stats
+- avoiding ratios as measures (con/uncon), wandering denominators
+- beyond pre/post subtraction, beyond ANOVA
 
