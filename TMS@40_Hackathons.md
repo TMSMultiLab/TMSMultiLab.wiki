@@ -4,14 +4,14 @@ The workshop contains 8 hackathons, each 45-60 minutes. Each group will stay in 
 
 |Group|Hackathon 1<br>11:00-11:45|Hackathon 2<br>12:00-12:45|Hackathon 3<br>14:00-14:45|Hackathon 4<br>15:00-15:45|
 |-|-|-|-|-|
-|A|Design 1|Analysis 1|Reproducibility 1|Implementation 1|
-|B|Analysis 1|Design 1|Implementation 1|Reproducibility 1|
-|C|Reproducibility 1|Implementation 1|Design 1|Analysis 1|
-|D|Implementation 1|Reproducibility 1|Analysis 1|Design 1|
-|E|Design 2|Analysis 2|Reproducibility 2|Implementation 2|
-|F|Analysis 2|Design 2|Implementation 2|Reproducibility 2|
-|G|Reproducibility 2|Implementation 2|Design 2|Analysis 2|
-|H|Implementation 2|Reproducibility 2|Analysis 2|Design 2|
+|A|[Design 1](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Experimental_design_1)|[Analysis 1](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Analysis_1)|[Reproducibility 1](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Reproducibility_1)|[Implementation 1](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Implementation_1)|
+|B|[Analysis 1](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Analysis_1)|[Design 1](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Experimental_design_1)|[Implementation 1](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Implementation_1)|[Reproducibility 1](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Reproducibility_1)|
+|C|[Reproducibility 1](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Reproducibility_1)|[Implementation 1](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Implementation_1)|[Design 1](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Experimental_design_1)|[Analysis 1](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Analysis_1)|
+|D|[Implementation 1](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Implementation_1)|[Reproducibility 1](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Reproducibility_1)|[Analysis 1](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Analysis_1)|[Design 1](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Experimental_design_1)|
+|E|[Design 2](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Experimental_design_2)|Analysis 2|Reproducibility 2|Implementation 2|
+|F|Analysis 2|[Design 2](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Experimental_design_2)|Implementation 2|Reproducibility 2|
+|G|Reproducibility 2|Implementation 2|[Design 2](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Experimental_design_2)|Analysis 2|
+|H|Implementation 2|Reproducibility 2|Analysis 2|[Design 2](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Experimental_design_2)|
 
 <hr>
 
