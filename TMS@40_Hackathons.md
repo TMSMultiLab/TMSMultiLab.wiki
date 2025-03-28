@@ -1,4 +1,4 @@
-The workshop contains 8 hackathons, each 45-60 minutes. Each group will stay in the same room for each day, and work on four (Day 2) and three (Day 3) topics, as follows:
+The [TMS@40 Workshop](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40) contains 8 hackathons, each 45-60 minutes. Each group will stay in the same room for each day, and work on four (Day 2) and three (Day 3) topics, as follows:
 
 ## Day 2, Thursday 24th April 2025: Reaching consensus / idea generation
 
