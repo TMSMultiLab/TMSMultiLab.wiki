@@ -55,7 +55,7 @@ How to reach consensus...
 - baseline criteria
 - throwing away data
 - precontractions
-- filtering (bandpass, 10-500Hz most EMG energy), MEPS (at last 1000) 2000 Hz)
+- filtering (bandpass, 10-500Hz most EMG energy), MEPS (at last 1000) 2000 Hz); [Nikolov et al. 2021](https://doi.org/10.3389/)fnins.2021.665258
 
 ## Stats
 - avoiding ratios as measures (con/uncon), wandering denominators
