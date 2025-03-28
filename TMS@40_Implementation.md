@@ -16,6 +16,7 @@ What should TMSMultiLab do next?
 - headlines to share after the workshop -> package into **videos**, other multimedia (some social media)
 - MSc, BSc -> intimidating for junior scientists ("github" too code-y)
 - wiki is easier
+- forum; learn most from forum (eg psychopy) - discourse is most user-friendly
 
 <hr>
 
