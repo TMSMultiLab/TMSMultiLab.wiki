@@ -12,23 +12,23 @@ We need TWO separate (sets of) sub-themes, so that the two groups are working mo
 
 <hr>
 
-ideas for the next meeting here...
-
-## Consistency
-- within-person replicability
-- within-lab reproducibility (start here!)
-- across-lab repro (not ready for this yet)
+## Consistency (reliability, replicability)
+- within-person (do the same people show the same effects over sessions?)
+- within-lab (can the same lab show the same effects over studies?)
+- across-lab (can multi-labs show the same effects?)
 
 ## Reviewing / editing
-- incorporate these ideas into it, work
+- when reviewing others' work, incorporate best-practice into the process
 
 ## Pre-registration
 - does TMS do this (enough?)
 
 ## How to work out what matters?
-- list of environmental factors that *might* affect TMS data - make a list, see if it helps...
-- time-of-day; instructions; posture/position; lighting
-- minimal reporting standards (tms-rat.org :-))
-- electrode placements; heuristics; cargo cults
+- start with a list of environmental factors that *might* affect TMS data; see if people agree / can rule them out
+- e.g., things like: time-of-day; hormone fluctuations; instructions given; posture/position; lighting...
+- With minimal reporting standards (e.g., tms-rat.org), we can work this out post-hoc
 
-## Analysis->Repro overlap
+## Between-lab practices
+- electrode placements...
+- heuristics
+- [cargo cults](https://en.wikipedia.org/wiki/Cargo_cult)
