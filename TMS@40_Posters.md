@@ -2,7 +2,7 @@ Abstracts and further details for posters presented at the [TMS@40 Workshop](htt
 
 |No.|Title|Author(s)|Abstract|Links|
 |-|-|-|-|-|
-|1.|||||
+|1.|Transcranial magnetic stimulation reporting assessment tool (TMS-RAT)|Solya Szekely|remote presentation, G05||
 |2.|Phase-locked TBS on cortical excitability|Caitlin Smith|||
 |3.|M1-M1 interactions using dual coil TMS|Isabel Farr|||
 |4.|TMS meta-analysis|Nick Davis|||
@@ -15,7 +15,7 @@ Abstracts and further details for posters presented at the [TMS@40 Workshop](htt
 |11.|Roles of Visual and Motor Cortices in Word Recognition|Brian Mathias|||
 |12.|Using TMS and PNS to probe cortical excitability changes following drug administration|Poly Frangou|||
 |13.|Characterising corticospinal excitability and intracortical inhibition across sleep spindle-phases with real-time EEG-triggered TMS|Friederike Breuer|||
-|14.|Transcranial magnetic stimulation reporting assessment tool (TMS-RAT)|Solya Szekely|||
+|14.|||||
 |15.|Interleaved TMS-fMRI to study semantic processing|Anna-Lisa Schuler|||
 |16.|||||
 |17.|||||
