@@ -2,7 +2,7 @@ Abstracts and further details for posters presented at the [TMS@40 Workshop](htt
 
 |No.|Title|Author(s)|Abstract|Links|
 |-|-|-|-|-|
-|1.|Transcranial magnetic stimulation reporting assessment tool (TMS-RAT)<br><br>(remote presentation)|[Solya Szekely](https://github.com/orgs/TMSMultiLab/people/OrsolyaSzekely)|||
+|1.|Transcranial magnetic stimulation reporting assessment tool (TMS-RAT)<br><br>(_remote presentation_)|[Solya Szekely](https://github.com/orgs/TMSMultiLab/people/OrsolyaSzekely)|||
 |2.|Phase-locked TBS on cortical excitability|Caitlin Smith|||
 |3.|M1-M1 interactions using dual coil TMS|Isabel Farr|||
 |4.|TMS meta-analysis|Nick Davis|||
