@@ -32,7 +32,7 @@ Abstracts and further details for posters presented at the [TMS@40 Workshop](htt
 |28.|Boosting Adaptation: The Effect of Disruptive Stimulation of Bilateral DLPFC in Implicit Multi-Structure Statistical Learning|Brent Vernaillen|||
 |29.|Investigating phantom sensations using TMS and EMG|Maggie Szymanska|||
 |30.|Rapid modulation of GABA levels in the anterior temporal lobe during semantic processing: a combined MRS, fMRI and cTBS study|JeYoung Jung|||
-|31.|||||
+|31.|Short-latency afferent inhibition (SAI) is (probably?) spinal|[Nick Holmes](https://github.com/TheHandLab), [Shannelle Chan](https://github.com/shanelle-chan) (+many students)|||
 |32.|||||
 |33.|||||
 |34.|||||
