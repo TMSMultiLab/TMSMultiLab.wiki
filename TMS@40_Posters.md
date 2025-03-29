@@ -15,7 +15,7 @@ Abstracts and further details for posters presented at the [TMS@40 Workshop](htt
 |11.|Roles of Visual and Motor Cortices in Word Recognition|Brian Mathias|||
 |12.|Using TMS and PNS to probe cortical excitability changes following drug administration|Poly Frangou|||
 |13.|Characterising corticospinal excitability and intracortical inhibition across sleep spindle-phases with real-time EEG-triggered TMS|Friederike Breuer|||
-|14.|||||
+|14.|Distinct and complementary mechanisms of oscillatory and aperiodic alpha activity in visuospatial attention (TMS-EEG)|Runhao Lu|||
 |15.|Interleaved TMS-fMRI to study semantic processing|Anna-Lisa Schuler|||
 |16.|||||
 |17.|||||
