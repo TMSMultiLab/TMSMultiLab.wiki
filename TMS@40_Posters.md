@@ -19,7 +19,7 @@ The poster boards are 120cm wide, and 180cm high. This will (just...) take an A0
 |4.|TMS meta-analysis|Nick Davis|||
 |5.|Role of SMA in the preparation of chosen and unchosen responses using spTMS|N.Valentina Di Chiaro|||
 |6.|TMS-EEG and neurocognitive measures to predict antipsychotic treatment response in schizophrenia|Joshua Pearson|||
-|7.|||||
+|7.|Temporal constraints on tactile retention in the primary somatosensory cortex for stimulus detection|Louisa Gwynne, Luigi Tamè|||
 |8.|Study plan: Investigating the cortical control of multiple object handling using paired-pulse transcranial magnetic stimulation|Arran Reader|||
 |9.|The role of the right intraparietal sulcus in driving brain-wide focus on task-relevant information (concurrent TMS-fMRI)|Catriona Scrivener|||
 |10.|Identifying impulsivity problems in Parkinson’s: Corticomotor excitability and muscle bursting dynamics as markers of impaired impulse control|Aliya Warden|||
@@ -37,7 +37,7 @@ The poster boards are 120cm wide, and 180cm high. This will (just...) take an A0
 |22.|Concurrent TMS-fMRI to validate use of e-field models in selecting individualised stimulation intensity|Elizabeth Michael|||
 |23.|Entraining alpha oscillations to facilitate auditory working memory: A TMS-EEG study|Jessica Pepper|||
 |24.|Modulating uncertainty based decision making by targeting right-ventrolateral prefrontal cortex|Alekhya Mandali|||
-|25.|Temporal constraints on tactile retention in the primary somatosensory cortex for stimulus detection|Louisa Gwynne, Luigi Tamè|||
+|25.|||||
 |26.|Pain and touch differentially modulate corticospinal excitability, independent of afferent inhibition|Louisa Gwynne, Luigi Tamè|||
 |27.|Lurking variables affecting paired pulse TMS measurements|Roisin McMackin|||
 |28.|Boosting Adaptation: The Effect of Disruptive Stimulation of Bilateral DLPFC in Implicit Multi-Structure Statistical Learning|Brent Vernaillen|||
