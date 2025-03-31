@@ -50,7 +50,7 @@ MEPS >200uV peak-to-peak are often used for AMT. The time-window should be the s
 
 ***
 ## Phosphene threshold
-
+After various papers claiming that phosphene thresholds were (or were not) correlated with motor cortex thresholds, there is a medium-sized correlation between motor and visual thresholds ([Phylactou et al 2024](https://doi.org/10.1016/j.pnpbp.2024.111020).
 
 ## 'Localiser' tasks
 ### Saccades
