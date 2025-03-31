@@ -19,7 +19,7 @@ The poster boards are 120cm wide, and 180cm high. This will (just...) take an A0
 |4.|TMS meta-analysis|Nick Davis|||
 |5.|Role of SMA in the preparation of chosen and unchosen responses using spTMS|N.Valentina Di Chiaro|||
 |6.|TMS-EEG and neurocognitive measures to predict antipsychotic treatment response in schizophrenia|Joshua Pearson|||
-|7.|Exploring Spatial Separation Perception: The Role of the Superior Parietal Lobule and Frontal Eye Field through TMS|Nico Biagi|||
+|7.|||||
 |8.|Study plan: Investigating the cortical control of multiple object handling using paired-pulse transcranial magnetic stimulation|Arran Reader|||
 |9.|The role of the right intraparietal sulcus in driving brain-wide focus on task-relevant information (concurrent TMS-fMRI)|Catriona Scrivener|||
 |10.|Identifying impulsivity problems in Parkinson’s: Corticomotor excitability and muscle bursting dynamics as markers of impaired impulse control|Aliya Warden|||
