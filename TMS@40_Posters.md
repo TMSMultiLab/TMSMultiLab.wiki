@@ -1,4 +1,13 @@
-Abstracts and further details for posters presented at the [TMS@40 Workshop](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)
+Details of posters presented at the [TMS@40 Workshop](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)
+
+There will be two poster sessions, with space for 18 posters at each one. There are some available spaces for posters, if anyone would like (or needs!) to present one - email Nick.
+
+|Session|Poster numbers|Put poster up|Dedicated presentation time|Take poster down|
+|-|-|-|-|-|
+|1|1-18|Wednesday PM|**Thursday 13:00-14:00**|Thursday 15:45|
+|2|19-36|Thursday 15:45|**Friday 11:30-12:30**|Friday PM|
+
+The poster boards are 120cm wide, and 180cm high. This will (just...) take an A0 size poster in landscape format. But, to avoid elbowing your neighbouring poster-presenter, portrait posters might be best!
 
 |No.|Title|Author(s)|Abstract|Links|
 |-|-|-|-|-|
