@@ -1,7 +1,7 @@
 # The experimental psychology of TMS: The next 40 years
 This free three-day workshop, funded by the [Experimental Psychology Society](https://eps.ac.uk), will take place on 23rd - 25th April 2025 at the [University of Birmingham](https://www.birmingham.ac.uk). It is organised by members of TMSMultiLab. All details will appear here. 
 
-[Programme](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Programme) - [Venues](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40#Venues) - [Themes](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40#Themes) - [Hackathons](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Hackathons) - [Posters](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40#Posters) - [Attendees (& poster titles)](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Attendees)
+[Programme](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Programme) - [Venues](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40#Venues) - [Themes](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40#Themes) - [Hackathons](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Hackathons) - [Posters](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Posters) - [Attendees (& poster titles)](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Attendees)
 
 ## Aims
 1. Draft a paper: "The experimental psychology of transcranial magnetic stimulation: A consensus paper"
@@ -35,16 +35,6 @@ Three themes will be worked on, chosen to represent the principal ways in which 
 A fourth theme will focus on **[Implementation](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Implementation)** - how can we best ensure that TMS methods improve, that guidance is implemented, that consensus is put into practice?
 
 Across all themes, we will focus on how TMS can best be used to answer questions in Experimental Psychology, in each of our experiments and over the next 40 years.
-
-## Posters
-There will be two poster sessions, with space for 18 posters at each one. There are 9 available spaces for posters, if anyone would like (or needs!) to present one - email Nick.
-
-|Session|Poster numbers|Put poster up|Dedicated presentation time|Take poster down|
-|-|-|-|-|-|
-|1|1-18|Wednesday PM|**Thursday 13:00-14:00**|Thursday 15:45|
-|2|19-36|Thursday 15:45|**Friday 11:30-12:30**|Friday PM|
-
-The poster boards are 120cm wide, and 180cm high. This will (just...) take an A0 size poster in landscape format. But, to avoid elbowing your neighbouring poster-presenter, portrait posters might be best!
 
 ## Preparation and reading
 To achieve the aims of the workshop - to reach consensus on the experimental psychology of TMS & to draft a consensus paper - you should prepare so that you can 'hit the ground running' when you arrive. Please do as much of the following before you arrive. Get in touch if you do not have free access to the readings.
