@@ -2,13 +2,15 @@ Details of posters presented at the [TMS@40 Workshop](https://github.com/TMSMult
 
 There will be two poster sessions, with space for 18 posters at each one. There are some available spaces for posters, if anyone would like (or needs!) to present one - email Nick.
 
+The poster boards are 120cm wide, and 180cm high. This will (just...) take an A0 size poster in landscape format. But, to avoid elbowing your neighbouring poster-presenter, portrait posters might be best!
+
+## Schedule
 |Session|Poster numbers|Put poster up|Dedicated presentation time|Take poster down|
 |-|-|-|-|-|
 |1|1-18|Wednesday PM|**Thursday 13:00-14:00**|Thursday 15:45|
 |2|19-36|Thursday 15:45|**Friday 11:30-12:30**|Friday PM|
 
-The poster boards are 120cm wide, and 180cm high. This will (just...) take an A0 size poster in landscape format. But, to avoid elbowing your neighbouring poster-presenter, portrait posters might be best!
-
+## Posters
 |No.|Title|Author(s)|Abstract|Links|
 |-|-|-|-|-|
 |1.|Transcranial magnetic stimulation reporting assessment tool (TMS-RAT)<br><br>(_remote presentation_)|[Solya Szekely](https://github.com/orgs/TMSMultiLab/people/OrsolyaSzekely)|||
@@ -41,7 +43,7 @@ The poster boards are 120cm wide, and 180cm high. This will (just...) take an A0
 |28.|Boosting Adaptation: The Effect of Disruptive Stimulation of Bilateral DLPFC in Implicit Multi-Structure Statistical Learning|Brent Vernaillen|||
 |29.|Investigating phantom sensations using TMS and EMG|Maggie Szymanska|||
 |30.|Rapid modulation of GABA levels in the anterior temporal lobe during semantic processing: a combined MRS, fMRI and cTBS study|JeYoung Jung|||
-|31.|Short-latency afferent inhibition (SAI) is (probably?) spinal|[Nick Holmes](https://github.com/TheHandLab), [Shannelle Chan](https://github.com/shanelle-chan) (+many students)|||
+|31.|Short-latency afferent inhibition (SAI) is (probably?) spinal|[Nick Holmes](https://github.com/TheHandLab), [Shanelle Chan](https://github.com/shanelle-chan) (+many students)|||
 |32.|||||
 |33.|||||
 |34.|||||
