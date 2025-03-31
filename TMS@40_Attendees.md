@@ -68,7 +68,7 @@ The codes for Practicals (1,2,3), Day 1 (A.. G), and Day 2 (α.. θ) are the Gro
 |Daniel Fray|[GitHub](https://github.com/d-fray)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoHertfordshire.png" alt="University of Hertfordshire">|-|H|θ||
 |![](https://avatars.githubusercontent.com/u/89835581?size=64)<br>JeYoung Jung|[GitHub](https://github.com/pshyky) [OrcID](https://orcid.org/0000-0003-3739-7331)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoNottingham.png" alt="University of Nottingham">|-|A|δ|30. Rapid modulation of GABA levels in the anterior temporal lobe during semantic processing: a combined MRS, fMRI and cTBS study|
 |![](https://avatars.githubusercontent.com/u/199618724?size=64)<br>George Arthur|[GitHub](https://github.com/GeorgeArthur-spec)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoBirmingham.png" alt="University of Birmingham">|1|C|ε||
-|![](https://avatars.githubusercontent.com/u/?size=64)<br> Elsa Greed|[GitHub](https://github.com/exg382)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoBirmingham.png" alt="University of Birmingham">|||||
+|![](https://avatars.githubusercontent.com/u/?size=64)<br> Elsa Greed|[GitHub](https://github.com/exg382)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoBirmingham.png" alt="University of Birmingham">|-|B|η||
 ||||||||
 
 ## organisers
