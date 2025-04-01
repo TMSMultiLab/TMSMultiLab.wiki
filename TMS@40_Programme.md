@@ -24,6 +24,7 @@ Back to [the Workshop](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)
 |09:00|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Bortoletto_Marta.png height=96><br>**Marta Bortoletto**|**Keynote 2<br><br>"T4TE: A collaborative effort for understanding Validity and Robustness of TMS-EEG measures"<br><br>Chair: Elizabeth Michael**|LT2|
 |09:45|![](https://avatars.githubusercontent.com/u/?size=64)<br>**Isabel Farr**|**Response**|LT2|
 |10:30|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Nuttall_Helen.png height=96><br>**Helen Nuttall**|**Introduction: Reaching consensus**|LT2|
+|11:00|All|COFFEE ARRIVES|Atrium|
 |11:00|All|[Hackathon 1](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Hackathons)|Various|
 |11:45|All|Break|Atrium|
 |12:00|All|[Hackathon 2](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Hackathons)|Various|
@@ -45,6 +46,7 @@ Back to [the Workshop](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)
 |09:00|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Pennington_Charlotte.png height=96><br>**Charlotte Pennington**|**Keynote 4<br><br>"The expert in anything was once a beginner: Open Science in TMS research"<br><br>Chair: Caitlin Smith**|LT2|
 |09:45|![](https://avatars.githubusercontent.com/u/191361297?size=96)<br>**Roisin McMackin**|**Response**|LT2|
 |10:30|![](https://avatars.githubusercontent.com/u/110034439?size=96)<br>**Mimma Veniero**|**Introduction: Writing the paper**|LT2|
+|10:45|All|COFFEE ARRIVES|Atrium|
 |10:45||[Hackathon 5](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Hackathons)|Various|
 |11:30|Poster presenters 2|[Poster session 2](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Posters) (Numbers #19 to #36)|Atrium|
 |12:30||Lunch|Atrium|
