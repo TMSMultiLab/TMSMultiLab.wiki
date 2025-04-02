@@ -36,6 +36,10 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 ## Possible topics
 Topics can be anything. For example we could focus on one method, one page on the wiki, or one piece of code. Suggestions for topics so far include:
 
+### Ethics & Safety
+* Screening forms - can we reach consensus?
+* Adverse events - how can we report all syncopes, faints, and other adverse events?
+
 ### Basic TMS methods
 * Finding the 'hotspot'
 * Estimating (motor, visual, other) thresholds
