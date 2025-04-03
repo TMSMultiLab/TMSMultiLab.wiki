@@ -63,7 +63,7 @@ To get the most from & contribute fully at the workshop, you will need:
 We have adopted the code of conduct used by the [UK Sensorimotor24](https://www.uksensorimotor2024.co.uk/code-of-conduct-1) meeting in Cambridge 2024. The [code is reproduced here](https://github.com/TMSMultiLab/TMSMultiLab/wiki/CodeOfConduct).
 
 ## Venues
-A map of the workshop venues is here. There are 8 Hackathon locations (tables or rooms for 6-8 people), labelled A-H (and α-θ). Room 104 is on the first floor; the HandLab practical is in room 222a on the second floor (you will need an escort!). The MagVenture practical, posters, food, and drinks are in the Atrium, plenary sessions are in Lecture Theatre LT2. Rooms G5 is set-up for video-conferencing (details to be worked out...).
+A map of the workshop venues is here. There are 8 Hackathon locations (tables or rooms for 6-8 people), labelled A-H (and α-θ). Room 104 is on the first floor; the HandLab practical is in room 222a on the second floor (you will need an escort!). The MagVenture practical, posters, food, and drinks are in the Atrium, plenary sessions are in Lecture Theatre LT2. Room G5 is set-up for video-conferencing (details to be worked out...).
 
 ![](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/TMS_at_40_DETAIL.png)
 
