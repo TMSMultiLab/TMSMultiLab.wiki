@@ -23,13 +23,15 @@ Each hackathon will last ~45 minutes, during which you will receive a briefing (
 
 ## Day 3, Friday 25th April 2025: Writing the paper
 
-|Group|Hackathon 1<br>10:45-11:30|Hackathon 2<br>13:00-13:45|Hackathon 3<br>14:00-14:45|
-|-|-|-|-|
-|α||||
-|β||||
-|γ||||
-|δ||||
-|ε||||
-|ζ||||
-|η||||
-|θ||||
+|Group|Room|Hackathon 1<br>10:45-11:30|Hackathon 2<br>13:00-13:45|Hackathon 3<br>14:00-14:45|Facilitator / Guest|
+|-|-|-|-|-|-|
+|α|G05 &amp;<br>online||||Craig<br>McAllister|
+|β|G06||||Mimma<br>Veniero|
+|γ|104||||Luigi<br>Tamè|
+|δ|Atrium||||Marta<br>Bortoletto|
+|ε|Atrium||||Helen<br>Nuttall|
+|ζ|Atrium||||Gesa<br>Hartwigsen|
+|η|Atrium||||Charlotte<br>Pennington|
+|θ|CUBE||||Ken<br>Valyear|
+
+**Wandering / backup facilitators:** Kat Dyke and Nick Holmes
