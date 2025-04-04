@@ -10,13 +10,6 @@ The [TMS@40 Workshop](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40) wi
 
 ## Attendees
 
-Attendees at the [TMS@40 workshop](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40) will need to edit these github pages. When your place at TMS@40 is offered, please confirm your attendance by:
-
-1. Making your membership of TMSMultiLab public (https://github.com/orgs/TMSMultiLab/people)
-2. Adding your name, github username, and ORCID (if you have one) to the table below
-3. For your photo to appear, add your [gravatar](https://gravatar.com/) image to your GitHub account, then add the user number from the URL of the image to the URL on this page. eg, <code>(.../u/123456789?size=64)</code> (or you can upload an image to your github profile and link to that)
-4. If you've been allocated a poster, add the title here - you can edit it any time
-
 The codes for Practicals (1,2,3), Day 1 (A.. G), and Day 2 (α.. θ) are the Groups you've been allocated to.
 
 |Avatar<br>& Name|IDs|Institution|Practical|Day&nbsp;1|Day&nbsp;2|Poster number & title|
@@ -43,7 +36,7 @@ The codes for Practicals (1,2,3), Day 1 (A.. G), and Day 2 (α.. θ) are the Gro
 |![](https://avatars.githubusercontent.com/u/191711891?size=64)<br>Brian Mathias|[GitHub](https://github.com/brian-mathias) [OrcID](https://orcid.org/0000-0001-7361-1054)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoAberdeen.png" alt="University of Aberdeen">|2|H|δ|11. Roles of Visual and Motor Cortices in  Word Recognition|
 |![](https://avatars.githubusercontent.com/u/?size=64)<br>Poly Frangou|[GitHub](https://github.com/PolyFrangou) [OrcID](https://orcid.org/0000-0003-3524-0306)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoOxford.png" alt="University of Oxford">|1|C|δ|12. Using TMS and PNS to probe cortical excitability changes following drug administration|
 |![](https://avatars.githubusercontent.com/u/?size=64)<br>Friederike Breuer|[Github](https://github.com/F-Breuer) [OrcID](https://orcid.org/0000-0002-3020-6590)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UMainz.png" alt="Johannes Gutenberg University Mainz">|1|E|δ|13. Characterising corticospinal excitability and intracortical inhibition across sleep spindle-phases with real-time EEG-triggered TMS|
-|Solya Szekely|[GitHub](https://github.com/orgs/TMSMultiLab/people/OrsolyaSzekely) [orcid](https://orcid.org/0000-0003-1614-3965)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoBath.png" alt="University of Bath">||||1. Transcranial magnetic stimulation reporting assessment tool (TMS-RAT)|
+|Solya Szekely|[GitHub](https://github.com/orgs/TMSMultiLab/people/OrsolyaSzekely) [orcid](https://orcid.org/0000-0003-1614-3965)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoBath.png" alt="University of Bath">|-|A|α|1. Transcranial magnetic stimulation reporting assessment tool (TMS-RAT)|
 |![](https://avatars.githubusercontent.com/u/1789525?size=64)<br>John A Allen|[GitHub](https://github.com/jacanterbury) [OrcID](https://oricid.org/0000-0002-2574-3025)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoKent.png" alt="University of Kent">|2|G|ε||
 |![](https://avatars.githubusercontent.com/u/191258546?size=64)<br>Isabelle Woods Rogan|[GitHub](https://github.com/ITWR-CBU)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoCambridge.png" alt="University of Cambridge">|-|D|α|19. Harmonising Brain Rhythms: control conditions for rhythmic TMS entrainment|
 |![](https://avatars.githubusercontent.com/u/?size=64)<br>Mengyan Zhu|[Github](https://github.com/VerbenaLilith) [OrcID](https://orcid.org/0000-0002-0270-0014)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoBristol.png" alt="University of Bristol">|3|B|β||
