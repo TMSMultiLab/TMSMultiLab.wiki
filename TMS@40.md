@@ -51,7 +51,7 @@ To achieve the aims of the workshop - to reach consensus on the experimental psy
 We have chosen three very useful &/or popular apps to use for this workshop. Github & google are essential to meet the aims of the workshop. WhatsApp is highly recommended to keep in touch. Eduroam connectivity is essential.
 * **GitHub**: all workshop materials will be provided & developed on GitHub. If you are reading this, you know where it is. To contribute, you will need a GitHub account (& two-factor authentication). [Sign up!](https://github.com/join). When you have signed up, request membership of TMSMultiLab ([email your GitHub username](mailto:npholmes@neurobiography.info))
 * **Google** documents: the paper will be drafted using google documents. This will work best if you have a google account [Sign up!](https://support.google.com/accounts/answer/27441?hl=en)
-* **WhatsApp**: live information about the workshop - including vital information during the day - will be broadcast on a WhatsApp group [Sign up!](https://www.whatsapp.com/coronavirus/get-started)
+* **Slack**: live information about the workshop - including vital information during the day - will be broadcast on a Slack workspace group [Sign up!](https://join.slack.com/t/tmsmultilab/shared_invite/zt-32i8im69z-HTPe~RovdDXFvz04Ca0duA)
 * **Eduroam**: essential for all your devices as mobile reception is not good at the venue. Your university should be subscribed [Sign up!](https://eduroam.org/)
 
 **3. IT hardware**
