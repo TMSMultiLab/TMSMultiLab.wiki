@@ -12,8 +12,8 @@ Each hackathon will last ~45 minutes, during which you will receive a briefing (
 |B|G06|[Analysis-1](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Analysis_1)|[Design-1](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Experimental_design_1)|[Implementation-1](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Implementation_1)|[Reproducibility-1](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Reproducibility_1)|Helen<br>Nuttall|
 |C|104|[Reproducibility-1](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Reproducibility_1)|[Implementation-1](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Implementation-1)|[Design-1](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Experimental_design_1)|[Analysis-1](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Analysis_1)|Ken<br>Valyear|
 |D|Atrium|[Implementation-1](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Implementation_1)|[Reproducibility-1](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Reproducibility-1)|[Analysis-1](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Analysis_1)|[Design-1](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Experimental_design_1)|Charlotte<br>Pennington|
-|E|Atrium|[Design-2](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Experimental_design_2)|[Analysis-2](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Analysis_2)|[Reproducibility-2](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Reproducibility_2)|[Implementation-2](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Implementation_2)|Marta<br>Bortoletto|
-|F|Atrium|[Analysis-2](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Analysis_2)|[Design-2](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Experimental_design_2)|[Implementation-2](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Implementation_2)|[Reproducibility-2](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Reproducibility_2)|Luigi<br>Tamè|
+|E|Atrium|[Design-2](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Experimental_design_2)|[Analysis-2](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Analysis_2)|[Reproducibility-2](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Reproducibility_2)|[Implementation-2](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Implementation_2)|Luigi<br>Tamè|
+|F|Atrium|[Analysis-2](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Analysis_2)|[Design-2](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Experimental_design_2)|[Implementation-2](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Implementation_2)|[Reproducibility-2](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Reproducibility_2)|Marta<br>Bortoletto|
 |G|Atrium|[Reproducibility-2](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Reproducibility_2)|[Implementation-2](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Implementation_2)|[Design-2](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Experimental_design_2)|[Analysis-2](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Analysis_2)|Gesa<br>Hartwigsen|
 |H|CUBE|[Implementation-2](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Implementation_2)|[Reproducibility-2](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Reproducibility_2)|[Analysis-2](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Analysis_2)|[Design-2](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Experimental_design_2)|Mimma<br>Veniero|
 
@@ -27,11 +27,11 @@ Each hackathon will last ~45 minutes, during which you will receive a briefing (
 |-|-|-|-|-|-|
 |α|G05 &amp;<br>online||||Craig<br>McAllister|
 |β|G06||||Mimma<br>Veniero|
-|γ|104||||Luigi<br>Tamè|
-|δ|Atrium||||Marta<br>Bortoletto|
+|γ|104||||Marta<br>Bortoletto|
+|δ|Atrium||||Luigi<br>Tamè|
 |ε|Atrium||||Helen<br>Nuttall|
-|ζ|Atrium||||Gesa<br>Hartwigsen|
-|η|Atrium||||Charlotte<br>Pennington|
+|ζ|Atrium||||Charlotte<br>Pennington|
+|η|Atrium||||Gesa<br>Hartwigsen|
 |θ|CUBE||||Ken<br>Valyear|
 
 **Wandering / backup facilitators:** Kat Dyke and Nick Holmes
