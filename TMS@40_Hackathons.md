@@ -17,7 +17,7 @@ Each hackathon will last ~45 minutes, during which you will receive a briefing (
 |G|Atrium|[Reproducibility-2](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Reproducibility_2)|[Implementation-2](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Implementation_2)|[Design-2](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Experimental_design_2)|[Analysis-2](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Analysis_2)|Gesa<br>Hartwigsen|
 |H|CUBE|[Implementation-2](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Implementation_2)|[Reproducibility-2](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Reproducibility_2)|[Analysis-2](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Analysis_2)|[Design-2](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Experimental_design_2)|Mimma<br>Veniero|
 
-Wandering / backup facilitators: Kat Dyke and Nick Holmes
+**Wandering / backup facilitators:** Kat Dyke and Nick Holmes
 
 <hr>
 
