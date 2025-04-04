@@ -1,4 +1,4 @@
-The [TMS@40 Workshop](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40) contains 7 hackathons, each 45-60 minutes. Each group will stay in the same room for each day, and work on four (Day 2) and three (Day 3) topics, as below. In total, attendees will make over 330 hours' contributions to the generation of guidance materials for TMS researchers.
+The [TMS@40 Workshop](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40) contains 7 hackathons. Each group will stay in the same room for each day, and work on four (Day 2) and three (Day 3) topics, as below. In total, attendees will make over 330 hours' contributions to the generation of guidance materials for TMS researchers.
 
 For each hackathon session you will be grouped with 5 other attendees at a large table. You will have a facilitator to outline the aims of the session &amp; provide guidance where needed.
 
