@@ -17,7 +17,7 @@ The poster boards are 120cm wide, and 180cm high. This will (just...) take an A0
 |2.|Phase-locked TBS on cortical excitability|Caitlin Smith|||
 |3.|M1-M1 interactions using dual coil TMS|Isabel Farr|||
 |4.|TMS meta-analysis|Nick Davis|||
-|5.|Role of SMA in the preparation of chosen and unchosen responses using spTMS|[N.Valentina Di Chiaro](https://github.com/nvdichiaro), [Nick Holmes](https://github.com/TheHandLab)|||
+|5.|Stimulation of the supplementary motor area does not interfere with motor preparation of chosen and unchosen hand in the Flanker task|[N.Valentina Di Chiaro](https://github.com/nvdichiaro), [Nick Holmes](https://github.com/TheHandLab)|||
 |6.|TMS-EMG & TMS-EEG to predict impaired cognition in schizophrenia|Joshua Pearson, Panayiota Michalopoulou|||
 |7.|Temporal constraints on tactile retention in the primary somatosensory cortex for stimulus detection|Louisa Gwynne, Luigi Tamè|||
 |8.|Study plan: Investigating the cortical control of multiple object handling using paired-pulse transcranial magnetic stimulation|Arran Reader|||
