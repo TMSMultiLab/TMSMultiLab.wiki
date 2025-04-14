@@ -43,7 +43,7 @@ The poster boards are 120cm wide, and 180cm high. This will (just...) take an A0
 |28.|Boosting Adaptation: The Effect of Disruptive Stimulation of Bilateral DLPFC in Implicit Multi-Structure Statistical Learning|Brent Vernaillen|||
 |29.|Investigating phantom sensations using TMS and EMG|Maggie Szymanska|||
 |30.|Rapid modulation of GABA levels in the anterior temporal lobe during semantic processing: a combined MRS, fMRI and cTBS study|JeYoung Jung|||
-|31.|Short-latency afferent inhibition (SAI) is (probably?) spinal|[Nick Holmes](https://github.com/TheHandLab), [Shanelle Chan](https://github.com/shanelle-chan) (+many students)|||
+|31.|Short-latency afferent inhibition (SAI) is (probably?) spinal|[Nick Holmes](https://github.com/TheHandLab), [Shanelle Chan](https://github.com/shanelle-chan), [Xiaoxia Yuan](https://github.com/orgs/TMSMultiLab/people/Xiaoxia-Y) (+many students)|||
 |32.|||||
 |33.|||||
 |34.|||||
