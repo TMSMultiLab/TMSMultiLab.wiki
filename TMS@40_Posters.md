@@ -13,37 +13,37 @@ The poster boards are 120cm wide, and 180cm high. This will (just...) take an A0
 ## Posters
 |No.|Title|Author(s)|Abstract|Links|
 |-|-|-|-|-|
-|1.|Transcranial magnetic stimulation reporting assessment tool (TMS-RAT)<br><br>(_remote presentation_)|[Solya Szekely](https://github.com/orgs/TMSMultiLab/people/OrsolyaSzekely)|||
-|2.|Phase-locked TBS on cortical excitability|Caitlin Smith|||
-|3.|M1-M1 interactions using dual coil TMS|Isabel Farr|||
-|4.|TMS meta-analysis|Nick Davis|||
-|5.|Stimulation of the supplementary motor area does not interfere with motor preparation of chosen and unchosen hand in the Flanker task|[N. Valentina Di Chiaro](https://github.com/nvdichiaro), [Nick Holmes](https://github.com/TheHandLab)|||
-|6.|TMS-EMG & TMS-EEG to predict impaired cognition in schizophrenia|Joshua Pearson, Panayiota Michalopoulou|||
-|7.|Temporal constraints on tactile retention in the primary somatosensory cortex for stimulus detection|Louisa Gwynne, Luigi Tamè|||
-|8.|Study plan: Investigating the cortical control of multiple object handling using paired-pulse transcranial magnetic stimulation|Arran Reader|||
-|9.|The role of the right intraparietal sulcus in driving brain-wide focus on task-relevant information (concurrent TMS-fMRI)|Catriona Scrivener|||
-|10.|Identifying impulsivity problems in Parkinson’s: Corticomotor excitability and muscle bursting dynamics as markers of impaired impulse control|Aliya Warden|||
-|11.|Roles of Visual and Motor Cortices in Word Recognition|Brian Mathias|||
-|12.|Using TMS and PNS to probe cortical excitability changes following drug administration|Poly Frangou|||
-|13.|Characterising corticospinal excitability and intracortical inhibition across sleep spindle-phases with real-time EEG-triggered TMS|Friederike Breuer|||
-|14.|Distinct and complementary mechanisms of oscillatory and aperiodic alpha activity in visuospatial attention (TMS-EEG)|Runhao Lu|||
-|15.|Interleaved TMS-fMRI to study semantic processing|Anna-Lisa Schuler|||
+|1.|**Transcranial magnetic stimulation reporting assessment tool (TMS-RAT)**<br><br>(_remote presentation_)|[Solya Szekely](https://github.com/orgs/TMSMultiLab/people/OrsolyaSzekely)|||
+|2.|**Phase-locked TBS on cortical excitability**|Caitlin Smith|||
+|3.|**M1-M1 interactions using dual coil TMS**|Isabel Farr|||
+|4.|**TMS meta-analysis**|Nick Davis|||
+|5.|**Stimulation of the supplementary motor area does not interfere with motor preparation of chosen and unchosen hand in the Flanker task**|[N. Valentina Di Chiaro](https://github.com/nvdichiaro), [Nick Holmes](https://github.com/TheHandLab)|||
+|6.|**TMS-EMG & TMS-EEG to predict impaired cognition in schizophrenia**|Joshua Pearson, Panayiota Michalopoulou|||
+|7.|**Temporal constraints on tactile retention in the primary somatosensory cortex for stimulus detection**|Louisa Gwynne, Luigi Tamè|||
+|8.|**Study plan: Investigating the cortical control of multiple object handling using paired-pulse transcranial magnetic stimulation**|Arran Reader|||
+|9.|**The role of the right intraparietal sulcus in driving brain-wide focus on task-relevant information (concurrent TMS-fMRI)**|Catriona Scrivener|||
+|10.|**Identifying impulsivity problems in Parkinson’s: Corticomotor excitability and muscle bursting dynamics as markers of impaired impulse control**|Aliya Warden|||
+|11.|**Roles of Visual and Motor Cortices in Word Recognition**|Brian Mathias|||
+|12.|**Using TMS and PNS to probe cortical excitability changes following drug administration**|Poly Frangou|||
+|13.|**Characterising corticospinal excitability and intracortical inhibition across sleep spindle-phases with real-time EEG-triggered TMS**|Friederike Breuer|||
+|14.|**Distinct and complementary mechanisms of oscillatory and aperiodic alpha activity in visuospatial attention (TMS-EEG)**|Runhao Lu|||
+|15.|**Interleaved TMS-fMRI to study semantic processing**|Anna-Lisa Schuler|||
 |16.|||||
 |17.|||||
 |18.|||||
-|19.|Harmonising Brain Rhythms: control conditions for rhythmic TMS entrainment|Isabelle Woods Rogan|||
-|20.|Causal dynamics of task-relevant rule and stimulus processing in prefrontal cortex|Jade Jackson|||
-|21.|An investigation of the effects of α and β frequency neural entrainment using tACS on phase-aligned TMS-evoked corticospinal excitability|Kat Gialopsou|||
-|22.|Concurrent TMS-fMRI to validate use of e-field models in selecting individualised stimulation intensity|Elizabeth Michael|||
-|23.|Entraining alpha oscillations to facilitate auditory working memory: A TMS-EEG study|Jessica Pepper|||
-|24.|Modulating uncertainty based decision making by targeting right-ventrolateral prefrontal cortex|Alekhya Mandali|||
+|19.|**Harmonising Brain Rhythms: control conditions for rhythmic TMS entrainment**|Isabelle Woods Rogan|||
+|20.|**Causal dynamics of task-relevant rule and stimulus processing in prefrontal cortex**|Jade Jackson|||
+|21.|**An investigation of the effects of α and β frequency neural entrainment using tACS on phase-aligned TMS-evoked corticospinal excitability**|Kat Gialopsou|||
+|22.|**Concurrent TMS-fMRI to validate use of e-field models in selecting individualised stimulation intensity**|Elizabeth Michael|||
+|23.|**Entraining alpha oscillations to facilitate auditory working memory: A TMS-EEG study**|Jessica Pepper|||
+|24.|**Modulating uncertainty based decision making by targeting right-ventrolateral prefrontal cortex**|Alekhya Mandali|||
 |25.|||||
-|26.|Pain and touch differentially modulate corticospinal excitability, independent of afferent inhibition|Louisa Gwynne, Luigi Tamè|||
-|27.|Lurking variables affecting paired pulse TMS measurements|Roisin McMackin|||
-|28.|Boosting Adaptation: The Effect of Disruptive Stimulation of Bilateral DLPFC in Implicit Multi-Structure Statistical Learning|Brent Vernaillen|||
-|29.|Investigating phantom sensations using TMS and EMG|Maggie Szymanska|||
-|30.|Rapid modulation of GABA levels in the anterior temporal lobe during semantic processing: a combined MRS, fMRI and cTBS study|JeYoung Jung|||
-|31.|Short-latency afferent inhibition (SAI) is (probably?) spinal|[Nick Holmes](https://github.com/TheHandLab), [Shanelle Chan](https://github.com/shanelle-chan), [Xiaoxia Yuan](https://github.com/orgs/TMSMultiLab/people/Xiaoxia-Y) Joliana Botros, Megan Costall, Hannah Mathew, Hannah Moran, Marco Moretti, Uzeyir Ozcan, Holly Powlson|For a short period (<1s) after a somatosensory stimulus is presented to the hand, motor output of hand and arm muscles is decreased (‘inhibition’) or increased (‘facilitation’) in a series of reflex-like phases. These changes in excitability can be measured as changes in ongoing electromyography (EMG) activity, or in the amplitude of transcranial magnetic stimulation (TMS) evoked motor potentials (MEPs). Since [Tokimura et al., 2000](https://doi.org/10.1016/0924-980x(96)95664-7), changes in MEP amplitudes occurring around ~20ms after a peripheral stimulus have been attributed to the (inhibitory) effects of neurons in somatosensory and/or motor cortex. Later studies attributed these changes to acetyl-cholinergic (ACh) neurons, and further found that patients with disturbances in ACh function (e.g., in dementia), had decreased SAI responses. Despite 25 years of research in nearly 350 published papers, the mechanisms of SAI remain unknown. Here, we challenge the dominant (cortical) theory of SAI, and suggest instead that the inhibitory processes initiated by afferent stimulation must begin in the spine.|[.pdf](https://drive.google.com/file/d/1lt9CunD8OhizHGj_oK6hV_XZw5z8w4Yt/view?usp=drive_link)|
+|26.|**Pain and touch differentially modulate corticospinal excitability, independent of afferent inhibition**|Louisa Gwynne, Luigi Tamè|||
+|27.|**Lurking variables affecting paired pulse TMS measurements**|Roisin McMackin|||
+|28.|**Boosting Adaptation: The Effect of Disruptive Stimulation of Bilateral DLPFC in Implicit Multi-Structure Statistical Learning**|Brent Vernaillen|||
+|29.|**Investigating phantom sensations using TMS and EMG**|Maggie Szymanska|||
+|30.|**Rapid modulation of GABA levels in the anterior temporal lobe during semantic processing: a combined MRS, fMRI and cTBS study**|JeYoung Jung|||
+|31.|**Short-latency afferent inhibition (SAI) is (probably?) spinal**|[Nick Holmes](https://github.com/TheHandLab), [Shanelle Chan](https://github.com/shanelle-chan), [Xiaoxia Yuan](https://github.com/orgs/TMSMultiLab/people/Xiaoxia-Y) Joliana Botros, Megan Costall, Hannah Mathew, Hannah Moran, Marco Moretti, Uzeyir Ozcan, Holly Powlson|For a short period (<1s) after a somatosensory stimulus is presented to the hand, motor output of hand and arm muscles is decreased (‘inhibition’) or increased (‘facilitation’) in a series of reflex-like phases. These changes in excitability can be measured as changes in ongoing electromyography (EMG) activity, or in the amplitude of transcranial magnetic stimulation (TMS) evoked motor potentials (MEPs). Since [Tokimura et al., 2000](https://doi.org/10.1016/0924-980x(96)95664-7), changes in MEP amplitudes occurring around ~20ms after a peripheral stimulus have been attributed to the (inhibitory) effects of neurons in somatosensory and/or motor cortex. Later studies attributed these changes to acetyl-cholinergic (ACh) neurons, and further found that patients with disturbances in ACh function (e.g., in dementia), had decreased SAI responses. Despite 25 years of research in nearly 350 published papers, the mechanisms of SAI remain unknown. Here, we challenge the dominant (cortical) theory of SAI, and suggest instead that the inhibitory processes initiated by afferent stimulation must begin in the spine.|[.pdf](https://drive.google.com/file/d/1lt9CunD8OhizHGj_oK6hV_XZw5z8w4Yt/view?usp=drive_link)|
 |32.|||||
 |33.|||||
 |34.|||||
