@@ -72,6 +72,11 @@ The University of Birmingham has its own train station - [University](https://ww
 
 <img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/TMS_at_40_MAP.png width=800px>
 
+## Social dinner venue (Bar Estillo, 24th April, 20:00h)
+A train from University to New St station (~7 mins, every ~20 mins) or a number 21/22 bus from University to Granville St (~15 mins, every ~15 mins) will take you to within ~10 minutes walk of the social dinner venue. If you are staying at the University hotel or guest house, the #21/22 bus stops outside your accommodation, so may be a better choice for the return journey.
+
+<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/TMS_at_40_Dinner_MAP.png width=800px>
+
 ## Accommodation
 To make the most of the workshop and contribute fully you will need two nights accommodation in Birmingham. The on-campus accommodation locations ([Peter Scott House](https://maps.app.goo.gl/cHNaKPYqpq8Sc6Tt9); [Conference Park](https://maps.app.goo.gl/QzQFT61PLMhs7uHDA); [Edgbaston Park Hotel](https://maps.app.goo.gl/bezqJozirii5bEqP9)) are 15-20 minutes walk from the workshop venue. Birmingham has lots of other accommodation available for relatively low prices. The University is in Edgbaston. Nearby districts include Selly Oak & Harborne.
 
