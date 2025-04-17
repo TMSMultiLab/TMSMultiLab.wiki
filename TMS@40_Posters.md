@@ -24,7 +24,7 @@ The poster boards are 120cm wide, and 180cm high. This will (just...) take an A0
 |9.|**The role of the right intraparietal sulcus in driving brain-wide focus on task-relevant information (concurrent TMS-fMRI)**|Catriona Scrivener|||
 |10.|**Identifying impulsivity problems in Parkinson’s: Corticomotor excitability and muscle bursting dynamics as markers of impaired impulse control**|Aliya Warden|||
 |11.|**Roles of Visual and Motor Cortices in Word Recognition**|Brian Mathias|||
-|12.|**Using TMS and PNS to probe cortical excitability changes following drug administration**|Poly Frangou|||
+|12.|||||
 |13.|**Characterising corticospinal excitability and intracortical inhibition across sleep spindle-phases with real-time EEG-triggered TMS**|Friederike Breuer|||
 |14.|**Distinct and complementary mechanisms of oscillatory and aperiodic alpha activity in visuospatial attention (TMS-EEG)**|Runhao Lu|||
 |15.|**Interleaved TMS-fMRI to study semantic processing**|Anna-Lisa Schuler|||
@@ -37,7 +37,7 @@ The poster boards are 120cm wide, and 180cm high. This will (just...) take an A0
 |22.|**Concurrent TMS-fMRI to validate use of e-field models in selecting individualised stimulation intensity**|Elizabeth Michael|||
 |23.|**Entraining alpha oscillations to facilitate auditory working memory: A TMS-EEG study**|Jessica Pepper|||
 |24.|**Modulating uncertainty based decision making by targeting right-ventrolateral prefrontal cortex**|Alekhya Mandali|||
-|25.|||||
+|25.|**Using TMS and PNS to probe cortical excitability changes following drug administration**|Poly Frangou|||
 |26.|**Pain and touch differentially modulate corticospinal excitability, independent of afferent inhibition**|Louisa Gwynne, Luigi Tamè|||
 |27.|**Lurking variables affecting paired pulse TMS measurements**|Roisin McMackin|||
 |28.|**Boosting Adaptation: The Effect of Disruptive Stimulation of Bilateral DLPFC in Implicit Multi-Structure Statistical Learning**|Brent Vernaillen|||
