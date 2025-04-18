@@ -14,7 +14,7 @@ Back to [the Workshop](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)
 |16:00|All|Arrival, Registration, Posters up|Atrium|
 |16:45|![](https://avatars.githubusercontent.com/u/11017354?size=96)<br>**Nick Holmes**|**Introduction**|LT2|
 |17:00|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Barker_Anthony.png height=96><br>**Anthony Barker**|**Keynote 1<br><br>"TMS - History, Basic Principles, Strengths and Limitations"<br><br>Chair: Jessica Pepper**|LT2|
-|18:00|![](https://avatars.githubusercontent.com/u/?size=64)<br>**Anna-Lisa Schuler**|**Response**|LT2|
+|18:00|<img src=https://avatars.githubusercontent.com/u/192974890 height=96px><br>**Anna-Lisa Schuler**|**Response**|LT2|
 |18:30|All|**Drinks reception**|Atrium|
 |19:30|All|**Social events - freestyle!**<br>(i.e., there is nothing formal planned)|Off-site|
 
@@ -22,7 +22,7 @@ Back to [the Workshop](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)
 |Time|People|Activity|Location|
 |---|---|---|---|
 |09:00|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Bortoletto_Marta.png height=96><br>**Marta Bortoletto**|**Keynote 2<br><br>"T4TE: A collaborative effort for understanding Validity and Robustness of TMS-EEG measures"<br><br>Chair: Elizabeth Michael**|LT2|
-|09:45|![](https://avatars.githubusercontent.com/u/?size=64)<br>**Isabel Farr**|**Response**|LT2|
+|09:45|<img src=https://avatars.githubusercontent.com/u/91670229 height=96px><br>**Isabel Farr**|**Response**|LT2|
 |10:30|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Nuttall_Helen.png height=96><br>**Helen Nuttall**|**Introduction: Reaching consensus**|LT2|
 |11:00|All|COFFEE ARRIVES|Atrium|
 |11:00|All|[Hackathon 1](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Hackathons)|Various|
