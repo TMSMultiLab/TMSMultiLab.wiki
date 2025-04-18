@@ -77,6 +77,19 @@ A train from University to New St station (~7 mins, every ~20 mins) or a number 
 
 <img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/TMS_at_40_Dinner_MAP.png width=800px>
 
+## what3words locations
+Train station: [///bricks.talent.bond](https://what3words.com/bricks.talent.bond)
+
+Bus stops (X21/X22): [///amused.full.deal](https://what3words.com/amused.full.deal)
+
+Main venue entrance: [///herbs.poker.ruins](https://what3words.com/herbs.poker.ruins)
+
+University hotel: [///clips.comet.speech](https://what3words.com/clips.comet.speech)
+
+Peter Scott House: [///tall.actor.diary](https://what3words.com/tall.actor.diary)
+
+Social dinner: [///humans.keys.loft](https://what3words.com/humans.keys.loft)
+
 ## Accommodation
 To make the most of the workshop and contribute fully you will need two nights accommodation in Birmingham. The on-campus accommodation locations ([Peter Scott House](https://maps.app.goo.gl/cHNaKPYqpq8Sc6Tt9); [Conference Park](https://maps.app.goo.gl/QzQFT61PLMhs7uHDA); [Edgbaston Park Hotel](https://maps.app.goo.gl/bezqJozirii5bEqP9)) are 15-20 minutes walk from the workshop venue. Birmingham has lots of other accommodation available for relatively low prices. The University is in Edgbaston. Nearby districts include Selly Oak & Harborne.
 
