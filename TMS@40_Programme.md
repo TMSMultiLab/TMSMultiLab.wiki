@@ -38,7 +38,7 @@ Back to [the Workshop](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)
 |17:00|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Hartwigsen_Gesa.png height=96><br>**Gesa Hartwigsen**|**Keynote 3<br><br>"Inferring Causality from Non-Invasive Brain Stimulation: Promises, Pitfalls, and Potential Solutions"<br><br>Chair: Maggie Szymanska**|LT2|
 |17:45|![](https://avatars.githubusercontent.com/u/?size=64)<br>**Louisa Gwynne**|**Response**|LT2|
 |18:30|All|**Drinks reception**|Atrium|
-|19:30|All|**Social dinner - details TBA**|Off-site|
+|19:30-22:30|All|**Social dinner**|[Bar Estilo](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40#social-dinner-venue-bar-estilo-24th-april-2000h)|
 
 ## Day 3: Friday 25th April 2025
 |Time|People|Activity|Location|
