@@ -6,7 +6,7 @@ Back to [the Workshop](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)
 ## Day 1: Wednesday 23rd April 2025
 |Time|People|Activity|Location|
 |-|-|-|-|
-|13:00|All|Arrival, Registration, Posters up|Atrium|
+|12:30|All|Arrival, Registration, Posters up|Atrium|
 |13:00|Practical groups|Practical A |Lab&nbsp;222&nbsp;(Grp1)<br>Atrium&nbsp;(Grp2)<br>G86&nbsp;(Grp3)|
 |13:40|Practical groups|Practical B |Lab&nbsp;222&nbsp;(Grp2)<br>Atrium&nbsp;(Grp3)<br>G86&nbsp;(Grp1)|
 |14:20|Practical groups|Practical C |Lab&nbsp;222&nbsp;(Grp3)<br>Atrium&nbsp;(Grp1)<br>G86&nbsp;(Grp2)|
