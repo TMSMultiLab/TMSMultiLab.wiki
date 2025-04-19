@@ -24,7 +24,7 @@ The poster boards are 120cm wide, and 180cm high. This will (just...) take an A0
 |9.|**The role of the right intraparietal sulcus in driving brain-wide focus on task-relevant information (concurrent TMS-fMRI)**|Catriona Scrivener|||
 |10.|**Identifying impulsivity problems in Parkinson’s: Corticomotor excitability and muscle bursting dynamics as markers of impaired impulse control**|Aliya Warden|||
 |11.|**Roles of Visual and Motor Cortices in Word Recognition**|Brian Mathias|||
-|12.|||||
+|12.|**The effects of primary motor cortex activation on visual cortex excitability**| Tanvi Rao, Katherine Dyke, Domenica Veniero|||
 |13.|**Characterising corticospinal excitability and intracortical inhibition across sleep spindle-phases with real-time EEG-triggered TMS**|Friederike Breuer|||
 |14.|**Distinct and complementary mechanisms of oscillatory and aperiodic alpha activity in visuospatial attention (TMS-EEG)**|Runhao Lu|||
 |15.|**Interleaved TMS-fMRI to study semantic processing**|Anna-Lisa Schuler|||
