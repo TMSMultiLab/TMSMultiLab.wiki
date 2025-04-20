@@ -33,7 +33,7 @@ Back to [the Workshop](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)
 |15:45|Poster presenters|Poster swap|Atrium|
 |16:00|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Valyear_Ken.png height=96><br>**Ken Valyear**<br>&amp;<br><img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Tame_Luigi.png height=94><br>**Luigi Tamè**|**Summaries, discussion, voting!**|LT2|
 |17:00|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Hartwigsen_Gesa.png height=96><br>**Gesa Hartwigsen**|**Keynote 3<br><br>"Inferring Causality from Non-Invasive Brain Stimulation: Promises, Pitfalls, and Potential Solutions"<br><br>Chair: Maggie Szymanska**|LT2|
-|17:45|<img src=https://avatars.githubusercontent.com/u/105921396 height=96><br>**Louisa Gwynne**|**Response**|LT2|
+|17:45|<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Gwynne_Louisa.png height=96><br>**Louisa Gwynne**|**Response**|LT2|
 |18:30|All|**Drinks reception**|Atrium|
 |19:30-22:30|All|**Social dinner**|[Bar Estilo](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40#social-dinner-venue-bar-estilo-24th-april-2000h)|
 
