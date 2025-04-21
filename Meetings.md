@@ -58,7 +58,8 @@ Topics can be anything. For example we could focus on one method, one page on th
 * How (or whether) to transfer protocols and findings from motor TMS to non-motor (cognitive, clinical) TMS
 
 ### Electromyography processing
-* Hardware settings, filtering, de-noising your experiment
+* Hardware settings, de-noising your experiment
+* Filtering settings for EMG and MEP - see [Merletti, 1999](https://isek.org/wp-content/uploads/2015/05/Standards-for-Reporting-EMG-Data.pdf)
 * Artefact removal (removing bad things from raw data)
 * Motor-evoked-potential (MEP) pre-processing (filtering or 'cleaning', noisy baselines)
 * MEP analysis (extracting amplitude, latency and waveform)
