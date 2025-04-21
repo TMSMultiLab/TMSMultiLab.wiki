@@ -1,4 +1,4 @@
-TMSMultiLab will meet on the last Friday of each month for 45 minutes, starting in January 2025. Some of these meetings could become (or lead-to) day-long hackathons, with attendees working on a task and/or writing a paper.
+TMSMultiLab will meet on the last Friday of each month for 45 minutes, starting in January 2025. Some of these meetings could become (or lead-to) day-long hackathons, with attendees working on a task and/or writing a paper. Ideas for future meetings are in note form at the end of the page.
 
 The schedule of meetings is below. Zoom links will be sent to members before the meeting, via the [Github Team](https://github.com/orgs/TMSMultiLab/teams/meetings). Meetings may be recorded and and documents or slides will be posted or linked on these pages - as a record and resource.
 
@@ -20,8 +20,6 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 |December 2025 - No meeting||Merry Christmas|||
 
 ## Past Meetings
-
-## March 2025
 |Date|Time|Topic(s)|Host|Links|
 |-|-|-|-|-|
 |28 March 2025|14:00 GMT|Workshop themes (~15mins each):<br>a) [Analysis](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Analysis)<br>b) [Reproducibility](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Reproducibility)<br>c) [Implementation](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Implementation)<br>d) How to make the workshop work?|[@TheHandLab](https://github.com/TheHandLab)||
