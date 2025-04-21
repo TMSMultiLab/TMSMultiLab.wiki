@@ -23,7 +23,7 @@ The poster boards are 120cm wide, and 180cm high. This will (just...) take an A0
 |8.|**Study plan: Investigating the cortical control of multiple object handling using paired-pulse transcranial magnetic stimulation**|Arran Reader|||
 |9.|**The role of the right intraparietal sulcus in driving brain-wide focus on task-relevant information (concurrent TMS-fMRI)**|Catriona Scrivener|||
 |10.|**Identifying impulsivity problems in Parkinson’s: Corticomotor excitability and muscle bursting dynamics as markers of impaired impulse control**|Aliya Warden|||
-|11.|**Effects of inhibitory stimulation of visual area V5/MT on visual speech recognition**|Brian Mathias, Lisa Jeschke, & Katharina von Kriegstein|||
+|11.|**Effects of inhibitory stimulation of visual area V5/MT on visual speech recognition**|[Brian Mathias](https://github.com/brian-mathias), Lisa Jeschke, & Katharina von Kriegstein|||
 |12.|**The effects of primary motor cortex activation on visual cortex excitability**| Tanvi Rao, Katherine Dyke, Domenica Veniero|||
 |13.|**Characterising corticospinal excitability and intracortical inhibition across sleep spindle-phases with real-time EEG-triggered TMS**|Friederike Breuer|||
 |14.|**Distinct and complementary mechanisms of oscillatory and aperiodic alpha activity in visuospatial attention (TMS-EEG)**|Runhao Lu|||
