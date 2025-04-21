@@ -2,6 +2,8 @@ The [TMS@40 Workshop](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40) co
 
 For each hackathon session you will be grouped with 5 other attendees at a large table. You will have a facilitator to outline the aims of the session &amp; provide guidance where needed.
 
+General guidance is provided in [this document](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Meetings/2025_04_23_TMS%4040_Briefing.pdf). Please read it before the hackathons begin.
+
 Each hackathon will last ~45 minutes, during which you will receive a briefing (~5 minutes), review existing materials (~5 minutes), discuss the materials & decide what to revise &amp;/or contribute &amp; complete the main tasks of reaching consensus on &amp; updating or writing materials (~35 minutes).
 
 ## Day 2, Thursday 24th April 2025: Reaching consensus / idea generation
