@@ -37,7 +37,7 @@ The poster boards are 120cm wide, and 180cm high. This will (just...) take an A0
 |22.|**Concurrent TMS-fMRI to validate use of e-field models in selecting individualised stimulation intensity**|Elizabeth Michael|||
 |23.|**Entraining alpha oscillations to facilitate auditory working memory: A TMS-EEG study**|Jessica Pepper|||
 |24.|**Modulating uncertainty based decision making by targeting right-ventrolateral prefrontal cortex**|Alekhya Mandali|||
-|25.|**Using TMS and PNS to probe cortical excitability changes following drug administration**|[Poly Frangou](https://github.com/PolyFrangou), Lauryn Foster, Fabio Ferrandes, Shea Heaney, Naqibullah Rahimi, Barbara Robinson, Yasmin Ratcliffe, Charlotte Stagg|||
+|25.|**Relating TMS measures of GABAergic and Cholinergic signalling to attention**|[Poly Frangou](https://github.com/PolyFrangou), Lauryn Foster, Fabio Ferrandes, Shea Heaney, Naqibullah Rahimi, Barbara Robinson, Yasmin Ratcliffe, Charlotte Stagg|||
 |26.|**Pain and touch differentially modulate corticospinal excitability, independent of afferent inhibition**|Louisa Gwynne, Luigi Tamè|||
 |27.|**Lurking variables affecting paired pulse TMS measurements**|Roisin McMackin|||
 |28.|**Boosting Adaptation: The Effect of Disruptive Stimulation of Bilateral DLPFC in Implicit Multi-Structure Statistical Learning**|Brent Vernaillen|||
