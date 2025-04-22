@@ -10,11 +10,11 @@ This free three-day workshop, funded by the [Experimental Psychology Society](ht
 4. Train - & learn from - ECRs on fundamental human TMS research methods
 
 ## Target audience
-This workshop is targeted at the research leaders who will develop TMS research in experimental psychology over the next 40 years: current PhD students, research assistants, postdocs & new PIs, loosely: Early Career Researchers (ECRs). The organisers will reach out to prospective attendees to encourage participation from ECRs at the grass roots of TMS research. More senior researchers (eg, established lecturers & professors) will also be able to attend if there is space. Read about the [application and selection](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Applications) process.
+This workshop is targeted at the research leaders who will develop TMS research in experimental psychology over the next 40 years: current PhD students, research assistants, postdocs & new PIs, loosely: Early Career Researchers (ECRs). The organisers reached out to prospective attendees to encourage participation from ECRs at the grass roots of TMS research. Read about the [application and selection](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Applications) process.
 
 ## Format
 The meeting follows a non-traditional format, loosely described as a [hackathon](https://en.wikipedia.org/wiki/Hackathon):
-* Before the meeting begins, a **3-hour TMS training session** will be provided. Due to (frankly overwhelming!) demand there will be three separate practical sessions, with a maximum of 12 spaces in each (36 in total). The three sessions will cover: a) The BEST toolbox (Hassan), b) Sensory-Motor TMS (Holmes), and c) TMS fundamentals (Magventure). Some of the sessions will be video-recorded & published on youtube.
+* Before the meeting begins, a **3-hour TMS training session** will be provided. Due to (frankly overwhelming!) demand there will be three separate practical sessions, with a maximum of 12 spaces in each (36 in total). The three sessions will cover: a) The BEST toolbox (Hassan), b) Sensory-Motor TMS (Holmes), and c) TMS fundamentals (Magventure).
 * There will be **four invited talks** on the history & experimental psychology of TMS, open science & reproducibility
 * The majority of time will be devoted to [Hackathon](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Hackathons) workshop sessions. Day 2: idea & resource generation; Day 3: paper writing
 * Workshops will be facilitated by the organisers &amp; invited speakers
