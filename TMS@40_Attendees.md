@@ -63,7 +63,7 @@ The codes for Practicals (1,2,3), Day 2 (A.. G), and Day 3 (α.. θ) are the Gro
 |<img src=https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Greed_Elsa.png height=64><br>Elsa Greed|[GitHub](https://github.com/exg382)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoBirmingham.png" alt="University of Birmingham">|2|B|η||
 |![](https://avatars.githubusercontent.com/u/?size=64)<br>Tanvi Rao|[GitHub](https://github.com/tan-rao)|<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoNottingham.png" alt="University of Nottingham">|-|E|ε|12. The effects of primary motor cortex activation on visual cortex excitability|
 
-## organisers
+## Organisers
 |Name|IDs|Institution|Jobs on the day|Groups<br>Day1/Day2|Poster**|
 |-|-|-|-|-|-|
 |![](https://avatars.githubusercontent.com/u/11017354?size=64)<br>Nick Holmes|[GitHub](https://github.com/TheHandLab) [OrcID](https://orcid.org/0000-0001-9268-4179)|[<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/UoBirmingham.png" alt="University of Birmingham">](https://www.birmingham.ac.uk/staff/profiles/sportex/holmes-nick)|Introduction to Workshop<br><br>Comms||31. Short-latency afferent inhibition (SAI) is (probably?) spinal|
