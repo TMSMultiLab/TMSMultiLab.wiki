@@ -29,8 +29,6 @@ The poster boards are 120cm wide, and 180cm high. This will (just...) take an A0
 |14.<br><br>**Distinct and complementary mechanisms of oscillatory and aperiodic alpha activity in visuospatial attention (TMS-EEG)**<br><br>Runhao Lu||
 |15.<br><br>**Interleaved TMS-fMRI to study semantic processing**<br><br>Anna-Lisa Schuler||
 |16.<br><br>||
-|17.<br><br>||
-|18.<br><br>||
 |19.<br><br>**Harmonising Brain Rhythms: control conditions for rhythmic TMS entrainment**<br><br>Isabelle Woods Rogan||
 |20.<br><br>**Causal dynamics of task-relevant rule and stimulus processing in prefrontal cortex**<br><br>Jade Jackson||
 |21.<br><br>**An investigation of the effects of α and β frequency neural entrainment using tACS on phase-aligned TMS-evoked corticospinal excitability**<br><br>Kat Gialopsou||
@@ -47,8 +45,6 @@ The poster boards are 120cm wide, and 180cm high. This will (just...) take an A0
 |32.<br><br>**The Effects of Caffeine on Corticospinal Excitability and Fatigue Resistance in Healthy Younger and Older Adults**<br><br>Elsa Greed|||
 |33.<br><br>**Impact of filter parameters on Motor Evoked Potentials amplitude: Peak-to-peak measurement accuracy**<br><br>[Justin Andrushko](https://orcid.org/0000-0003-2258-1689)<br><br>[.pdf](https://drive.google.com/file/d/1TBRVetJ_ti2Vl2pACh9ufy-iCa0Vjcsv/view?usp=drive_link)|**Background:** Transcranial Magnetic Stimulation (TMS) studies rely on motor evoked potentials (MEPs) measured with surface electromyography (EMG), yet there is a high degree of variability in EMG filter settings across published work. **Objective:** To systematically determine optimal filter parameters that enable accurate MEP peak to peak (PTP) amplitude measurements in noisy recordings. **Methods:** Synthetic MEPs with variance in PTP amplitudes, latencies, and widths were created free of noise. Then broadband and power line noise was added. Each noisy trace was processed with 15 different filters (2nd or 4th order Butterworth filters; highpass: 10, 20 Hz; lowpass: 450, 500, 2,000 Hz) with and without a 50 Hz notch filters. The procedure was repeated 5,000 times with randomised signal and noise parameters, and the PTP error was calculated as the difference between filtered and clean MEPs. **Results:** Combining a 50 Hz notch with a bandpass filter produced the most accurate measurements. Among these, the 2nd order 20–450 Hz bandpass + 50 Hz notch yielded the smallest mean error (ΔPTP = -0.005 ± 0.177 mV), with 2nd-order 10-500 Hz bandpass + 50 Hz notch (ΔPTP = 0.074 ± 0.131 mV), and 2nd-order 20-2,000 Hz bandpass + 50 Hz notch (ΔPTP = 0.168 ± 0.238 mV) being the next two best performing filters. Fourth‑order variants followed the same pattern but showed wider error distributions. **Conclusion:** Simulations demonstrate that a 2nd order 20–450 Hz bandpass + 50 Hz notch filter resulted in the most accurate measurement of true MEP amplitude, aligning with International Society of Electromyography and Kinesiology EMG filtering recommendations. Adoption of these parameters could improve reproducibility and cross study comparability in TMS research.||
 |34.<br><br><br><br>||
-|35.<br><br><br><br>||
-|36.<br><br><br><br>||
 
 
 
