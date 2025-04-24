@@ -62,11 +62,10 @@ Is sham stimulation an effective control for non-specific effects of TMS - see p
 
 - Important to trade-off between the cost/benefits of different approaches. 
 
-
-
 ## Group C
 - Group raised concern over the changing coil statement above. Due to a report that current direction is not always correct based on advertised direction from company - https://www.brainstimjrnl.com/article/S1935-861X(23)01742-4/fulltext
 
 - Include additional stimulations (peripheral nerve stimulation for example) for data Normalisation
 - Physiological monitoring tools to ensure participant 'state' is consistent, or include as covariate in analysis (HR, alpha-EEG for awakeness)
-- 
+- consider adding a mirror for coil operator to monitor participant eyes during experiment.
+- routinely tracking sleepiness at standard intervals throughout the experiment.
