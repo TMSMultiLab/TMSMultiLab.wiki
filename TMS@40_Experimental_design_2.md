@@ -1,4 +1,4 @@
-# .Hackathon 1 - Design 2 - Group E
+# Hackathon 1 - Design 2 - Group E
 
 Theoretical questions - protocol/sample sizes/control/stimulation type
 
@@ -68,3 +68,9 @@ Theoretical questions - protocol/sample sizes/control/stimulation type
 - Maybe also categorise as weak - e.g. motor cortex on other side - maybe create like traffic light system - top 10 control conditions people vote and show what they think - maybe there is consensus
     - strong cognitive dissonance when someone has been doing smth
 - Sham maybe more an engineering question too!
+
+**Masking:**
+
+- Does it work?
+- TAAC white noise - clicks of TMS - https://www.sciencedirect.com/science/article/pii/S0165027022000188
+- is good but how good? different TMS machines/coils?
