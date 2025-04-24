@@ -50,3 +50,7 @@
 * multilab committee - volunteer and be assigned a role, and this changes every x number of months/years - good for CV, good for dissemination, good for networking
 * Think about becoming a society - small joining fee could suport a lot of activities (meetings, initiatives, media, etc.). Can also create public engagement opportunities, to be a source of reliable info to science journalists.
 
+## Easy non in-person FREE things potentially to be done:
+- sharing documents: instructions, debrief, screening form <- if we can start sharing a bit more
+- forum between PhDs/ECRs to advise - but who would moderate etc? students may go in loop - maybe anonymously?
+
