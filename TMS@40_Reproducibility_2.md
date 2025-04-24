@@ -1,5 +1,4 @@
-.
-Looking through the literature:
+Searching through the literature:
 - Similar study designs to assess how protocol was run
 - However, adjustments usually need to be made as the exact same study is unlikely to have been run before!
 - Need to consider both supporting and non-supporting literature > make sure to also examine for null results that indicate ineffective protocol parameters
@@ -18,6 +17,10 @@ Recommendation:
 - In these instances, we are less sure about what we expect to see
 - Studies where small changes have been made one at a time
 
+Participant variability:
+- Recommend a standard screening form for TMS inclusion which includes characteristics that can add variability e.g., caffeine
+- Collecting state-based information in general e.g., caffeine intake etc. should be reported for included participants, time-of-day
+
 Code review:
 - Encourage peer-review of code with someone with knowledge of the protocol
 - Can help target timing/synchronisation issues
@@ -27,16 +30,17 @@ Code review:
 - For PhD student who may need support, encourage peer-review within- and between- lab groups > could then be disseminated wider
 - Particular focus on interfacing with hardware etc. rather than code aesthetics 
 - Code can be shared between labs but can be tricky with different equipment > need to be aware of hardware differences e.g., usb-2, usb-3
-
-Agreement:
-- Although different labs may not agree on parameters, they are able to check the code is sound
-- Review via comments > can initiate discussion
+- Agreement: although different labs may not agree on parameters, they are able to check the code is sound > can review via comments > initiate discussion
 
 Reporting:
-- Consistent terminology
+- Consistent terminology required
 - Balanced discussion of supporting and non-supporting literature
-- Data and code sharing e.g., via Open Science Framework
-- Some journals offer code review
+- Data and code sharing e.g., via Open Science Framework > some journals also offer code review
+- On top of code sharing, we propose a cumulative database which includes all the features of the sample, e.g., age, sex, threshold > will aid comparison across studies
+- Encourage adverse event reporting > should always include a sub-section on side-effects (even minor) > can reveal potential differences across populations
+
+
+
 
 
 
