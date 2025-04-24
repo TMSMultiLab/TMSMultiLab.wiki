@@ -74,3 +74,6 @@ Theoretical questions - protocol/sample sizes/control/stimulation type
 - Does it work?
 - TAAC white noise - clicks of TMS - https://www.sciencedirect.com/science/article/pii/S0165027022000188
 - is good but how good? different TMS machines/coils?
+- how will this affect fatigue etc? when it's SO loud etc
+- ideally wouldn't be awful lol
+- noise cancelling
