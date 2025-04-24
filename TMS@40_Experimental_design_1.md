@@ -35,7 +35,7 @@ Is sham stimulation an effective control for non-specific effects of TMS - see p
 - Try to control: (dependent on the research question and what is important, no one size fits all)
     - time of day
     - coil (changing coils consistently across sessions) - try to avoid coil based confounds
-    - operator
+    - operator: level of training, maybe if dual operator, consider doing reliability work prior to conducting study.
     - consistency of what the participant is doing (e.g. fixation cross)
     - caffeine intake: none vs consistent standard amount. Report the quantity and regularity.
     - sleep quality night or two before - how to standardise tracking?
