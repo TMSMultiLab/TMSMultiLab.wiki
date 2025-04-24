@@ -40,6 +40,9 @@ Theoretical questions - protocol/sample sizes/control/stimulation type
 - Final thoughts:
     - Not below 4s unless you can show paper that shows that for this specific thing (e.g. SICI) below 4 is ok
 
+**Sample size:**
+- Can be difficult completing a priori calculations if there are not similar TMS studies
+
 **Randomisation:**
 
 - How much randomisation? How to counterbalance?
@@ -68,7 +71,8 @@ Theoretical questions - protocol/sample sizes/control/stimulation type
 - Maybe also categorise as weak - e.g. motor cortex on other side - maybe create like traffic light system - top 10 control conditions people vote and show what they think - maybe there is consensus
     - strong cognitive dissonance when someone has been doing smth
 - Sham maybe more an engineering question too!
-- Sham coil is an option (but sensations may differ?)
+- Sham coil is an option (but sensations differ, so how good is it?)
+- Difficulties with active controls > how can you say they are not doing anything? > it seems prevalent to have an active and sham control but there are practical considerations
 - Build bigger databases for determining control sites like this - https://tms-smart.info/-(PhD students can have a big role in collecting these types of conditions)
 - Double-blind? Maybe not so valuable in TMS. If expt is complex, experimenter will want to know if equipment is working correctly. Experimenter can also judge if adverse effects are 'real'. Complexity of data (MEPs) mean we can't tell if we are having a desired effect, so can't easily influence results. (self-cite: argued against double-blinding: https://onlinelibrary.wiley.com/doi/full/10.1111/ejn.12307)
 - How do we control for practice effects across sessions? > consider pre-training participants (independent of TMS)
