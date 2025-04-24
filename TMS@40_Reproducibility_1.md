@@ -61,6 +61,8 @@ contrasts against the need for comprehensive methods **for the purpose of reprod
 - preregister TMS studies; different templates that are more or less exhaustive - AsPredicted.org a good starting place for shorter preregistration (researchers answer 9 questions) and more detailed templates available via the Open Science Framework (www.osf.io), e.g. standard OSF template or open-ended template etc.
 - is there a specific preregistration template for TMS? There is for other neuroimaging methods. The field would benefit from this.
 - Sam Westwood developed a preregistration template for TDCS which could be used or adapted for TMS?
+   - Could make it more direct (e.g. for TMS specifically) or less granular (e.g. for neurostimulation more generally)
+   - As a group, we thought a more direct approach may have more advantages
 - Can be difficult for ECR's when PI's are not onboard.
 
 #Registered Reports
