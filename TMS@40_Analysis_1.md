@@ -69,6 +69,23 @@
 - it's supposed that the data should be normal distributed? and it's helpful for parametric analysis
 - Compare results before- and after- normalization (into suppplementary of the paper)
 
+## Outliers
+- Task dependent, do we report with and without outlier removal?
+- Maybe better to have transparent reporting so that people know what you did rather than having strict 'this is what you should do'
+- assuming that the mean represents a true mean when doing SD
+- If you have huge N number you might remove it, whereas if you have a small N you may be inclined to keep it (you would have less idea of true distribution'
+- Should maybe decide what an outlier would be before you start
+- Could report median over mean (or report both)
+
+## Transformation of data
+- Think transparency is important, there is no set way of doing this
+- Important to check for stats assumptions e.g. normality
+
+## Temporal filtering
+- Difficult, because is the lapse due to the TMS or tiredness etc
+- Something to be considered during experimental design 
+
+
 
 
 
