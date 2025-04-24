@@ -49,6 +49,7 @@ Is sham stimulation an effective control for non-specific effects of TMS - see p
 - Take a baseline every time. 
 
 ### EMG versus no EMG
+- necessity to measure the 'system' even outside of motor stimulation due to the quantification of muscle activity, tone, and how the motor system is outputting, or the afferent (sensory) input into the brain.
 
 - Use of a the visual twitch - how do you define what a 'visual twitch' is? Should there be a threshold?
    - How does visual twitch relate to EMG? Is there a equation that can be used and applied?
@@ -68,9 +69,14 @@ Is sham stimulation an effective control for non-specific effects of TMS - see p
 - Physiological monitoring tools to ensure participant 'state' is consistent, or include as covariate in analysis (HR, alpha-EEG for awakeness)
 - consider adding a mirror for coil operator to monitor participant eyes during experiment.
 - routinely tracking sleepiness at standard intervals throughout the experiment.
+- monitoring EMG levels on-line, background EMG prior to stimulations
 
 ### Temporal and spatial specificity of TMS
 - controls for area (area of interest vs no-interest) and/or stimulus timing
 - standardise control stimulation methods and regions if possible
 - if we know the timing of when a stimulus will effectively disrupt or excite a process, we can also add temporal controls
+- 
+
+## Participant expectations
+- level of information provided to participants prior to experiment might impact their bias and expected effects
 - 
