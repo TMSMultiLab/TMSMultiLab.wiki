@@ -16,7 +16,8 @@
 - a standardised guide/checklist of necessary reporting for transparency
 - that also takes into account differences in equipment, resources, and gives an idea of how to prioritise things (e.g., if you have neuronavigation, do this...)
 - sharing SOPs and lab books
-- a consensus on reporting inclusion and exclusion criteria
+- a consensus on reporting inclusion and exclusion criteria: what should we be reporting consistently? a flowchart of decisions
+- do we need different consensus guidelines based on experiment: e.g. those running cognitive tasks versus motor skills/general studies?
 
 # ## NEW discussion point on 'long methods'
 -i.e., comprehensive, for the purpose of replication, open science - but that may not be appropriate for the journal (see reasons below) published 'somewhere'!
@@ -43,7 +44,12 @@ Will we face resistance from journals - do we need to lobby? letter to editors; 
 **### THE IMPETUS** - the challenge - pressure to be concise - the narrative - to not interrupt the flow - **practical barriers that prevent detailed reporting of the methods**; these barriers stem comes from journals, editors, and even PIs --> the need to make the paper flow concisely. 
 contrasts against the need for comprehensive methods **for the purpose of reproducibility**
 
+# ## Reliability
+- is test-retest reliability known and reported commonly in TMS studies?
+
 # ## The role of preregistration and Registered Reports
+- preregister TMS studies; different templates that are more or less exhaustive - AsPredicted.org a good starting place for shorter preregistration (researchers answer 9 questions) and more detailed templates available via the Open Science Framework (www.osf.io), e.g. standard OSF template or open-ended template etc.
+- is there a specific preregistration template for TMS? There is for other neuroimaging methods.  
 
 
 
