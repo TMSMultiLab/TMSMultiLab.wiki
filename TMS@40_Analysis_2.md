@@ -69,6 +69,7 @@ Code sharing - super important (easy to do on Github or OSF).
 - How long do we expect TMS effects to last:
     - Question with ultrasound now
 
+
 **Statistics & modelling**
 
 - Ratio measures - should we just look at absolute differences?
@@ -77,3 +78,17 @@ Code sharing - super important (easy to do on Github or OSF).
 - Richard Carson - what you need to do is whole ratiology field
 - what do we scale? is this variable if e.g. rMT was higher? need a study where does the slope of the response curve change with higher rMT
 - no significant effect of slope and rMT - if people with higher thresholds had steeper slopes then you might have to scale - but currently not enough evidence for this from studies (need for in the unconditioned)
+
+* funding bodies don't often fund studies investigating inter-participant variability across days - would be very useful
+* cumulative effects of TMS (e.g. theta burst), multi-session experiments. 
+* could multilab run the same experiment in different labs? to look at consistency across labs? more data/looking at individual differences
+* choosing a control site - how do we know that we are not influencing connectivity in target regions? issues of overlapping stimulation. even vertex may be involved in default mode network/controversial now as a control site. TMS SMART used to select control region?
+* individual differences - ethics committees often say do not collect more information than you need - in TMS studies, we often need to collect certain demographic details for eligibility or to include as a covariate further down the line, however some info may not be analysed at all - do ethics committees make this difficult?
+* recording coil positions/distance from head and including this in analyses. do we remove trials if this distance is deemed "too far"? does relative distance from target depend on the size of the region being stimulated? 
+* looking at individual differences often comes from failing to find a group effect - if group effects are present, do individual differences go unreported? should still be reporting the diversity/homogeneity of the sample characteristics? high/low accuracy responders, go/no-go responders, individual differences can reveal important insights.
+
+
+
+
+
+
