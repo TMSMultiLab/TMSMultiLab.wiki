@@ -19,7 +19,7 @@ Recommendation:
 
 Participant variability:
 - Recommend a standard screening form for TMS inclusion which includes characteristics that can add variability e.g., caffeine
-- Collecting state-based information in general e.g., caffeine intake etc. should be reported for included participants, time-of-day
+- Collecting state-based information in general e.g., caffeine intake, hormonal fluctuations etc. should be reported for included participants, time-of-day
 
 Code review:
 - Encourage peer-review of code with someone with knowledge of the protocol
@@ -48,7 +48,7 @@ Standardising practice:
 * standardising quality/quantity of reporting of noise masking - supplementary/appendices submitted alongside manuscripts
 * should be as easy as possible to adopt these standardised practices - no convoluted processes/structures that take too long to learn or set up. could be top-down - PI laying out a group approach which is followed by all lab members
 * TMS in 2065 - avoid referring to different TMS techniques as "inhibitory" or "excitatory" - varies from participant to participant, same protocols (e.g. TBS) evokes different effects in different tasks - too reductive. 
-
+* standardise the reporting of ALL information needed for power analyses - means and standard deviations needed for sample size simulations (not just estimating from graphs), as well as effect sizes
 
 
 
