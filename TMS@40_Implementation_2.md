@@ -13,8 +13,9 @@
 * internal seminars at home institution
 * sharing folders with lab
 * mini hackathon with lab members - open source datasets and work through a pipeline together - big data TMS
-* take multilab posters to conferences as individual researchers 
+* take multilab posters to conferences as individual researchers > use the logo/QR code!
 * symposiums at existing neuro conferences
+* could take a more informal approach at conferences e.g., lunch discussion
 
 ## Advertising via social media:
 * sharing with lab members who are absent from this workshop > encourage attendees to share with the wider community
