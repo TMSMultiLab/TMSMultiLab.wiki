@@ -7,7 +7,16 @@
 -  how variable that is. How easy it is to vary this; how hard it is to keep constant. not everyone can afford neuronav. with neuro nav. we use it. to track it. *but, how do you report - what did you use it for? formal procedures. agreed producers.
 - Nick's tricks. template taped under. addresses potential rotational issues.
 
-## think about things we need to control and report - sleep, time of day, alcohol the day before, smoking, menstrual cycle. A standardised measure of what we should be asking participants and reporting of this, individual difference variability -- is it procedural/technical variability or individual variability that can affect results?
+## individual variability
+- think about things we need to control and report; sleep, time of day, alcohol the day before, smoking, menstrual cycle. 
+- A standardised measure of what we should be asking participants and reporting of this
+- Consideration of individual difference variability - does the field look at this, is this a source of irreproducibility? Are reproducibility concerns about procedural/technical variability or individual variability that can affect results?
+
+## helpful resources
+- a standardised guide/checklist of necessary reporting for transparency
+- that also takes into account differences in equipment, resources, and gives an idea of how to prioritise things (e.g., if you have neuronavigation, do this...)
+- sharing SOPs and lab books
+- a consensus on reporting inclusion and exclusion criteria
 
 # ## NEW discussion point on 'long methods'
 -i.e., comprehensive, for the purpose of replication, open science - but that may not be appropriate for the journal (see reasons below) published 'somewhere'!
@@ -34,6 +43,6 @@ Will we face resistance from journals - do we need to lobby? letter to editors; 
 **### THE IMPETUS** - the challenge - pressure to be concise - the narrative - to not interrupt the flow - **practical barriers that prevent detailed reporting of the methods**; these barriers stem comes from journals, editors, and even PIs --> the need to make the paper flow concisely. 
 contrasts against the need for comprehensive methods **for the purpose of reproducibility**
 
-**### The role of preregistration and Registered Reports
+# ## The role of preregistration and Registered Reports
 
 
