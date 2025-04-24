@@ -78,3 +78,9 @@ Theoretical questions - protocol/sample sizes/control/stimulation type
 - how will this affect fatigue etc? when it's SO loud etc
 - ideally wouldn't be awful lol
 - noise cancelling
+
+**State-dependence**
+
+- Offline vs online TMS
+- Depends on the research question - Motor (Eg: Resting vs activation of hand muscles) vs Cognitive 
+-
