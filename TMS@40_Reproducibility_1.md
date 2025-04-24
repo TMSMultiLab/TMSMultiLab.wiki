@@ -64,7 +64,7 @@ contrasts against the need for comprehensive methods **for the purpose of reprod
    - Could make it more direct (e.g. for TMS specifically) or less granular (e.g. for neurostimulation more generally)
    - As a group, we thought a more direct approach may have more advantages
 - Can be difficult for ECR's when PI's are not onboard.
-- Need to make it feel easy and approachable. 
+- Need to make it feel easy and approachable.
 
 #Registered Reports
 - there are examples of Stage 1 TMS Registered Reports, showing it is possible
