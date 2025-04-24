@@ -8,12 +8,10 @@
 - Nick's tricks. template taped under. addresses potential rotational issues.
 
 ## individual variability
-- think about things we need to control and report 
+- think about things we need to control and report - impacts of the use of nicotine, caffeine, time of day, menstrual cycle and sleep on motor threshold
 - A standardised measure of what we should be asking participants and reporting of this
 - Consideration of individual difference variability - does the field look at this, is this a source of irreproducibility? Are reproducibility concerns about procedural/technical variability or individual variability that can affect results?
-- impacts of the use of nicotine, caffeine, time of day, menstrual cycle and sleep on motor threshold
-- changes during the session (e.g. due to learning effects) 
-- motor threshold changes during the session - how are thresholds recorded? are repeated measures of the threshold needed? is changing TMS intensity accordingly okay?
+- motor threshold changes during the session (e.g. corticoexcitability changes due to learning effects) - how are thresholds recorded? are repeated measures of the threshold needed? is changing TMS intensity accordingly okay?
 
 ## helpful resources
 - a standardised guide/checklist of necessary reporting for transparency
