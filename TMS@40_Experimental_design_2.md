@@ -88,4 +88,5 @@ Theoretical questions - protocol/sample sizes/control/stimulation type
 
 ** TMS side effects**
 - Questionnaire about physiological/unwanted side effects of TMS - https://pubmed.ncbi.nlm.nih.gov/35798667/
--
+
+General guidelines for the design of rTMS protocols for therapeutic use- https://pubmed.ncbi.nlm.nih.gov/25034472/ 
