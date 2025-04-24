@@ -4,3 +4,21 @@
 • Are datasets split into two (discovery & test), e.g., during code development?
 • What level(s) of within-person test-retest reliability are required?
 • What do we do if test-retest reliability is too low for our measures?
+
+# What can (or do) you do to improve within-lab reproducibility?
+• Code review
+• Split datasets into two (discovery & test)
+• Multiple analysers?
+• Multiverse analysis?
+• Replicate all experiments at least once?
+
+# What is the role of pre-registration?
+• Does TMS do this (enough)?
+• Should we be sharing experimental plans before running the study?
+• Is TMSMultiLab a good place for sharing pre-experiment plans? If not, then where?
+
+# What are the challenges of reproducibility?
+• Resources such as time, money or participants?
+• Journals, editors or conferences gate-keeping on ‘reproducibility’ work?
+• Degree regulations or employer’s or grant’s restrictions?
+• Perception of reproducibility work by others? Who & why?
