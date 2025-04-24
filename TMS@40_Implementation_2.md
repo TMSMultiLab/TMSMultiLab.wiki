@@ -1,32 +1,34 @@
-**Informal dissemination & social media**
+## What's the goal?
+* sharing output or encouraging members to join or both?
+* need a clear statement of exactly what we are doing e.g., we are here to build a collaborative TMS approach
 
+
+## TMS methodology in practice:
+* wiki pages for pipelines and best practices
+* published articles linking to wiki pages - releasing work but still getting citations
+* reaching younger audiences - undergrad students interested in TMS but nowhere to learn about it - youtube videos? could improve recruitment for both younger and older adults
+* send out wiki to relevant departments in UK universities as a resource for students interested in learning about TMS
+
+
+## Informal dissemination & social media
+* reach out to EPS for advertising opportunities e.g., in links to previous meetings
 * mixed use of bluesky - not as many people on it as twitter
 * reddit? small community but likely to be picked up quickly
 * forums can be difficult - posting without any responses - people are busy
 * ECR network to discuss issues/successes - journal club/brainstorming
 * email list for TMS researchers - lab PIs and postdocs?
-* reaching younger audiences - undergrad students interested in TMS but nowhere to learn about it - youtube videos? could improve recruitment for both younger and older adults
 
 
-
-**Formal disseminations e.g. Scientific Journals**
-
+## Formal disseminations e.g. Scientific Journals
 * how can our papers have impact? where do we look for papers ourselves?
 * published articles linking to wiki pages - releasing work but still getting citations
 * What are the most accepting papers?
 * letters to editors - short communications - Brain Stimulation (journal)? same has been done for T4TE. Journal of Neuroscience, QJEP (EPS funded this event), slightly more informal like The Conversation, New York Times, BBC
+* editor briefing could be clear way to disseminate the findings
 
 
-
-**TMS Methodology in Practice**
-
-* wiki pages for pipelines and best practices
-* GitHub wiki
-
-
-**Informal Knowledge Sharing**
-
-* sharing with lab members who are absent from this workshop 
+## Informal Knowledge Sharing
+* sharing with lab members who are absent from this workshop > encourage attendees to share with the wider community 
 * internal seminars at home institution
 * sharing folders with lab
 * mini hackathon with lab members - open source datasets and work through a pipeline together - big data TMS
