@@ -1,3 +1,4 @@
+## General Design Choices
 ### TMS Type - Online
 
 online TMS studies - ongoing effect of the stimulation?
@@ -16,3 +17,37 @@ issue of self-selecting 'responders' - important future direction - how to accou
 effective stim parameters on one region might not transfer to a second region. 
 
 Is sham stimulation an effective control for non-specific effects of TMS - see poster tomorrow
+
+## Specific Design Choices
+
+### What should we be controlling?
+
+- Use of a fixation cross? Using a video to maintain a wake-restful state in EEG/MRI - is this suitable for TMS. 
+
+- Talking to the participant during stimulation? Used during finding the hotspot, but minimizing arousals through talking during the main experiment.
+
+- Check-in between pulses, but not during the task.
+
+- How far can participant features be controlled? Should this be reported? Is it important?
+
+- Consistency between sessions in what they are doing. Trying to be as rigorous as possible. 
+
+- Try to control: (dependent on the research question and what is important, no one size fits all)
+    time of day
+    coil (changing coils consistently across sessions) - try to avoid coil based confounds
+    operator
+    consistency of what the participant is doing (e.g. fixation cross)
+    caffeine intake
+
+- Report what you control / can't control. 
+
+- Take a baseline every time. 
+    
+
+
+
+
+
+
+
+
