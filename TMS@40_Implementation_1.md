@@ -63,3 +63,8 @@ Benefits / things to bear in mind with open science sharing
 
 --- push back - is this too much - more work for reviewers --- 
 
+**keeping up regular, annual meetings 'like this' - would help. 
+- problem = funding support
+- what other mechanisms of funding are out there. 
+
+- TMS-multilab news letters - 
