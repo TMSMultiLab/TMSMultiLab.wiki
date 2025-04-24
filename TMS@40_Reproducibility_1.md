@@ -24,9 +24,9 @@
 - main barrriers --> actually the journals. Concision. interrupt the flow. reviewers will critical with too much detail. 
 - supplemental materials - long methods - if a journal does not permit all aspects of this, for whatever reasons, then what about database inclusion - github or Open Science Framework (OSF)
 - depends on the journal
-- setting a standard - a template - would be good. long methods - 'if you build it, they will come'. RAT intiative. is this checklist. 
+- setting a standard - a template - would be good. long methods - 'if you build it, they will come'. RAT initiative. is this checklist. 
 
-**## = consensus = a 'long methods' for the purpose of reproducability - provide on repostitory, for eg.**. https://zenodo.org/ or **. https://osf/io
+**## = consensus = a 'long methods' for the purpose of reproducibility - provide on repository, for eg.**. https://zenodo.org/ or **. https://osf/io
 - this should include scripts; codes; lab practicals - notes
 - a link in your paper to a 'long methods' - full detail. full clarity. including photos, videos. Media encouraged. makes a big difference.
 - QUESTION: will reviewers be asked to review this? Should they? 
@@ -44,5 +44,7 @@ Will we face resistance from journals - do we need to lobby? letter to editors; 
 contrasts against the need for comprehensive methods **for the purpose of reproducibility**
 
 # ## The role of preregistration and Registered Reports
+
+
 
 
