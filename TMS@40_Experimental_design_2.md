@@ -1,4 +1,4 @@
-.# Hackathon 1 - Design 2 - Group E
+# .Hackathon 1 - Design 2 - Group E
 
 Theoretical questions - protocol/sample sizes/control/stimulation type
 
