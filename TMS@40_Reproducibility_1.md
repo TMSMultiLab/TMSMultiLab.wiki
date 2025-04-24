@@ -5,7 +5,9 @@
 • What level(s) of within-person test-retest reliability are required?
 • What do we do if test-retest reliability is too low for our measures?
 
-our notes
+- note - example - changing RMT throughout the session, within a person. do you adjust the stimulation output accordingly? it matters for your question, so it seems justified
+--> seems that this needs to be tested for reproducibility, as well <--- is this a consistent thing? within and across participants?
+
 ## coil placement; 
 -  how variable that is. How easy it is to vary this; how hard it is to keep constant. not everyone can afford neuronav. with neuro nav. we use it. to track it. *but, how do you report - what did you use it for? formal procedures. agreed producers.
 - Nick's tricks. template taped under. addresses potential rotational issues.
