@@ -4,7 +4,7 @@ Searching through the literature:
 - Need to consider both supporting and non-supporting literature > make sure to also examine for null results that indicate ineffective protocol parameters
 
 Targeted approach:
-- How do I decide within the constraints of my study design, the relevant TMS parameters?
+- How do I decide the relevant TMS parameters within the constraints of my study design?
 - E.g., the employed task (task duration, design)
 - What are the non-negotiables? Can help narrow down choices later on
 
