@@ -105,3 +105,6 @@ Theoretical questions - protocol/sample sizes/control/stimulation type
 
 **Also...**
 - Good practise (or practice? We can't decide) - Incorporate testing throughout - how do you know if timing is correct? E.g. interference from operating system processes. Should check regularly with best measures (oscilloscope?)
+
+* how do we account for surprise? larger MEPs at the start of the the study compared to later on. 
+* recording 'pain' and 'annoyance' is common, however not often reported at max because they don't necessarily explain how the ppt is feeling. are these scales too restrictive? feelings like 'overwhelmed' and 'weird' and 'stressed' often reported instead. are there any other measures we could use other than subjective reporting of feelings on scales? heart rate, skin conductance? even if people did report the max score on any of these negative feeling scales, is there a cut-off where we are supposed to stop testing (if the participant does not withdraw)? 
