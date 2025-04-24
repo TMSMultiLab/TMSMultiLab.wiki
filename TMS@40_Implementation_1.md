@@ -49,3 +49,5 @@ Benefits / things to bear in mind with open science sharing
 
 - is the idea of providing a comprehensive set of training procedures - and even recognised qualifications - beyond the scope of TMS-multilab?
 
+- discussion point - to include analyses scripts, and other tools - if this were packaged, would this make the idea of taking up the TMS-multilab WAY' - more attractive?; more likely to stick?
+
