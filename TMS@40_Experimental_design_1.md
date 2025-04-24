@@ -69,5 +69,7 @@ Is sham stimulation an effective control for non-specific effects of TMS - see p
 - consider adding a mirror for coil operator to monitor participant eyes during experiment.
 - routinely tracking sleepiness at standard intervals throughout the experiment.
 
-Temporal and spatial specificity of TMS
+### Temporal and spatial specificity of TMS
 - Controls for area (area of interest vs no-interest) and/or stimulus timing
+- Standardise control stimulation methods and regions if possible
+- 
