@@ -37,6 +37,7 @@
 * take multilab posters to conferences as individual researchers (use the logo/QR code)
 * symposiums at existing neuro conferences
 * could take a more informal approach at conferences e.g., lunch discussion
+* Network of people happy to speak at departmental/lab-group seminars (e.g. ECRs giving work-in-progress seimnars to highlight good methodology)
 
 ## Future events
 * regular update workshops, around every 2 years > could rotate around
