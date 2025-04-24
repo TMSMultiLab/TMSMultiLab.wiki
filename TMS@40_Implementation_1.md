@@ -79,10 +79,7 @@ thoughts
 
 - How do you make sure everybody's views are being represented? Or make it clear who's opinions are being represented in the work. 
 
-- Who will be responsible?
+- Enigma Neuromodulation Group (an example of another group) working group is a single author, then the authors involved are listed on a paper.
 
-
-
-
-
+- Virtual center? 
 
