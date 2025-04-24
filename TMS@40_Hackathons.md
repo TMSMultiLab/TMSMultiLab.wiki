@@ -27,8 +27,8 @@ Each hackathon will last ~45 minutes, during which you will receive a briefing (
 
 |Group|Room|Hackathon 1<br>10:45-11:30|Hackathon 2<br>13:00-13:45|Hackathon 3<br>14:00-14:45|Facilitator / Guest|
 |-|-|-|-|-|-|
-|α|G05 &amp;<br>online||||Craig<br>McAllister|
-|β|G06||||Mimma<br>Veniero|
+|α|G06 &amp;<br>online||||Craig<br>McAllister|
+|β|G05||||Mimma<br>Veniero|
 |γ|104||||Marta<br>Bortoletto|
 |δ|Atrium||||Luigi<br>Tamè|
 |ε|Atrium||||Helen<br>Nuttall|
