@@ -27,6 +27,14 @@ GROUP E - Analysis 2:
 - is anxiety/depression antidepressants -> how will this affect? is it worse to just not include (not representative) + there are people with depression who aren't on meds... but then maybe taking meds brings more to baseline?
 - those considerations - for healthy 'adults' - is this a discussion thing? also like what is healthy
 - if you test everything on your own students - how is this representative?
-
-Age as covariate
-
+- Age as covariate
+- acute questionnaire: medication ask to disclose? Luigi saying no to hormonal medications
+- how much to screen - nightmare to cover
+- consensus on how to introduce TMS but also acute screening questions - have they changed medication
+- screening calls before everyone comes in
+- exclusion/inlcusion criteria - the daily one is good to ask
+- so e.g. pre-screnning (drugs/sleep) + acute on the day
+- recent medical procedures/recent medications - no room for interpretation
+- people afterwards saying that awful day, had to go to doctor because of TMS
+- exclude people with migraines?/headaches?
+- anxiety about it - it felt bad etc
