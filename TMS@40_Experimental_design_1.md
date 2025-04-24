@@ -91,4 +91,6 @@ Is sham stimulation an effective control for non-specific effects of TMS - see p
 ## Need for MRI
 - Outside of motor cortex, the need becomes more pressing for target specificity
 
-If you dont know the stimulation intensity for your question of interest, and you get an effect at a given level. As a control, do everything the same, but lower or alter the intensity to assess the stimulation intensity on the effect of interest
+## Stimulation intensity control?
+- If you don't know the stimulation intensity for your question of interest, and you get an effect at a given level. As a control, do everything the same, but lower or alter the intensity to assess the stimulation intensity on the effect of interest
+- If we don't know, maybe we pilot the intensity and go after the effect and approach it parametrically 
