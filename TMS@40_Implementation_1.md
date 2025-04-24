@@ -53,3 +53,13 @@ Benefits / things to bear in mind with open science sharing
 - standardisation of tasks; shared procedures - a package.  
 - scripts need to be flexible enough
 
+- introduce to teaching - methods e.g. even at ug
+
+## another parallel idea - what about Editors - those that sit on editorial boards - or have some influence at journal -- can we develop a 'badge' - stamp of approval - this work followed the procedures developed by Multilab.
+
+- we would have to develop the framework - laid out in our paper, for example.
+- need to have clear guidelines; that would need to reach consensus 
+- this could even be a comment at the end of the paper - rather than a 'badge' 
+
+--- push back - is this too much - more work for reviewers --- 
+
