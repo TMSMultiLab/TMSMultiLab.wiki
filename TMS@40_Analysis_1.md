@@ -84,6 +84,7 @@
 ## Temporal filtering
 - Difficult, because is the lapse due to the TMS or tiredness etc
 - Something to be considered during experimental design 
+- In terms of TMS-EEG, closed loop stimulation could account for e.g. changes in individual alpha frequency over time
 
 
 
