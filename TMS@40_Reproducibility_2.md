@@ -44,8 +44,9 @@ Standardising practice:
 * use of standard forms for participant state (caffeine, adverse responses to TMS)
 * TMS 'Script' - explanations of TMS to participants should be as standardised as possible - reduce participant anxiety as variations in quality/quantity of explanations provided by experimenters could be causing variability in behavioural responses? however, these scripts could be changed between institutions depending on feedback from ethics reviewers - could ethics reviewers be 'happier' with the script if they know that it is being used in the same form across institutions?
 * JOVE - videos of TMS techniques to improve consistency across experimenters - videos targeting different brain regions, coil orientation, how people use neuronav
-* pictures of set-ups are so useful for technicians - asking lab techs to build things (e.g. coil holders) can be difficult without reporting of specs - more detail published in journals like 'Cell Methods', or OSF?
-* 
+* pictures of set-ups are so useful for technicians - asking lab techs to build things (e.g. coil holders) can be difficult without reporting of specs - more detail published in journals like 'Cell Methods', or OSF? cost effective solution if people have the exact info/specs from previous studies required to replicate kit using e.g. 3D printers
+* standardising quality/quantity of reporting of noise masking - supplementary/appendices submitted alongside manuscripts
+
 
 
 
