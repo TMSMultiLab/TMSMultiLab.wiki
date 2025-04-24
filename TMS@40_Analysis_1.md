@@ -54,9 +54,6 @@
 
 - Changing the coil position if something is uncomfortable? Very small adjustments in coil position may be tolerable? A small change in coil position may only have a small impact on the TMS. How would this be captured?
 
-- Send adverse effect form after session to assess these
-
-
 ### Participant 
 
 - Making a note of any participant related 'things' e.g. movement, sneezes to exclude the trial? Or at least make a note of the trial. How should you track how many pulses have been delivered and which stimulus was impacted? Would depend on the type of TMS being delivered. Post-processing procedures?
