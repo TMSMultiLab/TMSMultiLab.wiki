@@ -20,7 +20,7 @@
 - do we need different consensus guidelines based on experiment: e.g. those running cognitive tasks versus motor skills/general studies? or method - e.g. TMS/EEG, TMS/fMRI, or stand-alone TSM
 - a standardised way of reporting angle - what does 45 degrees mean, from what orientation etc.? In addition, the 'zero point' (where is the handle at zero) reported in papers tends to differ. 
 - report all small decisions (e.g. how the electrodes were placed on the hand)
-- TMS manufacturers could provide recommendations
+- Would be helpful for TMS manufacturers to provide recommendations
 
 # ## NEW discussion point on 'long methods'
 -i.e., comprehensive, for the purpose of replication, open science - but that may not be appropriate for the journal (see reasons below) published 'somewhere'!
