@@ -1,6 +1,8 @@
 ## What's the goal?
 * sharing output or encouraging members to join or both?
 * need a clear statement of exactly what we are doing e.g., we are here to build a collaborative TMS approach
+* To promote consistency in methods and reporting in the field
+* To provide guidance for new researchers in TMS
 
 
 ## TMS methodology in practice
