@@ -7,15 +7,17 @@
 -  how variable that is. How easy it is to vary this; how hard it is to keep constant. not everyone can afford neuronav. with neuro nav. we use it. to track it. *but, how do you report - what did you use it for? formal procedures. agreed producers.
 - Nick's tricks. template taped under. addresses potential rotational issues.
 
+## think about things we need to control and report - sleep, time of day, alcohol the day before, smoking, menstrual cycle. A standardised measure of what we should be asking participants and reporting of this, individual difference variability -- is it procedural/technical variability or individual variability that can affect results?
+
 # ## NEW discussion point on 'long methods'
 -i.e., comprehensive, for the purpose of replication, open science - but that may not be appropriate for the journal (see reasons below) published 'somewhere'!
 -(other term: 'super methods') 
 - main barrriers --> actually the journals. Concision. interrupt the flow. reviewers will critical with too much detail. 
-- supplemental materials - long methods - if a journal does not permit all aspects of this, for whatever reasons, then what about database inclusion - github.
+- supplemental materials - long methods - if a journal does not permit all aspects of this, for whatever reasons, then what about database inclusion - github or Open Science Framework (OSF)
 - depends on the journal
 - setting a standard - a template - would be good. long methods - 'if you build it, they will come'. RAT intiative. is this checklist. 
 
-**## = consensus = a 'long methods' for the purpose of reproducability - provide on repostitory, for eg.**. https://zenodo.org/
+**## = consensus = a 'long methods' for the purpose of reproducability - provide on repostitory, for eg.**. https://zenodo.org/ or **. https://osf/io
 - this should include scripts; codes; lab practicals - notes
 - a link in your paper to a 'long methods' - full detail. full clarity. including photos, videos. Media encouraged. makes a big difference.
 - QUESTION: will reviewers be asked to review this? Should they? 
@@ -31,4 +33,7 @@ Will we face resistance from journals - do we need to lobby? letter to editors; 
 
 **### THE IMPETUS** - the challenge - pressure to be concise - the narrative - to not interrupt the flow - **practical barriers that prevent detailed reporting of the methods**; these barriers stem comes from journals, editors, and even PIs --> the need to make the paper flow concisely. 
 contrasts against the need for comprehensive methods **for the purpose of reproducibility**
+
+**### The role of preregistration and Registered Reports
+
 
