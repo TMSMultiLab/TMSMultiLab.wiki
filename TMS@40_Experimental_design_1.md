@@ -70,4 +70,4 @@ Is sham stimulation an effective control for non-specific effects of TMS - see p
 - routinely tracking sleepiness at standard intervals throughout the experiment.
 
 Temporal and spatial specificity of TMS
-- Controls for area and stimulus timing
+- Controls for area and/or stimulus timing
