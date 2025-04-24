@@ -1,7 +1,7 @@
 # How can our papers have impact? where do we look for papers ourselves?
 
 ## What's the goal?
-* sharing output or encourage members to join?
+* sharing output or encouraging members to join or both?
 
 ## Education:
 * wiki pages for pipelines and best practices
