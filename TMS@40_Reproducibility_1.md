@@ -20,7 +20,9 @@ our notes
 - this should include scripts; codes; lab practicals - notes
 - a link in your paper to a 'long methods' - full detail. full clarity. including photos, videos. Media encouraged. makes a big difference.
 - QUESTION: will reviewers be asked to review this? Should they? 
-- publishing your methods elsewhere; link to your 'long methods' in the published paper
+- publishing your methods elsewhere; link to your 'long methods' in the published paper.
+
+Will we face resistance from journals - do we need to lobby? letter to editors; brand of TMS Multilab 
 
 # What can (or do) you do to improve within-lab reproducibility?
 • Code review
