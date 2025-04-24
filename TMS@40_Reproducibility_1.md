@@ -13,7 +13,7 @@
 - Consideration of individual difference variability - does the field look at this, is this a source of irreproducibility? Are reproducibility concerns about procedural/technical variability or individual variability that can affect results?
 - impacts of the use of nicotine, caffeine, time of day, menstrual cycle and sleep on motor threshold
 - changes during the session (e.g. due to learning effects) 
-- motor threshold changes during the session - how are thresholds recorded? are repeated measures of the threshold needed?
+- motor threshold changes during the session - how are thresholds recorded? are repeated measures of the threshold needed? is changing TMS intensity accordingly okay?
 
 ## helpful resources
 - a standardised guide/checklist of necessary reporting for transparency
