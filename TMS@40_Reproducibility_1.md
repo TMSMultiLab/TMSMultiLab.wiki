@@ -61,11 +61,13 @@ contrasts against the need for comprehensive methods **for the purpose of reprod
 - preregister TMS studies; different templates that are more or less exhaustive - AsPredicted.org a good starting place for shorter preregistration (researchers answer 9 questions) and more detailed templates available via the Open Science Framework (www.osf.io), e.g. standard OSF template or open-ended template etc.
 - is there a specific preregistration template for TMS? There is for other neuroimaging methods. The field would benefit from this.
 - Sam Westwood developed a preregistration template for TDCS which could be used or adapted for TMS?
+- Can be difficult for ECR's when PI's are not onboard.
 
 #Registered Reports
 - there are examples of Stage 1 TMS Registered Reports, showing it is possible
 - challenges include time (e.g., fixed-term contracts, but also potential lag if Stage 1 is rejected by a specific journal), heterogeneity in journal policies and procedures, unforeseen challenges (e.g., recruitment, target sample size), stricter guidelines (e.g., increased sample size requirements, pulses, amount of trials and/or time points). Specific challenges for neuroimaging research that takes longer due to (a) being in-person [no online experiments] and (b) stringent and longer protocols
 - Peer Community In Registered Reports can overcome some of these above challenges (https://rr.peercommunityin.org/) - a community-led initiative which also allows for a scheduled peer review track to overcome time challenges.
+
 
 
 
