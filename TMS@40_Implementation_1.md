@@ -45,4 +45,7 @@ Benefits / things to bear in mind with open science sharing
 - at some universities there exist governing committees - steering committees - getting our message out to these leads would be useful. 
 - *green badge training - e.g. watching videos; readings; quizs; training packages - can TMS-multilab --- Bangor U (Ken is lead) - has some examples - plan to bring in TMS-multilab into our Bangor brain stimulation policies and practices, explicitly. 
 
+- comment - what about sharing with ethics boards, committees? (our discussion has touched on the high variability of how brain stim resources are governed/shared/ across institutions - everything from 'must go through PI(s)' - to shared with shared policies - e.g. ethics, project approval, and training qualifications 
+
+- is the idea of providing a training procedures - and even recognised qualifications - beyond the scope of TMS-multilab?
 
