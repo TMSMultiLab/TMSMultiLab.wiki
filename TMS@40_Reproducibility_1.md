@@ -16,6 +16,7 @@
 - Are there methodological constraints that stop results being applied to other populations?
 - What are the constraints around population differences?
 - Hormonal medications. Do we really know how they impact the individual and the measures we are interested in?
+- Role of medication? How do you define the 'healthy control'? 
 
 ## helpful resources
 - a standardised guide/checklist of necessary reporting for transparency
