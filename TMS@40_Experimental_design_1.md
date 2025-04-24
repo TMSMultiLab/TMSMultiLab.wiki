@@ -75,8 +75,9 @@ Is sham stimulation an effective control for non-specific effects of TMS - see p
 - controls for area (area of interest vs no-interest) and/or stimulus timing
 - standardise control stimulation methods and regions if possible
 - if we know the timing of when a stimulus will effectively disrupt or excite a process, we can also add temporal controls
-- 
 
-## Participant expectations
+
+## Participant expectations and experience
 - level of information provided to participants prior to experiment might impact their bias and expected effects
-- 
+- Anticipation of stimulation, need for variable timing, 'catch trials' 
+- Prior level of participant experience with TMS could bias findings due to familiarity, awareness of brain stimulation types, or other factors
