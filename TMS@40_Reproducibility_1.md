@@ -10,6 +10,12 @@ our notes
 -  how variable that is. How easy it is to vary this; how hard it is to keep constant. not everyone can afford neuronav. with neuro nav. we use it. to track it. *but, how do you report - what did you use it for? formal procedures. agreed producers.
 - Nick's tricks. template taped under. addresses potential rotational issues.
 
+## general point - better reporting standards
+- main barrriers --> actually the journals. Concision. interrupt the flow. reviewers will critical with too much detail. 
+- supplemental materials - long methods - if a journal does not permit all aspects of this, for whatever reasons, then what about database inclusion - github.
+- depends on the journal
+- setting a standard - a template - would be good. long methods - 'if you build it, they will come'. RAT intiative. is this checklist. 
+
 # What can (or do) you do to improve within-lab reproducibility?
 • Code review
 • Split datasets into two (discovery & test)
