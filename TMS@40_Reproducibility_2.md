@@ -1,6 +1,6 @@
 Searching through the literature:
 - Similar study designs to assess how protocol was run
-- However, adjustments usually need to be made as the exact same study is unlikely to have been run before!
+- However, adjustments usually need to be made as the same study is unlikely to have been run before!
 - Need to consider both supporting and non-supporting literature > make sure to also examine for null results that indicate ineffective protocol parameters
 
 Targeted approach:
