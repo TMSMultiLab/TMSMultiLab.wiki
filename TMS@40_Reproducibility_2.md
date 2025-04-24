@@ -20,6 +20,7 @@ Recommendation:
 
 Participant variability:
 - Recommend a standard screening form for TMS inclusion which includes characteristics that can add variability e.g., caffeine
+- We aim to identify which screening questions are essential for consistency within our research and across the lab. However, due to insufficient studies on how different factors affect TMS outcomes in different contexts, it's challenging to make definitive guidelines.
 - Collecting state-based information in general e.g., caffeine intake, hormonal fluctuations etc. should be reported for included participants, time-of-day
 
 Code review:
