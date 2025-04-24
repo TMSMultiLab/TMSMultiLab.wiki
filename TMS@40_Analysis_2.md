@@ -88,8 +88,9 @@ Group 3
 * recording coil positions/distance from head and including this in analyses. do we remove trials if this distance is deemed "too far"? does relative distance from target depend on the size of the region being stimulated? if trials are removed, how big of an impact do different numbers of trials per condition have on the ability to compare between conditions?
 * looking at individual differences often comes from failing to find a group effect - if group effects are present, do individual differences go unreported? should still be reporting the diversity/homogeneity of the sample characteristics? high/low accuracy responders, go/no-go responders, individual differences can reveal important insights.
 
-
-
+Group 4:
+- MEP trimming > useful for reducing variability? > but no consensus on how many should be trimmed and trade-off between data quantity and quality
+- What counts as an outlier? How many MEPs needed to produce a reliable estimate?
 
 
 
