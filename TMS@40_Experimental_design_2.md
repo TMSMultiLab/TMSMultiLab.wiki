@@ -68,7 +68,8 @@ Theoretical questions - protocol/sample sizes/control/stimulation type
 - Maybe also categorise as weak - e.g. motor cortex on other side - maybe create like traffic light system - top 10 control conditions people vote and show what they think - maybe there is consensus
     - strong cognitive dissonance when someone has been doing smth
 - Sham maybe more an engineering question too!
-- Build bigger databases for determining control sites like this - https://tms-smart.info/-(PhD students can have a big role in collecting these types of conditions) 
+- Build bigger databases for determining control sites like this - https://tms-smart.info/-(PhD students can have a big role in collecting these types of conditions)
+
 
 **Masking:**
 
@@ -86,7 +87,7 @@ Theoretical questions - protocol/sample sizes/control/stimulation type
 - Review on state-dependenc effects: https://www.cell.com/trends/cognitive-sciences/fulltext/S1364-6613(08)00236-2
 - What 'state' matters for multiple pulses? Should pulses always be delivered at same phase of some EEG rhythm? If no need EEG as well. Or just lots of pulses to smooth out phase effects? Maybe jitter pulses, and check if range of phases is covered (von Mises distribution: https://en.wikipedia.org/wiki/Von_Mises_distribution)
 
-** TMS side effects**
+**TMS side effects**
 - Questionnaire about physiological/unwanted side effects of TMS - https://pubmed.ncbi.nlm.nih.gov/35798667/
 
 General guidelines for the design of rTMS protocols for therapeutic use- https://pubmed.ncbi.nlm.nih.gov/25034472/ 
