@@ -85,3 +85,7 @@ Theoretical questions - protocol/sample sizes/control/stimulation type
 - Depends on the research question - Motor (Eg: Resting vs activation of hand muscles) vs Cognitive 
 - Review on state-dependenc effects: https://www.cell.com/trends/cognitive-sciences/fulltext/S1364-6613(08)00236-2
 - What 'state' matters for multiple pulses? Should pulses always be delivered at same phase of some EEG rhythm? If no need EEG as well. Or just lots of pulses to smooth out phase effects? Maybe jitter pulses, and check if range of phases is covered (von Mises distribution: https://en.wikipedia.org/wiki/Von_Mises_distribution)
+
+** TMS side effects**
+- Questionnaire about physiological/unwanted side effects of TMS - https://pubmed.ncbi.nlm.nih.gov/35798667/
+-
