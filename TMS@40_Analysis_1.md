@@ -54,6 +54,8 @@
 
 - Changing the coil position if something is uncomfortable? Very small adjustments in coil position may be tolerable? A small change in coil position may only have a small impact on the TMS. How would this be captured?
 
+- Send adverse effect form after session to assess these
+
 
 ### Participant 
 
