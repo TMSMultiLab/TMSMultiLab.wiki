@@ -4,5 +4,6 @@ IDs
 - Sham - Sham is tricky in TMS (Self-cite alert: https://onlinelibrary.wiley.com/doi/full/10.1111/ejn.12307). Depends on study. Most exp psych doesn't matter, but for treatment (i/cTBS) placebo effects may matter. So yes/no question to analyse.
 - Comfort - Depends. If there is there is a (fairly) objective measure then include. Better approach may be to instruct subjects to stop if discomfort is affecting performance
 - e-field - good to report e.g. SimNIBS), but what is the value of a template model? Lot of variance in important parameters like scalp-to-cortex distance (OMG self-cite: https://onlinelibrary.wiley.com/doi/full/10.1111/ejn.14957). Post-hoc value may be in explaining null results? Much more powerful if we have individual MRIs.
+- TMS - intensity/MTs could be part of post hoc. Depends on design, e.g. if trying to change MT, baseline may be important.
 - Time of day - Depends on expt design, purposes of expt etc.
-- TMS - intensity/MTs should be part of post hoc
+
