@@ -21,7 +21,6 @@
 * could add stickers to TMS devices with URL
 
 ## Formal disseminations e.g. scientific journals
-* how can our papers have impact? where do we look for papers ourselves?
 * published articles linking to wiki pages - releasing work but still getting citations
 * letters to editors/short communications - Brain Stimulation (same has been done for T4TE), Journal of Neuroscience, QJEP (EPS funded this event), or slightly more informal like The Conversation, New York Times, BBC
 * editor briefing could be clear way to disseminate the meeting 
