@@ -11,7 +11,7 @@
 - think about things we need to control and report 
 - A standardised measure of what we should be asking participants and reporting of this
 - Consideration of individual difference variability - does the field look at this, is this a source of irreproducibility? Are reproducibility concerns about procedural/technical variability or individual variability that can affect results?
-- impacts of the use of nicotine, caffeine, time of day, and sleep
+- impacts of the use of nicotine, caffeine, time of day, menstrual cycle and sleep on motor threshold
 
 ## helpful resources
 - a standardised guide/checklist of necessary reporting for transparency
