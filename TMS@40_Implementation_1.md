@@ -1,6 +1,10 @@
 International consortium working together towards the safe and effective application of transcranial focused ultrasound for neuromodulation. ITRUSST aims to establish consensus on expert guides, guidelines, and standardization for this neuromodulatory technique.
 
 https://itrusst.com/index.html
+https://pubmed.ncbi.nlm.nih.gov/38670224/
+
+example consensus paper for MRS
+https://pubmed.ncbi.nlm.nih.gov/33559967/
 
 
 What should TMSMultilab do? Sharing data / metadata / code
