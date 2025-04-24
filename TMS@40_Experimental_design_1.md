@@ -41,7 +41,7 @@ Is sham stimulation an effective control for non-specific effects of TMS - see p
     - sleep quality night or two before - how to standardise tracking?
     - drug and alcohol intake night before
     - smoking and vaping: again none vs consistent standard amount. Report the quantity and regularity.
-    - 
+    - medication: what medications, did they take their regular medications or miss any in the last ___ hours/days____
 
 - Report what you control / can't control. 
     - how to keep arousal levels consistent: conversation? stay quiet, check for awakeness and wake them up, instruct to keep eyes open.
