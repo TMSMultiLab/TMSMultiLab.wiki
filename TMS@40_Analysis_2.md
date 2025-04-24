@@ -17,7 +17,10 @@ Extra (not on list)
 
 Code sharing - super important (easy to do on Github or OSF).
 
-GROUP E - Analysis 2:
+# **GROUP E - Analysis 2:**
+
+**Individual differences:**
+
 - sham: question on whether the sham actually worked (questionnaire afterwards) - ask what you think they think is the deisgn/hypothesis/did they feel different conditions etc
 - alcohol - some people's do show up
 - coffee - if you take away someone's coffee - and they dirnk 10 a day -> how different is it
@@ -28,13 +31,49 @@ GROUP E - Analysis 2:
 - those considerations - for healthy 'adults' - is this a discussion thing? also like what is healthy
 - if you test everything on your own students - how is this representative?
 - Age as covariate
-- acute questionnaire: medication ask to disclose? Luigi saying no to hormonal medications
+- acute questionnaire: medication ask to disclose? Luigi saying no to hormonal mdications
 - how much to screen - nightmare to cover
 - consensus on how to introduce TMS but also acute screening questions - have they changed medication
-- screening calls before everyone comes in
-- exclusion/inlcusion criteria - the daily one is good to ask
-- so e.g. pre-screnning (drugs/sleep) + acute on the day
-- recent medical procedures/recent medications - no room for interpretation
+    - screening calls before everyone comes in
+    - exclusion/inlcusion criteria - the daily one is good to ask
+    - so e.g. pre-screnning (drugs/sleep) + acute on the day
+    - recent medical procedures/recent medications - no room for interpretation
 - people afterwards saying that awful day, had to go to doctor because of TMS
 - exclude people with migraines?/headaches?
-- anxiety about it - it felt bad etc
+- toupe tape for neuronavigation - sometimes better than cap/band for neuronavigation
+- MAINLY: what data do you report? do you just report or is it a covariate?
+    - Age and gender as covariates?
+        - Reduce power with many covariates, making paper more difficult
+    - If age-matched, is this needed?
+    - Maybe just do t-test if effect of gender/age?
+- Aside from covariate - effect of sex etc
+- if within-subjects who cares? Has to do with design?
+- Would be good to actually look at female/male - where in menstrual cycle? if not point of study don;t ask, (discriminatory?) many women don’t have cycles, can be cultarally invasive
+    - pathologising women?
+    - THIS MIGHT BE SEPERATE STUDY
+    - don’t want it to be just in men obviously
+- AVOID ADDING COVARIATES THAT ARE POSTHOC
+- SIMPLEST STATISTICS POSSIBLE - IF EFFECT IS REAL, YOU SHOULD SEE IT
+- REPORT REPORT REPORT REPORT - everything on individual differences thing
+    - maybe standard table for parameters
+- Should we do the same as just any study in experimental psychology?
+- baseline EMG?
+
+**MEP:**
+
+- do you filter? raw signal?
+- could be whole conference?
+
+**Capturing changes in TMS variables over time:**
+
+- How long do we expect TMS effects to last:
+    - Question with ultrasound now
+
+**Statistics & modelling**
+
+- Ratio measures - should we just look at absolute differences?
+- How to compare across conditions?
+- get rid of denominator? or do it with or without denominator? ← reviewer happy with this potentially?
+- Richard Carson - what you need to do is whole ratiology field
+- what do we scale? is this variable if e.g. rMT was higher? need a study where does the slope of the response curve change with higher rMT
+- no significant effect of slope and rMT - if people with higher thresholds had steeper slopes then you might have to scale - but currently not enough evidence for this from studies (need for in the unconditioned)
