@@ -8,4 +8,5 @@ IDs
 - Time of day - Depends on expt design, purposes of expt etc.
 
 - Personality IDs? E.g anxiety may affect preparedness to be a "good participant".
+- Within-esession dynamics (e.g inc/dec of cx excitability over the time of the session)
 
