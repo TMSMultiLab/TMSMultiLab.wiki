@@ -24,6 +24,8 @@ our notes
 - QUESTION: will reviewers be asked to review this? Should they? 
 - publishing your methods elsewhere; link to your 'long methods' in the published paper.
 
+Example: https://www.cell.com/information-for-authors/star-authors-guide
+
 Will we face resistance from journals - do we need to lobby? letter to editors; brand of TMS Multilab 
 
 - the term 'super methods' has come up?
