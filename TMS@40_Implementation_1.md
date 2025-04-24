@@ -33,9 +33,8 @@ Benefits / things to bear in mind with open science sharing
 
 ## second group notes
 - leading by example. tms multi-lab. set the precedent. our trainees. our students.
-- presenting in a lab group. 
-- conferences. seminars - internal - external - presentation
-- what might be useful a package - information pack - punchy compact; clear compelling. dissemination 
+- presenting in a lab group; conferences; seminars - both internal, external 
+- what might be useful = a package - an information pack - punchy compact; clear compelling. what we are about; what is our purpose. for dissemination
 
 --- can you upload videos to github? how-to-videos
 
@@ -55,8 +54,9 @@ Benefits / things to bear in mind with open science sharing
 
 - introduce to teaching - methods e.g. even at ug
 
-## another parallel idea - what about Editors - those that sit on editorial boards - or have some influence at journal -- can we develop a 'badge' - stamp of approval - this work followed the procedures developed by Multilab.
+## another parallel idea - what about Editors - those that sit on editorial boards - or have some influence at journal -- can we get a journal(s) on board for developing a kind of 'badge' - mark of approval - "this work followed the procedures developed by the TMS-Multilab initiative for open science and reproducibility.
 
+thoughts
 - we would have to develop the framework - laid out in our paper, for example.
 - need to have clear guidelines; that would need to reach consensus 
 - this could even be a comment at the end of the paper - rather than a 'badge' 
