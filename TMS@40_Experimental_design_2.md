@@ -15,8 +15,10 @@ Theoretical questions - protocol/sample sizes/control/stimulation type
 - not interfering with recording? turning curve - so boring, even person giving TMS falling asleep, count something (orthogonal task - but does this affect?) problem in psychology more generally - boring tasks etc
 - study where  all measures with nothing (relaxed) and twice watching video and condition with just audio ← did not see significant effects of watching/listening
 - we need to think about recommendation/study of how to do in terms of TMS (e.g. fmri - kinda agreed 10min is a lot for a block)
-- some populations need more breaks etc - so between cross-population need more
 - moving around issues too - e.g. emg changes/neuronavigation thing on head can move which obviously very bad
+- some populations need more breaks etc - so between cross-population need more > consideration of clinical populations experiencing fatigue
+- pilot testing beforehand to test feasibility of task in population and effects of task fatigue/need for breaks?
+- breaks have positive effect on performance > as often as possible? 
 - final thoughts:
     - we all agree we need breaks - but how often? should we try and standardise this?
 
@@ -42,6 +44,7 @@ Theoretical questions - protocol/sample sizes/control/stimulation type
 
 **Sample size:**
 - Can be difficult completing a priori calculations if there are not similar TMS studies
+- Links to the importance of keeping protocols as consistent as possible
 
 **Randomisation:**
 
@@ -97,6 +100,8 @@ Theoretical questions - protocol/sample sizes/control/stimulation type
 **TMS side effects**
 - Questionnaire about physiological/unwanted side effects of TMS - https://pubmed.ncbi.nlm.nih.gov/35798667/
 - General guidelines for the design of rTMS protocols for therapeutic use- https://pubmed.ncbi.nlm.nih.gov/25034472/ 
+- Useful to ask participants about side-effects > but only at end of experiment (when asked early on about their ability to tolerate stimulation, can be primed to focus on side-effects)
+- Test pulses to familiarise participants with sensations are very helpful to get them accustomed to the experience
 
 **Also...**
 - Good practise (or practice? We can't decide) - Incorporate testing throughout - how do you know if timing is correct? E.g. interference from operating system processes. Should check regularly with best measures (oscilloscope?)
