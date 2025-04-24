@@ -16,6 +16,7 @@ Recommendation:
 - Do not change too many parameters at the same time!
 - In these instances, we are less sure about what we expect to see
 - Studies where small protocol changes are made can help support reliability findings e.g., first peripheral measures, then adding TMS
+- Always retest motor threshold across sessions/days
 
 Participant variability:
 - Recommend a standard screening form for TMS inclusion which includes characteristics that can add variability e.g., caffeine
@@ -38,6 +39,8 @@ Reporting:
 - Data and code sharing e.g., via Open Science Framework > some journals also offer code review
 - On top of code sharing, we propose a cumulative database which includes all the features of the sample, e.g., age, sex, threshold > will aid comparison across studies
 - Encourage adverse event reporting > should always include a sub-section on side-effects (even minor) > can reveal potential differences across populations
+- rMT - change across multiple sessions
+- Report how you do TMS: hand holding/coil holder/cobot
 
 Standardising practice:
 * use of standard screening forms for inclusion/exclusion criteria
@@ -51,9 +54,8 @@ Standardising practice:
 * standardise the reporting of ALL information needed for power analyses - means and standard deviations needed for sample size simulations (not just estimating from graphs), as well as effect sizes
 * standardising holding the coil?
 
+If a famous protocol doesn't work for you, what should you do?
+- re-do with 2-3 ppts -> so you can see if fundamentally something wrong with design? or participant
 
-
-
-
-
-
+Potential idea:
+- Registered Reports but small/quick -> have a community of people (e.g. a forum/MultiLab where you say, I'm starting this study - could someone help me?)
