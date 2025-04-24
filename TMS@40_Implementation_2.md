@@ -48,4 +48,5 @@
 * could have special interest groups on certain aspects e.g., coding
 * mailing list for interested parties > to know about relevant workshops, conferences etc.
 * multilab committee - volunteer and be assigned a role, and this changes every x number of months/years - good for CV, good for dissemination, good for networking
+* Think about becoming a society - small joining fee could suport a lot of activities (meetings, initiatives, media, etc.)
 
