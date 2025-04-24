@@ -1,6 +1,6 @@
 Details of posters presented at the [TMS@40 Workshop](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)
 
-There will be two poster sessions, with space for 18 posters at each one. There are some available spaces for posters, if anyone would like (or needs!) to present one - add your details here. Posters should (ideally) be about TMS!
+There will be two poster sessions, with space for 16 posters at each one. There are some available spaces for posters, if anyone would like (or needs!) to present one - add your details here. Posters should (ideally) be about TMS!
 
 The poster boards are 120cm wide, and 180cm high. This will (just...) take an A0 size poster in landscape format. But, to avoid elbowing your neighbouring poster-presenter, portrait posters might be best.
 
