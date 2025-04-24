@@ -38,6 +38,8 @@
 
 - Flexibility of pipelines 
 
+- Randomisation of trials across subjects (any interaction between trial orders and participants' behaviour) - and do care about details of randomisation (e.g., setting 'seeds' vs. pseudo-randomisation).
+
 
 ### Modelling what went wrong during the experiment?
 
@@ -61,6 +63,11 @@
      Using assistants to help with practical elements of the session (e.g. monitoring the participant, taking notes).
      Second set of eyes is important. 
 
+### Normalization
+
+- No clear guidelines about normalization. Always report if you do normalization (in which way, which kind of data).
+- it's supposed that the data should be normal distributed, and it's helpful for parametric analysis
+- Compare results before- and after- normalization (into suppplementary of the paper)
 
 
 
