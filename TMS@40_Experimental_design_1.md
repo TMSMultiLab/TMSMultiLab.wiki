@@ -37,7 +37,11 @@ Is sham stimulation an effective control for non-specific effects of TMS - see p
     - coil (changing coils consistently across sessions) - try to avoid coil based confounds
     - operator
     - consistency of what the participant is doing (e.g. fixation cross)
-    - caffeine intake
+    - caffeine intake: none vs consistent standard amount. Report the quantity and regularity.
+    - sleep quality night or two before - how to standardise tracking?
+    - drug and alcohol intake night before
+    - smoking and vaping: again none vs consistent standard amount. Report the quantity and regularity.
+    - 
 
 - Report what you control / can't control. 
 
@@ -61,3 +65,5 @@ Is sham stimulation an effective control for non-specific effects of TMS - see p
 
 ## Group C
 - Group raised concern over the changing coil statement above. Due to a report that current direction is not always correct based on advertised direction from company - https://www.brainstimjrnl.com/article/S1935-861X(23)01742-4/fulltext
+
+- 
