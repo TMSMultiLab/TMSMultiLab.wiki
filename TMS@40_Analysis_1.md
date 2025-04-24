@@ -35,4 +35,13 @@
 - Changing the coil position if something is uncomfortable? Very small adjustments in coil position may be tolerable? A small change in coil position may only have a small impact on the TMS. How would this be captured?
 
 
+Participant 
+
+- Making a note of any participant related 'things' e.g. movement, sneezes to exclude the trial? Or at least make a note of the trial. 
+
+
+
+
+
+
 
