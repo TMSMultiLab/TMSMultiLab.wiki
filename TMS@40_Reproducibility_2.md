@@ -5,7 +5,7 @@ Searching through the literature:
 
 Targeted approach:
 - How do I decide the relevant TMS parameters within the constraints of my study design?
-- E.g., the employed task (task duration, design)
+- E.g., the employed task (trials, duration, design)
 - What are the non-negotiables? Can help narrow down choices later on
 
 Use of legacy protocols:
