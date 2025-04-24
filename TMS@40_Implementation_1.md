@@ -43,11 +43,13 @@ Benefits / things to bear in mind with open science sharing
 - make toolboxes available.
 - ideas about qualification across labs have come up. this could be used as a vehicle here. standard training. 
 - at some universities there exist governing committees - steering committees - getting our message out to these leads would be useful. 
-- *green badge training - e.g. watching videos; readings; quizs; training packages - can TMS-multilab --- Bangor U (Ken is lead) - has some examples - plan to bring in TMS-multilab into our Bangor brain stimulation policies and practices, explicitly. 
+- *green badge training - e.g. watching videos; readings; quizs; training packages - can TMS-multilab --- Bangor U (Ken is lead) - has some examples - plan to bring in TMS-multilab into our Bangor brain stimulation policies and practices, project approvals, guidance, and training, explicitly. All labs that do brain stim will be exposed (and encouraged to use) these methods, resources, principles. 
 
 - comment - what about sharing with ethics boards, committees? (our discussion has touched on the high variability of how brain stim resources are governed/shared/ across institutions - everything from 'must go through PI(s)' - to shared with shared policies - e.g. ethics, project approval, and training qualifications 
 
 - is the idea of providing a comprehensive set of training procedures - and even recognised qualifications - beyond the scope of TMS-multilab?
 
 - discussion point - to include analyses scripts, and other tools - if this were packaged, would this make the idea of taking up the TMS-multilab WAY' - more attractive?; more likely to stick?
+- standardisation of tasks; shared procedures - a package.  
+- scripts need to be flexible enough
 
