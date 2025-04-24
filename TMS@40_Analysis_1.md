@@ -65,8 +65,8 @@
 
 ### Normalization
 
-- No clear guidelines about normalization. Always report if you do normalization (in which way, which kind of data).
-- it's supposed that the data should be normal distributed, and it's helpful for parametric analysis
+- No clear guidelines about normalization. Always report if you do normalization (in which way, on which kind of data).
+- it's supposed that the data should be normal distributed? and it's helpful for parametric analysis
 - Compare results before- and after- normalization (into suppplementary of the paper)
 
 
