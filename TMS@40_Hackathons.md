@@ -27,13 +27,13 @@ Each hackathon will last ~45 minutes, during which you will receive a briefing (
 
 |Group|Room|Hackathon 1<br>10:45-11:30|Hackathon 2<br>13:00-13:45|Hackathon 3<br>14:00-14:45|Facilitator / Guest|
 |-|-|-|-|-|-|
-|α|G06 &amp;<br>online|[A2](https://docs.google.com/document/d/1NRgwsA7w5t16vpKyI-yaF9A8elHSSoOHqs20ORBrBVo/edit?usp=share_link)|[Intro-2](link)|[D-2](link)|Craig<br>McAllister|
-|β|G05||||Mimma<br>Veniero|
-|γ|104||||Marta<br>Bortoletto|
-|δ|Atrium||||Luigi<br>Tamè|
-|ε|Atrium||||Helen<br>Nuttall|
-|ζ|Atrium||||Charlotte<br>Pennington|
-|η|Atrium||||Gesa<br>Hartwigsen|
-|θ|CUBE||||Ken<br>Valyear|
+|α|G06 &amp;<br>online|[A2](https://docs.google.com/document/d/1NRgwsA7w5t16vpKyI-yaF9A8elHSSoOHqs20ORBrBVo/edit?usp=share_link)|[Intro-2](https://docs.google.com/document/d/1VvEIqmHlVLeElI4GqPj9wYijKwaPOIXa-Ftll52_hXU/edit?usp=share_link)|[D-2](https://docs.google.com/document/d/14BHRZsBZrh5voGGzY2d692HvCKtqAsPVoQh6Yzj9OUw/edit?usp=share_link)|Craig<br>McAllister|
+|β|G05|[R2](https://docs.google.com/document/d/129aOR2CO4UrUNXanPuNeRsMkx1gRriFLIcRxNbHmh3Y/edit?usp=share_link)|[D2](https://docs.google.com/document/d/14BHRZsBZrh5voGGzY2d692HvCKtqAsPVoQh6Yzj9OUw/edit?usp=share_link)|[Intro-2](https://docs.google.com/document/d/1VvEIqmHlVLeElI4GqPj9wYijKwaPOIXa-Ftll52_hXU/edit?usp=share_link)|Mimma<br>Veniero|
+|γ|104|[D2](https://docs.google.com/document/d/14BHRZsBZrh5voGGzY2d692HvCKtqAsPVoQh6Yzj9OUw/edit?usp=share_link)|[A2](https://docs.google.com/document/d/1NRgwsA7w5t16vpKyI-yaF9A8elHSSoOHqs20ORBrBVo/edit?usp=share_link)|[R2](https://docs.google.com/document/d/129aOR2CO4UrUNXanPuNeRsMkx1gRriFLIcRxNbHmh3Y/edit?usp=share_link)|Marta<br>Bortoletto|
+|δ|Atrium|[Intro-2](https://docs.google.com/document/d/1VvEIqmHlVLeElI4GqPj9wYijKwaPOIXa-Ftll52_hXU/edit?usp=share_link)|[R2](https://docs.google.com/document/d/129aOR2CO4UrUNXanPuNeRsMkx1gRriFLIcRxNbHmh3Y/edit?usp=share_link)|[A2](https://docs.google.com/document/d/1NRgwsA7w5t16vpKyI-yaF9A8elHSSoOHqs20ORBrBVo/edit?usp=share_link)|Luigi<br>Tamè|
+|ε|Atrium|[A1](https://docs.google.com/document/d/18icBXFGQ9GDCD2nGmvMdYcfBjmuCUDNsZHLKht8ZDJ8/edit?usp=share_link)|[Intro-1](https://docs.google.com/document/d/1FqAmFowgCHG9MSPXH2QiNSA9RQD7Z-Z50y28DBNSj5E/edit?usp=share_link)|[D1](https://docs.google.com/document/d/1MbM7Kuoeb5nAunNy-KP1Zon0aVKf6NwFEOT92KqVDCk/edit?usp=share_link)|Helen<br>Nuttall|
+|ζ|Atrium|[R1](https://docs.google.com/document/d/1_YGWz6NDulQtlscdYgiIhgM_QENrwqmmRtwjNsQ3Whw/edit?usp=share_link)|[D1](https://docs.google.com/document/d/1MbM7Kuoeb5nAunNy-KP1Zon0aVKf6NwFEOT92KqVDCk/edit?usp=share_link)|[Intro-1](https://docs.google.com/document/d/1FqAmFowgCHG9MSPXH2QiNSA9RQD7Z-Z50y28DBNSj5E/edit?usp=share_link)|Charlotte<br>Pennington|
+|η|Atrium|[D1](https://docs.google.com/document/d/1MbM7Kuoeb5nAunNy-KP1Zon0aVKf6NwFEOT92KqVDCk/edit?usp=share_link)|[A1](https://docs.google.com/document/d/18icBXFGQ9GDCD2nGmvMdYcfBjmuCUDNsZHLKht8ZDJ8/edit?usp=share_link)|[R1](https://docs.google.com/document/d/1_YGWz6NDulQtlscdYgiIhgM_QENrwqmmRtwjNsQ3Whw/edit?usp=share_link)|Gesa<br>Hartwigsen|
+|θ|CUBE|[Intro-1](https://docs.google.com/document/d/1FqAmFowgCHG9MSPXH2QiNSA9RQD7Z-Z50y28DBNSj5E/edit?usp=share_link)|[R1](https://docs.google.com/document/d/1_YGWz6NDulQtlscdYgiIhgM_QENrwqmmRtwjNsQ3Whw/edit?usp=share_link)|[A1](https://docs.google.com/document/d/18icBXFGQ9GDCD2nGmvMdYcfBjmuCUDNsZHLKht8ZDJ8/edit?usp=share_link)|Ken<br>Valyear|
 
 **Wandering / backup facilitators:** Kat Dyke and Nick Holmes
