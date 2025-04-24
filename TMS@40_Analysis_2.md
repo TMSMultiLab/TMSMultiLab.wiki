@@ -17,4 +17,16 @@ Extra (not on list)
 
 Code sharing - super important (easy to do on Github or OSF).
 
+GROUP E - Analysis 2:
+- sham: question on whether the sham actually worked (questionnaire afterwards) - ask what you think they think is the deisgn/hypothesis/did they feel different conditions etc
+- alcohol - some people's do show up
+- coffee - if you take away someone's coffee - and they dirnk 10 a day -> how different is it
+- marijuana legal in Germany - should they wait months? it shows up in blood?
+- IMPORTANT THAT IF MULTI SESSION THEY NEED TO DO THE SAME BEFOREHAND
+- medications etc
+- is anxiety/depression antidepressants -> how will this affect? is it worse to just not include (not representative) + there are people with depression who aren't on meds... but then maybe taking meds brings more to baseline?
+- those considerations - for healthy 'adults' - is this a discussion thing? also like what is healthy
+- if you test everything on your own students - how is this representative?
+
+Age as covariate
 
