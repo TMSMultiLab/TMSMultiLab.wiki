@@ -1,3 +1,5 @@
+### TMS Type - Online
+
 online TMS studies - ongoing effect of the stimulation?
 interleaved fMRI / TMS - observe direct effect of TMS at target region connectivity changes throughout brain (fMRI time resolution in seconds)
 
