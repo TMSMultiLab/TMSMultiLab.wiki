@@ -3,7 +3,7 @@
 * need a clear statement of exactly what we are doing e.g., we are here to build a collaborative TMS approach
 
 
-## TMS methodology in practice:
+## TMS methodology in practice
 * wiki pages for pipelines and best practices
 * published articles linking to wiki pages - releasing work but still getting citations
 * reaching younger audiences - undergrad students interested in TMS but nowhere to learn about it - youtube videos? could improve recruitment for both younger and older adults
@@ -19,7 +19,7 @@
 * email list for TMS researchers - lab PIs and postdocs?
 
 
-## Formal disseminations e.g. Scientific Journals
+## Formal disseminations e.g. scientific journals
 * how can our papers have impact? where do we look for papers ourselves?
 * published articles linking to wiki pages - releasing work but still getting citations
 * What are the most accepting papers?
@@ -27,7 +27,7 @@
 * editor briefing could be clear way to disseminate the findings
 
 
-## Informal Knowledge Sharing
+## Informal knowledge sharing
 * sharing with lab members who are absent from this workshop > encourage attendees to share with the wider community 
 * internal seminars at home institution
 * sharing folders with lab
