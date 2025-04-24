@@ -16,7 +16,7 @@ our notes
 - depends on the journal
 - setting a standard - a template - would be good. long methods - 'if you build it, they will come'. RAT intiative. is this checklist. 
 
-**## = consensus = a 'long methods' for the purpose of reproducability - provide on repostitory, for eg.**
+**## = consensus = a 'long methods' for the purpose of reproducability - provide on repostitory, for eg.**. https://zenodo.org/
 - this should include scripts; codes; lab practicals - notes
 - a link in your paper to a 'long methods' - full detail. full clarity. including photos, videos. Media encouraged. makes a big difference.
 - QUESTION: will reviewers be asked to review this? Should they? 
