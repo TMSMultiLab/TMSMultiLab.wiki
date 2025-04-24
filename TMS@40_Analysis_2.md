@@ -7,6 +7,6 @@ IDs
 - TMS - intensity/MTs could be part of post hoc. Depends on design, e.g. if trying to change MT, baseline may be important.
 - Time of day - Depends on expt design, purposes of expt etc.
 
-- Personality IDs? E.g anxiety may affect preparedness to be a "good participant".
+- Personality IDs? E.g anxiety may affect preparedness to be a "good participant" or basline scores concerning psychological questionnaires 
 - Within-esession dynamics (e.g inc/dec of cx excitability over the time of the session)
 
