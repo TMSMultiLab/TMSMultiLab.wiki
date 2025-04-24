@@ -80,3 +80,8 @@ Is sham stimulation an effective control for non-specific effects of TMS - see p
 - level of information provided to participants prior to experiment might impact their bias and expected effects
 - Anticipation of stimulation, need for variable timing, 'catch trials' 
 - Prior level of participant experience with TMS could bias findings due to familiarity, awareness of brain stimulation types, or other factors
+- Participant background (musician, athletes, neurological etc... and how their experience impacts their cognitive or motor abilities)
+
+## Stimulation strength
+- Fixed stimulator output, % of motor threshold or some other threshold
+   - Needs to be set on an individual basis and due to inter-individual differences or even inter-limb/hemisphere differences a fixed stimulation intensity can be problematic. 
