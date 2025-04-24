@@ -8,6 +8,7 @@ IDs
 - Time of day - Depends on expt design, purposes of expt etc.
 - Substances - Should be dealt with by instruction (don't turn up drunk), unless study makes substance level relevant.
 - Age - Add as covariate (or multi groups if point of study)
+- Avoid adding covariates (e.g.Age) post-hoc that were not decided on a-priori. If it is relevant or a potential confound of the study it should be decided a priori 
 
 Extra (not on list)
 - Personality IDs? E.g anxiety may affect preparedness to be a "good participant" or baseline scores concerning psychological questionnaires  (https://www.brainstimjrnl.com/article/S1935-861X(24)00041-X/fulltext)
