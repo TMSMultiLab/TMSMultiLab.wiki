@@ -31,8 +31,9 @@
 * internal seminars at home institution
 * sharing folders with lab
 * mini hackathon with lab members - open source datasets and work through a pipeline together - big data TMS > could then give a brief update at larger meetings
-* take multilab posters to conferences as individual researchers (use logo)
+* take multilab posters to conferences as individual researchers (use the logo/QR code)
 * symposiums at existing neuro conferences
+* could take a more informal approach at conferences e.g., lunch discussion
 
 ## Future events
 * regular update workshops, around every 2 years > could rotate around
