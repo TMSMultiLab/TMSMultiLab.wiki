@@ -17,7 +17,7 @@
 * forums can be difficult - posting without any responses - people are busy
 * ECR network to discuss issues/successes - journal club/brainstorming
 * email list for TMS researchers - lab PIs and postdocs?
-
+* could add stickers to TMS devices with URL
 
 ## Formal disseminations e.g. scientific journals
 * how can our papers have impact? where do we look for papers ourselves?
@@ -31,7 +31,7 @@
 * internal seminars at home institution
 * sharing folders with lab
 * mini hackathon with lab members - open source datasets and work through a pipeline together - big data TMS > could then give a brief update at larger meetings
-* take multilab posters to conferences as individual researchers 
+* take multilab posters to conferences as individual researchers (use logo)
 * symposiums at existing neuro conferences
 
 ## Future events
