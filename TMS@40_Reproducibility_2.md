@@ -15,7 +15,7 @@ Use of legacy protocols:
 Recommendation:
 - Do not change too many parameters at the same time!
 - In these instances, we are less sure about what we expect to see
-- Studies where small changes have been made one at a time
+- Studies where small protocol changes are made can help support reliability findings e.g., first peripheral measures, then adding TMS
 
 Participant variability:
 - Recommend a standard screening form for TMS inclusion which includes characteristics that can add variability e.g., caffeine
