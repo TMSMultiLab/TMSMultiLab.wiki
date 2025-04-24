@@ -77,9 +77,11 @@ thoughts
 
 - MultiLab more of a group/movement. 
 
-- How do you make sure everybody's views are being represented?
+- How do you make sure everybody's views are being represented? Or make it clear who's opinions are being represented in the work. 
 
 - Who will be responsible?
+
+
 
 
 
