@@ -22,7 +22,6 @@
 ## Formal disseminations e.g. scientific journals
 * how can our papers have impact? where do we look for papers ourselves?
 * published articles linking to wiki pages - releasing work but still getting citations
-* What are the most accepting papers?
 * letters to editors - short communications - Brain Stimulation (journal)? same has been done for T4TE. Journal of Neuroscience, QJEP (EPS funded this event), slightly more informal like The Conversation, New York Times, BBC
 * editor briefing could be clear way to disseminate the findings
 
