@@ -90,5 +90,7 @@ Theoretical questions - protocol/sample sizes/control/stimulation type
 
 **TMS side effects**
 - Questionnaire about physiological/unwanted side effects of TMS - https://pubmed.ncbi.nlm.nih.gov/35798667/
+- General guidelines for the design of rTMS protocols for therapeutic use- https://pubmed.ncbi.nlm.nih.gov/25034472/ 
 
-General guidelines for the design of rTMS protocols for therapeutic use- https://pubmed.ncbi.nlm.nih.gov/25034472/ 
+**Also...**
+- Good practise (or practice? We can't decide) - Incorporate testing throughout - how do you know if timing is correct? E.g. interference from operating system processes. Should check regularly with best measures (oscilloscope?)
