@@ -42,6 +42,7 @@ Is sham stimulation an effective control for non-specific effects of TMS - see p
     - drug and alcohol intake night before
     - smoking and vaping: again none vs consistent standard amount. Report the quantity and regularity.
     - medication: what medications, did they take their regular medications or miss any in the last ___ hours/days____
+    - Injury history
 
 - Report what you control / can't control. 
     - how to keep arousal levels consistent: conversation? stay quiet, check for awakeness and wake them up, instruct to keep eyes open.
@@ -85,3 +86,8 @@ Is sham stimulation an effective control for non-specific effects of TMS - see p
 ## Stimulation strength
 - Fixed stimulator output, % of motor threshold or some other threshold
    - Needs to be set on an individual basis and due to inter-individual differences or even inter-limb/hemisphere differences a fixed stimulation intensity can be problematic. 
+- phosphine threshold for an alternative to motor threshold
+
+## Need for MRI
+- Outside of motor cortex, the need becomes more pressing for target specificity
+
