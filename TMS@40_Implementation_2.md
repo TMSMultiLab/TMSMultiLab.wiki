@@ -3,7 +3,7 @@
 * need a clear statement of exactly what we are doing e.g., we are here to build a collaborative TMS approach
 * To promote consistency in methods and reporting in the field
 * To provide guidance for new researchers in TMS
-* To set up a portal, such as Slack, where the knowledge and expertise of researchers can be shared and made available.
+* To set up a portal, such as in slack, where the knowledge and expertise of researchers can be shared and made available.
 
 ## TMS methodology in practice
 * wiki pages for pipelines and best practices
