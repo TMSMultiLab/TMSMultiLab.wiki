@@ -24,6 +24,12 @@ our notes
 
 Will we face resistance from journals - do we need to lobby? letter to editors; brand of TMS Multilab 
 
+- the term 'super methods' has come up?
+- the reviewers/editors - will need to decide what is sufficient in the paper - so, maybe not expected to review the 'super methods' in great detail
+- again, an example - lead the way - would help - put it out as an example; not description
+
+THE IMPETUS 
+
 # What can (or do) you do to improve within-lab reproducibility?
 • Code review
 • Split datasets into two (discovery & test)
