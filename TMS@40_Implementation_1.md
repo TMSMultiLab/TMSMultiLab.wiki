@@ -31,8 +31,18 @@ Benefits / things to bear in mind with open science sharing
 - Reporting minor adverse events could be a way to justify not reaching an ideal sample size
 - Consider sharing data from a different part of the analysis pipeline: even if you can't share the raw data, what aggregate data / correlations can you share
 
-second group
+## second group notes
 - leading by example. tms multi-lab. set the precedent. our trainees. our students.
 - presenting in a lab group. 
 - conferences. seminars - internal - external - presentation
 - what might be useful a package - information pack - punchy compact; clear compelling. dissemination 
+
+--- can you upload videos to github? how-to-videos
+
+## Lead academic at uni's - brain stimulation - encourage use - and make policy, School practice, if possible. This will vary from place to place, but reaching out via networks to such leads, this is a way to stimulate implementation...
+- make toolboxes available.
+- ideas about qualification across labs have come up. this could be used as a vehicle here. standard training. 
+- at some universities there exist governing committees - steering committees - getting our message out to these leads would be useful. 
+- *green badge training - e.g. watching videos; readings; quizs; training packages - can TMS-multilab --- Bangor U (Ken is lead) - has some examples - plan to bring in TMS-multilab into our Bangor brain stimulation policies and practices, explicitly. 
+
+
