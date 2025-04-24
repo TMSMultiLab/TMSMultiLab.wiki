@@ -6,7 +6,7 @@
 ## Education:
 * wiki pages for pipelines and best practices
 * published articles linking to wiki pages - releasing work but still getting citations
-* reaching younger audiences - undergrad students interested in TMS but nowhere to learn about it - youtube videos? could improve recruitment for both * younger and older adults
+* reaching younger audiences - undergrad students interested in TMS but nowhere to learn about it - youtube videos? could improve recruitment for both younger and older adults
 * send out wiki to relevant departments in UK universities as a resource for students interested in learning about TMS
 
 ## Dissemination:
