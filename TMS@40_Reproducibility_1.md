@@ -10,8 +10,8 @@ our notes
 -  how variable that is. How easy it is to vary this; how hard it is to keep constant. not everyone can afford neuronav. with neuro nav. we use it. to track it. *but, how do you report - what did you use it for? formal procedures. agreed producers.
 - Nick's tricks. template taped under. addresses potential rotational issues.
 
-# ## NEW discussion point on 'long methods', i.e., comprehensive, for the purpose of replication, open science - but that may not be appropriate for the journal (see reasons below) published 'somewhere'!
-
+# ## NEW discussion point on 'long methods'
+-i.e., comprehensive, for the purpose of replication, open science - but that may not be appropriate for the journal (see reasons below) published 'somewhere'!
 -(other term: 'super methods') 
 - main barrriers --> actually the journals. Concision. interrupt the flow. reviewers will critical with too much detail. 
 - supplemental materials - long methods - if a journal does not permit all aspects of this, for whatever reasons, then what about database inclusion - github.
