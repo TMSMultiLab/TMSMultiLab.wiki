@@ -23,6 +23,7 @@ Tools that might be useful:
 - openneuro?
 - openscience framework
 - code is shared on GitHUB - could data be shared on GitHUB?
+- https://zenodo.org/ to get DOI to code and maintains versions - and report code versions in manuscripts.
 - Where data sharing is required by journals
 
 Benefits / things to bear in mind with open science sharing
