@@ -12,6 +12,10 @@
 - A standardised measure of what we should be asking participants and reporting of this
 - Consideration of individual difference variability - does the field look at this, is this a source of irreproducibility? Are reproducibility concerns about procedural/technical variability or individual variability that can affect results?
 - motor threshold changes during the session (e.g. corticoexcitability changes due to learning effects) - how are thresholds recorded? are repeated measures of the threshold needed? is changing TMS intensity accordingly okay?
+- Should this be asked/recorded? Or does it just represent the population? How far does it matter?
+- Are there methodological constraints that stop results being applied to other populations?
+- What are the constraints around population differences?
+- Hormonal medications. Do we really know how they impact the individual and the measures we are interested in?
 
 ## helpful resources
 - a standardised guide/checklist of necessary reporting for transparency
