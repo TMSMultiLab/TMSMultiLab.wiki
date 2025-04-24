@@ -59,4 +59,5 @@ Is sham stimulation an effective control for non-specific effects of TMS - see p
 
 
 
-
+## Group C
+- Group raised concern over the changing coil statement above. Due to a report that current direction is not always correct based on advertised direction from company - https://www.brainstimjrnl.com/article/S1935-861X(23)01742-4/fulltext
