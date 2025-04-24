@@ -19,11 +19,12 @@
 - a consensus on reporting inclusion and exclusion criteria: what should we be reporting consistently? a flowchart of decisions. Issues identified with inconsistent reporting -- e.g. stimulator output, time of day, motor thresholds, adverse effects (no matter the effect, e.g. headaches etc.), caffeine consumption, medication, birth control, sleep, time of day, alcohol the day before, smoking, menstrual cycle.
 - do we need different consensus guidelines based on experiment: e.g. those running cognitive tasks versus motor skills/general studies? or method - e.g. TMS/EEG, TMS/fMRI, or stand-alone TSM
 - a standardised way of reporting angle - what does 45 degrees mean, from what orientation etc.? In addition, the 'zero point' (where is the handle at zero) reported in papers tends to differ. 
+- report all small decisions (e.g. how the electrodes were placed on the hand) 
 
 # ## NEW discussion point on 'long methods'
 -i.e., comprehensive, for the purpose of replication, open science - but that may not be appropriate for the journal (see reasons below) published 'somewhere'!
 -(other term: 'super methods') 
-- main barrriers --> actually the journals. Concision. interrupt the flow. reviewers will critical with too much detail. 
+- main barriers --> actually the journals. Concision. interrupt the flow. reviewers will critical with too much detail. 
 - supplemental materials - long methods - if a journal does not permit all aspects of this, for whatever reasons, then what about database inclusion - github or Open Science Framework (OSF)
 - depends on the journal
 - setting a standard - a template - would be good. long methods - 'if you build it, they will come'. RAT initiative. is this checklist. 
