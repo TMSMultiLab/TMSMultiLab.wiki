@@ -1,1 +1,45 @@
 .
+Looking through the literature:
+- Similar study designs to assess how protocol was run
+- However, adjustments usually need to be made as the exact same study is unlikely to have been run before!
+- Need to consider both supporting and non-supporting literature > make sure to also examine for null results that indicate ineffective protocol parameters
+
+Targeted approach:
+- How do I decide within the constraints of my study design, the relevant TMS parameters?
+- E.g., the employed task (task duration, design)
+- What are the non-negotiables? Can help narrow down choices later on
+
+Use of legacy protocols:
+- Use the same protocol again as you have lots of data on it
+- Can be hard to provide strong rationale, but enables clearer comparison with previous work
+
+Recommendation:
+- Do not change too many parameters at the same time!
+- In these instances, we are less sure about what we expect to see
+- Studies where small changes have been made one at a time
+
+Code review:
+- Encourage peer-review of code with someone with knowledge of the protocol
+- Can help target timing/synchronisation issues
+- There should be minimum standards for code-writing e.g., clear commenting, cleaning the code
+- Ensure code is updated to the latest software, but this can be a problem when scripts do not work with newer software versions (can result in legacy code being used)
+- Could this be something recommended on the software development side - it is really important that software can plug into lots of different systems and be easily updates
+- For PhD student who may need support, encourage peer-review within- and between- lab groups > could then be disseminated wider
+- Particular focus on interfacing with hardware etc. rather than code aesthetics 
+- Code can be shared between labs but can be tricky with different equipment > need to be aware of hardware differences e.g., usb-2, usb-3
+
+Agreement:
+- Although different labs may not agree on parameters, they are able to check the code is sound
+- Review via comments > can initiate discussion
+
+Reporting:
+- Consistent terminology
+- Balanced discussion of supporting and non-supporting literature
+- Data and code sharing e.g., via Open Science Framework
+- Some journals offer code review
+
+
+
+
+
+
