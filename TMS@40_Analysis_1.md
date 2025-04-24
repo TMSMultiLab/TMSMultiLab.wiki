@@ -21,6 +21,24 @@
     
 - What is the cost/benefit trade-off?
 
+- Pre- and post-tests (either behavioural or neuro), depending on design
+
+- Categorization of TMS studies (TMS only, TMS-EEG, TMS-fMRI etc.) and their specific preprocessing etc.
+    - behavioural data: excluding trials taking too long etc.
+    - MEP: normalisation; excluding trials without triggering MEP? sensitivity analysis?
+    - EEG: 'standerdised preprocessing pipeline' (Marta's keynote talk)
+
+- Reject trials that TMS missed the hotspot? (e.g.>5mm when with neuronavigation) or taking neuronavigation data as a covariate. Exclude participants if too many trial rejection.
+
+- To prevent practice/learning effect for higher cognitive tasks: a lot of practice beforehand.
+
+- Experimental logs to record anything wrong. 
+
+- Stimulation/stimulus markers are important. Record reaction time/accuracy together with other behavioural/neuro output (might be useful)
+
+- Flexibility of pipelines 
+
+
 ### Modelling what went wrong during the experiment?
 
 - If somebody isn't comfortable, they withdraw from the study, rather than reducing the stimulation.
