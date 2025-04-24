@@ -38,7 +38,8 @@ Benefits / things to bear in mind with open science sharing
 
 --- can you upload videos to github? how-to-videos
 
-## Lead academic at uni's - brain stimulation - encourage use - and make policy, School practice, if possible. This will vary from place to place, but reaching out via networks to such leads, this is a way to stimulate implementation...
+## Lead academic at uni's - brain stimulation - encourage use - and make policy, School practice, if possible. 
+This will vary from place to place, but reaching out via networks to such leads, this is a way to stimulate implementation...
 - make toolboxes available.
 - ideas about qualification across labs have come up. this could be used as a vehicle here. standard training. 
 - at some universities there exist governing committees - steering committees - getting our message out to these leads would be useful. 
