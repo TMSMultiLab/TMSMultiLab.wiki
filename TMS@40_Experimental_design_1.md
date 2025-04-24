@@ -94,3 +94,6 @@ Is sham stimulation an effective control for non-specific effects of TMS - see p
 ## Stimulation intensity control?
 - If you don't know the stimulation intensity for your question of interest, and you get an effect at a given level. As a control, do everything the same, but lower or alter the intensity to assess the stimulation intensity on the effect of interest
 - If we don't know, maybe we pilot the intensity and go after the effect and approach it parametrically 
+
+## order of stimulations
+- if doing multiple stimulation types, do you randomise them together or do all of 1 (e.g. SICI) then do all of another (e.g., CSE)
