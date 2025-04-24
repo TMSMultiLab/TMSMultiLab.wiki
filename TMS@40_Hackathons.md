@@ -36,4 +36,5 @@ Each hackathon will last ~45 minutes, during which you will receive a briefing (
 |η|Atrium|[D1](https://docs.google.com/document/d/1MbM7Kuoeb5nAunNy-KP1Zon0aVKf6NwFEOT92KqVDCk/edit?usp=share_link)|[A1](https://docs.google.com/document/d/18icBXFGQ9GDCD2nGmvMdYcfBjmuCUDNsZHLKht8ZDJ8/edit?usp=share_link)|[R1](https://docs.google.com/document/d/1_YGWz6NDulQtlscdYgiIhgM_QENrwqmmRtwjNsQ3Whw/edit?usp=share_link)|Gesa<br>Hartwigsen|
 |θ|CUBE|[Intro-1](https://docs.google.com/document/d/1FqAmFowgCHG9MSPXH2QiNSA9RQD7Z-Z50y28DBNSj5E/edit?usp=share_link)|[R1](https://docs.google.com/document/d/1_YGWz6NDulQtlscdYgiIhgM_QENrwqmmRtwjNsQ3Whw/edit?usp=share_link)|[A1](https://docs.google.com/document/d/18icBXFGQ9GDCD2nGmvMdYcfBjmuCUDNsZHLKht8ZDJ8/edit?usp=share_link)|Ken<br>Valyear|
 
+[General info](https://docs.google.com/document/d/1LgE57ssWI98rHmTaIlPS5F_RGUdl4Gy0HPazOFjN0tk/edit?usp=share_link)
 **Wandering / backup facilitators:** Kat Dyke and Nick Holmes
