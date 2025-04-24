@@ -14,7 +14,8 @@
 * reach out to EPS for advertising opportunities e.g., in links to previous meetings
 * mixed use of bluesky - not as many people on it as twitter
 * reddit? small community but likely to be picked up quickly
-* forums can be difficult - posting without any responses - people are busy
+* forums can be difficult - posting without any responses - people are busy 
+* when we update sections, we could instead have contact details and/or a supporting paper
 * ECR network to discuss issues/successes - journal club/brainstorming
 * email list for TMS researchers - lab PIs and postdocs?
 * could add stickers to TMS devices with URL
