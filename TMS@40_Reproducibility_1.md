@@ -8,7 +8,7 @@
 - Nick's tricks. template taped under. addresses potential rotational issues.
 
 ## individual variability
-- think about things we need to control and report; sleep, time of day, alcohol the day before, smoking, menstrual cycle. 
+- think about things we need to control and report 
 - A standardised measure of what we should be asking participants and reporting of this
 - Consideration of individual difference variability - does the field look at this, is this a source of irreproducibility? Are reproducibility concerns about procedural/technical variability or individual variability that can affect results?
 
@@ -16,8 +16,8 @@
 - a standardised guide/checklist of necessary reporting for transparency
 - that also takes into account differences in equipment, resources, and gives an idea of how to prioritise things (e.g., if you have neuronavigation, do this...)
 - sharing SOPs and lab books
-- a consensus on reporting inclusion and exclusion criteria: what should we be reporting consistently? a flowchart of decisions
-- do we need different consensus guidelines based on experiment: e.g. those running cognitive tasks versus motor skills/general studies?
+- a consensus on reporting inclusion and exclusion criteria: what should we be reporting consistently? a flowchart of decisions. Issues identified with inconsistent reporting -- e.g. stimulator output, time of day, motor thresholds, adverse effects (no matter the effect, e.g. headaches etc.), caffeine consumption, medication, birth control, sleep, time of day, alcohol the day before, smoking, menstrual cycle.
+- do we need different consensus guidelines based on experiment: e.g. those running cognitive tasks versus motor skills/general studies? or method - e.g. TMS/EEG, TMS/fMRI, or stand-alone TSM
 
 # ## NEW discussion point on 'long methods'
 -i.e., comprehensive, for the purpose of replication, open science - but that may not be appropriate for the journal (see reasons below) published 'somewhere'!
