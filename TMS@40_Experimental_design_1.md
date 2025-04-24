@@ -42,7 +42,19 @@ Is sham stimulation an effective control for non-specific effects of TMS - see p
 - Report what you control / can't control. 
 
 - Take a baseline every time. 
-    
+
+
+### EMG versus no EMG
+
+- Use of a the visual twitch - how do you define what a 'visual twitch' is? Should there be a threshold?
+   - How does visual twitch relate to EMG? Is there a equation that can be used and applied?
+   - Might be useful as a measures of individual variability.
+
+- Use of a fixed threshold - picked a fixed intensity using 'pilot' study to determine a suitable level. 
+
+- Which of the the two above is best to use? Is there better/worse option?
+
+- Important to trade-off between the cost/benefits of different approaches. 
 
 
 
