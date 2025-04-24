@@ -18,7 +18,9 @@ our notes
 
 **## = consensus = a 'long methods' for the purpose of reproducability - provide on repostitory, for eg.**
 - this should include scripts; codes; lab practicals - notes
-- 
+- a link in your paper to a 'long methods' - full detail. full clarity. including photos, videos. Media encouraged. makes a big difference.
+- QUESTION: will reviewers be asked to review this? Should they? 
+- publishing your methods elsewhere; link to your 'long methods' in the published paper
 
 # What can (or do) you do to improve within-lab reproducibility?
 • Code review
