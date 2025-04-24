@@ -1,9 +1,4 @@
 # What can (or do) you do to improve within-person reproducibility?
-• Are the same people tested multiple times?
-• If we want to find changes from baseline, how many baseline measures do we need?
-• Are datasets split into two (discovery & test), e.g., during code development?
-• What level(s) of within-person test-retest reliability are required?
-• What do we do if test-retest reliability is too low for our measures?
 
 - note - example - changing RMT throughout the session, within a person. do you adjust the stimulation output accordingly? it matters for your question, so it seems justified
 --> seems that this needs to be tested for reproducibility, as well <--- is this a consistent thing? within and across participants?
@@ -37,20 +32,3 @@ Will we face resistance from journals - do we need to lobby? letter to editors; 
 **### THE IMPETUS** - the challenge - pressure to be concise - the narrative - to not interrupt the flow - **practical barriers that prevent detailed reporting of the methods**; these barriers stem comes from journals, editors, and even PIs --> the need to make the paper flow concisely. 
 contrasts against the need for comprehensive methods **for the purpose of reproducibility**
 
-# What can (or do) you do to improve within-lab reproducibility?
-• Code review
-• Split datasets into two (discovery & test)
-• Multiple analysers?
-• Multiverse analysis?
-• Replicate all experiments at least once?
-
-# What is the role of pre-registration?
-• Does TMS do this (enough)?
-• Should we be sharing experimental plans before running the study?
-• Is TMSMultiLab a good place for sharing pre-experiment plans? If not, then where?
-
-# What are the challenges of reproducibility?
-• Resources such as time, money or participants?
-• Journals, editors or conferences gate-keeping on ‘reproducibility’ work?
-• Degree regulations or employer’s or grant’s restrictions?
-• Perception of reproducibility work by others? Who & why?
