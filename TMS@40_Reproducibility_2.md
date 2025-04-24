@@ -25,7 +25,7 @@ Code review:
 - Encourage peer-review of code with someone with knowledge of the protocol
 - Can help target timing/synchronisation issues
 - There should be minimum standards for code-writing e.g., clear commenting, cleaning the code
-- Ensure code is updated to the latest software, but this can be a problem when scripts do not work with newer software versions (can result in legacy code being used)
+- Ensure code is updated to the latest software, but this can be a problem when scripts do not work with newer software versions (can result in legacy code being used) - however, it might be unrealistic to ask other people to update your code to the latest software! 
 - Could this be something recommended on the software development side - it is really important that software can plug into lots of different systems and be easily updates
 - For PhD student who may need support, encourage peer-review within- and between- lab groups > could then be disseminated wider
 - Particular focus on interfacing with hardware etc. rather than code aesthetics 
@@ -46,8 +46,8 @@ Standardising practice:
 * JOVE - videos of TMS techniques to improve consistency across experimenters - videos targeting different brain regions, coil orientation, how people use neuronav
 * pictures of set-ups are so useful for technicians - asking lab techs to build things (e.g. coil holders) can be difficult without reporting of specs - more detail published in journals like 'Cell Methods', or OSF? cost effective solution if people have the exact info/specs from previous studies required to replicate kit using e.g. 3D printers
 * standardising quality/quantity of reporting of noise masking - supplementary/appendices submitted alongside manuscripts
-
-
+* should be as easy as possible to adopt these standardised practices - no convoluted processes/structures that take too long to learn or set up. could be top-down - PI laying out a group approach which is followed by all lab members
+* TMS in 2065 - avoid referring to different TMS techniques as "inhibitory" or "excitatory" - varies from participant to participant, same protocols (e.g. TBS) evokes different effects in different tasks - too reductive. 
 
 
 
