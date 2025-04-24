@@ -47,5 +47,5 @@ Benefits / things to bear in mind with open science sharing
 
 - comment - what about sharing with ethics boards, committees? (our discussion has touched on the high variability of how brain stim resources are governed/shared/ across institutions - everything from 'must go through PI(s)' - to shared with shared policies - e.g. ethics, project approval, and training qualifications 
 
-- is the idea of providing a training procedures - and even recognised qualifications - beyond the scope of TMS-multilab?
+- is the idea of providing a comprehensive set of training procedures - and even recognised qualifications - beyond the scope of TMS-multilab?
 
