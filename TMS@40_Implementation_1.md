@@ -69,3 +69,18 @@ thoughts
 - what other mechanisms of funding are out there. 
 
 - TMS-multilab news letters - 
+
+### How to acknowledge TMS MultiLab work?
+
+- The first paper - here is everyone who is involved as authors, refer back to this in the future?
+   - but how do you capture new people moving forward?
+
+- MultiLab more of a group/movement. 
+
+- How do you make sure everybody's views are being represented?
+
+- Who will be responsible?
+
+
+
+
