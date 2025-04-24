@@ -16,6 +16,10 @@ our notes
 - depends on the journal
 - setting a standard - a template - would be good. long methods - 'if you build it, they will come'. RAT intiative. is this checklist. 
 
+**## = consensus = a 'long methods' for the purpose of reproducability - provide on repostitory, for eg.**
+- this should include scripts; codes; lab practicals - notes
+- 
+
 # What can (or do) you do to improve within-lab reproducibility?
 • Code review
 • Split datasets into two (discovery & test)
