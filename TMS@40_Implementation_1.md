@@ -1,6 +1,7 @@
 What should TMSMultilab do? Sharing data / metadata / code
 
-Where can you share code / methodological information easily?
+*Where can you share code / methodological information easily?*
+
 Materials which would be useful:
 - Having consensus documents in easy-to-read formats: methodology checklists (e.g. Chipchase 2012), a short list of concrete recommendations (e.g. stop signal protocol consensus guide)
 - Inclusion and exclusion criteria: this is often standardised per lab, so could be easy to gather
@@ -10,7 +11,8 @@ Materials which would be useful:
 Reporting techniques / tools which would be useful:
 - reporting of methods / constraints is probably best done reliably in each article: no need to reinvent the wheel and the tools included above are very good
 
-Sharing data from TMS studies:
+*Sharing data from TMS studies:*
+
 Challenges with sharing TMS / concurrent neural data:
 - sharing MRI data, getting rid of participant faces: sometimes it's difficult to work out how to deface in a way which is reliable? Could you identify age / gender / ethnicity through someone's brain? Are there 'fingerprints' on the data?
 - Data constraints of large data formats (EEG / MRI)
