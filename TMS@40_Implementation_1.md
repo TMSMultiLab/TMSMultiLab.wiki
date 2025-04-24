@@ -1,3 +1,5 @@
+example of consensus reporting papers working well in other related fields
+
 International consortium working together towards the safe and effective application of transcranial focused ultrasound for neuromodulation. ITRUSST aims to establish consensus on expert guides, guidelines, and standardization for this neuromodulatory technique.
 
 https://itrusst.com/index.html
@@ -5,6 +7,10 @@ https://pubmed.ncbi.nlm.nih.gov/38670224/
 
 example consensus paper for MRS
 https://pubmed.ncbi.nlm.nih.gov/33559967/
+
+question is why hasn't there been uptake of this in TMS?
+balance of carrot and stick needed - researchers need to see benefits, reviewers/journals needs to hold researchers to account.
+
 
 
 What should TMSMultilab do? Sharing data / metadata / code
