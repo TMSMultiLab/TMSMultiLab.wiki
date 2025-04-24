@@ -14,6 +14,8 @@ Sharing data from TMS studies:
 Challenges with sharing TMS / concurrent neural data:
 - sharing MRI data, getting rid of participant faces: sometimes it's difficult to work out how to deface in a way which is reliable? Could you identify age / gender / ethnicity through someone's brain? Are there 'fingerprints' on the data?
 - Data constraints of large data formats (EEG / MRI)
+- Getting in the 'Habit'
+- The time that it would take to share data - especially complicated forms of data e.g. MRI
 
 Tools that might be useful:
 - openneuro?
@@ -26,9 +28,5 @@ Benefits / things to bear in mind with open science sharing
 - Reporting minor adverse events could be a way to justify not reaching an ideal sample size
 - Consider sharing data from a different part of the analysis pipeline: even if you can't share the raw data, what aggregate data / correlations can you share
 
-Where are the challenges to this?
 
-
-- Getting in the 'Habit'
-- The time that it would take to share data
 .
