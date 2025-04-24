@@ -28,7 +28,8 @@ Will we face resistance from journals - do we need to lobby? letter to editors; 
 - the reviewers/editors - will need to decide what is sufficient in the paper - so, maybe not expected to review the 'super methods' in great detail
 - again, an example - lead the way - would help - put it out as an example; not description
 
-THE IMPETUS 
+THE IMPETUS - the challenge - pressure to be concise - the narrative - interupt the flow - practical barriers that prevent detailed reporting of the methods; this comes from PIs, from journals, from editors
+contrasts against the need for comprehensive methods **for the purpose of reproducability**
 
 # What can (or do) you do to improve within-lab reproducibility?
 • Code review
