@@ -6,7 +6,10 @@ IDs
 - e-field - good to report e.g. SimNIBS), but what is the value of a template model? Lot of variance in important parameters like scalp-to-cortex distance (OMG self-cite: https://onlinelibrary.wiley.com/doi/full/10.1111/ejn.14957). Post-hoc value may be in explaining null results? Much more powerful if we have individual MRIs.
 - TMS - intensity/MTs could be part of post hoc. Depends on design, e.g. if trying to change MT, baseline may be important.
 - Time of day - Depends on expt design, purposes of expt etc.
+- Substances - Should be dealt with by instruction (don't turn up drunk), unless study makes substance level relevant.
 
+
+Extra (not on list)
 - Personality IDs? E.g anxiety may affect preparedness to be a "good participant" or baseline scores concerning psychological questionnaires  (https://www.brainstimjrnl.com/article/S1935-861X(24)00041-X/fulltext)
 - Within-esession dynamics (e.g inc/dec of cx excitability over the time of the session)
 
