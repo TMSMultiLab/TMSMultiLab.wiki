@@ -1,1 +1,70 @@
-.
+.# Hackathon 1 - Design 2 - Group E
+
+Theoretical questions - protocol/sample sizes/control/stimulation type
+
+**Break thing - attention wavering? Keeping people’s attention - can destroy excitability et**c
+
+- Developing threshold tracking software - tracks and amends stimulation intensity
+    - whole other variable you introduce
+- scale/monitor - EEG? baseline measurements - sleepy people, after every 5min measurement they stand up, have conversation, look at alpha - if yes, they need to go for walk up and down
+- confounds everything
+- ppts say they feel relaxed - too relaxed?
+- please don’t fall asleep
+- huge inhibition of corticospinal excitability when people are asleep - is it the same as sleepy?
+- orthogonal task keeping them awake#?
+- not interfering with recording? turning curve - so boring, even person giving TMS falling asleep, count something (orthogonal task - but does this affect?) problem in psychology more generally - boring tasks etc
+- study where  all measures with nothing (relaxed) and twice watching video and condition with just audio ← did not see significant effects of watching/listening
+- we need to think about recommendation/study of how to do in terms of TMS (e.g. fmri - kinda agreed 10min is a lot for a block)
+- some populations need more breaks etc - so between cross-population need more
+- moving around issues too - e.g. emg changes/neuronavigation thing on head can move which obviously very bad
+- final thoughts:
+    - we all agree we need breaks - but how often? should we try and standardise this?
+
+**ITIs**
+
+- Martin - ITI of 2s with 200? ← someone who wants to do this very quickly
+- a lot of literature suggesting if you go below 3, you see effects
+- what;s the difference between research and clinic - should it be variable?
+- Luigi did study on hard phases - corticospinal excitability, did not find anything in 30 subjects - they did a long ITI
+    - what is the motor cortex recovery time? not on the screen but actually
+    - short review - bring together - as you reduce ITI does it reduce interval
+    - TMS - EEG → how prolonged is the TEP/oscillations
+        - the signal goes down to baseline on EEG, but does the cortex?
+- expectancy jitter - NEEDS TO BE THERE! as in like even for resting motor threshold, introduce very slight jitter so not always the same time
+- jitter +/- 5s ← 3 to 4s might be too little!
+    - reviewers might be not happy with around 3s
+    - 3s might affect LICI or SICI or something? could be interesting
+    - what is magnitude of that effect? is this important for e.g. clinical?
+    - maybe some modelling of this? if large dataset
+- Peer-review network between us - people here who would be interested in looking at papers pre publishing
+- Final thoughts:
+    - Not below 4s unless you can show paper that shows that for this specific thing (e.g. SICI) below 4 is ok
+
+**Randomisation:**
+
+- How much randomisation? How to counterbalance?
+- Task design in psychology - essential
+    - Really depends on what the protocol is - group in Australia who does threshold tracking in Australia, problem was that each measure would bias the subsequent measure
+- has someone systematically looked at this? maybe something we can test?
+- good to have psychology person on team to consider this - do we do blocking/do we randomise
+- is difficult to be prescriptive - is so dependent on task design
+- different completely random intervals? can be technically challenging!
+- universal across TMS studies: fatigue, if you’re constantly doing protocol C at the end, you do need to counterbalance this! also task learning etc
+- study with audiovisual to rest - just relaxing at start/end → just compare relaxed and relaxed (classic test-retest)
+- Final:
+    - If possible to randomise or counterbalance you should → protect from possible confounds
+
+**Control/sham:**
+
+- https://direct.mit.edu/jocn/article/33/2/195/95534/Inferring-Causality-from-Noninvasive-Brain - has some advice on hierarchy of control
+- Is there even value of sham - fatigue effect
+- within network - peer-review network (can someone review this before?) community helping - would someone be willing to look through our protocol
+- Am aware this is doing something - active control condition?
+    - Different time/different location
+    - flipping also not great
+    - spacer? in between? but ppt know?
+    - instructions - how you present it, e.g. location change also may be variable
+- Maybe easier to say don’t do this, don’t do this, don’t do this etc
+- Maybe also categorise as weak - e.g. motor cortex on other side - maybe create like traffic light system - top 10 control conditions people vote and show what they think - maybe there is consensus
+    - strong cognitive dissonance when someone has been doing smth
+- Sham maybe more an engineering question too!
