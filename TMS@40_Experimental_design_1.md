@@ -109,3 +109,6 @@ Is sham stimulation an effective control for non-specific effects of TMS - see p
 ## to MRI or not to MRI?
 - everything comes down to money/access
 - should you pay for MRI scans or more participants? Perhaps depends how precise you want to be (assuming that you can be spatially precise). Also depends how you are using the structural - warping an MNI co-ordinate back into subject space may be less precise that you want it to be anyway? Using anatomical landmarks avoids this.
+
+## resting-state
+- could we use videos during rest to keep people awake/attending as people are doing in resting-state MRI? (removing obvious confounding images/actions)
