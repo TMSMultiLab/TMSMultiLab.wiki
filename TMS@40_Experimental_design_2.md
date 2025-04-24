@@ -69,6 +69,7 @@ Theoretical questions - protocol/sample sizes/control/stimulation type
     - strong cognitive dissonance when someone has been doing smth
 - Sham maybe more an engineering question too!
 - Build bigger databases for determining control sites like this - https://tms-smart.info/-(PhD students can have a big role in collecting these types of conditions)
+- Double-blind? Maybe not so valuable in TMS. If expt is complex, experimenter will want to know if equipment is working correctly. Experimenter can also judge if adverse effects are 'real'. Complexity of data (MEPs) mean we can't tell if we are having a desired effect, so can't easily influence results. (self-cite: argued against double-blinding: https://onlinelibrary.wiley.com/doi/full/10.1111/ejn.12307)
 
 
 **Masking:**
