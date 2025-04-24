@@ -41,6 +41,7 @@
 
 - Building this into the design of the study so you can monitor and make a note of this information.
      Using assistants to help with practical elements of the session (e.g. monitoring the participant, taking notes).
+     Second set of eyes is important. 
 
 
 
