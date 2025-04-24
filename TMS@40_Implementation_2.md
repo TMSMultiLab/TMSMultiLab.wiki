@@ -33,10 +33,10 @@
 * mini hackathon with lab members - open source datasets and work through a pipeline together - big data TMS > could then give a brief update at larger meetings
 * take multilab posters to conferences as individual researchers 
 * symposiums at existing neuro conferences
-* multilab committee - volunteer and be assigned a role, and this changes every x number of months/years - good for CV, good for dissemination, good for networking
 
 ## Future events
 * regular update workshops, around every 2 years > could rotate around
 * could have special interest groups on certain aspects e.g., coding
 * mailing list for interested parties > to know about relevant workshops, conferences etc.
+* multilab committee - volunteer and be assigned a role, and this changes every x number of months/years - good for CV, good for dissemination, good for networking
 
