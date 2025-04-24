@@ -101,3 +101,4 @@ Is sham stimulation an effective control for non-specific effects of TMS - see p
 ## types of research question
 - usual use of TMS is to test hypotheses about a role of a brain region in process X or on behavioural outcome Y. Do we need more theoretical approaches? More explanation of why we expect that or why we think our TMS 'worked' or not.
 - why do we use TMS? 'Causal' brain behaviour relationships - links to Gesa's paper and advice on establishing this.
+- TMS has advantages over other techniques - cost/ease/access.
