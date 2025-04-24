@@ -105,3 +105,7 @@ Is sham stimulation an effective control for non-specific effects of TMS - see p
 
 ## sham coils actually sham?
 - see poster 19 on 'sham' coils - more peripheral effects and more entrainment - why?
+
+## to MRI or not to MRI?
+- everything comes down to money/access
+- should you pay for MRI scans or more participants? Perhaps depends how precise you want to be (assuming that you can be spatially precise). Also depends how you are using the structural - warping an MNI co-ordinate back into subject space may be less precise that you want it to be anyway? Using anatomical landmarks avoids this.
