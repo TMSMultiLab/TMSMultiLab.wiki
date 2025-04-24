@@ -59,3 +59,9 @@ If a famous protocol doesn't work for you, what should you do?
 
 Potential idea:
 - Registered Reports but small/quick -> have a community of people (e.g. a forum/MultiLab where you say, I'm starting this study - could someone help me?)
+
+Reviewing/editing/presenting at conference:
+- Which journals to publish in if null results? How can we fight file drawer?
+- Some of the journals now also publish reviews?
+- Also eLife - new model of publishing almost everything
+- Publication system is broken - we have to play this game! Only so much we can do
