@@ -83,4 +83,4 @@ Theoretical questions - protocol/sample sizes/control/stimulation type
 
 - Offline vs online TMS
 - Depends on the research question - Motor (Eg: Resting vs activation of hand muscles) vs Cognitive 
--
+- 
