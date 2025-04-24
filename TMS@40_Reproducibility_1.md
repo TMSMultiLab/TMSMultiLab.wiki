@@ -8,7 +8,7 @@
 our notes
 ## coil placement; 
 -  how variable that is. How easy it is to vary this; how hard it is to keep constant. not everyone can afford neuronav. with neuro nav. we use it. to track it. *but, how do you report - what did you use it for? formal procedures. agreed producers.
-- 
+- Nick's tricks. template taped under. addresses potential rotational issues.
 
 # What can (or do) you do to improve within-lab reproducibility?
 • Code review
