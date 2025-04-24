@@ -23,6 +23,7 @@
 * email list for TMS researchers - lab PIs and postdocs?
 * could add stickers to TMS devices with URL
 * Make links with manufacturers/suppliers (e.g. BrainBox, who organise workshops for new researchers)
+* Suppliers may be helpful in reaching global communities, who may not be plugged into "international" conferences/networks.
 
 ## Formal disseminations e.g. scientific journals
 * published articles linking to wiki pages - releasing work but still getting citations
