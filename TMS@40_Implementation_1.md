@@ -31,5 +31,8 @@ Benefits / things to bear in mind with open science sharing
 - Reporting minor adverse events could be a way to justify not reaching an ideal sample size
 - Consider sharing data from a different part of the analysis pipeline: even if you can't share the raw data, what aggregate data / correlations can you share
 
-
-.
+second group
+- leading by example. tms multi-lab. set the precedent. our trainees. our students.
+- presenting in a lab group. 
+- conferences. seminars - internal - external - presentation
+- what might be useful a package - information pack - punchy compact; clear compelling. dissemination 
