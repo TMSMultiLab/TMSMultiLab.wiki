@@ -5,7 +5,7 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 ## Next Meeting
 |Date|Time|Topic(s)|Host|Links|
 |-|-|-|-|-|
-|23-25 April 2025|-|**TMS@40 Workshop**|[University of Birmingham](https://www.birmingham.ac.uk/)|[TMS@40](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)<br><br>[Intro](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Meetings/2025_04_23_TMS@40_Intro.pptx)<br><br>[Outro](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Meetings/2025_04_25_TMS@40_Outro.pptx)|
+|23-25 April 2025|-|**TMS@40 Workshop**|[University of Birmingham](https://www.birmingham.ac.uk/)|[TMS@40](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)<br><br>[Intro](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Meetings/2025_04_23_TMS@40_Intro.pptx)<br><br>[Outro](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Meetings/2025_04_25_TMS_at_40_Outro.pptx)|
 
 ## Future Meetings
 |Date|Time|Topic(s)|Host|Links|
