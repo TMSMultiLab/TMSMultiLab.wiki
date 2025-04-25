@@ -44,11 +44,9 @@ Back to [the Workshop](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)
 |09:45|![](https://avatars.githubusercontent.com/u/191361297?size=96)<br>**Roisin McMackin**|**Response**|LT2|
 |10:30|![](https://avatars.githubusercontent.com/u/110034439?size=96)<br>**Mimma Veniero**|**Introduction: Writing the paper**|LT2|
 |10:45|All|COFFEE ARRIVES|Atrium|
-|10:45||[Hackathon 5](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Hackathons)|Various|
+|11:15||[Hackathon 5](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Hackathons)|Various|
 |12:00|Poster presenters 2|[Poster session 2](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Posters) (Numbers #19 to #36)|Atrium|
-|12:30||Lunch|Atrium|
-|13:00||[Hackathon 6](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Hackathons)|Various|
-|13:45||Break|Atrium|
-|14:00||[Hackathon 7](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Hackathons)|Various|
+|12:00||Lunch|Atrium|
+|13:30||[Hackathon 6](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Hackathons)|Various|
 |14:45|![](https://avatars.githubusercontent.com/u/11017354?size=96)<br>**Nick Holmes**|**Summaries, discussion, what's next..?**|LT2|
 |15:00||**END!**|LT2|
