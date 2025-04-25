@@ -51,4 +51,4 @@ Back to [the Workshop](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)
 |13:45||Break|Atrium|
 |14:00||[Hackathon 7](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Hackathons)|Various|
 |14:45|![](https://avatars.githubusercontent.com/u/11017354?size=96)<br>**Nick Holmes**|**Summaries, discussion, what's next..?**|LT2|
-|15:30||**END!**|LT2|
+|15:00||**END!**|LT2|
