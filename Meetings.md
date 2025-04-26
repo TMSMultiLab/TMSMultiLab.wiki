@@ -29,9 +29,12 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 ## Possible topics
 Topics can be anything. For example we could focus on one method, one page on the wiki, or one piece of code. Suggestions for topics so far include:
 
+### Open science
+* TMS pre-registration template (see TDCS template from Sam Westwood)
+
 ### Ethics & Safety
-* Screening forms - can we reach consensus?
-* Adverse events - how can we report all syncopes, faints, and other adverse events?
+* Screening forms - can we reach consensus, harmonise across labs?
+* Adverse events: pocedures for dealing with & reporting adverse effects, side-effects (eg, faint, headache; flowcharts, procedures, ethics approval); how do we report them all?
 
 ### Basic TMS methods
 * Finding the 'hotspot'
@@ -47,8 +50,6 @@ Topics can be anything. For example we could focus on one method, one page on th
 * What demographic variables should we measure?
 * What biometric variables should we measure? (head size/shape, height, weight, arm length...)
 * Can we build normative databases of these biometric variables
-* Participant screening questionnaires - harmonise across labs?
-* Procedures for dealing with & reporting adverse effects, side-effects (eg, faint, headache; flowcharts, procedures, ethics approval)
 
 ### Motor TMS methods
 * Which method of setting TMS intensity? relative to thresholds? relative to the maximum response size?
