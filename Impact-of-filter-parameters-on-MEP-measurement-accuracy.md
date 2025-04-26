@@ -1,6 +1,6 @@
 Return to [Projects Page](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMSMultiLab-Projects)
 ## Project Lead
-|Lead|Institution|
+|Name|Institution|
 |-|-|
 |[Justin Andrushko](https://orcid.org/0000-0003-2258-1689)|[Northumbria University](https://www.northumbria.ac.uk/)|
 
