@@ -6,7 +6,7 @@ TMSMultiLab is working together on the following projects
 
 ## Future Projects
 |Lead|Title|Topic(s)|Publication|Links|
-|Justin Andrushko|Impact of filter parameters on MEP measurement accuracy|Simulation and real MEP assessment|-|-|
+|Justin Andrushko|Impact of filter parameters on MEP measurement accuracy|Simulation and real MEP assessment|||
 
 ## Past Projects
 |Lead|Title|Topic(s)|Publication|Links|
