@@ -1,4 +1,6 @@
-TMSMultiLab is working together on the following projects
+TMSMultiLab is working together on the following projects.
+
+For ongoing or future projects, to get involved, get in touch with the project lead.
 
 ## Ongoing Projects
 |Lead|Title|Topic(s)|Publication and/or Links|
