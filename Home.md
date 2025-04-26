@@ -51,4 +51,4 @@ We are on [BlueSky](https://bsky.app/profile/tmsmultilab.bsky.social).
 ## [Conferences](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Conferences)
 ## [Teaching](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Teaching)
 ## [Meetings](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings)
-## [TMSMultiLab Projects]()
+## [TMSMultiLab Projects](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMSMultiLab-Projects)
