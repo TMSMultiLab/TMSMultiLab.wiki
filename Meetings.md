@@ -32,6 +32,9 @@ Topics can be anything. For example we could focus on one method, one page on th
 ### Open science
 * TMS pre-registration template (see TDCS template from Sam Westwood)
 
+### TMS software
+* The BEST toolbox
+
 ### Ethics & Safety
 * Screening forms - can we reach consensus, harmonise across labs?
 * Adverse events: pocedures for dealing with & reporting adverse effects, side-effects (eg, faint, headache; flowcharts, procedures, ethics approval); how do we report them all?
