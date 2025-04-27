@@ -7,8 +7,8 @@ This project aims to determine data filtering recommendations for accurate MEP q
 * These data will be used to model and simulate a range of realistic MEPs
 * Also assess filter performance on real MEP data based on calculating the signal to noise ration (SNR) across different filter parameters
 
-### Simulation plans
-* A MEP simulation script has already been developed and presented at TMS@40 
+### Step 2: Simulation plans
+* An MEP simulation script has already been developed and presented at TMS@40 
 * Based on feedback, the plan is now to change the simulation script in various ways to improve simulation accuracy:
 > * Change modelled noise to absolute values instead of relative to MEP amplitude.
 > * Ensure simulated MEPs are within realistic frequency range
