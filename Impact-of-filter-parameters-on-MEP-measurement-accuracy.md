@@ -5,7 +5,7 @@ Return to [Projects Page](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMSMul
 |[Justin Andrushko](https://orcid.org/0000-0003-2258-1689)|[Northumbria University](https://www.northumbria.ac.uk/)|
 
 ## Collaborators
-If you are interested in collaborating on this project you will be asked to provide anonymized MEP data. These files will need to be in a text file format. If continuous acquisitions, the following information will be necessary:
+If you are interested in collaborating on this project you will be asked to provide anonymized MEP data. These files will need to be in a text file format. The following information will be necessary:
 * Sampling rate
 * Event markers (i.e., stimulation triggers) need to be clearly defined in the data
 * Data acquisition hardware, software, and any analog or digital filter settings will need to be provided. ** Ideally data provided will not have digital filters applied since this is part of the evaluation process.
