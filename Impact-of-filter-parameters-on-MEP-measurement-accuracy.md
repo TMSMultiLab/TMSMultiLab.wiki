@@ -2,12 +2,12 @@ Return to [Projects Page](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMSMul
 ## Project overview
 This project aims to determine data filtering recommendations for accurate MEP quantification. This will be achieved through the creation of realistic simulated MEPs. A data simulation approach is ideal for this task because the 'ground truth' is known, and noise can be added after ground truth quantification, to then test the performance of different filter parameters on measurement accuracy. 
 
-### Step 1: Real data
+### Real data
 * Collect real MEP data across multiple TMSMultiLab sites to determine the shape and frequency profile of real MEPs
 * These data will be used to model and simulate a range of realistic MEPs
 * Also assess filter performance on real MEP data based on calculating the signal to noise ration (SNR) across different filter parameters
 
-### Step 2: Simulation plans
+### Simulation of MEPs
 * An MEP simulation script has already been developed and presented at TMS@40 
 * Based on feedback, the plan is now to change the simulation script in various ways to improve simulation accuracy:
 > * Change modelled noise to absolute values instead of relative to MEP amplitude.
