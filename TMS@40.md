@@ -1,5 +1,5 @@
 # The experimental psychology of TMS: The next 40 years
-This free three-day workshop, funded by the [Experimental Psychology Society](https://eps.ac.uk), will take place on 23rd - 25th April 2025 at the [University of Birmingham](https://www.birmingham.ac.uk). It is organised by members of TMSMultiLab. All details will appear here. 
+This free three-day workshop, funded by the [Experimental Psychology Society](https://eps.ac.uk), took place on 23rd - 25th April 2025 at the [University of Birmingham](https://www.birmingham.ac.uk). It is organised by members of TMSMultiLab.
 
 [Programme](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Programme) - [Venues](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40#Venues) - [Themes](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40#Themes) - [Hackathons](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Hackathons) - [Posters](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Posters) - [Attendees (& presentation titles)](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Attendees)
 
@@ -10,21 +10,21 @@ This free three-day workshop, funded by the [Experimental Psychology Society](ht
 4. Train - & learn from - ECRs on fundamental human TMS research methods
 
 ## Target audience
-This workshop is targeted at the research leaders who will develop TMS research in experimental psychology over the next 40 years: current PhD students, research assistants, postdocs & new PIs, loosely: Early Career Researchers (ECRs). The organisers reached out to prospective attendees to encourage participation from ECRs at the grass roots of TMS research. Read about the [application and selection](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Applications) process.
+This workshop was targeted at the research leaders who will develop TMS research in experimental psychology over the next 40 years: current PhD students, research assistants, postdocs & new PIs, loosely: Early Career Researchers (ECRs). The organisers reached out to prospective attendees to encourage participation from ECRs at the grass roots of TMS research. Read about the [application and selection](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Applications) process.
 
 ## Format
-The meeting follows a non-traditional format, loosely described as a [hackathon](https://en.wikipedia.org/wiki/Hackathon):
-* Before the meeting begins, a **3-hour TMS training session** will be provided. Due to (frankly overwhelming!) demand there will be three separate practical sessions, with a maximum of 12 spaces in each (36 in total). The three sessions will cover: a) The BEST toolbox (Hassan), b) Sensory-Motor TMS (Holmes), and c) TMS fundamentals (Magventure).
-* There will be **four invited talks** on the history & experimental psychology of TMS, open science & reproducibility
-* The majority of time will be devoted to [Hackathon](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Hackathons) workshop sessions. Day 2: idea & resource generation; Day 3: paper writing
-* Workshops will be facilitated by the organisers &amp; invited speakers
-* Attendees are encouraged to **present a poster** of their scientific work
-* There will be **social events** (dinner + drinks) on the evenings of Days 1 & 2
+The meeting followed a non-traditional format, loosely described as a [hackathon](https://en.wikipedia.org/wiki/Hackathon):
+* Before the meeting begins, a **3-hour TMS training session** was provided. Due to (frankly overwhelming!) demand there were three separate practical sessions, with a maximum of 12 spaces in each (36 in total). The three sessions covered: a) The BEST toolbox (Hassan), b) Sensory-Motor TMS (Holmes), and c) TMS fundamentals (Magventure).
+* There were **four invited talks** on the history & experimental psychology of TMS, open science & reproducibility
+* The majority of time was devoted to [Hackathon](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Hackathons) workshop sessions. Day 2: idea & resource generation; Day 3: paper writing
+* Workshops were facilitated by the organisers &amp; invited speakers
+* Attendees were encouraged to **present a poster** of their scientific work
+* There were **social events** (dinner + drinks) on the evenings of Days 1 & 2
 
-To make this workshop a success, you are invited to contribute actively to the hackathons & the aims of the workshop as a whole. You can contribute by writing, editing, speaking, chairing discussions or feeding back at plenary sessions. Ideally, you will contribute in all these different ways at different times.
+To make this workshop a success, you were invited to contribute actively to the hackathons & the aims of the workshop as a whole. You can contribute by writing, editing, speaking, chairing discussions or feeding back at plenary sessions. Ideally, you will contribute in all these different ways at different times.
 
 ## Themes
-Three themes will be worked on, chosen to represent the principal ways in which Experimental Psychology may contribute to TMS research:
+Three themes were worked on, chosen to represent the principal ways in which Experimental Psychology may contribute to TMS research:
 
 **[Experimental design](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Experimental_design)**: What constraints apply to TMS experimental design, what are the trade-offs, pros, & cons of each? What is essential & what is desirable?
 
@@ -32,9 +32,9 @@ Three themes will be worked on, chosen to represent the principal ways in which 
 
 **[Reproducibility](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Reproducibility)**: How can we enhance the reproducibility of TMS work within labs & between labs? What are the challenges? What does a cumulative, theory-driven science of TMS look like?
 
-A fourth theme will focus on **[Implementation](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Implementation)** - how can we best ensure that TMS methods improve, that guidance is implemented, that consensus is put into practice?
+A fourth theme focused on **[Implementation](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Implementation)** - how can we best ensure that TMS methods improve, that guidance is implemented, that consensus is put into practice?
 
-Across all themes, we will focus on how TMS can best be used to answer questions in Experimental Psychology, in each of our experiments and over the next 40 years.
+Across all themes, we focused on how TMS can best be used to answer questions in Experimental Psychology, in each of our experiments and over the next 40 years.
 
 ## Preparation and reading
 To achieve the aims of the workshop - to reach consensus on the experimental psychology of TMS & to draft a consensus paper - you should prepare so that you can 'hit the ground running' when you arrive. Please do as much of the following before you arrive. Get in touch if you do not have free access to the readings.
@@ -48,7 +48,7 @@ To achieve the aims of the workshop - to reach consensus on the experimental psy
 * Reaching consensus: [WikiHowTo](https://www.wikihow.com/Reach-a-Consensus); [Guidance for developing reporting guidelines](https://doi.org/10.1371/journal.pmed.1000217); [Delphi Methods](https://en.wikipedia.org/wiki/Delphi_method)
 
 **2. IT accounts / registrations**
-We have chosen three very useful &/or popular apps to use for this workshop. Github & google are essential to meet the aims of the workshop. WhatsApp is highly recommended to keep in touch. Eduroam connectivity is essential.
+We have chosen three very useful &/or popular apps to use for this workshop. Github & google are essential to meet the aims of the workshop. Slack is highly recommended to keep in touch. Eduroam connectivity is essential.
 * **GitHub**: all workshop materials will be provided & developed on GitHub. If you are reading this, you know where it is. To contribute, you will need a GitHub account (& two-factor authentication). [Sign up!](https://github.com/join). When you have signed up, request membership of TMSMultiLab ([email your GitHub username](mailto:npholmes@neurobiography.info))
 * **Google** documents: the paper will be drafted using google documents. This will work best if you have a google account [Sign up!](https://support.google.com/accounts/answer/27441?hl=en)
 * **Slack**: live information about the workshop - including vital information during the day - will be broadcast on a Slack workspace group [Sign up!](https://join.slack.com/t/tmsmultilab/shared_invite/zt-32i8im69z-HTPe~RovdDXFvz04Ca0duA)
@@ -56,14 +56,13 @@ We have chosen three very useful &/or popular apps to use for this workshop. Git
 
 **3. IT hardware**
 To get the most from & contribute fully at the workshop, you will need:
-* A **laptop** or other portable device on which you can edit GitHub and Google documents
-* A **smartphone** to receive WhatsApp communications
+* A **laptop** or other portable device on which you can edit GitHub and Google documents, and receive Slack communications
 
 ## Code of conduct
 We have adopted the code of conduct used by the [UK Sensorimotor24](https://www.uksensorimotor2024.co.uk/code-of-conduct-1) meeting in Cambridge 2024. The [code is reproduced here](https://github.com/TMSMultiLab/TMSMultiLab/wiki/CodeOfConduct).
 
 ## Venues
-A map of the workshop venues is here. There are 8 Hackathon locations (tables or rooms for 6-8 people), labelled A-H (and α-θ). Room 104 is on the first floor; the HandLab practical is in room 222a on the second floor (you will need an escort!). The MagVenture practical, posters, food, and drinks are in the Atrium, plenary sessions are in Lecture Theatre LT2. Room G5 is set-up for video-conferencing (details to be worked out...).
+A map of the workshop venues is here. There were 8 Hackathon locations (tables or rooms for 6-8 people), labelled A-H (and α-θ). Room 104 is on the first floor; the HandLab practical is in room 222a on the second floor (you will need an escort!). The MagVenture practical, posters, food, and drinks are in the Atrium, plenary sessions are in Lecture Theatre LT2. Room G6 is set-up for video-conferencing (details to be worked out...).
 
 ![](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/TMS_at_40_DETAIL.png)
 
