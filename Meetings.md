@@ -5,7 +5,7 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 ## Next Meeting
 |Date|Time|Topic(s)|Host|Links|
 |-|-|-|-|-|
-|30 May 2025|14:00 BST<br>(13:00 GMT)|Workshop wash-up: What worked?<br>Writing the paper|||
+|30 May 2025|14:00 BST<br>(13:00 GMT)|Workshop wash-up: What worked?<br>Writing the paper|[@TheHandLab](https://github.com/TheHandLab)||
 
 ## Future Meetings
 |Date|Time|Topic(s)|Host|Links|
