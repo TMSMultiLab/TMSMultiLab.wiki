@@ -28,6 +28,6 @@ If you are interested in collaborating on this project you will be asked to prov
 
 |Name|Institution|
 |-|-|
-|[Friederike Breuer](https://orcid.org/0000-0002-3020-6590)|[Johannes Gutenberg University Mainz]|
+|[Friederike Breuer](https://orcid.org/0000-0002-3020-6590)|[Johannes Gutenberg University Mainz] (https://www.tobergmann.de/friederike-breuer/)|
 |||
 
