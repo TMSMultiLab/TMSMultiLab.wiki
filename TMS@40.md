@@ -3,9 +3,9 @@ This free three-day workshop, funded by the [Experimental Psychology Society](ht
 
 [Programme](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Programme) - [Venues](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40#Venues) - [Themes](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40#Themes) - [Hackathons](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Hackathons) - [Posters](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Posters) - [Attendees (& presentation titles)](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Attendees)
 
-<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/TMS_at_40_group_photo.jpg" height=320px alt="The 47 attendees who were available on Friday 25th April at 11:00 - everyone's looking very happy">
+<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/TMS_at_40_group_photo.jpg" height=350px alt="The 47 attendees who were available on Friday 25th April at 11:00 - everyone's looking very happy">
 
-<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/TMS_at_40_organisers_speakers_and_Faraday.jpg" height=320px alt="Most of the invited speakers and organisers, standing in front of the University of Birmingham's statue of Michael Faraday - an appropriate photo opportunity">
+<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/TMS_at_40_organisers_speakers_and_Faraday.jpg" height=350px alt="Most of the invited speakers and organisers, standing in front of the University of Birmingham's statue of Michael Faraday - an appropriate photo opportunity">
 
 ## Aims
 1. Draft a paper: "The experimental psychology of transcranial magnetic stimulation: A consensus paper"
