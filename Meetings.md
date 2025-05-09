@@ -10,7 +10,7 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 ## Future Meetings
 |Date|Time|Topic(s)|Host|Links|
 |-|-|-|-|-|
-|27 June 2025|14:00 BST<br>(13:00 GMT)|Finishing the paper|||
+|27 June 2025||...topic needed...|||
 |25 July 2025||...topic needed...|||
 |29 August 2025||...topic needed...|||
 |26 September 2025||...topic needed...|||
