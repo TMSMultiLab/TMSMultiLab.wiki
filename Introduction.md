@@ -25,6 +25,6 @@ When you contribute to these resources, wherever possible, please:
 ## Big Team Science
 TMSMultiLab aims to coordinate projects across laboratories, institutions and countries. Here are some resources about the benefits and challenges of doing 'Big Team Science'.
 
-* [Clark et al. (2022)](https://doi.org/10.1037/mac0000004): "Keep your enemies close: adversarial collaborations will improve behavioral science"
-*
+* [Bennett & Gadlin 2012](https://doi.org/10.2310/JIM.0b013e318250871d): "Collaboration and team science: from theory to practice"
+* [Clark et al. 2022](https://doi.org/10.1037/mac0000004): "Keep your enemies close: adversarial collaborations will improve behavioral science"
 *
