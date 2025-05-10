@@ -21,3 +21,10 @@ When you contribute to these resources, wherever possible, please:
 7. When pages become longer than ~2 screens or ~5 sub-sections, consider creating a new page using one of the major sub-sections
 8. Documents & code must be added to the repository (if you have permission to hold & share them), or linked-to on the web
 9. When posting documents, use non-proprietary (open; free) formats
+
+## Big Team Science
+TMSMultiLab aims to coordinate projects across laboratories, institutions and countries. Here are some resources about the benefits and challenges of doing 'Big Team Science'.
+
+* [Clark et al. (2022)](https://doi.org/10.1037/mac0000004): "Keep your enemies close: adversarial collaborations will improve behavioral science"
+*
+*
