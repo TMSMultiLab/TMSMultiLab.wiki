@@ -27,4 +27,4 @@ TMSMultiLab aims to coordinate projects across laboratories, institutions and co
 
 * [Bennett & Gadlin 2012](https://doi.org/10.2310/JIM.0b013e318250871d): "Collaboration and team science: from theory to practice"
 * [Clark et al. 2022](https://doi.org/10.1037/mac0000004): "Keep your enemies close: adversarial collaborations will improve behavioral science"
-*
+* [Patel et al 2021](https://doi.org/10.1093/jbi/wbab034): "Team science: a practical approach to starting collaborative projects"
