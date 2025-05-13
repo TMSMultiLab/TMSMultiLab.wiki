@@ -8,6 +8,8 @@ Each hackathon will last ~45 minutes, during which you will receive a briefing (
 
 ## Day 2, Thursday 24th April 2025: Reaching consensus / idea generation
 
+**Please note: all the following content (8 wiki pages) is being summarised and converted into a paper. Don't edit any more!**
+
 |Group|Room|Hackathon 1<br>11:00-11:45|Hackathon 2<br>12:00-12:45|Hackathon 3<br>14:00-14:45|Hackathon 4<br>15:00-15:45|Facilitator/Guest|
 |-|-|-|-|-|-|-|
 |A|G06 &amp;<br>online|[Design-1](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Experimental_design_1)|[Analysis-1](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Analysis_1)|[Reproducibility-1](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Reproducibility_1)|[Implementation-1](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Implementation_1)|Craig<br>McAllister|
