@@ -27,6 +27,9 @@ Each hackathon will last ~45 minutes, during which you will receive a briefing (
 
 ## Day 3, Friday 25th April 2025: Writing the paper
 
+
+**Please note: all the following content (8 google docs) is being summarised and converted into a paper. Don't edit any more!**
+
 |Group|Room|Hackathon 1<br>10:45-11:30|Hackathon 2<br>13:00-13:45|Hackathon 3<br>14:00-14:45|Facilitator / Guest|
 |-|-|-|-|-|-|
 |α|G06 &amp;<br>online|[A2](https://docs.google.com/document/d/1NRgwsA7w5t16vpKyI-yaF9A8elHSSoOHqs20ORBrBVo/edit?usp=share_link)|[Intro-2](https://docs.google.com/document/d/1VvEIqmHlVLeElI4GqPj9wYijKwaPOIXa-Ftll52_hXU/edit?usp=share_link)|[D-2](https://docs.google.com/document/d/14BHRZsBZrh5voGGzY2d692HvCKtqAsPVoQh6Yzj9OUw/edit?usp=share_link)|Craig<br>McAllister|
