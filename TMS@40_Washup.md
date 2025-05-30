@@ -33,6 +33,7 @@ If TMSMultiLab is going to run another workshop...
 
 - bring people together on the same topic / similar expertise
 
+- discussions too long for a 'response'
 
 ## What other things could we do instead
 
@@ -47,3 +48,5 @@ If TMSMultiLab is going to run another workshop...
 - different focus on targeted recruitment - more senior?
 
 - if more about learning from more established people / vs / advancing the field from ground-up
+
+- debates on a set topic
