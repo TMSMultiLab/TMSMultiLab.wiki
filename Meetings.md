@@ -26,6 +26,11 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 |28 February 2025|14:00 GMT|GitHub guide: [Basics](https://github.com/TMSMultiLab/TMSMultiLab/wiki/How-to-edit-the-git-pages), [Cloning](https://github.com/TMSMultiLab/TMSMultiLab), Pipelines (10-15 mins)<br><br>[Workshop topic discussion](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Experimental_design) (30 mins)|[@TheHandLab](https://github.com/TheHandLab)|[Presentation](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Meetings/2025_02_28_GitHub_Intro.pptx)|
 |31 January  2025|14:00 GMT|Introduction (15mins): TMSMultiLab, [TMS@40](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)<br><br>Discussion (15mins)<br><br>Project proposal (5-10mins)|[@TheHandLab](https://github.com/TheHandLab)|[Presentation](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Meetings/2025_01_31_TMSMultiLab_Intro.pptx)<br><br>[Notes](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Meetings/2025_01_Notes.md)|
 
+## Upcoming topics...
+* Hardware settings, de-noising your experiment
+* Filtering settings for EMG and MEP - see [Merletti, 1999](https://isek.org/wp-content/uploads/2015/05/Standards-for-Reporting-EMG-Data.pdf)
+* TMS mapping techniques
+
 ## Possible topics
 Topics can be anything. For example we could focus on one method, one page on the wiki, or one piece of code. Suggestions for topics so far include:
 
@@ -62,8 +67,6 @@ Topics can be anything. For example we could focus on one method, one page on th
 * How (or whether) to transfer protocols and findings from motor TMS to non-motor (cognitive, clinical) TMS
 
 ### Electromyography processing
-* Hardware settings, de-noising your experiment
-* Filtering settings for EMG and MEP - see [Merletti, 1999](https://isek.org/wp-content/uploads/2015/05/Standards-for-Reporting-EMG-Data.pdf)
 * Artefact removal (removing bad things from raw data)
 * Motor-evoked-potential (MEP) pre-processing (filtering or 'cleaning', noisy baselines)
 * MEP analysis (extracting amplitude, latency and waveform)
