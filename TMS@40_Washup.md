@@ -27,6 +27,8 @@ If TMSMultiLab is going to run another workshop...
 
 - (a bit less booze), a lot more food
 
+- more gaps in schedule; longer poster sessions; less lunch-distraction!
+
 
 ## What other things could we do instead
 
