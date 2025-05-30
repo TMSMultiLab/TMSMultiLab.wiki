@@ -31,8 +31,9 @@ If TMSMultiLab is going to run another workshop...
 ## What other things could we do instead
 
 - practical workshops valuable - different brain areas, neuronavigation
-- (many are Vendor-specific)
 
+- (many demos are Vendor-specific); - topic/method-dependent
 
+- run a study during the workshop(!) - eg lab groups combine for 
 
 
