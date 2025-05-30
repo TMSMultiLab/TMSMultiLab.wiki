@@ -16,6 +16,7 @@ If TMSMultiLab is going to run another workshop...
 
 - mix of both detailed methods and broader themes
 
+
 ## What could be better
 
 - 50-60 minutes per session were not enough; longer sessions and more switching of groups could be possible
@@ -26,4 +27,12 @@ If TMSMultiLab is going to run another workshop...
 
 - (a bit less booze), a lot more food
 
+
 ## What other things could we do instead
+
+- practical workshops valuable - different brain areas, neuronavigation
+- (many are Vendor-specific)
+
+
+
+
