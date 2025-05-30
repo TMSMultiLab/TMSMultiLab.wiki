@@ -12,6 +12,9 @@ If TMSMultiLab is going to run another workshop...
 
 - good to keep same groups for one day, then change the next day
 
+- Open Science as a theme is good - broader perspective
+
+- mix of both detailed methods and broader themes
 
 ## What could be better
 
