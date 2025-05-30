@@ -29,6 +29,10 @@ If TMSMultiLab is going to run another workshop...
 
 - more gaps in schedule; longer poster sessions; less lunch-distraction!
 
+- more focused topics for hackathons
+
+- bring people together on the same topic / similar expertise
+
 
 ## What other things could we do instead
 
