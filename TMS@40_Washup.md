@@ -21,5 +21,6 @@ If TMSMultiLab is going to run another workshop...
 
 - overall was exhausting
 
+- (a bit less booze), a lot more food
 
 ## What other things could we do instead
