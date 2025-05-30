@@ -50,3 +50,4 @@ If TMSMultiLab is going to run another workshop...
 - if more about learning from more established people / vs / advancing the field from ground-up
 
 - debates on a set topic, groups of 2 or 3, (forced to) argue for one side of a topic. part of the 'fun' aspect of workshop
+
