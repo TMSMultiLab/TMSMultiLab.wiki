@@ -2,8 +2,24 @@ If TMSMultiLab is going to run another workshop...
 
 ## What worked well
 
+- talks were brilliant
+
+- hackathon good for networking and discussion
+
+- different perspectives good to get views on
+
+- scale was good - both whole thing (~50) and groups (~6)
+
+- good to keep same groups for one day, then change the next day
+
 
 ## What could be better
+
+- 50-60 minutes per session were not enough; longer sessions and more switching of groups could be possible
+
+- transitions can be better
+
+- overall was exhausting
 
 
 ## What other things could we do instead
