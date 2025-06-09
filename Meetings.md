@@ -5,7 +5,7 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 ## Next Meeting
 |Date|Time|Topic(s)|Host|Links|
 |-|-|-|-|-|
-|27 June 2025||Electromyographic (EMG) data filtering and pre-processing|Justin Andrushko||
+|27 June 2025|14:00 BST<br>(13:00 GMT)|Electromyographic (EMG) data filtering and pre-processing|Justin Andrushko||
 
 ## Future Meetings
 |Date|Time|Topic(s)|Host|Links|
