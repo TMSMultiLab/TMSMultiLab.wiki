@@ -47,6 +47,7 @@ Topics can be anything. For example we could focus on one method, one page on th
 
 ### Basic TMS methods
 * Finding the 'hotspot'
+* TMS Mapping methods (Cavaleri?)
 * Motor thresholds for EMG, twitch & acceleration [Hamoline et al. 2025](https://doi.org/10.1101/2025.06.04.657787)
 * Estimating (motor, visual, other) thresholds
 * Threshold-tracking (PEST, adaptive) versus other methods (relative frequency, constant)
