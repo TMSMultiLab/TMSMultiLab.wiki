@@ -5,12 +5,12 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 ## Next Meeting
 |Date|Time|Topic(s)|Host|Links|
 |-|-|-|-|-|
-|30 May 2025|14:00 BST<br>(13:00 GMT)|Workshop wash-up: What worked?<br>Writing the paper|[@TheHandLab](https://github.com/TheHandLab)||
+|27 June 2025||Electromyographic (EMG) data filtering and pre-processing|Justin Andrushko||
 
 ## Future Meetings
 |Date|Time|Topic(s)|Host|Links|
 |-|-|-|-|-|
-|27 June 2025||...topic needed...|||
+
 |25 July 2025||...topic needed...|||
 |29 August 2025||...topic needed...|||
 |26 September 2025||...topic needed...|||
@@ -21,6 +21,7 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 ## Past Meetings
 |Date|Time|Topic(s)|Host|Links|
 |-|-|-|-|-|
+|30 May 2025|14:00 BST<br>(13:00 GMT)|Workshop wash-up: What worked?<br>Writing the paper|[@TheHandLab](https://github.com/TheHandLab)||
 |23-25 April 2025|-|**TMS@40 Workshop**|[University of Birmingham](https://www.birmingham.ac.uk/)|[TMS@40](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)<br><br>[Intro](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Meetings/2025_04_23_TMS@40_Intro.pptx)<br><br>[Outro](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Meetings/2025_04_25_TMS_at_40_Outro.pptx)|
 |28 March 2025|14:00 GMT|Workshop themes (~15mins each):<br>a) [Analysis](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Analysis)<br>b) [Reproducibility](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Reproducibility)<br>c) [Implementation](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Implementation)<br>d) How to make the workshop work?|[@TheHandLab](https://github.com/TheHandLab)||
 |28 February 2025|14:00 GMT|GitHub guide: [Basics](https://github.com/TMSMultiLab/TMSMultiLab/wiki/How-to-edit-the-git-pages), [Cloning](https://github.com/TMSMultiLab/TMSMultiLab), Pipelines (10-15 mins)<br><br>[Workshop topic discussion](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Experimental_design) (30 mins)|[@TheHandLab](https://github.com/TheHandLab)|[Presentation](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Meetings/2025_02_28_GitHub_Intro.pptx)|
@@ -46,6 +47,7 @@ Topics can be anything. For example we could focus on one method, one page on th
 
 ### Basic TMS methods
 * Finding the 'hotspot'
+* Motor thresholds for EMG, twitch & acceleration [Hamoline et al. 2025](https://doi.org/10.1101/2025.06.04.657787)
 * Estimating (motor, visual, other) thresholds
 * Threshold-tracking (PEST, adaptive) versus other methods (relative frequency, constant)
 * Number of trials, statistical power
