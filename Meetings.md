@@ -5,7 +5,7 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 ## Next Meeting
 |Date|Time|Topic(s)|Host|Links|
 |-|-|-|-|-|
-|27 June 2025|14:00 BST<br>(13:00 GMT)|Electromyographic (EMG) data filtering and pre-processing|Justin Andrushko||
+|27 June 2025|14:00 BST<br>(13:00 GMT)|Electromyographic (EMG) data filtering and pre-processing|[Justin Andrushko](https://orcid.org/0000-0003-2258-1689) & [Jason DeFreitas](https://orcid.org/0000-0002-5108-8079)||
 
 ## Future Meetings
 |Date|Time|Topic(s)|Host|Links|
