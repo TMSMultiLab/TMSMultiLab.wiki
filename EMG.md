@@ -10,6 +10,8 @@ Background & tutorials
 ## Published guidelines
 The Consensus for Experimental Design in Electromyography (CEDE; see this [editorial](https://doi.org/10.1016/j.jelekin.2019.07.013)) project has produced detailed guidance on EMG methods, some of which may be of use to TMS researchers:
 
+[Reporting checklist](https://doi.org/10.1016/j.jelekin.2024.102874), Besomi et al. (2024)
+
 [Single motor unit](https://doi.org/10.1016/j.jelekin.2022.102726), Martinez-Valdes et al. (2023)
 
 [High-density surface electromyography](https://doi.org/10.1016/j.jelekin.2022.102656), Gallina et al. (2022)
