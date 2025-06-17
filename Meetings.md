@@ -5,17 +5,17 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 ## Next Meeting
 |Date|Time|Topic(s)|Host|Links|
 |-|-|-|-|-|
-|27 June 2025|14:00 BST<br>(13:00 GMT)|Electromyographic (EMG) data filtering and pre-processing|[Justin Andrushko](https://orcid.org/0000-0003-2258-1689) & [Jason DeFreitas](https://orcid.org/0000-0002-5108-8079)||
+|27 June 2025|14:00 BST<br>(13:00 GMT)|Electromyography (EMG), including pre-processing|[Justin Andrushko](https://orcid.org/0000-0003-2258-1689) & [Jason DeFreitas](https://orcid.org/0000-0002-5108-8079)||
 
 ## Future Meetings
 |Date|Time|Topic(s)|Host|Links|
 |-|-|-|-|-|
-|25 July 2025||EMG baselines...|||
-|29 August 2025||...topic needed...|||
-|26 September 2025||...topic needed...|||
-|31 October 2025||...topic needed...|||
-|28 November 2025||...topic needed...|||
-|December 2025 - No meeting||Merry Christmas|||
+|25 July 2025|| EMG baselines |||
+|29 August 2025|| ...topic needed... |||
+|26 September 2025|| ...topic needed... |||
+|31 October 2025|| ...topic needed... |||
+|28 November 2025|| ...topic needed... |||
+| December 2025 - No meeting || Merry Christmas |||
 
 ## Past Meetings
 |Date|Time|Topic(s)|Host|Links|
