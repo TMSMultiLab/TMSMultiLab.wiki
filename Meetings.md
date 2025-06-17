@@ -10,8 +10,8 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 ## Future Meetings
 |Date|Time|Topic(s)|Host|Links|
 |-|-|-|-|-|
-|25 July 2025|| EMG baselines |||
-|29 August 2025|| ...topic needed... |||
+|25 July 2025|| EMG baselines | [Roisin McMackin](https://orcid.org/0000-0002-9223-2241) ||
+|29 August 2025|| The [TMS-RAT](https://tms-rat.org/) 🐀 | [Solya Székely](https://orcid.org/0000-0003-1614-3965) ||
 |26 September 2025|| ...topic needed... |||
 |31 October 2025|| ...topic needed... |||
 |28 November 2025|| ...topic needed... |||
