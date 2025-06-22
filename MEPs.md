@@ -62,6 +62,8 @@ Whether any pre-processing of the EMG data is required before measuring MEPs may
 
 ## Measuring
 
+MEPs can be detected in various ways, including even below the typical noise levels of some hardware [Li et al. 2022](https://doi.org/10.1088/1741-2552/ac7dfc)
+
 ### Toolboxes
 [Nguyen et al., 2025](https://doi.org/10.3389/fnins.2024.1415257) - [MEPFeatX github](https://github.com/NeuromodulationUEF/MEPFeatX)
 
