@@ -12,7 +12,7 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 |-|-|-|-|-|
 |25 July 2025|| EMG baselines | [Roisin McMackin](https://orcid.org/0000-0002-9223-2241) ||
 |29 August 2025|| The [TMS-RAT](https://tms-rat.org/) 🐀 | [Solya Székely](https://orcid.org/0000-0003-1614-3965) ||
-|26 September 2025|| Undergraduate TMS projects |[@TheHandLab](https://github.com/TheHandLab)||
+|26 September 2025|| Undergraduate TMS projects |[Nick Holmes](https://github.com/TheHandLab)||
 |31 October 2025|| ...topic needed... |||
 |28 November 2025|| ...topic needed... |||
 | December 2025 - No meeting || Merry Christmas |||
