@@ -16,6 +16,8 @@ A single motor neuron activates multiple fibres in the target muscle
 ### Surface EMG
 sEMG is a summation of multiple motor unit action potentials - different shapes, latencies, and waveforms will be superimposed to create the compound muscle action potential (CMAP) recorded with sEMG.
 
+<br>
+
 ## Published guidelines
 ### Consensus for Experimental Design in Electromyography (CEDE)
 
