@@ -7,3 +7,4 @@ In the absence of this measure, other possibilities may be:
 * a maximal M-wave from magnetic stimulation of the peripheral nerve
 * a maximal MEP from magnetic stimulation of the spinal cord
 * a maximal MEP from magnetic stimulation of the brain (note that this will likely not activate all motor units)
+* a maximal voluntary contraction (MVC) during a task related to the primary task of interest
