@@ -35,6 +35,8 @@ sEMG is a summation of multiple motor unit action potentials - different shapes,
 
 e.g., when positioning electrodes, measure between two anatomical points, and use a constant position
 
+<br>
+
 |Inter-electrode distance|Effect|
 |-|-|
 |1cm|smaller amplitude|
@@ -42,6 +44,8 @@ e.g., when positioning electrodes, measure between two anatomical points, and us
 |6cm|larger amplitude|
 
 e.g., when positioning electrode, go the same distance either side of the identified point on the muscle
+
+<br>
 
 |Electrode orientation|Effect|
 |-|-|
