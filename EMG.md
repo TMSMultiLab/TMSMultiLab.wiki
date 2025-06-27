@@ -1,6 +1,8 @@
 # Electromyography (EMG)
 
-Many TMS projects will record EMG data from one or more muscles. EMG is a whole research field in itself, and there are many ways to optimise your recordings and data.
+Many TMS projects will record EMG data from one or more muscles. EMG is a whole research field in itself, and there are many ways to optimise your recordings and data. See also:
+
+[EMG de-noising]() - [EMG hardware setup]() - [EMG filtering]() - [Motor evoked potentials](https://github.com/TMSMultiLab/TMSMultiLab/wiki/MEPs) - [M-waves](https://github.com/TMSMultiLab/TMSMultiLab/wiki/M-wave) - [F-waves](https://github.com/TMSMultiLab/TMSMultiLab/wiki/F-wave) - [H-reflexes](https://github.com/TMSMultiLab/TMSMultiLab/wiki/H-reflex)
 
 <br>
 
