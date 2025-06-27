@@ -18,10 +18,10 @@ sEMG is a summation of multiple motor unit action potentials - different shapes,
 
 ### What contributes to the surface EMG amplitude?
 
-*
-*
-*
-*
+* How many motor units are contributing? Could be voluntary intensity, or evoked intensity
+* Subject characteristics - skin impedance, subcutaneous thickness, muscle size, shape and fibre orientation
+* Electrode set-up - type (shape, size), where on muscle, montage, inter-electrode distance
+* 
 
 <br>
 
