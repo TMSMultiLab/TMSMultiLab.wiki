@@ -41,6 +41,8 @@ e.g., when positioning electrodes, measure between two anatomical points, and us
 |3cm|medium amplitude|
 |6cm|larger amplitude|
 
+e.g., when positioning electrode, go the same distance either side of the identified point on the muscle
+
 <br>
 
 ## Published guidelines
