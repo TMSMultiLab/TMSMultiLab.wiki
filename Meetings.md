@@ -5,17 +5,17 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 ## Next Meeting
 |Date|Time|Topic(s)|Host|Links|
 |-|-|-|-|-|
-|27 June 2025|14:00 BST<br>(13:00 GMT)|"The Underappreciated Complexity of Motor Evoked Potentials": Motor units, electromyography (EMG), and data pre-processing|[Justin Andrushko](https://orcid.org/0000-0003-2258-1689) & [Jason DeFreitas](https://orcid.org/0000-0002-5108-8079)||
+| 27 June 2025 | 14:00 BST<br>(13:00 GMT) | "The Underappreciated Complexity of Motor Evoked Potentials": Motor units, electromyography (EMG), and data pre-processing | [Justin Andrushko](https://orcid.org/0000-0003-2258-1689) & [Jason DeFreitas](https://orcid.org/0000-0002-5108-8079)| [Electromyography](https://github.com/TMSMultiLab/TMSMultiLab/wiki/EMG) |
 
 ## Future Meetings
 |Date|Time|Topic(s)|Host|Links|
 |-|-|-|-|-|
-|25 July 2025|| EMG baselines | [Roisin McMackin](https://orcid.org/0000-0002-9223-2241) ||
-|29 August 2025|| The [TMS-RAT](https://tms-rat.org/) 🐀 | [Solya Székely](https://orcid.org/0000-0003-1614-3965) ||
-|26 September 2025|| Undergraduate TMS projects |[Nick Holmes](https://github.com/TheHandLab)||
-|31 October 2025|| ...topic needed... |||
-|28 November 2025|| ...topic needed... |||
-| December 2025 - No meeting || Merry Christmas |||
+| 25 July 2025 |  | EMG baselines | [Roisin McMackin](https://orcid.org/0000-0002-9223-2241) |  |
+| 29 August 2025 |  | The [TMS-RAT](https://tms-rat.org/) 🐀 | [Solya Székely](https://orcid.org/0000-0003-1614-3965) |  |
+| 26 September 2025 |  | Undergraduate TMS projects | [Nick Holmes](https://github.com/TheHandLab)|  |
+| 31 October 2025 || ...topic needed... |  |  |
+| 28 November 2025 || ...topic needed... |  |  |
+| December 2025 - No meeting |  | Merry Christmas |  |  |
 
 ## Past Meetings
 |Date|Time|Topic(s)|Host|Links|
