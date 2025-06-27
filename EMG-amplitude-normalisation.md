@@ -1,0 +1,1 @@
+Due to differences in muscle size, shape, body site, subcutaneous fat, EMG measures should be normalised to some well-characterised signal, such as the maximal M-wave, Maximal Voluntary Contraction, or other method.
