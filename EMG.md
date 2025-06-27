@@ -23,12 +23,12 @@ sEMG is a summation of multiple motor unit action potentials - different shapes,
 * Electrode set-up - type (shape, size), where on muscle, montage, inter-electrode distance
 * Acquisition and processing (hardware gain/amg, filtering, software filtering)
 
-|Sensor type|Effect|
+|Electrode type|Effect|
 |-|-|
 |Fixed bar pre-amplified electrode|larger amplitude|
 |Snap-on disposable electrode|smaller amplitude|
 
-|Sensor location|Effect|
+|Electrode location|Effect|
 |-|-|
 |Muscle belly|larger amplitude|
 |Distal muscle/tendon|smaller amplitude|
@@ -42,6 +42,12 @@ e.g., when positioning electrodes, measure between two anatomical points, and us
 |6cm|larger amplitude|
 
 e.g., when positioning electrode, go the same distance either side of the identified point on the muscle
+
+|Electrode orientation|Effect|
+|-|-|
+|Parallel|larger amplitude|
+|Perpendicular|smaller amplitude|
+
 
 <br>
 
