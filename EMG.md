@@ -1,14 +1,11 @@
 # Electromyography (EMG)
-Background & tutorials
 
-[on Wikipedia](https://en.wikipedia.org/wiki/Electromyography)
-
-[from Delsys](https://www.delsys.com/downloads/TUTORIAL/semg-detection-and-recording.pdf)
-
-[Presentation by David Groh](https://www.slideserve.com/huyen/electromyography-emg-instrumentation)
+<br>
 
 ## Published guidelines
-The Consensus for Experimental Design in Electromyography (CEDE; see this [editorial](https://doi.org/10.1016/j.jelekin.2019.07.013)) project has produced detailed guidance on EMG methods, some of which may be of use to TMS researchers:
+### Consensus for Experimental Design in Electromyography (CEDE)
+
+The CEDE project (see this [editorial](https://doi.org/10.1016/j.jelekin.2019.07.013) has produced detailed guidance on EMG methods, many of which may be of use to TMS researchers:
 
 [Reporting checklist](https://doi.org/10.1016/j.jelekin.2024.102874), Besomi et al. (2024)
 
@@ -22,30 +19,32 @@ The Consensus for Experimental Design in Electromyography (CEDE; see this [edito
 
 [Electrode selection](https://doi.org/10.1016/j.jelekin.2019.07.008), Besomi et al. (2019)
 
-<br/>
+### Other guidance
+
+[SENIAM](https://seniam.org/) - Surface ElectroMyoGraphy for the Non-Invasive Assessment of Muscles (European consortium). The website says it poses a security risk, but is OK.
 
 [Guidelines for human electromyographic research](https://doi.org/10.1111/j.1469-8986.1986.tb00676.x), Friedlund & Caccioppo (1986)
 
-## Hardware
+Background & tutorials from elsewhere: [on Wikipedia](https://en.wikipedia.org/wiki/Electromyography) - [from Delsys](https://www.delsys.com/downloads/TUTORIAL/semg-detection-and-recording.pdf) - [Presentation by David Groh](https://www.slideserve.com/huyen/electromyography-emg-instrumentation)
 
-[AD Instruments (ADI) - PowerLab](https://www.adinstruments.com)
+<br>
 
-[BioPac](https://www.biopac.com/)
+## Hardware manufacturers
 
-[Cambridge Electronic Design (CED) - 1401, 1902](https://ced.co.uk/)
+[AD Instruments](https://www.adinstruments.com) - [BioPac](https://www.biopac.com/) - [Cambridge Electronic Design](https://ced.co.uk/) - [Delsys](https://delsys.com/)
 
-[Delsys - Trigno](https://delsys.com/)
+<br>
 
 ## Software
-[LabChart](https://www.adinstruments.com)
+[LabChart](https://www.adinstruments.com) - [Signal / Spike](https://ced.co.uk/) - [Trigno](https://delsys.com)
 
-[Signal / Spike](https://ced.co.uk/)
-
-[Trigno](https://delsys.com)
+<br>
 
 ## Consumables
 
 For surface EMG: Abrasive pads, Alcohol wipes, (Disposable) electrodes
+
+<br>
 
 ## Electrode placement
 Good placement of electrodes ensures you get the best signal from the muscle(s) of interest. For surface EMG, an atlas like [Cram's Introduction to Surface Electromyography](https://www.abebooks.co.uk/servlet/SearchResults?kn=Cram%27s%20introduction%20to%20surface%20electromyography) is really useful. Here is some [more guidance](https://doi.org/10.1016/s1050-6411(00)00027-4).
