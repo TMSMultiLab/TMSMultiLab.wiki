@@ -20,3 +20,9 @@ MEPs from three groups of participants were analysed by [Machetanz et al 2021](h
 
 ## Software (digital) filters
 
+An ideal 'brick wall' filter would keep all the signal of interest with no distortion, but reject & fully-attenuate everything outside of this.
+
+In reality, there is a transition-band or a roll-off in the frequency, such that the signal is attenuated more for frequencies further from the cutoff frequency.
+
+The steepness of the transition zone is determined by the filter order (1st, 2nd, 3rd, etc). In a hardware (analogue) filter, order is achieved with more transistors. In a software (digital) filter, this is done mathematically.
+
