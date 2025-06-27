@@ -1,5 +1,7 @@
 # Electromyography (EMG)
 
+Many TMS projects will record EMG data from one or more muscles. EMG is a whole research field in itself, and there are many ways to optimise your recordings and data.
+
 <br>
 
 ## Published guidelines
