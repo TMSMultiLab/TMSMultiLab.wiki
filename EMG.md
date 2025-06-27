@@ -1,57 +1,10 @@
 # Electromyography (EMG)
 
-Many TMS projects will record EMG data from one or more muscles. EMG is a whole research field in itself, and there are many ways to optimise your recordings and data. International guidelines and [standards](https://isek.org/emg-standards/) should be consulted for authoritative guidance.
+Many TMS projects will record EMG data from one or more muscles. EMG is a whole research field in itself, and there are many ways to optimise your recordings and data. International guidelines and [standards](https://isek.org/emg-standards/) should be consulted for authoritative guidance. Here is a basic [introduction to EMG](https://github.com/TMSMultiLab/TMSMultiLab/wiki/EMG-Introduction) and factors that affect it.
 
 See also:
 
 [EMG de-noising](https://github.com/TMSMultiLab/TMSMultiLab/wiki/EMG-denoising) - [EMG hardware setup](https://github.com/TMSMultiLab/TMSMultiLab/wiki/EMG-hardware-setup) - [EMG filtering](https://github.com/TMSMultiLab/TMSMultiLab/wiki/EMG-filtering) - [EMG amplitude normalization](https://github.com/TMSMultiLab/TMSMultiLab/wiki/EMG-amplitude-normalisation) - [Motor evoked potentials (MEPs)](https://github.com/TMSMultiLab/TMSMultiLab/wiki/MEPs) - [M-waves](https://github.com/TMSMultiLab/TMSMultiLab/wiki/M%E2%80%90wave) - [F-waves](https://github.com/TMSMultiLab/TMSMultiLab/wiki/F%E2%80%90wave) - [H-reflexes](https://github.com/TMSMultiLab/TMSMultiLab/wiki/H%E2%80%90reflex)
-
-<br>
-
-## Introduction to EMG
-
-### Motor units
-A single motor neuron activates multiple fibres in the target muscle
-
-### Surface EMG
-sEMG is a summation of multiple motor unit action potentials - different shapes, latencies, and waveforms will be superimposed to create the compound muscle action potential (CMAP) recorded with sEMG. the CMAP is also called an M-wave, and the maximal M-wave when all motor units are contributing is the MMAX.
-
-### What contributes to the surface EMG amplitude?
-
-* How many motor units are contributing? Could be voluntary intensity, or evoked intensity
-* Subject characteristics - skin impedance, subcutaneous thickness, muscle size, shape and fibre orientation
-* Electrode set-up - type (shape, size), where on muscle, montage, inter-electrode distance
-* Acquisition and processing (hardware gain/amg, filtering, software filtering)
-
-|Electrode type|Effect|
-|-|-|
-|Fixed bar pre-amplified electrode|larger amplitude|
-|Snap-on disposable electrode|smaller amplitude|
-
-|Electrode location|Effect|
-|-|-|
-|Muscle belly|larger amplitude|
-|Distal muscle/tendon|smaller amplitude|
-
-e.g., when positioning electrodes, measure between two anatomical points, and use a constant position
-
-<br>
-
-|Inter-electrode distance|Effect|
-|-|-|
-|1cm|smaller amplitude|
-|3cm|medium amplitude|
-|6cm|larger amplitude|
-
-e.g., when positioning electrode, go the same distance either side of the identified point on the muscle
-
-<br>
-
-|Electrode orientation|Effect|
-|-|-|
-|Parallel|larger amplitude|
-|Perpendicular|smaller amplitude|
-
 
 <br>
 
