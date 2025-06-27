@@ -21,7 +21,7 @@ sEMG is a summation of multiple motor unit action potentials - different shapes,
 * How many motor units are contributing? Could be voluntary intensity, or evoked intensity
 * Subject characteristics - skin impedance, subcutaneous thickness, muscle size, shape and fibre orientation
 * Electrode set-up - type (shape, size), where on muscle, montage, inter-electrode distance
-* 
+* Acquisition and processing (hardware gain/amg, filtering, software filtering)
 
 <br>
 
