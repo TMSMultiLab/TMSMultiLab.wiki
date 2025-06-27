@@ -14,7 +14,7 @@ The skin is a low-pass filter, letting out only the lower frequency signals, so 
 
 ## MEP frequency content
 
-MEPs from three groups of participants were analysed by [Machetanz et al 2021](https://doi.org/10.3389/fneur.2020.633224)
+MEPs from three groups of participants were analysed by [Machetanz et al 2021](https://doi.org/10.3389/fneur.2020.633224). MEPs contained most power between 30 and 300Hz.
 
 <br>
 
