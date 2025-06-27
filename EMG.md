@@ -4,7 +4,9 @@ Many TMS projects will record EMG data from one or more muscles. EMG is a whole 
 
 See also:
 
-[EMG de-noising](https://github.com/TMSMultiLab/TMSMultiLab/wiki/EMG-denoising) - [EMG hardware setup](https://github.com/TMSMultiLab/TMSMultiLab/wiki/EMG-hardware-setup) - [EMG filtering](https://github.com/TMSMultiLab/TMSMultiLab/wiki/EMG-filtering) - [Motor evoked potentials (MEPs)](https://github.com/TMSMultiLab/TMSMultiLab/wiki/MEPs) - [M-waves](https://github.com/TMSMultiLab/TMSMultiLab/wiki/M%E2%80%90wave) - [F-waves](https://github.com/TMSMultiLab/TMSMultiLab/wiki/F%E2%80%90wave) - [H-reflexes](https://github.com/TMSMultiLab/TMSMultiLab/wiki/H%E2%80%90reflex)
+[EMG de-noising](https://github.com/TMSMultiLab/TMSMultiLab/wiki/EMG-denoising) - [EMG hardware setup](https://github.com/TMSMultiLab/TMSMultiLab/wiki/EMG-hardware-setup) - [EMG filtering](https://github.com/TMSMultiLab/TMSMultiLab/wiki/EMG-filtering) - [EMG amplitude normalization](https://github.com/TMSMultiLab/TMSMultiLab/wiki/EMG-amplitude-normalisation)
+
+- [Motor evoked potentials (MEPs)](https://github.com/TMSMultiLab/TMSMultiLab/wiki/MEPs) - [M-waves](https://github.com/TMSMultiLab/TMSMultiLab/wiki/M%E2%80%90wave) - [F-waves](https://github.com/TMSMultiLab/TMSMultiLab/wiki/F%E2%80%90wave) - [H-reflexes](https://github.com/TMSMultiLab/TMSMultiLab/wiki/H%E2%80%90reflex)
 
 <br>
 
