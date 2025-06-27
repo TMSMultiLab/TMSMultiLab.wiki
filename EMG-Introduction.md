@@ -48,13 +48,14 @@ e.g., when positioning electrode, go the same distance either side of the identi
 
 1. Install [hardware](https://github.com/TMSMultiLab/TMSMultiLab/wiki/EMG#hardware-manufacturers) & [software](https://github.com/TMSMultiLab/TMSMultiLab/wiki/EMG#software)
 2. [De-noise](https://github.com/TMSMultiLab/TMSMultiLab/wiki/EMG-denoising) your testing environment
-3. Prepare your participant
-4. [Position electrodes](https://github.com/TMSMultiLab/TMSMultiLab/wiki/EMG#electrode-placement)
-5. Check signals
-6. De-noise the participant / optimise signals
-7. Collect data - monitor signals
-8. Export data in a shareable format
-9. [Preprocess](https://github.com/TMSMultiLab/TMSMultiLab/wiki/EMG-filtering) your data
-10. Process your data
-11. [Normalise](https://github.com/TMSMultiLab/TMSMultiLab/wiki/EMG-amplitude-normalisation) your data
+3. Set-up [hardware](https://github.com/TMSMultiLab/TMSMultiLab/wiki/EMG-hardware-setup) & [consumables](https://github.com/TMSMultiLab/TMSMultiLab/wiki/EMG#consumables)
+4. Prepare your participant
+5. [Position electrodes](https://github.com/TMSMultiLab/TMSMultiLab/wiki/EMG#electrode-placement)
+6. Check signals
+7. De-noise the participant / optimise signals
+8. Collect data - monitor signals
+9. Export data in a shareable format
+10. [Preprocess](https://github.com/TMSMultiLab/TMSMultiLab/wiki/EMG-filtering) your data
+11. Process your data
+12. [Normalise](https://github.com/TMSMultiLab/TMSMultiLab/wiki/EMG-amplitude-normalisation) your data
 
