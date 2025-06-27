@@ -11,7 +11,7 @@ See also:
 ## Published guidelines
 ### Consensus for Experimental Design in Electromyography (CEDE)
 
-The CEDE project (see this [editorial](https://doi.org/10.1016/j.jelekin.2019.07.013) has produced detailed guidance on EMG methods, many of which may be of use to TMS researchers:
+The CEDE project (see this [editorial](https://doi.org/10.1016/j.jelekin.2019.07.013)) has produced detailed guidance on EMG methods, many of which may be of use to TMS researchers:
 
 [Reporting checklist](https://doi.org/10.1016/j.jelekin.2024.102874), Besomi et al. (2024)
 
