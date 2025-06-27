@@ -33,6 +33,14 @@ sEMG is a summation of multiple motor unit action potentials - different shapes,
 |Muscle belly|larger amplitude|
 |Distal muscle/tendon|smaller amplitude|
 
+e.g., when positioning electrodes, measure between two anatomical points, and use a constant position
+
+|Inter-electrode distance|Effect|
+|-|-|
+|1cm|smaller amplitude|
+|3cm|medium amplitude|
+|6cm|larger amplitude|
+
 <br>
 
 ## Published guidelines
