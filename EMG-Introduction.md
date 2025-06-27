@@ -49,7 +49,7 @@ e.g., when positioning electrode, go the same distance either side of the identi
 1. Install [hardware](https://github.com/TMSMultiLab/TMSMultiLab/wiki/EMG#hardware-manufacturers) & [software](https://github.com/TMSMultiLab/TMSMultiLab/wiki/EMG#software)
 2. [De-noise](https://github.com/TMSMultiLab/TMSMultiLab/wiki/EMG-denoising) your testing environment
 3. Prepare your participant
-4. Position electrodes
+4. [Position electrodes](https://github.com/TMSMultiLab/TMSMultiLab/wiki/EMG#electrode-placement)
 5. Check signals
 6. De-noise the participant / optimise signals
 7. Collect data - monitor signals
