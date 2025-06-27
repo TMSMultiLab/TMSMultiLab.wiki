@@ -16,6 +16,13 @@ A single motor neuron activates multiple fibres in the target muscle
 ### Surface EMG
 sEMG is a summation of multiple motor unit action potentials - different shapes, latencies, and waveforms will be superimposed to create the compound muscle action potential (CMAP) recorded with sEMG. the CMAP is also called an M-wave, and the maximal M-wave when all motor units are contributing is the MMAX.
 
+### What contributes to the surface EMG amplitude?
+
+*
+*
+*
+*
+
 <br>
 
 ## Published guidelines
