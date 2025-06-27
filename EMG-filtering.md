@@ -27,3 +27,8 @@ In reality, there is a transition-band or a roll-off in the frequency, such that
 The steepness of the transition zone is determined by the filter order (1st, 2nd, 3rd, etc). In a hardware (analogue) filter, order is achieved with more transistors. In a software (digital) filter, this is done mathematically.
 
 As order increases, there is more 'ripple', both in the passband (the frequencies you want) and the stopband (the frequencies you don't want).
+
+
+## Code
+
+A Matlab script to apply digital filters to EMG data is in the [TMSMultiLab code repository](https://github.com/TMSMultiLab/TMSMultiLab/tree/main/Analysis/Matlab)
