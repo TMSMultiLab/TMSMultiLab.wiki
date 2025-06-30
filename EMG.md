@@ -31,7 +31,7 @@ The CEDE project (see this [editorial](https://doi.org/10.1016/j.jelekin.2019.07
 
 [Guidelines for human electromyographic research](https://doi.org/10.1111/j.1469-8986.1986.tb00676.x), Friedlund & Caccioppo (1986)
 
-Background & tutorials from elsewhere: [on Wikipedia](https://en.wikipedia.org/wiki/Electromyography) - [from Delsys](https://www.delsys.com/downloads/TUTORIAL/semg-detection-and-recording.pdf) - [Presentation by David Groh](https://www.slideserve.com/huyen/electromyography-emg-instrumentation)
+Background & tutorials from elsewhere: [The ABC of EMG](https://hermanwallace.com/download/The_ABC_of_EMG_by_Peter_Konrad.pdf) - [on Wikipedia](https://en.wikipedia.org/wiki/Electromyography) - [from Delsys](https://www.delsys.com/downloads/TUTORIAL/semg-detection-and-recording.pdf) - [Presentation by David Groh](https://www.slideserve.com/huyen/electromyography-emg-instrumentation)
 
 <br>
 
