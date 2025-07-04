@@ -29,9 +29,9 @@ The CEDE project (see this [editorial](https://doi.org/10.1016/j.jelekin.2019.07
 
 [SENIAM](https://seniam.org/) - Surface ElectroMyoGraphy for the Non-Invasive Assessment of Muscles (European consortium). The website says it poses a security risk, but is OK.
 
-[Guidelines for human electromyographic research](https://doi.org/10.1111/j.1469-8986.1986.tb00676.x), Friedlund & Caccioppo (1986)
-
 [Standards for Reporting EMG Data](https://isek.org/wp-content/uploads/2015/05/Standards-for-Reporting-EMG-Data.pdf), Merletti (1999)
+
+[Guidelines for human electromyographic research](https://doi.org/10.1111/j.1469-8986.1986.tb00676.x), Friedlund & Caccioppo (1986)
 
 Background & tutorials from elsewhere: [The ABC of EMG](https://hermanwallace.com/download/The_ABC_of_EMG_by_Peter_Konrad.pdf) - [on Wikipedia](https://en.wikipedia.org/wiki/Electromyography) - [from Delsys](https://www.delsys.com/downloads/TUTORIAL/semg-detection-and-recording.pdf) - [Presentation by David Groh](https://www.slideserve.com/huyen/electromyography-emg-instrumentation)
 
