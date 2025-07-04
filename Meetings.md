@@ -5,7 +5,7 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 ## Next Meeting
 |Date|Time|Topic(s)|Host|Links|
 |-|-|-|-|-|
-| 27 June 2025 | 14:00 BST<br>(13:00 GMT) | "The Underappreciated Complexity of Motor Evoked Potentials": Motor units, electromyography (EMG), and data pre-processing | [Justin Andrushko](https://orcid.org/0000-0003-2258-1689) & [Jason DeFreitas](https://orcid.org/0000-0002-5108-8079)| [Electromyography](https://github.com/TMSMultiLab/TMSMultiLab/wiki/EMG) |
+
 
 ## Future Meetings
 |Date|Time|Topic(s)|Host|Links|
@@ -20,11 +20,12 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 ## Past Meetings
 |Date|Time|Topic(s)|Host|Links|
 |-|-|-|-|-|
-|30 May 2025|14:00 BST<br>(13:00 GMT)|Workshop wash-up: What worked?<br>Writing the paper|[@TheHandLab](https://github.com/TheHandLab)||
-|23-25 April 2025|-|**TMS@40 Workshop**|[University of Birmingham](https://www.birmingham.ac.uk/)|[TMS@40](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)<br><br>[Intro](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Meetings/2025_04_23_TMS@40_Intro.pptx)<br><br>[Outro](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Meetings/2025_04_25_TMS_at_40_Outro.pptx)|
-|28 March 2025|14:00 GMT|Workshop themes (~15mins each):<br>a) [Analysis](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Analysis)<br>b) [Reproducibility](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Reproducibility)<br>c) [Implementation](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Implementation)<br>d) How to make the workshop work?|[@TheHandLab](https://github.com/TheHandLab)||
-|28 February 2025|14:00 GMT|GitHub guide: [Basics](https://github.com/TMSMultiLab/TMSMultiLab/wiki/How-to-edit-the-git-pages), [Cloning](https://github.com/TMSMultiLab/TMSMultiLab), Pipelines (10-15 mins)<br><br>[Workshop topic discussion](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Experimental_design) (30 mins)|[@TheHandLab](https://github.com/TheHandLab)|[Presentation](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Meetings/2025_02_28_GitHub_Intro.pptx)|
-|31 January  2025|14:00 GMT|Introduction (15mins): TMSMultiLab, [TMS@40](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)<br><br>Discussion (15mins)<br><br>Project proposal (5-10mins)|[@TheHandLab](https://github.com/TheHandLab)|[Presentation](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Meetings/2025_01_31_TMSMultiLab_Intro.pptx)<br><br>[Notes](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Meetings/2025_01_Notes.md)|
+| 27 June 2025 | 14:00 BST<br>(13:00 GMT) | "The Underappreciated Complexity of Motor Evoked Potentials": Motor units, electromyography (EMG), and data pre-processing | [Justin Andrushko](https://orcid.org/0000-0003-2258-1689) & [Jason DeFreitas](https://orcid.org/0000-0002-5108-8079)| [Electromyography](https://github.com/TMSMultiLab/TMSMultiLab/wiki/EMG) |
+| 30 May 2025 | 14:00 BST<br>(13:00 GMT) | Workshop wash-up: What worked?<br>Writing the paper|[@TheHandLab](https://github.com/TheHandLab)||
+| 23-25 April 2025 |-| **TMS@40 Workshop** | [University of Birmingham](https://www.birmingham.ac.uk/) | [TMS@40](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)<br><br>[Intro](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Meetings/2025_04_23_TMS@40_Intro.pptx)<br><br>[Outro](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Meetings/2025_04_25_TMS_at_40_Outro.pptx) |
+| 28 March 2025|14:00 GMT|Workshop themes (~15mins each):<br>a) [Analysis](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Analysis)<br>b) [Reproducibility](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Reproducibility)<br>c) [Implementation](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Implementation)<br>d) How to make the workshop work?|[@TheHandLab](https://github.com/TheHandLab) |  |
+| 28 February 2025 | 14:00 GMT | GitHub guide: [Basics](https://github.com/TMSMultiLab/TMSMultiLab/wiki/How-to-edit-the-git-pages), [Cloning](https://github.com/TMSMultiLab/TMSMultiLab), Pipelines (10-15 mins)<br><br>[Workshop topic discussion](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40_Experimental_design) (30 mins) | [@TheHandLab](https://github.com/TheHandLab)|[Presentation](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Meetings/2025_02_28_GitHub_Intro.pptx) |
+| 31 January  2025 | 14:00 GMT | Introduction (15mins): TMSMultiLab, [TMS@40](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)<br><br>Discussion (15mins)<br><br>Project proposal (5-10mins) | [@TheHandLab](https://github.com/TheHandLab) | [Presentation](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Meetings/2025_01_31_TMSMultiLab_Intro.pptx)<br><br>[Notes](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Meetings/2025_01_Notes.md) |
 
 ## Upcoming topics...
 * Hardware settings, de-noising your experiment
