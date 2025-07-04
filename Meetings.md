@@ -28,6 +28,7 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 
 ## Upcoming topics...
 * Hardware settings, de-noising your experiment
+* Removing electrical spike artefacts (e.g., from EMG data)
 * TMS mapping techniques
 
 ## Possible topics
