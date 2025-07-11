@@ -5,7 +5,7 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 ## Next Meeting
 | Date | Time | Topic(s) | Host | Links |
 |-|-|-|-|-|
-| 25 July 2025 |  | EMG baselines | [Roisin McMackin](https://orcid.org/0000-0002-9223-2241) |  |
+| 25 July 2025 | 14:00 BST<br>(13:00 GMT) | EMG baselines | [Roisin McMackin](https://orcid.org/0000-0002-9223-2241) |  |
 
 ## Future Meetings
 | Date | Time | Topic(s) | Host | Links |
@@ -29,6 +29,7 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 ## Upcoming topics...
 * Hardware settings, de-noising your experiment
 * Removing electrical spike artefacts (e.g., from EMG data)
+* What is the threshold for an MEP in an EMG signal? Is 50 uV the correct number (Answer: no)
 * TMS mapping techniques
 
 ## Possible topics
