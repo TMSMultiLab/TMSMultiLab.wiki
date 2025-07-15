@@ -31,8 +31,7 @@ The CEDE project (see this [editorial](https://doi.org/10.1016/j.jelekin.2019.07
 
 [Standards for Reporting EMG Data](https://isek.org/wp-content/uploads/2015/05/Standards-for-Reporting-EMG-Data.pdf), Merletti (1999)
 
-
-[Surface Electromyography: Detection and Recording](https://www.premus2004.ethz.ch/NDSAG/Tutorial%20Delsys%20Surface%20EMG%20intro.pdf), De Luca, (2002)
+[Surface Electromyography: Detection and Recording](https://www.premus2004.ethz.ch/NDSAG/Tutorial%20Delsys%20Surface%20EMG%20intro.pdf), De Luca (2002)
 
 [Guidelines for human electromyographic research](https://doi.org/10.1111/j.1469-8986.1986.tb00676.x), Friedlund & Caccioppo (1986)
 
