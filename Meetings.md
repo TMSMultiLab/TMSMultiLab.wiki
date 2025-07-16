@@ -29,8 +29,12 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 ## Upcoming topics...
 * Hardware settings, de-noising your experiment
 * Removing electrical spike artefacts (e.g., from EMG data)
-* What is the threshold for an MEP in an EMG signal? Is 50 uV the correct number (Answer: no)
-* TMS mapping techniques
+* TMS thresholds
+  * What is the threshold for an MEP in an EMG signal? Is 50 uV the correct number (Answer: no)
+  * Motor thresholds for EMG, twitch & acceleration [Hamoline et al. 2025](https://doi.org/10.1101/2025.06.04.657787)
+  * Estimating (motor, visual, other) thresholds
+  * Threshold-tracking (PEST, adaptive) versus other methods (relative frequency, constant)
+* TMS Mapping methods (Cavaleri?)
 
 ## Possible topics
 Topics can be anything. For example we could focus on one method, one page on the wiki, or one piece of code. Suggestions for topics so far include:
@@ -47,15 +51,14 @@ Topics can be anything. For example we could focus on one method, one page on th
 
 ### Basic TMS methods
 * Finding the 'hotspot'
-* TMS Mapping methods (Cavaleri?)
-* Motor thresholds for EMG, twitch & acceleration [Hamoline et al. 2025](https://doi.org/10.1101/2025.06.04.657787)
-* Estimating (motor, visual, other) thresholds
-* Threshold-tracking (PEST, adaptive) versus other methods (relative frequency, constant)
 * Number of trials, statistical power
 
 ### Training
 * What and how should we be training TMS researchers?
 * What counts as 'trained' for (eg) safety and ethics
+
+### Study design
+* Effects of different randomisation schemes on TMS outcomes
 
 ### Participants
 * What demographic variables should we measure?
