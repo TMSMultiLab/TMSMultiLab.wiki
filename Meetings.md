@@ -59,6 +59,7 @@ Topics can be anything. For example we could focus on one method, one page on th
 
 ### Study design
 * Effects of different randomisation schemes on TMS outcomes
+* Inter-trial intervals and intra-trial jittering
 
 ### Participants
 * What demographic variables should we measure?
