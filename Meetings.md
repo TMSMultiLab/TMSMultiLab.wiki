@@ -5,7 +5,7 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 ## Next Meeting
 | Date | Time | Topic(s) | Host | Links |
 |-|-|-|-|-|
-| 25 July 2025 | 14:00 BST<br>(13:00 GMT) | EMG baselines | [Roisin McMackin](https://orcid.org/0000-0002-9223-2241) |  |
+| 25 July 2025 | 14:00 BST<br>(13:00 GMT) | The EMG baseline before a TMS pulse | [Roisin McMackin](https://orcid.org/0000-0002-9223-2241) |  |
 
 ## Future Meetings
 | Date | Time | Topic(s) | Host | Links |
