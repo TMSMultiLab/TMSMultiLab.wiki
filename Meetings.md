@@ -58,6 +58,7 @@ Topics can be anything. For example we could focus on one method, one page on th
 * What counts as 'trained' for (eg) safety and ethics
 
 ### Study design
+* We should have regular 'study design' presentations for feedback
 * Effects of different randomisation schemes on TMS outcomes
 * Inter-trial intervals and intra-trial jittering
 
