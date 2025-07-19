@@ -2,10 +2,12 @@ Links to and information about meetings focussed on TMS (and other non-invasive 
 
 |Meeting|Dates|Location|Details|
 |-|-|-|-|
-|[TMS at 40](https://brainbox-initiative.com/workshops/tms-xl-celebrating-40-years-of-innovation-and-advancing-frontiers-in-transcranial-magnetic-stimulation)|September 08 2025|Queen Square, London||
-|[TMS Workshop: Basic Research and Clinical Application](https://www.eventbrite.co.uk/e/tms-workshop-basic-research-and-clinical-application-tickets-1332854065389?aff=oddtdtcreator)|June 12-13, 2025|Oxford Brookes University (UK)| Organised by<br>Sanjay Kumar<br>[Details](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings_2025_Oxford)|
-|[The experimental psychology of TMS: The next 40 years (TMS@40)](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)|April 23-25, 2025|University of Birmingham (UK)|The first TMSMultiLab workshop. [Details](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)|
-|Advances in non-invasive brain stimulation|Mar 10-11 2025|University of Nottingham (UK)||
+| [NeuroModPlus Symposium on Neuromodulation and Neutotechnology](https://neuromodplus.org/event2/uk-symposium-on-neuromodulation-and-neurotechnology-2025/) ||||
+| [TMS at 40](https://brainbox-initiative.com/workshops/tms-xl-celebrating-40-years-of-innovation-and-advancing-frontiers-in-transcranial-magnetic-stimulation) | September 08 2025 | Queen Square, London |  |
+| [TMS Workshop: Basic Research and Clinical Application](https://www.eventbrite.co.uk/e/tms-workshop-basic-research-and-clinical-application-tickets-1332854065389?aff=oddtdtcreator) | June 12-13, 2025|Oxford Brookes University (UK) | 
+ Organised by<br>Sanjay Kumar<br>[Details](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings_2025_Oxford) |
+| [The experimental psychology of TMS: The next 40 years (TMS@40)](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40) | April 23-25, 2025|University of Birmingham (UK) | The first TMSMultiLab workshop. [Details](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40) |
+| Advances in non-invasive brain stimulation|Mar 10-11 2025|University of Nottingham (UK) |  |
 |[6th International Brain Stimulation Conference](https://www.elsevier.com/events/conferences/all/international-brain-stimulation-conference)|February 23-26, 2025|Kobe (Japan)||
 |[4th Transcranial Brain Stimulation in Cognitive Neuroscience Workshop](https://event.unitn.it/tbs-cnw/)|November 29-30, 2024|Trento University, Rovereto (Italy)|([TMSMultiLab talk](https://drive.google.com/file/d/1-8OKU6220fwzZ98SsnXEDZlUkpNOo9_H/view?usp=drive_link))|
 |[BrainBox 8](https://brainbox-initiative.com/conference/2024)|September 19-20, 2024|London (UK)||
