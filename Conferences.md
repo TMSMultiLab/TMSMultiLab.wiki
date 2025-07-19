@@ -2,7 +2,7 @@ Links to and information about meetings focussed on TMS (and other non-invasive 
 
 |Meeting|Dates|Location|Details|
 |-|-|-|-|
-| [NeuroModPlus Symposium on Neuromodulation and Neutotechnology](https://neuromodplus.org/event2/uk-symposium-on-neuromodulation-and-neurotechnology-2025/) ||||
+| [NeuroModPlus Symposium on Neuromodulation and Neutotechnology](https://neuromodplus.org/event2/uk-symposium-on-neuromodulation-and-neurotechnology-2025/) | November 25-26 2025 |  |  |
 | [TMS at 40](https://brainbox-initiative.com/workshops/tms-xl-celebrating-40-years-of-innovation-and-advancing-frontiers-in-transcranial-magnetic-stimulation) | September 08 2025 | Queen Square, London |  |
 | [TMS Workshop: Basic Research and Clinical Application](https://www.eventbrite.co.uk/e/tms-workshop-basic-research-and-clinical-application-tickets-1332854065389?aff=oddtdtcreator) | June 12-13, 2025|Oxford Brookes University (UK) | 
  Organised by<br>Sanjay Kumar<br>[Details](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings_2025_Oxford) |
