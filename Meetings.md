@@ -5,11 +5,11 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 ## Next Meeting
 | Date | Time | Topic(s) | Host | Links |
 |-|-|-|-|-|
+| 29 August 2025 |  | Coordinating undergraduate TMS projects | [Nick Holmes](https://github.com/TheHandLab) |  |
 
 ## Future Meetings
 | Date | Time | Topic(s) | Host | Links |
 |-|-|-|-|-|
-| 29 August 2025 |  | Coordinating undergraduate TMS projects | [Nick Holmes](https://github.com/TheHandLab) |  |
 | 26 September 2025 |  | The [TMS-RAT](https://tms-rat.org/) 🐀 | [Solya Székely](https://orcid.org/0000-0003-1614-3965) |  |
 | 31 October 2025 | | ...topic needed... |  |  |
 | 28 November 2025 | | ...topic needed... |  |  |
