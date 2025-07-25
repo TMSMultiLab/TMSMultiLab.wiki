@@ -22,4 +22,4 @@ When recording motor evoked potentials (MEPs), the level of background activity 
 - looked at effect of variations in background within this level
 - with RMS around 1uV, little effect on MEP probability (around 50% threshold)
 - with RMS increasing up to 10uV, MEP probability increases to 75%
-- 35 people with ALS, 1238 datapoints - effect replicates
+- 35 people with ALS, 1238 datapoints - effect replicates (despite greater background RMS in this group)
