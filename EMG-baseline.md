@@ -1,4 +1,4 @@
-When recording motor evoked potentials (MEPs), the level of background activity in the period before TMS can influence the MEP amplitude. Pre-contracting a muscle during a task increases the amplitude of MEPs. But what about other manipulations, and what are the details of these effects?
+When recording motor evoked potentials (MEPs), the level of background activity in the period before TMS can influence the MEP amplitude. Pre-contracting a muscle during a task increases the amplitude of MEPs. But what about other manipulations, and what are the details of these effects? Is there such a thing as a true "resting" motor threshold?
 
 ## Why might background EMG levels matter?
 - Replication & consistency - can EMG background explain some differences?
