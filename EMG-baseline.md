@@ -13,6 +13,7 @@ When recording motor evoked potentials (MEPs), the level of background activity 
 - Eyeballing / some other approach
 
 ## Retrospective study of baseline EMG levels
+- (study details to follow...)
 - N=45 datasets with 1761 datapoints (each with baseline EMG RMS, MEP and TMS intensity)
 - median ~30 trials per person
 - used a cut-off of <10uV baseline EMG RMS
