@@ -8,7 +8,7 @@ When recording [motor evoked potentials](https://github.com/TMSMultiLab/TMSMulti
 
 ## What can you do with different EMG background levels?
 - Look for peaks exceeding a specific peak-to-peak amplitude (e.g. >50uV) within a particular time-window
-- Use RMS amplitude over a particular time-window (e.g., 200ms before TMS)
+- Use RMS amplitude over a particular time-window (e.g., the 200ms before a TMS pulse)
 - Do nothing / account for it later
 - Eyeballing / some other approach
 
