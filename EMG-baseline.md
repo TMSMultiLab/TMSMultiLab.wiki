@@ -24,6 +24,10 @@ When recording motor evoked potentials (MEPs), the level of background activity 
 - with RMS increasing up to 10uV, MEP probability increases to 75%
 - 35 people with ALS, 1238 datapoints - effect replicates (despite greater background RMS in this group)
 
+## Measuring RMS background levels
+- check amplification and filtering settings carefully
+- remove any DC offset before checking RMS levels (mean of raw EMG baseline should = 0uV)
+
 ## What should we do?
 - Account for the background EMG variations (at least measure it, perhaps model it)
 - Report it and what was done
