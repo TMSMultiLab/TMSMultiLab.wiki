@@ -52,7 +52,7 @@ For good definition of MEP onset, shape & amplitude, you should sample data at a
 
 As well as the MEP itself, your choice of EMG filtering also substantially affects the artefacts produced by TMS in the EMG data.
 
-See the [EMG denoising](https://github.com/TMSMultiLab/TMSMultiLab/wiki/EMG-denoising), [EMG filtering](https://github.com/TMSMultiLab/TMSMultiLab/wiki/EMG-filtering), and [artefacts](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Artefacts) page for more details.
+See the [EMG denoising](https://github.com/TMSMultiLab/TMSMultiLab/wiki/EMG-denoising), [EMG filtering](https://github.com/TMSMultiLab/TMSMultiLab/wiki/EMG-filtering), [EMG baseline](https://github.com/TMSMultiLab/TMSMultiLab/wiki/EMG-baseline), and [artefacts](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Artefacts) pages for more details.
 
 ## Pre-processing
 [are there any papers on MEP pre-processing?]
@@ -88,6 +88,7 @@ Perhaps the simplest approach is to define a temporal window (see Latency, below
 ### [MEP Latency](https://github.com/TMSMultiLab/TMSMultiLab/wiki/MEP-latency)
 
 ### Area under the curve
+
 ### Model-based analysis
 
 ### [MEP post-processing](https://github.com/TMSMultiLab/TMSMultiLab/wiki/MEP-post-processing)
