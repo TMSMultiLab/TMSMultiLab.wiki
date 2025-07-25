@@ -6,9 +6,6 @@ When recording motor evoked potentials (MEPs), the level of background activity 
 - Biomarkers - are any EMG biomarkers affected by lurking variable differences?
 - Also: can we quantify or describe when there _isn't_ a problem with background EMG levels or other assumptions
 
-## Example: people with ALS
-- can some between-person differences in EMG levels explain differences in other TMS protocols applied to these people?
-
 ## What can you do with different EMG background levels?
 - Look for peaks exceeding a specific peak-to-peak amplitude (e.g. >50uV) within a particular time-window
 - Use RMS amplitude over a particular time-window (e.g., 200ms before TMS)
@@ -22,7 +19,7 @@ When recording motor evoked potentials (MEPs), the level of background activity 
 - looked at effect of variations in background within this level
 - with RMS around 1uV, little effect on MEP probability (around 50% threshold)
 - with RMS increasing up to 10uV, MEP probability increases to 75%
-- 35 people with ALS, 1238 datapoints - effect replicates (despite greater background RMS in this group)
+- 35 people with ALS (greater background EMG in this group), 1238 datapoints - effect replicates
 
 ## Measuring RMS background levels
 - check amplification and filtering settings carefully
