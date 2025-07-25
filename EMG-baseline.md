@@ -9,11 +9,11 @@ When recording motor evoked potentials (MEPs), the level of background activity 
 ## Example: people with ALS
 - can some between-person differences in EMG levels explain differences in other TMS protocols applied to these people?
 
-## What do you do with EMG background levels?
-- Peaks exceed specific amplitude (e.g. >50uV) within a particular time-window
+## What can you do with different EMG background levels?
+- Look for peaks exceeding a specific peak-to-peak amplitude (e.g. >50uV) within a particular time-window
+- Use RMS amplitude over a particular time-window (e.g., 200ms before TMS)
 - Do nothing / account for it later
-- use RMS amplitude over a particular time-window
-- Eyeballing
+- Eyeballing / some other approach
 
 ## Retrospective study of baseline EMG levels
 - N=45 datasets with 1761 datapoints (each with baseline EMG RMS, MEP and TMS intensity)
@@ -23,3 +23,8 @@ When recording motor evoked potentials (MEPs), the level of background activity 
 - with RMS around 1uV, little effect on MEP probability (around 50% threshold)
 - with RMS increasing up to 10uV, MEP probability increases to 75%
 - 35 people with ALS, 1238 datapoints - effect replicates (despite greater background RMS in this group)
+
+## What should we do?
+- Account for the background EMG variations (at least measure it, perhaps model it)
+- Report it and what was done
+- Be realistic - some participants or recordings will not meet the lowest numbers like 2uV
