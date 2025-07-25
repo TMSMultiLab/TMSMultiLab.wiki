@@ -16,6 +16,6 @@ When recording motor evoked potentials (MEPs), the level of background activity 
 - Eyeballing
 
 ## Example: retrospective study
-- N=45 datasets with 1761 datapoints (each with EMG baseline RMS, MEPs, and TMS intensity)
+- N=45 datasets with 1761 datapoints (each with baseline EMG RMS, MEP and TMS intensity)
 - median ~30 trials per person
-- cut-off used: 200ms before the TMS, peak-to-peak amplitude of 50uV
+- cut-off used: 200ms before the TMS, peak-to-peak amplitude of >=50uV
