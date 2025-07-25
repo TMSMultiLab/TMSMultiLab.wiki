@@ -15,10 +15,11 @@ When recording motor evoked potentials (MEPs), the level of background activity 
 - use RMS amplitude over a particular time-window
 - Eyeballing
 
-## Example: retrospective study
+## Retrospective study of baseline EMG levels
 - N=45 datasets with 1761 datapoints (each with baseline EMG RMS, MEP and TMS intensity)
 - median ~30 trials per person
 - used a cut-off of <10uV baseline EMG RMS
 - looked at effect of variations in background within this level
 - with RMS around 1uV, little effect on MEP probability (around 50% threshold)
 - with RMS increasing up to 10uV, MEP probability increases to 75%
+- 35 people with ALS, 1238 datapoints - effect replicates
