@@ -25,7 +25,8 @@ When recording [motor evoked potentials](https://github.com/TMSMultiLab/TMSMulti
 ## Measuring RMS background levels
 - check amplification and [filtering](https://github.com/TMSMultiLab/TMSMultiLab/wiki/EMG-filtering) settings carefully
 - remove any DC offset before checking RMS levels (mean of raw EMG baseline should = 0uV)
-- RMS = root mean squared. In Matlab, <code>RMS=sqrt(mean(data.^2));</code>
+- select the background period. This could be the ~200ms before the TMS pulse (opinions may vary!)
+- Calculate RMS = root mean squared. In Matlab, <code>RMS=sqrt(mean(data.^2));</code>
 - (if the mean of a signal is zero, then RMS = SD)
 
 ## What should we do?
