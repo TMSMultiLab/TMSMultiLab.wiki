@@ -6,3 +6,5 @@ When recording motor evoked potentials (MEPs), the level of background activity 
 - Biomarkers - are any EMG biomarkers affected by lurking variable differences?
 - Also: can we quantify or describe when there _isn't_ a problem with background EMG levels or other assumptions
 
+## Example: people with ALS
+- can some between-person differences in EMG levels explain differences in other TMS protocols applied to these people?
