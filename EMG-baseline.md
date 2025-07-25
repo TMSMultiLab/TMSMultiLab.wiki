@@ -26,6 +26,7 @@ When recording [motor evoked potentials](https://github.com/TMSMultiLab/TMSMulti
 - check amplification and [filtering](https://github.com/TMSMultiLab/TMSMultiLab/wiki/EMG-filtering) settings carefully
 - remove any DC offset before checking RMS levels (mean of raw EMG baseline should = 0uV)
 - RMS = root mean squared. In Matlab, <code>RMS=sqrt(mean(data.^2));</code>
+- (if the mean of a signal is zero, then RMS = SD)
 
 ## What should we do?
 - Account for the background EMG variations (at least measure it, perhaps model it)
