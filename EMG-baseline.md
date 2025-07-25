@@ -20,4 +20,5 @@ When recording motor evoked potentials (MEPs), the level of background activity 
 - median ~30 trials per person
 - used a cut-off of <10uV baseline EMG RMS
 - looked at effect of variations in background within this level
-
+- with RMS around 1uV, little effect on MEP probability (around 50% threshold)
+- with RMS increasing up to 10uV, MEP probability increases to 75%
