@@ -8,3 +8,13 @@ When recording motor evoked potentials (MEPs), the level of background activity 
 
 ## Example: people with ALS
 - can some between-person differences in EMG levels explain differences in other TMS protocols applied to these people?
+
+## What do you do with EMG background levels?
+- Peaks exceed specific amplitude (e.g. >50uV)
+- Do nothing / account for it later
+- use RMS amplitude
+- Eyeballing
+
+## Example: retrospective study
+- N=45 datasets with 1761 datapoints (MEPs)
+- cut-off used: 200ms before the TMS, peak-to-peak amplitude of 50uV
