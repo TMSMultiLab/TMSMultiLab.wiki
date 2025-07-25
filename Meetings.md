@@ -18,7 +18,7 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 ## Past Meetings
 | Date | Time | Topic(s) | Host | Links |
 |-|-|-|-|-|
-| 25 July 2025 | 14:00 BST<br>(13:00 GMT) | "Resting or restless? Controlling for baseline muscle activity" | [Roisin McMackin](https://orcid.org/0000-0002-9223-2241) |  [Presentation](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Meetings/2025_07_25_McMackin_R_EMG_baseline.pdf) |
+| 25 July 2025 | 14:00 BST<br>(13:00 GMT) | "Resting or restless? Controlling for baseline muscle activity" | [Roisin McMackin](https://orcid.org/0000-0002-9223-2241) |  [Presentation](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Meetings/2025_07_25_McMackin_R_EMG_baseline.pdf) [EMG baselines](https://github.com/TMSMultiLab/TMSMultiLab/wiki/EMG-baseline) |
 | 27 June 2025 | 14:00 BST<br>(13:00 GMT) | "The Underappreciated Complexity of Motor Evoked Potentials": Motor units, electromyography (EMG), and data pre-processing | [Justin Andrushko](https://orcid.org/0000-0003-2258-1689)<br>& [Jason DeFreitas](https://orcid.org/0000-0002-5108-8079)| [Electromyography](https://github.com/TMSMultiLab/TMSMultiLab/wiki/EMG) |
 | 30 May 2025 | 14:00 BST<br>(13:00 GMT) | Workshop wash-up: What worked?<br>Writing the paper|[@TheHandLab](https://github.com/TheHandLab)||
 | 23-25 April 2025 |-| **TMS@40 Workshop** | [University of Birmingham](https://www.birmingham.ac.uk/) | [TMS@40](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)<br><br>[Intro](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Meetings/2025_04_23_TMS@40_Intro.pptx)<br><br>[Outro](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Meetings/2025_04_25_TMS_at_40_Outro.pptx) |
