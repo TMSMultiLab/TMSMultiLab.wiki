@@ -23,7 +23,7 @@ When recording motor evoked potentials (MEPs), the level of background activity 
 - 35 people with ALS (greater background EMG in this group), 1238 datapoints - effect replicates
 
 ## Measuring RMS background levels
-- check amplification and filtering settings carefully
+- check amplification and [filtering](https://github.com/TMSMultiLab/TMSMultiLab/wiki/EMG-filtering) settings carefully
 - remove any DC offset before checking RMS levels (mean of raw EMG baseline should = 0uV)
 
 ## What should we do?
