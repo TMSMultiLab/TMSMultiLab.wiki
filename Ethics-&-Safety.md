@@ -32,18 +32,4 @@ Risk Assessment Forms: [Example #1]; [Example #2]; [Example #3](https://github.c
 ## Side-effects
 [Example #1] [Example #2] [Example #3](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Ethics-%26-Safety/TMSMultiLab_Participant_Screening_3_FollowUp.odt)
 
-### How to deal with side-effects during a TMS session
-If a participant reports discomfort, what should we do and when?
-
-Eg, report a headache, faintness, nausea
-
-- would be good to have a flowchart / to deal with these issues
-
-## Adverse events
-Not all adverse events of TMS are publishable (due to, e.g., editorial policy).
-
-An incomplete list of unpublished adverse events (i.e., known to the authors of this Wiki) is provided here:
-
-[Pellegrini et al. 2019](https://doi.org/10.1097/YCT.0000000000000526) - syncope in healthy adult male with spTMS
-
-[Reader et al. (2017)](https://osf.io/maurc/): Three cases of presyncope and syncope in the early stages of TMS experiments.
+Dealing with side-effects and other adverse events: [Adverse events](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Adverse-Events)
