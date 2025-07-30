@@ -13,7 +13,7 @@ Not all adverse events of TMS are publishable (due to, e.g., editorial policy).
 An incomplete list of unpublished adverse events (i.e., known to the authors of this Wiki) is provided here:
 
 ### The HandLab, University of Birmingham, 2025
-* One participant was distressed during electrical peripheral nerve stimulation
+* One participant was distressed during electrical peripheral nerve stimulation and was withdrawn from the study
 * One participant felt uncomfortable and nauseous, and was withdrawn from the study
 
 [Pellegrini et al. 2019](https://doi.org/10.1097/YCT.0000000000000526) - a case of syncope in a healthy adult male during single-pulse TMS.
