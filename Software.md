@@ -6,7 +6,7 @@ The BEST toolbox allows hardware control, experimental design, and recording of 
 
 ## Software available
 
-| Method | Function | Package | Language | Reference | Notes |
+| Method | Toolbox / Function | Package | Language | Reference | Notes |
 | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |
 | Coil positioning | StimTrack |  |  | [Ambrosini et al. (2018)](https://doi.org/10.1016/j.jneumeth.2017.09.012) |  |
@@ -15,8 +15,13 @@ The BEST toolbox allows hardware control, experimental design, and recording of 
 | Stimulator control |  |  |  | [Sinclair et al. (2006)](https://doi.org/10.1016/j.jneumeth.2006.05.021) |  |
 | Stimulator control |  |  | LabView | [Hammond] |  |
 | Neurophysiology |  |  |  | [Shirinpour et al. (2021)](https://doi.org/10.1016/j.brs.2021.09.004) |  |
+| MEP analysis | MEPFeatX |  |  | [Nguyen et al., 2025](https://doi.org/10.3389/fnins.2024.1415257) | [github](https://github.com/NeuromodulationUEF/MEPFeatX) |
+| MEP analysis | DELMEP |  |  | [Milardovich et al., 2023](https://doi.org/10.1038/s41598-023-34801-9) | uses deep learning |
+|  | MEP-ART |  |  | [Skelly et al., 2020](https://doi.org/10.1016/j.brs.2020.09.012) |  |
+|  | Motometrics |  |  | [Giridharan et al., 2019](https://doi.org/10.3389/fninf.2019.00008) | recruitment curves |
+|  | VETA |  |  | [Jackson & Greenhouse, 2019](https://doi.org/10.3389/fnins.2019.00975) |  |
+|  | MAVIN |  |  | [Mullins and Hanlon, 2016](https://doi.org/10.1016/j.brs.2015.11.009) |  |
+|  | CortExTool |  |  | [Harquel et al., 2016](https://hal.archives-ouvertes.fr/hal-01390016) |  |
 | TMS-EEG | TESA |  |  | [Rogasch et al. (2017)](https://doi.org/10.1016/j.neuroimage.2016.10.031) |  |
 | TMS-EEG | TMS-EEG |  |  | [Atluri et al. (2016)](https://doi.org/10.3389/fncir.2016.00078) |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
+
