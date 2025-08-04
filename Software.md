@@ -10,7 +10,7 @@ The BEST toolbox allows hardware control, experimental design, and recording of 
 | --- | --- | --- | --- | --- | --- | --- |
 | Coil positioning | StimTrack |  | C++ | Optical tracker | [Ambrosini et al. (2018)](https://doi.org/10.1016/j.jneumeth.2017.09.012) |  |
 | Stimulator control | MAGIC | BEST | Matlab | Magstim<br>Magventure | [Saatlou et al. (2018)](https://doi.org/10.1016/j.brs.2018.05.015) | [GitHub page](https://github.com/nigelrogasch/MAGIC/releases) |
-| Stimulator control | MagPy |  | Python |  | [McNair (2017)](https://doi.org/10.1016/j.jneumeth.2016.11.006) |  |
+| Stimulator control | MagPy |  | Python | Magstim | [McNair (2017)](https://doi.org/10.1016/j.jneumeth.2016.11.006) |  |
 | Stimulator control |  |  |  |  | [Sinclair et al. (2006)](https://doi.org/10.1016/j.jneumeth.2006.05.021) |  |
 | Stimulator control |  |  | LabView |  | [Hammond] |  |
 | Neurophysiology |  |  |  |  | [Shirinpour et al. (2021)](https://doi.org/10.1016/j.brs.2021.09.004) |  |
