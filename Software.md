@@ -12,7 +12,7 @@ The BEST toolbox allows hardware control, experimental design, and recording of 
 | Stimulator control | MAGIC | BEST | Matlab | Magstim<br>Magventure | [Saatlou et al. (2018)](https://doi.org/10.1016/j.brs.2018.05.015) | [GitHub page](https://github.com/nigelrogasch/MAGIC/releases) |
 | Stimulator control | MagPy |  | Python | Magstim | [McNair (2017)](https://doi.org/10.1016/j.jneumeth.2016.11.006) |  |
 | Stimulator control |  |  | LabView | Magstim | [Sinclair et al. (2006)](https://doi.org/10.1016/j.jneumeth.2006.05.021) |  |
-| Neurophysiology |  |  |  |  | [Shirinpour et al. (2021)](https://doi.org/10.1016/j.brs.2021.09.004) |  |
+| Neurophysiology | NeMo-TMS |  | Matlab |  | [Shirinpour et al. (2021)](https://doi.org/10.1016/j.brs.2021.09.004) | [github](https://github.com/OpitzLab/NeMo-TMS) |
 | MEP analysis | MEPFeatX |  | Matlab |  | [Nguyen et al., 2025](https://doi.org/10.3389/fnins.2024.1415257) | [github](https://github.com/NeuromodulationUEF/MEPFeatX) |
 | MEP analysis | DELMEP |  |  |   |[Milardovich et al., 2023](https://doi.org/10.1038/s41598-023-34801-9) | uses deep learning |
 |  | MEP-ART |  |  |  | [Skelly et al., 2020](https://doi.org/10.1016/j.brs.2020.09.012) |  |
