@@ -20,7 +20,7 @@ Various automated methods of measuring MEP latency are available. The 'Ground Tr
 |Squared Hard Threshold Estimator, SHTE|[Šoda et al. (2020)](https://doi.org/10.1109%2FACCESS.2020.3033075)||as AHTE, but square the EMG first||
 ||[Tecuapetla-Trejo et al. (2021)](https://doi.org/10.1007/s11517-021-02315-z)||||
 ||[Kindred et al. (2021)](https://doi.org/10.1016/j.neulet.2021.135884)||||
-|[SignalHunter|Souza et al. (2018)](https://doi.org/10.5281/zenodo.1326308)|find_latency.m|differentiate(moving average filter(EMG))|first sample >threshold.*SD minus (arbitrary) 'magic number'|
+|SignalHunter|[Souza et al. (2018)](https://doi.org/10.5281/zenodo.1326308)|find_latency.m|differentiate(moving average filter(EMG))|first sample >threshold.*SD minus (arbitrary) 'magic number'|
 ||[Sollmann et al. (2017)](https://doi.org/10.1186/s12868-016-0321-4)||||
 ||Huang G and Mouraux A 2015|||Statistical measure, using 5SD threshold|
 ||[Rábago et al. (2009)](https://doi.org/10.1016/j.clinph.2009.04.020)||||
