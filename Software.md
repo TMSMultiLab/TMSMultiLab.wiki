@@ -12,9 +12,8 @@ The BEST toolbox allows hardware control, experimental design, and recording of 
 | Stimulator control | MAGIC | BEST | Matlab | Magstim<br>Magventure | [Saatlou et al. (2018)](https://doi.org/10.1016/j.brs.2018.05.015) | [GitHub page](https://github.com/nigelrogasch/MAGIC/releases) |
 | Stimulator control | MagPy |  | Python | Magstim | [McNair (2017)](https://doi.org/10.1016/j.jneumeth.2016.11.006) |  |
 | Stimulator control |  |  | LabView | Magstim | [Sinclair et al. (2006)](https://doi.org/10.1016/j.jneumeth.2006.05.021) |  |
-| Neurophysiology | NeMo-TMS |  | Matlab |  | [Shirinpour et al. (2021)](https://doi.org/10.1016/j.brs.2021.09.004) | [github](https://
-| Artefact removal | SARGE |  |  |  |  |  |
-github.com/OpitzLab/NeMo-TMS) |
+| Neurophysiology | NeMo-TMS |  | Matlab |  | [Shirinpour et al. (2021)](https://doi.org/10.1016/j.brs.2021.09.004) | [github](https://github.com/OpitzLab/NeMo-TMS) |
+| Artefact removal | SARGE |  |  |  | [Erez et al. 2010](https://doi.org/10.1016/j.jneumeth.2010.06.005) | [github](https://github.com/ibglab/SARGE) |
 | MEP analysis | MEPFeatX |  | Matlab |  | [Nguyen et al., 2025](https://doi.org/10.3389/fnins.2024.1415257) | [github](https://github.com/NeuromodulationUEF/MEPFeatX) |
 | MEP analysis | DELMEP |  | Python |   |[Milardovich et al., 2023](https://doi.org/10.1038/s41598-023-34801-9) | [github](https://github.com/connect2brain/delmep) |
 | MEP analysis | MEP-ART |  | Matlab |  | [Skelly et al., 2020](https://doi.org/10.1016/j.brs.2020.09.012) | [github](https://github.com/Pundik-BPNR-Lab/MEP-ART) |
@@ -22,7 +21,7 @@ github.com/OpitzLab/NeMo-TMS) |
 | EMG recording & analysis | VETA |  | Matlab |  | [Jackson & Greenhouse, 2019](https://doi.org/10.3389/fnins.2019.00975) | [github](https://github.com/greenhouselab/Veta/tree/master) |
 | EMG & MEP analysis | MAVIN |  |  |  | [Mullins and Hanlon, 2016](https://doi.org/10.1016/j.brs.2015.11.009) |  |
 | EMG & MEP analysis | CortExTool |  | Matlab |  | [Harquel et al., 2016](https://hal.archives-ouvertes.fr/hal-01390016) |  |
-|  | SignalHunter |  |  |  | [Souza et al. (2018)](https://doi.org/10.5281/zenodo.1326308) | MEP latency |
+|  | SignalHunter |  | Matlab |  | [Souza et al. (2018)](https://doi.org/10.5281/zenodo.1326308) | MEP latency |
 | TMS-EEG | TESA |  |  |  | [Rogasch et al. (2017)](https://doi.org/10.1016/j.neuroimage.2016.10.031) |  |
 | TMS-EEG | TMS-EEG |  |  |  | [Atluri et al. (2016)](https://doi.org/10.3389/fncir.2016.00078) |  |
 |  |  |  |  |  |  |  
