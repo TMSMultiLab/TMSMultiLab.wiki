@@ -1,4 +1,4 @@
-Lots of software to design, run, and analyse data from TMS experiments is available. The information here provide an overview, with links to the sources.
+Lots of software to design, run, and analyse data from TMS experiments is available. The information here provides an overview, with links to the sources.
 
 ## Multi-purpose software
 The BEST toolbox allows hardware control, experimental design, and recording of data for TMS and other electrophysiological studies. It also provides some analysis and plotting of data
