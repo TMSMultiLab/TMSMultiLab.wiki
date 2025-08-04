@@ -19,7 +19,7 @@ The BEST toolbox allows hardware control, experimental design, and recording of 
 | MEP analysis | Motometrics |  | Matlab |  | [Giridharan et al., 2019](https://doi.org/10.3389/fninf.2019.00008) | focus on recruitment curves |
 | EMG recording & analysis | VETA |  | Matlab |  | [Jackson & Greenhouse, 2019](https://doi.org/10.3389/fnins.2019.00975) | [github](https://github.com/greenhouselab/Veta/tree/master) |
 | EMG & MEP analysis | MAVIN |  |  |  | [Mullins and Hanlon, 2016](https://doi.org/10.1016/j.brs.2015.11.009) |  |
-|  | CortExTool |  |  |  | [Harquel et al., 2016](https://hal.archives-ouvertes.fr/hal-01390016) |  |
+| EMG & MEP analysis | CortExTool |  | Matlab |  | [Harquel et al., 2016](https://hal.archives-ouvertes.fr/hal-01390016) |  |
 |  | SignalHunter |  |  |  | [Souza et al. (2018)](https://doi.org/10.5281/zenodo.1326308) | MEP latency |
 | TMS-EEG | TESA |  |  |  | [Rogasch et al. (2017)](https://doi.org/10.1016/j.neuroimage.2016.10.031) |  |
 | TMS-EEG | TMS-EEG |  |  |  | [Atluri et al. (2016)](https://doi.org/10.3389/fncir.2016.00078) |  |
