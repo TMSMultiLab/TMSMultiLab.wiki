@@ -17,7 +17,7 @@ The BEST toolbox allows hardware control, experimental design, and recording of 
 | MEP analysis | DELMEP |  | Python |   |[Milardovich et al., 2023](https://doi.org/10.1038/s41598-023-34801-9) | [github](https://github.com/connect2brain/delmep) |
 | MEP analysis | MEP-ART |  | Matlab |  | [Skelly et al., 2020](https://doi.org/10.1016/j.brs.2020.09.012) | [github](https://github.com/Pundik-BPNR-Lab/MEP-ART) |
 | MEP analysis | Motometrics |  |  |  | [Giridharan et al., 2019](https://doi.org/10.3389/fninf.2019.00008) | focus on recruitment curves |
-|  | VETA |  |  |  | [Jackson & Greenhouse, 2019](https://doi.org/10.3389/fnins.2019.00975) |  |
+| EMG recording & analysis | VETA |  | Matlab |  | [Jackson & Greenhouse, 2019](https://doi.org/10.3389/fnins.2019.00975) | [github](https://github.com/greenhouselab/Veta/tree/master) |
 |  | MAVIN |  |  |  | [Mullins and Hanlon, 2016](https://doi.org/10.1016/j.brs.2015.11.009) |  |
 |  | CortExTool |  |  |  | [Harquel et al., 2016](https://hal.archives-ouvertes.fr/hal-01390016) |  |
 |  | SignalHunter |  |  |  | [Souza et al. (2018)](https://doi.org/10.5281/zenodo.1326308) | MEP latency |
