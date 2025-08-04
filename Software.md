@@ -22,6 +22,9 @@ The BEST toolbox allows hardware control, experimental design, and recording of 
 |  | VETA |  |  | [Jackson & Greenhouse, 2019](https://doi.org/10.3389/fnins.2019.00975) |  |
 |  | MAVIN |  |  | [Mullins and Hanlon, 2016](https://doi.org/10.1016/j.brs.2015.11.009) |  |
 |  | CortExTool |  |  | [Harquel et al., 2016](https://hal.archives-ouvertes.fr/hal-01390016) |  |
+|  | SignalHunter |  |  | [Souza et al. (2018)](https://doi.org/10.5281/zenodo.1326308) | MEP latency |
+
+
 | TMS-EEG | TESA |  |  | [Rogasch et al. (2017)](https://doi.org/10.1016/j.neuroimage.2016.10.031) |  |
 | TMS-EEG | TMS-EEG |  |  | [Atluri et al. (2016)](https://doi.org/10.3389/fncir.2016.00078) |  |
 
