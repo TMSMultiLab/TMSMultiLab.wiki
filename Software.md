@@ -14,7 +14,7 @@ The BEST toolbox allows hardware control, experimental design, and recording of 
 | Stimulator control |  |  |  |  | [Sinclair et al. (2006)](https://doi.org/10.1016/j.jneumeth.2006.05.021) |  |
 | Stimulator control |  |  | LabView |  | [Hammond] |  |
 | Neurophysiology |  |  |  |  | [Shirinpour et al. (2021)](https://doi.org/10.1016/j.brs.2021.09.004) |  |
-| MEP analysis | MEPFeatX |  |  |  | [Nguyen et al., 2025](https://doi.org/10.3389/fnins.2024.1415257) | [github](https://github.com/NeuromodulationUEF/MEPFeatX) |
+| MEP analysis | MEPFeatX |  | Matlab |  | [Nguyen et al., 2025](https://doi.org/10.3389/fnins.2024.1415257) | [github](https://github.com/NeuromodulationUEF/MEPFeatX) |
 | MEP analysis | DELMEP |  |  |   |[Milardovich et al., 2023](https://doi.org/10.1038/s41598-023-34801-9) | uses deep learning |
 |  | MEP-ART |  |  |  | [Skelly et al., 2020](https://doi.org/10.1016/j.brs.2020.09.012) |  |
 |  | Motometrics |  |  |  | [Giridharan et al., 2019](https://doi.org/10.3389/fninf.2019.00008) | recruitment curves |
