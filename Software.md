@@ -19,12 +19,12 @@ The BEST toolbox allows hardware control, experimental design, and recording of 
 | --- | --- | --- | --- | --- | --- | --- |
 | Neurophysiology | NeMo-TMS |  | Matlab |  | [Shirinpour et al. (2021)](https://doi.org/10.1016/j.brs.2021.09.004) | [github](https://github.com/OpitzLab/NeMo-TMS) |
 | Artefact removal | SARGE |  |  |  | [Erez et al. 2010](https://doi.org/10.1016/j.jneumeth.2010.06.005) | [github](https://github.com/ibglab/SARGE) |
-| MEP analysis | MEPFeatX |  | Matlab |  | [Nguyen et al., 2025](https://doi.org/10.3389/fnins.2024.1415257) | [github](https://github.com/NeuromodulationUEF/MEPFeatX) |
 
 ## EMG & MEP analysis
 
 | Method | Toolbox / Function | Package | Language | Hardware | Reference | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
+| MEP analysis | MEPFeatX |  | Matlab |  | [Nguyen et al., 2025](https://doi.org/10.3389/fnins.2024.1415257) | [github](https://github.com/NeuromodulationUEF/MEPFeatX) |
 | MEP analysis | DELMEP |  | Python |   |[Milardovich et al., 2023](https://doi.org/10.1038/s41598-023-34801-9) | [github](https://github.com/connect2brain/delmep) |
 | MEP analysis | MEP-ART |  | Matlab |  | [Skelly et al., 2020](https://doi.org/10.1016/j.brs.2020.09.012) | [github](https://github.com/Pundik-BPNR-Lab/MEP-ART) |
 | MEP analysis | Motometrics |  | Matlab |  | [Giridharan et al., 2019](https://doi.org/10.3389/fninf.2019.00008) | focus on recruitment curves |
