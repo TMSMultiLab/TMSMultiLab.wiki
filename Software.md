@@ -4,7 +4,7 @@ Lots of software to design, run, and analyse data from TMS experiments is availa
 The BEST toolbox allows hardware control, experimental design, and recording of data for TMS and other electrophysiological studies. It also provides some analysis and plotting of data
 [BEST, Hassan et al. (2022)](https://doi.org/10.1016/j.brs.2021.11.017) - [github](https://github.com/umair-hassan/best-toolbox/releases)
 
-## Other software available
+## Stimulator control
 
 | Method | Toolbox / Function | Package | Language | Hardware | Reference | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12,9 +12,19 @@ The BEST toolbox allows hardware control, experimental design, and recording of 
 | Stimulator control | MAGIC | BEST | Matlab | Magstim<br>Magventure | [Saatlou et al. (2018)](https://doi.org/10.1016/j.brs.2018.05.015) | [github](https://github.com/nigelrogasch/MAGIC/releases) |
 | Stimulator control | MagPy |  | Python | Magstim | [McNair (2017)](https://doi.org/10.1016/j.jneumeth.2016.11.006) |  |
 | Stimulator control |  |  | LabView | Magstim | [Sinclair et al. (2006)](https://doi.org/10.1016/j.jneumeth.2006.05.021) |  |
+
+## Neurophysiology & signal processing
+
+| Method | Toolbox / Function | Package | Language | Hardware | Reference | Notes |
+| --- | --- | --- | --- | --- | --- | --- |
 | Neurophysiology | NeMo-TMS |  | Matlab |  | [Shirinpour et al. (2021)](https://doi.org/10.1016/j.brs.2021.09.004) | [github](https://github.com/OpitzLab/NeMo-TMS) |
 | Artefact removal | SARGE |  |  |  | [Erez et al. 2010](https://doi.org/10.1016/j.jneumeth.2010.06.005) | [github](https://github.com/ibglab/SARGE) |
 | MEP analysis | MEPFeatX |  | Matlab |  | [Nguyen et al., 2025](https://doi.org/10.3389/fnins.2024.1415257) | [github](https://github.com/NeuromodulationUEF/MEPFeatX) |
+
+## EMG & MEP analysis
+
+| Method | Toolbox / Function | Package | Language | Hardware | Reference | Notes |
+| --- | --- | --- | --- | --- | --- | --- |
 | MEP analysis | DELMEP |  | Python |   |[Milardovich et al., 2023](https://doi.org/10.1038/s41598-023-34801-9) | [github](https://github.com/connect2brain/delmep) |
 | MEP analysis | MEP-ART |  | Matlab |  | [Skelly et al., 2020](https://doi.org/10.1016/j.brs.2020.09.012) | [github](https://github.com/Pundik-BPNR-Lab/MEP-ART) |
 | MEP analysis | Motometrics |  | Matlab |  | [Giridharan et al., 2019](https://doi.org/10.3389/fninf.2019.00008) | focus on recruitment curves |
@@ -22,6 +32,11 @@ The BEST toolbox allows hardware control, experimental design, and recording of 
 | EMG & MEP analysis | MAVIN |  |  |  | [Mullins and Hanlon, 2016](https://doi.org/10.1016/j.brs.2015.11.009) |  |
 | EMG & MEP analysis | CortExTool |  | Matlab |  | [Harquel et al., 2016](https://hal.archives-ouvertes.fr/hal-01390016) |  |
 | MEP analysis | SignalHunter |  | Matlab |  | [Souza et al. (2018)](https://doi.org/10.5281/zenodo.1326308) | [github](https://github.com/biomaglab/signalhunter) |
+
+## TMS-EEG
+
+| Method | Toolbox / Function | Package | Language | Hardware | Reference | Notes |
+| --- | --- | --- | --- | --- | --- | --- |
 | TMS-EEG | TESA |  |  |  | [Rogasch et al. (2017)](https://doi.org/10.1016/j.neuroimage.2016.10.031) |  |
 | TMS-EEG | TMS-EEG |  |  |  | [Atluri et al. (2016)](https://doi.org/10.3389/fncir.2016.00078) |  |
 |  |  |  |  |  |  |  
