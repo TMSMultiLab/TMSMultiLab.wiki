@@ -24,7 +24,7 @@ The BEST toolbox allows hardware control, experimental design, and recording of 
 
 | Method | Toolbox / Function | Package | Language | Hardware | Reference | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| MEP analysis | find_latency.m<br>find_duration.m<br>find_nPhases.m<br> | MEPFeatX | Matlab |  | [Nguyen et al., 2025](https://doi.org/10.3389/fnins.2024.1415257) | [github](https://github.com/NeuromodulationUEF/MEPFeatX) |
+| MEP analysis | <code>find_latency.m</code><br><code>find_duration.m</code><br><code>find_nPhases.m</code> | MEPFeatX | Matlab |  | [Nguyen et al., 2025](https://doi.org/10.3389/fnins.2024.1415257) | [github](https://github.com/NeuromodulationUEF/MEPFeatX) |
 | MEP analysis | DELMEP |  | Python |   |[Milardovich et al., 2023](https://doi.org/10.1038/s41598-023-34801-9) | [github](https://github.com/connect2brain/delmep) |
 | MEP analysis | MEP-ART |  | Matlab |  | [Skelly et al., 2020](https://doi.org/10.1016/j.brs.2020.09.012) | [github](https://github.com/Pundik-BPNR-Lab/MEP-ART) |
 | MEP analysis | Motometrics |  | Matlab |  | [Giridharan et al., 2019](https://doi.org/10.3389/fninf.2019.00008) | focus on recruitment curves |
