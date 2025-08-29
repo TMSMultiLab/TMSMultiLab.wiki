@@ -1,2 +1,13 @@
 Many academics will have the opportunity to supervise student research projects. TMSMultiLab can work together to answer questions of shared interest by incorporating research questions into our existing student projects, and/or to co-design projects together. This topic was discussed at [Meeting 8](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings#past-meetings). Below is a summary of the issues and opportunities.
 
+# Opportunities to be gained from student TMS projects
+- Talented researchers to work with
+- A pathway to recruit these researchers into your lab / as colleagues
+- Assistance with on-going projects
+- Assistance to PhD and post-doc researchers
+- Training in supervision for PhD and post-doc researchers
+
+# Challenges of student TMS projects
+- Intense training requirements
+- Timetabling constraints (students on placement, at lectures, away from uni, deadlines)
+- Not typically suitable for clinical projects
