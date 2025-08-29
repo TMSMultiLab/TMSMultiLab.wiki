@@ -5,8 +5,6 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 ## Next Meeting
 | Date | Time | Topic(s) | Host | Links |
 |-|-|-|-|-|
-| 29 August 2025 | 14:00 BST<br>(13:00 GMT) | Coordinating undergraduate TMS projects | [Nick Holmes](https://github.com/TheHandLab) |  |
-
 ## Future Meetings
 | Date | Time | Topic(s) | Host | Links |
 |-|-|-|-|-|
@@ -18,6 +16,7 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 ## Past Meetings
 | Date | Time | Topic(s) | Host | Links |
 |-|-|-|-|-|
+| 29 August 2025 | 14:00 BST<br>(13:00 GMT) | Coordinating undergraduate TMS projects | [Nick Holmes](https://github.com/TheHandLab) | [Presentation](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Meetings/2025_08_29_TMSMultiLab_Students.pptx) |
 | 25 July 2025 | 14:00 BST<br>(13:00 GMT) | "Resting or restless? Controlling for baseline muscle activity" | [Roisin McMackin](https://orcid.org/0000-0002-9223-2241) |  [Presentation](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Meetings/2025_07_25_McMackin_R_EMG_baseline.pdf)<br><br>[EMG baselines](https://github.com/TMSMultiLab/TMSMultiLab/wiki/EMG-baseline) |
 | 27 June 2025 | 14:00 BST<br>(13:00 GMT) | "The Underappreciated Complexity of Motor Evoked Potentials": Motor units, electromyography (EMG), and data pre-processing | [Justin Andrushko](https://orcid.org/0000-0003-2258-1689)<br>&<br>[Jason DeFreitas](https://orcid.org/0000-0002-5108-8079)| [Electromyography](https://github.com/TMSMultiLab/TMSMultiLab/wiki/EMG) |
 | 30 May 2025 | 14:00 BST<br>(13:00 GMT) | Workshop wash-up: What worked?<br>Writing the paper|[@TheHandLab](https://github.com/TheHandLab)||
