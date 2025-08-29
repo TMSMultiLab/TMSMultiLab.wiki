@@ -11,3 +11,4 @@ Many academics will have the opportunity to supervise student research projects.
 - Intense training requirements
 - Timetabling constraints (students on placement, at lectures, away from uni, deadlines)
 - Not typically suitable for clinical projects which may last a long time and have sporadic recruitment
+- The annual cycle of project proposal, student selection, and recruitment onto the project
