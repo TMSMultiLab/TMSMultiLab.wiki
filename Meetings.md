@@ -15,7 +15,7 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 | December 2025 - No meeting |  | Merry Christmas |  |  |
 
 ## Past Meetings
-| Date | Time | Topic(s) | Host | Links |
+| # | Date | Time | Topic(s) | Host | Links |
 |-|-|-|-|-|-|
 | 8 | 29 August 2025 | 14:00 BST<br>(13:00 GMT) | Coordinating undergraduate TMS projects | [Nick Holmes](https://github.com/TheHandLab) | [Presentation](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Meetings/2025_08_29_TMSMultiLab_Students.pptx) |
 | 7 | 25 July 2025 | 14:00 BST<br>(13:00 GMT) | "Resting or restless? Controlling for baseline muscle activity" | [Roisin McMackin](https://orcid.org/0000-0002-9223-2241) |  [Presentation](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Meetings/2025_07_25_McMackin_R_EMG_baseline.pdf)<br><br>[EMG baselines](https://github.com/TMSMultiLab/TMSMultiLab/wiki/EMG-baseline) |
