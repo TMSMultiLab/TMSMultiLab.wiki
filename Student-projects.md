@@ -12,3 +12,9 @@ Many academics will have the opportunity to supervise student research projects.
 - Timetabling constraints (students on placement, at lectures, away from uni, deadlines)
 - Not typically suitable for clinical projects which may last a long time and have sporadic recruitment
 - The annual cycle of project proposal, student selection, and recruitment onto the project
+
+# Timelines
+- Students typically recruited onto projects/with supervisors between May and September
+- Projects typically begin late in the year (Oct-Dec) and finish around Easter
+- Summer project placements are also common
+- Typical project duration is 4-8 weeks
