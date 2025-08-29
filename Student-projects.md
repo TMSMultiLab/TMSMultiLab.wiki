@@ -1,0 +1,2 @@
+Many academics will have the opportunity to supervise student research projects. TMSMultiLab can work together to answer questions of shared interest by incorporating research questions into our existing student projects, and/or to co-design projects together. This topic was discussed at [Meeting 8](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings#past-meetings). Below is a summary of the issues and opportunities.
+
