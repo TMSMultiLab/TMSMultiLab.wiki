@@ -3,6 +3,7 @@ Many academics will have the opportunity to supervise student research projects.
 # Opportunities to be gained from student TMS projects
 - Talented researchers to work with
 - A pathway to recruit these researchers into your lab / as colleagues
+- Train the next generation of TMS researchers
 - Assistance with on-going projects
 - Assistance to PhD and post-doc researchers
 - Training in supervision for PhD and post-doc researchers
