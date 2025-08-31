@@ -22,7 +22,7 @@ Advertise the resources more widely to the internet.
 
 Begin monthly [meetings](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings) - last Friday of every month, 14:00 UK time.
 
-Run the TMS@40 Workshop.
+Run the [TMS@40 Workshop](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)
 
 Maintain an active membership.
 
