@@ -1,12 +1,12 @@
 ## Origins (2019-)
 The original idea was to design a [prospective TMS multi-lab study](https://docs.google.com/document/d/1vh9ozpYi55-aiHsRsvMdjIyfta2f4Ee1W5ebpnBwlZI/edit) on basic TMS methods. The 2020-2022 global pandemic then changed everyone's priorities.
 
-## Phase 1 (2023-)
+## Year 1 (2023)
 Create a basic structure for the resources and to link and populate the pages with existing resources found elsewhere on the web.
 
 These resources began to be created in 2023 as part of a new collaboration between four UK groups using TMS: [Dr Kat Dyke](https://orcid.org/0000-0002-2154-6200) (Nottingham); [Dr Nick Holmes](https://orcid.org/0000-0001-9268-4179) (Birmingham); [Dr Helen Nuttall](https://orcid.org/0000-0001-8497-5603) (Lancaster); [Dr Luigi Tamè](https://orcid.org/0000-0002-9172-2281)  (Kent).
 
-## Phase 2 (2024-)
+## Year 2 (2024)
 Invite new members and editors to the project, mostly in the UK and from existing collaborations.
 
 April-September, 2024: Flyers distributed & invitations given at TMS [workshops](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings) in Nottingham & Oxford.
@@ -17,7 +17,13 @@ August 2024: £65k funding awarded to run a year-long MultiLab study among Notti
 
 October 2024: Workshop invitations sent to UK TMS researchers.
 
-## Phase 3 (2025-) 
+## Year 3 (2025) 
 Advertise the resources more widely to the internet.
 
-(Probably.)
+Begin monthly [meetings](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings) - last Friday of every month, 14:00 UK time.
+
+Run the TMS@40 Workshop.
+
+Maintain an active membership.
+
+Begin collaborative projects.
