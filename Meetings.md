@@ -12,7 +12,7 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 |-|-|-|-|-|
 | 31 October 2025 |14:00 GMT | The [BigNIBS](https://bignibsdata.com/) data sharing project | Daniel T Corp |  |
 | 28 November 2025 | 14:00 GMT | The eyes are the window to ~~the soul~~ brain excitability  | [Phivos Phylacou](https://github.com/orgs/TMSMultiLab/people/phivph) |  |
-| December 2025 - No meeting |  | Merry Christmas |  |  |
+| December 2025 - No meeting |  | Merry Christmas 🎅 |  |  |
 
 ## Past Meetings
 | # | Date | Time | Topic(s) | Host | Links |
