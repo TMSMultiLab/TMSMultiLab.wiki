@@ -1,6 +1,6 @@
 # BioMetric variables in TMS
 
-People are different shapes and sizes. Between-person variation in height will likely explain a very high proportion of variance in, for example, MEP latency and MEP amplitude (because taller people have larger muscles, longer nerves, and nerve conduction velocity is relatively constant across healthy people). If the nerves and brain degenerate, so will the relationships between body size and TMS parameters.
+People are different shapes and sizes. Between-person variation in height will likely explain a very high proportion of variance in, for example, MEP latency (because taller people have longer nerves, and nerve conduction velocity is relatively constant across healthy people), and perhsps MEP amplitude. If the nerves and brain degenerate, so will the relationships between body size and TMS parameters.
 
 This section of the wiki summarises relationships between the body and the brain in TMS studies.
 
