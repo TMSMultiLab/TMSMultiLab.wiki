@@ -24,6 +24,7 @@ _The mean proportions of criteria reported, for the 25 most-commonly assessed jo
 ### Key to tables
 Which checklist items are used in different articles is indicated with these codes:
 * C: from [Chipchase et al. (2012)](https://doi.org/10.1016/j.clinph.2012.05.003) (Delphi process)
+* P: from [Pellegrini et al. 2020]()
 * R: from [Rohel et al. 2021](https://doi.org/10.1002/ejp.1746)
 * G: from [Gefferie et al. 2023](https://doi.org/10.1002/hbm.26260)
 
@@ -71,7 +72,7 @@ The percentages of studies Reporting and Controlling come from a meta-review of 
 |**Time between days of testing**<br><br>C22<br>R16<br>G13|Time between days of testing reported with sufficient detail to allow replication|If more than one group of participants, time between days of testing should be the same between groups<br><br>N/A if only one group of participants<br><br>N/A if only one day of testing reported and controlled criteria are N/A|**91.8**<br><br>{87.1,&nbsp;95.9}| **70.2**<br><br>{57.4,&nbsp;83}|**0.83**<br><br>{0.69,&nbsp;0.98}|
 |**Subject attention (arousal) during testing**<br><br>C23<br>R17|N/A|Sound method to control subjects' attention during, reported with sufficient detail to allow replication. Task controlling attention should be used when testing subjects at rest (eg, counting stimuli, detecting visual stimuli, pain rating after each block). When active TMS is evaluated, the presence of a target contraction to sustain with feedback is sufficient to control subjects' attention|**18.2**<br><br>{13.1,&nbsp;23.4}| **34.4**<br><br>{26.4,&nbsp;43.6}|**0.29**<br><br>{-0.03,&nbsp;0.60}|
 |**Method to determine motor threshold**<br><br>C24<br>R19|Statement explaining how motor threshold was determined with sufficient detail to allow replication, or referenced|Appropriate references provided to justify method. If 2+ muscles evaluated, threshold determined individually for each tested muscle|**73.6**<br><br>{69,&nbsp;77.8}| **46.3**<br><br>{37.3,&nbsp;55.5}|**0.71**<br><br>{0.51,&nbsp;0.90}|
-|**Number of MEP measures made**<br><br>C25<br>R20, G27|Number of MEP measures in each condition is reported|Number of MEPs included in the analyses and how excluded stimulations were managed is described (eg if X stimulation were not valid, were they retested or excluded from analyses)|**62.8**<br><br>{57.9,&nbsp;67.6}| **42.7**<br><br>{33.6,&nbsp;51.8}|**0.60**<br><br>{0.39,&nbsp;0.82}|
+|**Number of MEP measures made**<br><br>C25<br>R20<br>G27|Number of MEP measures in each condition is reported|Number of MEPs included in the analyses and how excluded stimulations were managed is described (eg if X stimulation were not valid, were they retested or excluded from analyses)|**62.8**<br><br>{57.9,&nbsp;67.6}| **42.7**<br><br>{33.6,&nbsp;51.8}|**0.60**<br><br>{0.39,&nbsp;0.82}|
 
 ## Paired-pulse
 |Criterion & sources|Operational definition<br>Reported|Operational definition<br>Controlled|Reported<br>%|Controlled<br>%|Inter-rater agreement<br>Gwet's AC1<br>{95%CI}|
