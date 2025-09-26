@@ -2,6 +2,8 @@ This page details notes and discussion on the development and testing of [a new 
 
 ## Feedback from [Meeting #9](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings#past-meetings) in September 2025
 
+(Anonymised transcript of discussion, with post-discussion responses)
+
 We will use the RAT in the lab, but have some concerns:
 
 Q: items have been labelled as 'required' or 'not required' - this is a problem because some times an item is only really relevant for one specific protocol or measurement. An example is height: this may be useful for MEP latency, but not for many other protocols.
@@ -28,39 +30,27 @@ Q: Will there be a preprint version?
 
 A: Yes! hopefully in the next month or two
 
+Q: What are the ways to make sure the tool is most usable or widely used?
 
-- how do we make it usable / widely used
-- prereg template
-- editorial guidelines
-- website methods generator
-- local influence -> suggest others
+A:
+- Include as part of a preregistration template
+- Try to get listed with editorial guidelines at journals (Brain Stimulation, Clinical Neurophysiology, TMS, Cortex, ExpBrainRes, ????)
+- May need to use personal contacts to get editors to sign-up, to list the advice on their guidelines for authors
+- Create a methods generator on the TMS-RAT website
+- Encourage users and authors to use their local connections and to suggest others
+- Reachi people via conferences & workshops
+- Advertise where possible
+- Youtube / BlueSku / Social media
+- Need to provide an easy introductory guide (materials, instructions, multimedia) to lead people in - the website and googlesheets are intimidating!
+- Need to convince people to make the effort to start using the RAT rather than not
 
+Other points raised
 
-- reaching people: conferences, workshops
-- advertise
-- youtube
-- influencers
-- need introductory materials to lead people in
-- need to convince people to make the effort
+- Should be clear that everything should go into the Methods section, ideally similarly-formatted, so that reports are easier to read (and rate)
+- Some items are 'Results' and some are 'Methods' (e.g., MEP amplitude is a Result)
+- The TMS-RAT could be used as a researcher training tool, part of all TMS training
+- Could also be part of critical thinking / crticial analysis seminars or courses in MSc or PhD training
 
-
-- how to get to journals
-- to encourage journals
-- which journals
-- Brain Stimulation
-- Clin Neurophysiology
-- Ziemann is on the journals
-- MS & FB struggled on similar questions -> discussion later
-- everything should go into the methods (or results?)
-
-
-- Chris chambers, PCI reg reports
-- rater exclusion: timestamps?
-- the RAT could be used as a researcher training tool
-- training for all TMS researchers
-- critical analysis seminars/courses
-- psychophysics TMS should be a thing - it is!
-- 
 
 ## Issues remaining / development
 * Wording of criteria need updating, tightening-up
