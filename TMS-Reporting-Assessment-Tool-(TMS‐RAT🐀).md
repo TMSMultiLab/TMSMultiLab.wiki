@@ -1,5 +1,58 @@
 This page details notes and discussion on the development and testing of [a new TMS reporting checklist](https://tms-rat.org/) by Szekely, Holmes, et al. (in progress). For full details, please see the [TMS-RAT website](https://tms-rat.org/).
 
+## Feedback from [Meeting #9](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings#past-meetings) in September 2025
+TMS-RAT meeting
+
+We will use the RAT in the lab, but have some concerns:
+Q: items have been labelled as 'required' or 'not required' - this is a problem because some times an item is only really relevant for one specific protocol or measurement. An example is height: this may be useful for MEP latency, but not for many other protocols.
+A: Agree that this is a diffiult item. First, height is also useful for (eg), somatosensory evoked potentials, paired-associate stimulation (PAS) protocols, and afferent inhibition protocols, also for triple stimulation technique, and really in any protocol where communication between the brain and body is involved (because people's bodies are different sizes). Height in combiation with weight (eg BMI) may also be useful in MEP amplitude (though this may be better measured as subcutaneous fat thicknesses)
+
+Q: If we don't think something should be reported, we would be losing points in the tool when we don't report it.
+A: Agree that not every item in every section will be needed for every protocol or report. To develop the tool we divided everything into Sections to encourage a modular approach. Ideally, each Section will be used independendently, flexibly combined with other sections for each protocol. But, a systematic reviewer may decide that one item really is not relevant. They could attempt to use the complete tool, then re-calculate their ratings at the end, using fewer than all of the original items (indeed, researchers are doing this with the Chipchase checklist already).
+
+Q: What can we report in the paper to get around choosing not to report an item?
+A: We would recommend saying: 'We followed the TMS-RAT v1.0 sections A-F, H, I and J, but did not include item A4 (Height) as there was no reason to record this measurement.' This should be sufficient reporting that allows the reader to decide.
+
+Q: - other variables?
+- Full vs Part vs None vs - what counts?
+- meta-analysis
+- methods section generator good idea
+- preprint version on social media
+
+
+- how do we make it usable / widely used
+- prereg template
+- editorial guidelines
+- website methods generator
+- local influence -> suggest others
+
+
+- reaching people: conferences, workshops
+- advertise
+- youtube
+- influencers
+- need introductory materials to lead people in
+- need to convince people to make the effort
+
+
+- how to get to journals
+- to encourage journals
+- which journals
+- Brain Stimulation
+- Clin Neurophysiology
+- Ziemann is on the journals
+- MS & FB struggled on similar questions -> discussion later
+- everything should go into the methods (or results?)
+
+
+- Chris chambers, PCI reg reports
+- rater exclusion: timestamps?
+- the RAT could be used as a researcher training tool
+- training for all TMS researchers
+- critical analysis seminars/courses
+- psychophysics TMS should be a thing - it is!
+- 
+
 ## Issues remaining / development
 * Wording of criteria need updating, tightening-up
 * In multi-experiment and/or multi-group studies, does the checklist apply to the experiment, group, or the whole article?
