@@ -1,11 +1,13 @@
 # Welcome to the TMS MultiLab wiki
 ![TMS Multi Lab logo](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/TMSMultiLab.png)
 
-This resource is maintained by researchers using transcranial magnetic stimulation (TMS).
+These community resources are maintained by researchers using transcranial magnetic stimulation (TMS).
 
-It aims to share resources, reach consensus & encourage best practice in TMS research methods.
+We aim to share methods, code and data, and to reach consensus & encourage best practice in TMS research methods.
 
-To contribute, you will need a github account, then you can request access by emailing your github username to npholmes@neurobiography.info. GitHub is designed for many user to collaborate on developing software. See the [GitHub community guidelines](https://docs.github.com/en/site-policy/github-terms/github-community-guidelines).
+We hold [meetings](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings) on the last Friday of every month, to discuss methods, strategy & anything TMS. Meetings are announced here and on our Slack channel (please request a joining link).
+
+To contribute to these resources, you will need a github account, then you can request access by emailing your github username to npholmes@neurobiography.info. GitHub is designed for many user to collaborate on developing software. See the [GitHub community guidelines](https://docs.github.com/en/site-policy/github-terms/github-community-guidelines).
 
 To get started, see some [very basic help here](https://github.com/TMSMultiLab/TMSMultiLab/wiki/How-to-edit-the-git-pages), and this [guide to Markdown](https://bookdown.org/yihui/rmarkdown/).
 
