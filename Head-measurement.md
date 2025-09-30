@@ -41,7 +41,7 @@ The correlation between head and body measurements is:
 
 ![Correlation between nasion-inion distance and the distance between the pre-auricular points - strong correlation with r~0.6](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/BioMetrics/data/HandLab_TMSBioMetrics_Correlations.png)
 
-Data for head measurements are here (see also [primary motor cortex]()):
+Data for head measurements are here (see also [primary motor cortex](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Primary-motor-cortex)):
 
 ![Distribution of locations of hand and arm muscles in M1, relative to the vertex.](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/BioMetrics/data/HandLab_TMSSites_M1.png)
 
