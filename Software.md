@@ -14,8 +14,9 @@ The BEST toolbox allows hardware control, experimental design, and recording of 
 | Stimulator control |  |  | LabView | Magstim | [Sinclair et al. (2006)](https://doi.org/10.1016/j.jneumeth.2006.05.021) |  |
 
 ## Threshold-hunting
+| Method | Toolbox / Function | Package / Toolbox | Language | Hardware | Reference | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| Threshold-hunting | TMS motor threshold assessment tool (MTAT 2.1) |  |  |  | [Awiszus & Borckardt (2018)](https://www.clinicalresearcher.org/software.htm) | PEST, MLE |
+| Threshold-hunting | TMS motor threshold assessment tool<br>(MTAT 2.1) |  |  |  | [Awiszus & Borckardt (2018)](https://www.clinicalresearcher.org/software.htm) | PEST, MLE |
 
 ## Neurophysiology & signal processing
 
