@@ -33,7 +33,7 @@ The BEST toolbox allows hardware control, experimental design, and recording of 
 | EMG & MEP analysis | CortExTool |  | Matlab |  | [Harquel et al., 2016](https://hal.archives-ouvertes.fr/hal-01390016) |  |
 | MEP analysis | SignalHunter |  | Matlab |  | [Souza et al. (2018)](https://doi.org/10.5281/zenodo.1326308) | [github](https://github.com/biomaglab/signalhunter) |
 | MEP analysis |  |  |  |  | [Rábago et al. (2018)](https://doi.org/10.1016/j.clinph.2009.04.020) |  |
-| MEP analysis |  |  |  |  | [Tecuapetla-Trejo et al. (2021)](https://doi.org/10.1007/s11517-021-02315-z) | Time-frequency analysis |
+| MEP analysis |  |  | Matlab |  | [Tecuapetla-Trejo et al. (2021)](https://doi.org/10.1007/s11517-021-02315-z) | Time-frequency analysis |
 
 
 ## TMS-EEG
