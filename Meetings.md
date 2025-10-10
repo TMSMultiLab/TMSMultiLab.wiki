@@ -5,7 +5,7 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 ## Next Meeting
 | Date | Time | Topic(s) | Host | Links |
 |-|-|-|-|-|
-| 31 October 2025 |14:00 GMT | The [BigNIBS](https://bignibsdata.com/) data sharing project | Daniel T Corp |  |
+| 31 October 2025 |14:00 GMT | The [Big NIBS data](https://bignibsdata.com/): a repository and pipeline for big data analyses in NIBS | Daniel T Corp |  |
 
 ## Future Meetings
 | Date | Time | Topic(s) | Host | Links |
