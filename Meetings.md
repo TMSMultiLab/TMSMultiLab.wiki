@@ -13,6 +13,16 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 | 28 November 2025 | 14:00 GMT | The eyes are the window to ~~the soul~~ brain excitability  | [Phivos Phylacou](https://github.com/orgs/TMSMultiLab/people/phivph) |  |
 | December 2025 - No meeting |  | Merry Christmas 🎅 |  |  |
 
+## 2026 Meeting Schedule
+
+Discuss the following at November's meeting:
+* Topics for 2026
+* is 14:00 the best time for UK/Europe?
+* shall we have occasional Eastern time meetings (eg 09:00)
+* shall we have occasional Western time meetings (eg 17:00)
+
+
+
 ## Past Meetings
 | # | Date | Time | Topic(s) | Host | Links |
 |-|-|-|-|-|-|
