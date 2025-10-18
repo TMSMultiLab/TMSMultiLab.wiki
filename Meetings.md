@@ -93,7 +93,7 @@ Topics can be anything. For example we could focus on one method, one page on th
 
 ### Statistical analysis
 * Correlating data that share a baseline
+* How many trials do I need for..?
 
 ### Data archiving & sharing
 * NIBS-BIDS
-* Big TMS Data Collaboration
