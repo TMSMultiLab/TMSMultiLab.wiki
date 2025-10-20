@@ -30,17 +30,17 @@ The BEST toolbox allows hardware control, experimental design, and recording of 
 | Method | Toolbox | Function | Language | Hardware | Reference | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
 | MEP analysis | MEPFeatX | <code>find_latency.m</code><br><code>find_duration.m</code><br><code>find_nPhases.m</code> | Matlab |  | [Nguyen et al., 2025](https://doi.org/10.3389/fnins.2024.1415257) | [github](https://github.com/NeuromodulationUEF/MEPFeatX)<br><br>2 watching, 0 forks |
-| MEP analysis | DELMEP |  | Python |   |[Milardovich et al., 2023](https://doi.org/10.1038/s41598-023-34801-9) | [github](https://github.com/connect2brain/delmep)<br><br>8 watching, 7 forks |
+| MEP analysis | DELMEP |  | Python |   |[Milardovich et al., 2023](https://doi.org/10.1038/s41598-023-34801-9) | [github](https://github.com/connect2brain/delmep)<br><br>8 watching, 7 forks, 8 citations |
 | MEP analysis | MEPautomatedanalysis |  | Matlab |  |  | [github](https://github.com/SoniaTurrini/MEPautomatedanalysis)<br><br>1 watching, 0 forks |
-| MEP analysis | MEP_Features |  | Matlab |  | [Tecuapetla-Trejo et al. (2021)](https://doi.org/10.1007/s11517-021-02315-z) | Time-frequency analysis |
-| MEP analysis | MEP-ART |  | Matlab |  | [Skelly et al., 2020](https://doi.org/10.1016/j.brs.2020.09.012) | [github](https://github.com/Pundik-BPNR-Lab/MEP-ART)<br><br>2 watching, 1 forks |
-| MEP analysis | Motometrics |  | Matlab |  | [Giridharan et al., 2019](https://doi.org/10.3389/fninf.2019.00008) | [github](https://github.com/shivak7/Motometrics)<br><br>focus on recruitment curves |
-| MEP analysis | SignalHunter |  | Matlab |  | [Souza et al. (2018)](https://doi.org/10.5281/zenodo.1326308) | [github](https://github.com/biomaglab/signalhunter)<br><br>4 watching, 11 forks |
-| MEP analysis | APP |  | Mathcad 14 |  | [Rábago et al. (2009)](https://doi.org/10.1016/j.clinph.2009.04.020) |  |
-| EMG recording & analysis | VETA |  | Matlab |  | [Jackson & Greenhouse, 2019](https://doi.org/10.3389/fnins.2019.00975) | [github](https://github.com/greenhouselab/Veta/tree/master)<br><br>0 watching, 2 forks |
+| MEP analysis | MEP_Features |  | Matlab |  | [Tecuapetla-Trejo et al. (2021)](https://doi.org/10.1007/s11517-021-02315-z) | Time-frequency analysis<br><br>11 citations |
+| MEP analysis | MEP-ART |  | Matlab |  | [Skelly et al., 2020](https://doi.org/10.1016/j.brs.2020.09.012) | [github](https://github.com/Pundik-BPNR-Lab/MEP-ART)<br><br>2 watching, 1 forks, 3 citations |
+| MEP analysis | Motometrics |  | Matlab |  | [Giridharan et al., 2019](https://doi.org/10.3389/fninf.2019.00008) | [github](https://github.com/shivak7/Motometrics)<br><br>focus on recruitment curves, 15 citations |
+| MEP analysis | SignalHunter |  | Matlab |  | [Souza et al. (2018)](https://doi.org/10.5281/zenodo.1326308) | [github](https://github.com/biomaglab/signalhunter)<br><br>4 watching, 11 forks, 4 citations |
+| MEP analysis | APP |  | Mathcad 14 |  | [Rábago et al. (2009)](https://doi.org/10.1016/j.clinph.2009.04.020) | 35 citations |
+| EMG recording & analysis | VETA |  | Matlab |  | [Jackson & Greenhouse, 2019](https://doi.org/10.3389/fnins.2019.00975) | [github](https://github.com/greenhouselab/Veta/tree/master)<br><br>0 watching, 2 forks, 23 citations |
 | EMG & MEP analysis | TMS Analysis ToolBox |  | Matlab |   | | [github](https://github.com/CunninghamLab/TMSAnalysisToolBox)<br><br>6 watching, 4 forks |
-| EMG & MEP analysis | MAVIN |  |  |  | [Mullins and Hanlon, 2016](https://doi.org/10.1016/j.brs.2015.11.009) |  |
-| EMG & MEP analysis | CortExTool |  | Matlab |  | [Harquel et al., 2016](https://hal.archives-ouvertes.fr/hal-01390016) |  |
+| EMG & MEP analysis | MAVIN |  |  |  | [Mullins and Hanlon, 2016](https://doi.org/10.1016/j.brs.2015.11.009) | 8 citations |
+| EMG & MEP analysis | CortExTool |  | Matlab |  | [Harquel et al., 2016](https://hal.archives-ouvertes.fr/hal-01390016) | 12 citations  |
 
 ## TMS-EEG
 
