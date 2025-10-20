@@ -6,7 +6,7 @@ The BEST toolbox allows hardware control, experimental design, and recording of 
 
 ## Stimulator control
 
-| Method | Toolbox / Function | Package / Toolbox | Language | Hardware | Reference | Notes |
+| Method | Toolbox | Function | Language | Hardware | Reference | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
 | Coil positioning | StimTrack |  | C++ | Optical tracker | [Ambrosini et al. (2018)](https://doi.org/10.1016/j.jneumeth.2017.09.012) |  |
 | Stimulator control | MAGIC | BEST | Matlab | Magstim<br>Magventure | [Saatlou et al. (2018)](https://doi.org/10.1016/j.brs.2018.05.015) | [github](https://github.com/nigelrogasch/MAGIC/releases) |
@@ -14,22 +14,22 @@ The BEST toolbox allows hardware control, experimental design, and recording of 
 | Stimulator control |  |  | LabView | Magstim | [Sinclair et al. (2006)](https://doi.org/10.1016/j.jneumeth.2006.05.021) |  |
 
 ## Threshold-hunting
-| Method | Toolbox / Function | Package / Toolbox | Language | Hardware | Reference | Notes |
+| Method | Toolbox | Function | Language | Hardware | Reference | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
 | Threshold-hunting | TMS motor threshold assessment tool<br>(MTAT 2.1) |  |  |  | [Awiszus & Borckardt (2018)](https://www.clinicalresearcher.org/software.htm) | PEST, MLE |
 
 ## Neurophysiology & signal processing
 
-| Method | Toolbox / Function | Package / Toolbox | Language | Hardware | Reference | Notes |
+| Method | Toolbox | Function | Language | Hardware | Reference | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
 | Neurophysiology | NeMo-TMS |  | Matlab |  | [Shirinpour et al. (2021)](https://doi.org/10.1016/j.brs.2021.09.004) | [github](https://github.com/OpitzLab/NeMo-TMS) |
 | Artefact removal | SARGE |  |  |  | [Erez et al. 2010](https://doi.org/10.1016/j.jneumeth.2010.06.005) | [github](https://github.com/ibglab/SARGE) |
 
 ## EMG & MEP analysis
 
-| Method | Toolbox / Function | Package / Toolbox | Language | Hardware | Reference | Notes |
+| Method | Toolbox | Function | Language | Hardware | Reference | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| MEP analysis | <code>find_latency.m</code><br><code>find_duration.m</code><br><code>find_nPhases.m</code> | MEPFeatX | Matlab |  | [Nguyen et al., 2025](https://doi.org/10.3389/fnins.2024.1415257) | [github](https://github.com/NeuromodulationUEF/MEPFeatX) |
+| MEP analysis | MEPFeatX | <code>find_latency.m</code><br><code>find_duration.m</code><br><code>find_nPhases.m</code> | Matlab |  | [Nguyen et al., 2025](https://doi.org/10.3389/fnins.2024.1415257) | [github](https://github.com/NeuromodulationUEF/MEPFeatX) |
 | MEP analysis | DELMEP |  | Python |   |[Milardovich et al., 2023](https://doi.org/10.1038/s41598-023-34801-9) | [github](https://github.com/connect2brain/delmep) |
 | MEP analysis | MEP-ART |  | Matlab |  | [Skelly et al., 2020](https://doi.org/10.1016/j.brs.2020.09.012) | [github](https://github.com/Pundik-BPNR-Lab/MEP-ART) |
 | MEP analysis | Motometrics |  | Matlab |  | [Giridharan et al., 2019](https://doi.org/10.3389/fninf.2019.00008) | focus on recruitment curves |
@@ -43,7 +43,7 @@ The BEST toolbox allows hardware control, experimental design, and recording of 
 
 ## TMS-EEG
 
-| Method | Toolbox / Function | Package / Toolbox | Language | Hardware | Reference | Notes |
+| Method | Toolbox | Function | Language | Hardware | Reference | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
 | TMS-EEG | TESA |  |  |  | [Rogasch et al. (2017)](https://doi.org/10.1016/j.neuroimage.2016.10.031) |  |
 | TMS-EEG | TMS-EEG |  |  |  | [Atluri et al. (2016)](https://doi.org/10.3389/fncir.2016.00078) |  |
