@@ -71,19 +71,18 @@ The percentages of studies Reporting and Controlling come from a meta-review of 
 |**Time between MEP trials**<br><br>C21<br>R16<br>G26|Time between MEP trials is reported with sufficient detail to allow replication|Time between MEP trials should vary slightly from one trial to the other in order to prevent anticipation of TMS|**39.4**<br><br>{35.4,&nbsp;43.4}| **43.4**<br><br>{35.5,&nbsp;50.6}|**0.51**<br><br>{0.28,&nbsp;0.74}|
 |**Time between days of testing**<br><br>C22<br>R16<br>G13|Time between days of testing reported with sufficient detail to allow replication|If more than one group of participants, time between days of testing should be the same between groups<br><br>N/A if only one group of participants<br><br>N/A if only one day of testing reported and controlled criteria are N/A|**90.9**<br><br>{86.5,&nbsp;94.7}| **60**<br><br>{50.5,&nbsp;69.5}|**0.83**<br><br>{0.69,&nbsp;0.98}|
 |**Subject attention (arousal) during testing**<br><br>C23<br>R17|N/A|Sound method to control subjects' attention during, reported with sufficient detail to allow replication. Task controlling attention should be used when testing subjects at rest (eg, counting stimuli, detecting visual stimuli, pain rating after each block). When active TMS is evaluated, the presence of a target contraction to sustain with feedback is sufficient to control subjects' attention|**26.8**<br><br>{22.8,&nbsp;31.1}| **25.6**<br><br>{19.2,&nbsp;32.3}|**0.29**<br><br>{-0.03,&nbsp;0.60}|
-
-|**Method to determine motor threshold**<br><br>C24<br>R19|Statement explaining how motor threshold was determined with sufficient detail to allow replication, or referenced|Appropriate references provided to justify method. If 2+ muscles evaluated, threshold determined individually for each tested muscle|**73.6**<br><br>{69,&nbsp;77.8}| **46.3**<br><br>{37.3,&nbsp;55.5}|**0.71**<br><br>{0.51,&nbsp;0.90}|
-|**Number of MEP measures made**<br><br>C25<br>R20<br>G27|Number of MEP measures in each condition is reported|Number of MEPs included in the analyses and how excluded stimulations were managed is described (eg if X stimulation were not valid, were they retested or excluded from analyses)|**62.8**<br><br>{57.9,&nbsp;67.6}| **42.7**<br><br>{33.6,&nbsp;51.8}|**0.60**<br><br>{0.39,&nbsp;0.82}|
+|**Method to determine motor threshold**<br><br>C24<br>R19|Statement explaining how motor threshold was determined with sufficient detail to allow replication, or referenced|Appropriate references provided to justify method. If 2+ muscles evaluated, threshold determined individually for each tested muscle|**80.2**<br><br>{76.8,&nbsp;83.5}| **48.2**<br><br>{41,&nbsp;56}|**0.71**<br><br>{0.51,&nbsp;0.90}|
+|**Number of MEP measures made**<br><br>C25<br>R20<br>G27|Number of MEP measures in each condition is reported|Number of MEPs included in the analyses and how excluded stimulations were managed is described (eg if X stimulation were not valid, were they retested or excluded from analyses)|**70**<br><br>{66.1,&nbsp;73.7}| **50**<br><br>{42.2,&nbsp;57.2}|**0.60**<br><br>{0.39,&nbsp;0.82}|
 
 ## Paired-pulse
 |Criterion & sources|Operational definition<br>Reported|Operational definition<br>Controlled|Reported<br>%|Controlled<br>%|Inter-rater agreement<br>Gwet's AC1<br>{95%CI}|
 |-|-|-|-|-|-|
-|**Paired-pulse: Intensity of test pulse**<br><br>C26|||**36.1**<br><br>{29,&nbsp;43.2}| **12.7**<br><br>{7.46,&nbsp;18.7}|-|
-|**Paired-pulse: Intensity of conditioning pulse**<br><br>C27|||**36.3**<br><br>{29.1,&nbsp;43.4}| **13.4**<br><br>{8.21,&nbsp;19.4}|-|
-|**Paired-pulse: Inter-stimulus interval**<br><br>C28<br>G25|||**36.4**<br><br>{29.4,&nbsp;43.3}| **4.88**<br><br>{1.63,&nbsp;8.94}|-|
+|**Paired-pulse: Intensity of test pulse**<br><br>C26|||**92.1**<br><br>{86.1,&nbsp;97}| **78.8**<br><br>{67.3,&nbsp;90.4}|-|
+|**Paired-pulse: Intensity of conditioning pulse**<br><br>C27|||**93**<br><br>{88,&nbsp;98}| **80.8**<br><br>{69.2,&nbsp;90.4}|-|
+|**Paired-pulse: Inter-stimulus interval**<br><br>C28<br>G25|||**90.5**<br><br>{84.8,&nbsp;95.2}| **73.2**<br><br>{58.5,&nbsp;85.4}|-|
 
 ## Analysis
 |Criterion & sources|Operational definition<br>Reported|Operational definition<br>Controlled|Reported<br>%|Controlled<br>%|Inter-rater agreement<br>Gwet's AC1<br>{95%CI}|
 |-|-|-|-|-|-|
-|**Method for determining MEP size during analysis**<br><br>C29<br>R21|Method described with sufficient detail to allow replication|If method is reported it is automatically controlled|**74.3**<br><br>{69.8,&nbsp;78.8}| **73.9**<br><br>{65.5,&nbsp;81.8}|**0.84**<br><br>{0.68,&nbsp;0.99}|
-|**Size of unconditioned MEP**<br><br>C30|||**55.7**<br><br>{50.2,&nbsp;61.3}| **40**<br><br>{26.7,&nbsp;53.3}|-|
+|**Method for determining MEP size during analysis**<br><br>C29<br>R21|Method described with sufficient detail to allow replication|If method is reported it is automatically controlled|**76.4**<br><br>{72.8,&nbsp;79.9}| **72.6**<br><br>{65.3,&nbsp;79}|**0.84**<br><br>{0.68,&nbsp;0.99}|
+|**Size of unconditioned MEP**<br><br>C30|||**57.8**<br><br>{52.1,&nbsp;63.1}| **50**<br><br>{37.5,&nbsp;62.5}|-|
