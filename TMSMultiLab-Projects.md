@@ -15,7 +15,7 @@ For ongoing or future projects, to get involved, get in touch with the project l
 |[Nick Holmes](https://orcid.org/0000-0001-9268-4179)|TMS@40 Workshop & consensus paper|[Project Page](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)|
 |[Kat Dyke](https://orcid.org/0000-0002-2154-6200)|Multi-site study of short-latency afferent inhibition (SAI)||
 |[Solya Székely](https://orcid.org/0000-0003-1614-3965)|TMS Reporting Assessment Tool|[Project pages](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Reporting-quality)<br><br>[TMS-RAT.org](https://tms-rat.org)|
-|[Nick Holmes](https://orcid.org/0000-0001-9268-4179)|Theta burst TMS meta-analysis||
+|[Nick Holmes](https://orcid.org/0000-0001-9268-4179)|Theta burst TMS meta-analysis|...|
 
 ## Past Projects
 |Lead|Topic(s)|Publication and/or Links|
