@@ -15,7 +15,7 @@ And there are likely to be some more strategic or Optional Principles to guide t
 
 1. Build a community (we're unlikely to achieve much on our own; progress through consensus)
 2. Engage researchers at the grass-roots of our discipline (researchers start doing TMS as an undergraduate student; start there)
-3. Be systematic in engaging researchers (see Fundamental Principle #2; don't just write to the _best_ researchers; write to all of them)
+3. Be systematic in engaging researchers (see Fundamental Principle #2; don't just write to the _best_ researchers at the _best_ universities who publish the _best_ papers; write to all of them)
 4. Accept differences; disagree agreeably; seek the best-possible common ground and compromise; look for minima to progress
 
 [And your thoughts here please!]
