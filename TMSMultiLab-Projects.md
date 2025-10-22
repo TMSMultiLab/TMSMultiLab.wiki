@@ -17,6 +17,6 @@ For ongoing or future projects, to get involved, get in touch with the project l
 |[Solya Székely](https://orcid.org/0000-0003-1614-3965)|TMS Reporting Assessment Tool|[Project pages](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Reporting-quality)<br><br>[TMS-RAT.org](https://tms-rat.org)|
 |[Nick Holmes](https://orcid.org/0000-0001-9268-4179)|Theta burst TMS meta-analysis|...|
 
-## Past Projects
+## Completed Projects
 |Lead|Topic(s)|Publication and/or Links|
 |-|-|-|
