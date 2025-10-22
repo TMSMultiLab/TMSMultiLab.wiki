@@ -18,12 +18,14 @@ August 2024: £65k funding awarded to run a year-long MultiLab study among Notti
 October 2024: Workshop invitations sent to UK TMS researchers.
 
 ## Year 3 (2025) 
-Advertise the resources more widely to the internet.
+Advertise the resources more widely to the internet, to European, American, Asian and Australasian researchers.
 
 Begin monthly [meetings](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings) - last Friday of every month, 14:00 UK time.
 
-Run the [TMS@40 Workshop](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)
+Run the [TMS@40 Workshop](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40).
 
 Maintain an active membership.
 
 Begin collaborative projects.
+
+Seek funding to grow the network.
