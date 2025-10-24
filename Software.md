@@ -41,7 +41,7 @@ The BEST toolbox allows hardware control, experimental design, and recording of 
 | EMG & MEP analysis | TMS Analysis ToolBox |  | Matlab |   | | [github](https://github.com/CunninghamLab/TMSAnalysisToolBox)<br><br>6 watching, 4 forks |
 | EMG & MEP analysis | MAVIN |  |  |  | [Mullins and Hanlon, 2016](https://doi.org/10.1016/j.brs.2015.11.009) | 8 citations |
 | EMG & MEP analysis | CortExTool |  | Matlab |  | [Harquel et al., 2016](https://hal.archives-ouvertes.fr/hal-01390016) | 12 citations |
-| EMG & MEP analysis | HandLabToolBox | <code>hl_emg_filter.m</code><br><code>hl_mep.m</code> | Matlab |  |  [github](https://github.com/TheHandLab/HandLabToolBox)<br><br>3 watching, 0 forks |
+| EMG & MEP analysis | HandLabToolBox | <code>hl_emg_filter.m</code><br><code>hl_mep.m</code> | Matlab |  |  [github](https://github.com/TheHandLab/HandLabToolBox) | watching, 0 forks |
 
 ## TMS-EEG
 
