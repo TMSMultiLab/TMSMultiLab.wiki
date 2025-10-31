@@ -6,7 +6,7 @@
 [NIBS-BIDS](https://github.com/GiacomoBert/NIBS-BIDS)
 
 ## Data sharing
-[The Big TMS Data Collaboration](https://www.bigtmsdata.com/)
+[Big NIBS Data](https://bignibsdata.com/)- A free and open-access platform for sharing NIBS data and code
 
 [One Million MEPs](to be announced..!)
 
