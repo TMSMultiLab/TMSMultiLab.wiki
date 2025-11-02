@@ -51,15 +51,15 @@ _Figure 8: 21 users (45%) use CED hardware, 10 (21%) use BrainSight, 8 (17%) use
 
 ![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_EMG_software.png)
 
-_Figure 9: _
+_Figure 9: Of 47 users recording EMG, 31 (66%) use Matlab-based tools to analyse the data, 22 (47%) use R, 20 (43%) use Signal/Spike, 10 (21%) use Python-based tools, 5 (11%) use LabChart, and 7 (15%) use another software._
 
 ![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_EMG_analysis.png)
 
-_Figure 10: _
+_Figure 10: The 47 EMG users were asked what aspects of EMG acquisition they focused on or adjusted for a study. 39 (83%) pay attention to the signal power [note: this is likely a confusion between spectral power (the intended question) and statistical power (the likely dominant response), 31 (66%) to filtering, 27 (57%) electrode position, 23 (49%) to sampling rate, and 21 (45%) to artefact removal. 7 (15%) responded that they use the default settings on the hardware, and 4 (9%) reported something else._
 
 ![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_EMG_features.png)
 
-_Figure 11: _
+_Figure 11: When analysing their data, of 47 EMG users, all 47 (100%) measure MEP amplitudes, 22 (47%) measure the EMG signal before TMS, 22 (47%) measure MEP latency, 17 (36%) measure the silent period, 13 (28%) measure the area under the MEP, 12 (26%) measure the onset and/or offset of EMG signals, 7 (15%) measure the MEP waveforms and 4 (9%) examine motor-unit activity._
 
 ![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_EMG_expertise.png)
 
