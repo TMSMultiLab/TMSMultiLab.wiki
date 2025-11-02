@@ -73,15 +73,15 @@ Finally, users were asked what data they typically share after a research projec
 
 ![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_Sharing_what.png)
 
-_Figure 13: _
+_Figure 13: Of 54 responses, 9 (17%) of TMS researchers say they share all their raw data, 14 (26%) share some of the raw data, 26 (48%) share only the summary data, and 5 (9%) don't usually share any data. An additional 5 respondents did not yet have data ready to share_
 
 ![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_Sharing_how.png)
 
-_Figure 14: _
+_Figure 14: 59 respondents reported how they shared their data: 23 (39%) used the Open Science Framework, 16 (27%) do not usually or have not yet shared data, 9 (15%) share data via the supplementary materials of a paper, and 11 (19%) use other methods of data sharing._
 
 ![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_BIDS_knowledge.png)
 
-_Figure 15: _
+_Figure 15: When asked about the [Brain Imaging Data Structure](https://bids.neuroimaging.io/), 14 (24%) of respondents were unaware of it, 12 (20%) had heard of it but not used it, 12 (20%) knew some details of it and have used it, 18 (31%) have used it, but would like more support, and 3 (5%) reported being expert users of BIDS._
 
 ***
 
