@@ -63,7 +63,7 @@ _Figure 11: When analysing their data, of 47 EMG users, all 47 (100%) measure ME
 
 ![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_EMG_expertise.png)
 
-_Figure 12: _
+_Figure 12: Of 45 users who responded to this question, 3 (7%) said they had no confidence in analysing EMG data, 11 (24%) had a little, 16 (36%) had quite a lot of confidence, 11 (24%) a great deal of confidence, and 4 (9%) reported they were EMG experts._
 
 ***
 
