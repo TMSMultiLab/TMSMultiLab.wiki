@@ -7,7 +7,7 @@ We aim to share methods, code and data, and to reach consensus & encourage best 
 
 We hold [meetings](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings) on the last Friday of every month, to discuss methods, strategy & anything TMS. Meetings are announced here and on our Slack channel (please request a joining link).
 
-We have a [TMS user survey](https://forms.gle/83Abpj5F8qzdxyun6) - please complete this (<5 mins) to tell us how you use TMS and to help us plan our future work.
+In October 2025 we ran a [TMS user survey](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS-User-Survey) - visit that page to see the results.
 
 To contribute to these resources, you will need a github account, then you can request access by emailing your github username to npholmes@neurobiography.info. GitHub is designed for many user to collaborate on developing software. See the [GitHub community guidelines](https://docs.github.com/en/site-policy/github-terms/github-community-guidelines).
 
