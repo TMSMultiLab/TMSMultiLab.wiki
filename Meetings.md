@@ -21,11 +21,10 @@ Discuss the following at November's meeting:
 * shall we have occasional Western time meetings (eg 17:00)
 
 
-
 ## Past Meetings
 | # | Date | Time | Topic(s) | Host | Links |
 |-|-|-|-|-|-|
-| 10 | 31 October 2025 |14:00 GMT | The [Big NIBS data](https://bignibsdata.com/): a repository and pipeline for big data analyses in NIBS | Daniel T Corp | [Invite](https://github.com/orgs/TMSMultiLab/discussions/36) |
+| 10 | 31 October 2025 |14:00 GMT | The [Big NIBS data](https://bignibsdata.com/): a repository and pipeline for big data analyses in NIBS | Daniel T Corp | [Invite](https://github.com/orgs/TMSMultiLab/discussions/38) |
 | 9 | 26 September 2025 | 14:00 BST<br>(13:00 GMT) | The [TMS-RAT](https://tms-rat.org/) 🐀 | [Solya Székely](https://orcid.org/0000-0003-1614-3965) |   [Invite](https://github.com/orgs/TMSMultiLab/discussions/35)<br><br>[Presentation](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Meetings/2025_09_26_Szekely-O_TMS-RAT.pdf)<br><br>[Notes](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS-Reporting-Assessment-Tool-(TMS%E2%80%90RAT%F0%9F%90%80)) |
 | 8 | 29 August 2025 | 14:00 BST<br>(13:00 GMT) | Coordinating undergraduate TMS projects | [Nick Holmes](https://github.com/TheHandLab) | [Invite](https://github.com/orgs/TMSMultiLab/discussions/32)<br><br>[Presentation](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Meetings/2025_08_29_TMSMultiLab_Students.pptx) |
 | 7 | 25 July 2025 | 14:00 BST<br>(13:00 GMT) | "Resting or restless? Controlling for baseline muscle activity" | [Roisin McMackin](https://orcid.org/0000-0002-9223-2241) | [Invite](https://github.com/orgs/TMSMultiLab/discussions/29)<br><br>[Presentation](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Meetings/2025_07_25_McMackin_R_EMG_baseline.pdf)<br><br>[EMG baselines](https://github.com/TMSMultiLab/TMSMultiLab/wiki/EMG-baseline) |
