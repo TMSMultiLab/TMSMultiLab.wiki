@@ -23,7 +23,6 @@ Respondents were able to check multiple options for these four questions. Each p
 
 _Figure 3: Of 60 respondents, 53 undergraduate (88%) use single-pulse TMS, 42 (70%) use neuronavigation, 34 (57%) use paired- or multi-pulse TMS from the same coil and 34 (57%) also use repetitive TMS. 19 (32%) use plasticity protocols such as rTMS or PAS, 17 (28%) use electrical field modelling, 13 (22%) use multi-coil TMS and 10 (17%) combine afferent stimulation with TMS._
 
-
 ![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_TMS_hardware.png)
 
 _Figure 4: TMS hardware manufacturers. The majority (49, 82%) of respondents use Magstim hardware, 19 (32%) use MagVenture, 12 (20%) use Deymed, 2 (3%) use Mag&More, and 1 (2%) uses Nexstim hardware._
@@ -37,33 +36,40 @@ _Figure 5: Users were asked what software they use to run or control their TMS s
 _Figure 6: Users were asked what other methods they use in combination with TMS. 45 (75%) use behavioural methods such as cognitive or reaction-time tasks, 44 (73%) also use MRI brain imaging, 28 (47%) use EEG, 17 (28%) use questionnaire or interview methods, 16 (27%) combine TMS with peripheral stimulation of the body, 15 (25%) also do psychophysics, 12 (20%) use transcranial electrical stimulation, and 16 (27%) use other methods, including motion tracking, physiological recordings and chemical stimulation._
 
 ***
+
 ## Electromyography (EMG) methods
 
 Of 60 respondents, 46 (77%) use EMG methods with TMS.
 
-![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_Other_methods.png)
+![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_EMG_type.png)
 
 _Figure 7: _
 
-![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_Other_methods.png)
+![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_EMG_hardware.png)
 
 _Figure 8: _
 
-![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_Other_methods.png)
+![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_EMG_software.png)
 
 _Figure 9: _
 
-![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_Other_methods.png)
+![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_EMG_analysis.png)
 
 _Figure 10: _
 
-![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_Other_methods.png)
+![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_EMG_features.png)
 
 _Figure 11: _
 
-![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_Other_methods.png)
+![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_EMG_expertise.png)
 
 _Figure 12: _
+
+***
+
+## Data sharing
+
+Finally, users were asked what data they typically share after a research project is complete, and how they share it. They were also asked if they knew about the [Brain Imaging Data Structure](https://bids.neuroimaging.io/) (BIDS) standards.
 
 ![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_Other_methods.png)
 
@@ -77,6 +83,6 @@ _Figure 14: _
 
 _Figure 15: _
 
-![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_Other_methods.png)
+***
 
-_Figure 16: _
+Some additional free-text comments will be made available here once they have been analysed.
