@@ -12,3 +12,22 @@ _Figure 1: Career stage of 58 TMS researchers. 1 undergraduate (2%), 3 MSc (5%) 
 ![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_Researcher_location.png)
 
 _Figure 2: Geographic location of 60 TMS researchers. 38 (63%) are based in the UK (2%), 14 (23%) in other parts of Europe, 6 (10%) in North America, and 2 (3%) are in Asia._
+
+## What kinds of TMS studies do they do?
+
+Respondents were able to check multiple options for these three questions. Each percentage is calculated relative to the total N respondents (60).
+
+![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_TMS_methods.png)
+
+_Figure 3: Of 60 respondents, 53 undergraduate (88%) use single-pulse TMS, 42 (70%) use neuronavigation, 34 (57%) use paired- or multi-pulse TMS from the same coil and 34 (57%) also use repetitive TMS. 19 (32%) use plasticity protocols such as rTMS or PAS, 17 (28%) use electrical field modelling, 13 (22%) use multi-coil TMS and 10 (17%) combine afferent stimulation with TMS._
+
+
+![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_TMS_hardware.png)
+
+_Figure 4: Geographic location of 60 TMS researchers. 38 (63%) are based in the UK (2%), 14 (23%) in other parts of Europe, 6 (10%) in North America, and 2 (3%) are in Asia._
+
+![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_TMS_software.png)
+
+_Figure 5: Geographic location of 60 TMS researchers. 38 (63%) are based in the UK (2%), 14 (23%) in other parts of Europe, 6 (10%) in North America, and 2 (3%) are in Asia._
+
+
