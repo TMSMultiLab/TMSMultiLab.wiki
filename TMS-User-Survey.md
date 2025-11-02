@@ -8,7 +8,6 @@ Thank you to the 60 people who volunteered their information and a few minutes o
 
 _Figure 1: Career stage of 58 TMS researchers. 1 undergraduate (2%), 3 MSc (5%) and 12 PhD (21%) students; 15 post-doctoral researchers, fellows or technicians (26%), 14 assistant professors (24%), 7 associate professors (12%) and 6 full professors (10%) completed the survey._
 
-
 ![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_Researcher_location.png)
 
 _Figure 2: Geographic location of 60 TMS researchers. 38 (63%) are based in the UK (2%), 14 (23%) in other parts of Europe, 6 (10%) in North America, and 2 (3%) are in Asia._
@@ -21,13 +20,12 @@ Respondents were able to check multiple options for these three questions. Each 
 
 _Figure 3: Of 60 respondents, 53 undergraduate (88%) use single-pulse TMS, 42 (70%) use neuronavigation, 34 (57%) use paired- or multi-pulse TMS from the same coil and 34 (57%) also use repetitive TMS. 19 (32%) use plasticity protocols such as rTMS or PAS, 17 (28%) use electrical field modelling, 13 (22%) use multi-coil TMS and 10 (17%) combine afferent stimulation with TMS._
 
-
 ![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_TMS_hardware.png)
 
-_Figure 4: Geographic location of 60 TMS researchers. 38 (63%) are based in the UK (2%), 14 (23%) in other parts of Europe, 6 (10%) in North America, and 2 (3%) are in Asia._
+_Figure 4: TMS hardware manufacturers. The majority (49, 82%) of respondents use Magstim hardware, 19 (32%) use MagVenture, 12 (20%) use Deymed, 2 (3%) use Mag&More, and 1 (2%) uses Nexstim hardware._
 
 ![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_TMS_software.png)
 
-_Figure 5: Geographic location of 60 TMS researchers. 38 (63%) are based in the UK (2%), 14 (23%) in other parts of Europe, 6 (10%) in North America, and 2 (3%) are in Asia._
+_Figure 5: Users were asked what software they use to run or control their TMS studies. 43 (72%) use Matlab-based tools, 23 (38%) use the Signal/Spike2 code provided by CED, 21 (35%) use Python-based tools, 6 (10%) use Presentation, 10 (17%) use another tool, while 5 (8%) control the TMS manually._
 
 
