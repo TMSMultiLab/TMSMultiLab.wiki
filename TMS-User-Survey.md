@@ -77,7 +77,7 @@ _Figure 13: Of 54 responses, 9 (17%) of TMS researchers say they share all their
 
 ![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_Sharing_how.png)
 
-_Figure 14: 59 respondents reported how they shared their data: 23 (39%) used the Open Science Framework, 16 (27%) do not usually or have not yet shared data, 9 (15%) share data via the supplementary materials of a paper, and 11 (19%) use other methods of data sharing._
+_Figure 14: 59 respondents reported how they shared their data: 23 (39%) used the [Open Science Framework](https://osf.io/), 16 (27%) do not usually or have not yet shared data, 9 (15%) share data via the supplementary materials of a paper, and 11 (19%) use other methods of data sharing._
 
 ![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_BIDS_knowledge.png)
 
