@@ -71,15 +71,15 @@ _Figure 12: _
 
 Finally, users were asked what data they typically share after a research project is complete, and how they share it. They were also asked if they knew about the [Brain Imaging Data Structure](https://bids.neuroimaging.io/) (BIDS) standards.
 
-![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_Other_methods.png)
+![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_Sharing_what.png)
 
 _Figure 13: _
 
-![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_Other_methods.png)
+![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_Sharing_how.png)
 
 _Figure 14: _
 
-![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_Other_methods.png)
+![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_BIDS_knowledge.png)
 
 _Figure 15: _
 
