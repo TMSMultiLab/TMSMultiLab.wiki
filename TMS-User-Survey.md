@@ -1,4 +1,4 @@
-In October 2025, we ran a [TMS user survey](https://forms.gle/83Abpj5F8qzdxyun6) via GoogleForms. The aim was to find out what kinds of equipment TMS users have and what methods they use, how many record EMG data and what kind, and how our users analyse and share their TMS data.
+In October 2025, we ran a [TMS user survey on GoogleForms](https://forms.gle/83Abpj5F8qzdxyun6). The aim was to find out what kinds of equipment TMS users have and what methods they use, how many record EMG data and what kind, and how our users analyse and share their TMS data.
 
 Thank you to the 60 people who volunteered their information and a few minutes of their time. The results are below.
 
@@ -39,15 +39,15 @@ _Figure 6: Users were asked what other methods they use in combination with TMS.
 
 ## Electromyography (EMG) methods
 
-Of 60 respondents, 46 (77%) use EMG methods with TMS.
+Of 60 respondents, 47 (78%) use EMG methods with TMS. The following questions give percentages relative to these 47 EMG respondents.
 
 ![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_EMG_type.png)
 
-_Figure 7: _
+_Figure 7: For surface EMG recordings, 47 (100%) use bipolar EMG recordings and adhesive electrodes, 7 (15%) use fixed-width bar electrodes, and 4 (9%) use high-density arrays. One researcher (2%) uses invasive needle electrodes._
 
 ![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_EMG_hardware.png)
 
-_Figure 8: _
+_Figure 8: 21 users (45%) use CED hardware, 10 (21%) use BrainSight, 8 (17%) use BrainVision, another 8 (17%) use BioPac, and another 8 (17%) use Delsys hardware, 7 (15%) use National Instruments, 6 (13%) use AD Instruments, and  9 (19%) use another hardware manufacturer._
 
 ![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_EMG_software.png)
 
