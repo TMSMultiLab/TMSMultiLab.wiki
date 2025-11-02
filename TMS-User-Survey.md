@@ -8,17 +8,21 @@ Thank you to the 60 people who volunteered their information and a few minutes o
 
 _Figure 1: Career stage of 58 TMS researchers. 1 undergraduate (2%), 3 MSc (5%) and 12 PhD (21%) students; 15 post-doctoral researchers, fellows or technicians (26%), 14 assistant professors (24%), 7 associate professors (12%) and 6 full professors (10%) completed the survey._
 
+
 ![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_Researcher_location.png)
 
 _Figure 2: Geographic location of 60 TMS researchers. 38 (63%) are based in the UK (2%), 14 (23%) in other parts of Europe, 6 (10%) in North America, and 2 (3%) are in Asia._
 
+***
+
 ## What kinds of TMS studies do they do?
 
-Respondents were able to check multiple options for these three questions. Each percentage is calculated relative to the total N respondents (60).
+Respondents were able to check multiple options for these four questions. Each percentage is calculated relative to the total N respondents (60).
 
 ![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_TMS_methods.png)
 
 _Figure 3: Of 60 respondents, 53 undergraduate (88%) use single-pulse TMS, 42 (70%) use neuronavigation, 34 (57%) use paired- or multi-pulse TMS from the same coil and 34 (57%) also use repetitive TMS. 19 (32%) use plasticity protocols such as rTMS or PAS, 17 (28%) use electrical field modelling, 13 (22%) use multi-coil TMS and 10 (17%) combine afferent stimulation with TMS._
+
 
 ![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_TMS_hardware.png)
 
@@ -28,4 +32,51 @@ _Figure 4: TMS hardware manufacturers. The majority (49, 82%) of respondents use
 
 _Figure 5: Users were asked what software they use to run or control their TMS studies. 43 (72%) use Matlab-based tools, 23 (38%) use the Signal/Spike2 code provided by CED, 21 (35%) use Python-based tools, 6 (10%) use Presentation, 10 (17%) use another tool, while 5 (8%) control the TMS manually._
 
+![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_Other_methods.png)
 
+_Figure 6: Users were asked what other methods they use in combination with TMS. 45 (75%) use behavioural methods such as cognitive or reaction-time tasks, 44 (73%) also use MRI brain imaging, 28 (47%) use EEG, 17 (28%) use questionnaire or interview methods, 16 (27%) combine TMS with peripheral stimulation of the body, 15 (25%) also do psychophysics, 12 (20%) use transcranial electrical stimulation, and 16 (27%) use other methods, including motion tracking, physiological recordings and chemical stimulation._
+
+***
+## Electromyography (EMG) methods
+
+Of 60 respondents, 46 (77%) use EMG methods with TMS.
+
+![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_Other_methods.png)
+
+_Figure 7: _
+
+![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_Other_methods.png)
+
+_Figure 8: _
+
+![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_Other_methods.png)
+
+_Figure 9: _
+
+![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_Other_methods.png)
+
+_Figure 10: _
+
+![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_Other_methods.png)
+
+_Figure 11: _
+
+![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_Other_methods.png)
+
+_Figure 12: _
+
+![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_Other_methods.png)
+
+_Figure 13: _
+
+![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_Other_methods.png)
+
+_Figure 14: _
+
+![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_Other_methods.png)
+
+_Figure 15: _
+
+![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_Other_methods.png)
+
+_Figure 16: _
