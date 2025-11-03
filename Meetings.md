@@ -11,6 +11,7 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 | Date | Time | Topic(s) | Host | Links |
 |-|-|-|-|-|
 | December 2025 - No meeting |  | Merry Christmas 🎅 |  |  |
+| 30 January 2026 | 14:00 GMT | ShoMoLLaAMa: a paradigm-shift for afferent stimulation protocols 🤔 | [@TheHandLab](https://github.com/TheHandLab) |  |
 
 ## 2026 Meeting Schedule
 
