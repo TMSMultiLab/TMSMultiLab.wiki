@@ -21,7 +21,7 @@ Respondents were able to check multiple options for these four questions, and mo
 
 ![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_TMS_methods.png)
 
-_Figure 3: Of 60 respondents, 53 undergraduate (88%) use single-pulse TMS, 42 (70%) use neuronavigation, 34 (57%) use paired- or multi-pulse TMS from the same coil and 34 (57%) also use repetitive TMS. 19 (32%) use plasticity protocols such as rTMS or PAS, 17 (28%) use electrical field modelling, 13 (22%) use multi-coil TMS and 10 (17%) combine afferent stimulation with TMS._
+_Figure 3: Of 60 respondents, 53 (88%) use single-pulse TMS, 42 (70%) use neuronavigation, 34 (57%) use paired- or multi-pulse TMS from the same coil and 34 (57%) also use repetitive TMS. 19 (32%) use plasticity protocols such as rTMS or PAS, 17 (28%) use electrical field modelling, 13 (22%) use multi-coil TMS and 10 (17%) combine afferent stimulation with TMS._
 
 ![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_TMS_hardware.png)
 
