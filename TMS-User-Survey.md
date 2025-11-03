@@ -39,7 +39,7 @@ _Figure 6: Users were asked what other methods they use in combination with TMS.
 
 ## Electromyography (EMG) methods
 
-Of 60 respondents, 47 (78%) use EMG methods with TMS. The following questions give percentages relative to these 47 EMG respondents.
+Of 60 respondents, 47 (78%) use EMG methods with TMS. The following questions give percentages in the text that are relative to these 47 EMG respondents, but the pie charts show the data as a proportion of all the individual responses. Technically this is not the ideal way to show the data, but it is quick.
 
 ![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_EMG_type.png)
 
