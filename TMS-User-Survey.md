@@ -17,7 +17,7 @@ _Figure 2: Geographic location of 60 TMS researchers. 38 (63%) are based in the 
 
 ## What kinds of TMS studies do they do?
 
-Respondents were able to check multiple options for these four questions. Each percentage is calculated relative to the total N respondents (60).
+Respondents were able to check multiple options for these four questions. Each percentage is calculated relative to the total N respondents (60). The following questions give percentages in the text that are relative to the respondents, but the pie charts show the data as a proportion of all the individual check-box responses. Technically this is not the ideal way to show the data, but it is quick - the area covered in the pie graph is proportional to the number who report using the method.
 
 ![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_TMS_methods.png)
 
@@ -39,7 +39,7 @@ _Figure 6: Users were asked what other methods they use in combination with TMS.
 
 ## Electromyography (EMG) methods
 
-Of 60 respondents, 47 (78%) use EMG methods with TMS. The following questions give percentages in the text that are relative to these 47 EMG respondents, but the pie charts show the data as a proportion of all the individual responses. Technically this is not the ideal way to show the data, but it is quick.
+Of 60 respondents, 47 (78%) use EMG methods with TMS. These 47 were asked some follow-up questions:
 
 ![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_EMG_type.png)
 
