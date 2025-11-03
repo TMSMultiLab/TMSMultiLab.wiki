@@ -55,7 +55,7 @@ _Figure 9: Of 47 users recording EMG, 31 (66%) use Matlab-based tools to analyse
 
 ![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_EMG_analysis.png)
 
-_Figure 10: The 47 EMG users were asked what aspects of EMG acquisition they focused on or adjusted for a study. 39 (83%) pay attention to the signal power [note: this is likely a confusion between spectral power (the intended question) and statistical power (the likely dominant response), 31 (66%) to filtering, 27 (57%) electrode position, 23 (49%) to sampling rate, and 21 (45%) to artefact removal. 7 (15%) responded that they use the default settings on the hardware, and 4 (9%) reported something else._
+_Figure 10: The 47 EMG users were asked what aspects of EMG acquisition they focused on or adjusted for a study. 39 (83%) pay attention to the signal power [note: this is likely a confusion between spectral power (the intended question) and statistical power (the likely dominant response)], 31 (66%) to filtering, 27 (57%) electrode position, 23 (49%) to sampling rate, and 21 (45%) to artefact removal. 7 (15%) responded that they use the default settings on the hardware, and 4 (9%) reported something else._
 
 ![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_EMG_features.png)
 
