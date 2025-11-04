@@ -106,7 +106,11 @@ _**Subtheme: Heterogeneity**_ Fifteen separate comments mentioned the general la
 
 _"There are so many different ways of doing things, which one should I follow?"_
 
-_**Subtheme: Pipeline**_
+_**Subtheme: Pipeline**_ Ten comments were given on the lack of and desire for a common 'pipeline' - a standard set of processes that are applied and used in the same order across different laboratories and protocols. The following quotation exemplifies this:
+
+_"A robust, gold standard pipeline for analysis that is modular, adaptable for different needs and interoperable across different softwares applications"_
+
+
 
 _**Subtheme: Quality control**_
 
