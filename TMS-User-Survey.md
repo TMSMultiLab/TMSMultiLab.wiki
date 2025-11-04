@@ -92,7 +92,7 @@ _Figure 15: When asked about the [Brain Imaging Data Structure](https://bids.neu
 - What are your biggest problems and challenges with TMS research?
 - What new tools, software, or resources would you most like to see for TMS research?
 
-A qualitative analysis of these comments is given below, ordered by the dominant themes.
+A qualitative analysis of these comments is given below, ordered by the dominant themes. The quotations are not provided verbatim from a single respondent, but are assembled from multiple similar comments.
 
 ![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_WordCloud.png)
 
@@ -110,19 +110,17 @@ _**Subtheme: Pipeline**_ Ten comments were given on the lack of and desire for a
 
 _"A robust, gold standard pipeline for analysis that is modular, adaptable for different needs and interoperable across different softwares applications"_
 
-
-
-_**Subtheme: Quality control**_
+_**Subtheme: Quality control**_ Respondents seem to want these standardised, robust pipelines so that they can do quality control on their datasets. They want to know that the signals they are recording are typical and as expected, that they are not making mistakes and are doing things in the best possible way. Researchers want _"best practice guidance"_, _"resources for quality checking my data against different benchmarks"_
 
 ***
 
 ### Theme 2: Noisiness
 
-_**Subtheme: Baselines**_
+_**Subtheme: Baselines**_ A very common concern in TMS-EMG methods was how to deal with variations in the baseline - the period before a TMS pulse is given. Eleven separate comments expressed difficulty in knowing how to deal with data where there is activity or noise in the baseline. Should data be excluded, and if so, how, with what criteria? Can we deal with this problem online - while the data are collected and before analysis?
 
-_**Subtheme: Electrical**_
+_**Subtheme: Filtering & artefacts**_ Seven responses raised filtering and the suppression of artefacts - they wanted advice on the best methods, and - ideally - software to implement this. One mentioned a specific _"Lack of confidence in artefact removal"_ - what should researchers be filtering out, and what should be left in the data?
 
-_**Subtheme: Signal quality**_
+_**Subtheme: Signal quality**_ Removal of physiological noise, electrical noise, artefacts and outliers has the potential to 'clean' the data, and to improve statistical power, but respondents overall were unsure about the relevant best practice.
 
 ***
 
