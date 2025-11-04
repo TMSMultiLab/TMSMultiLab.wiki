@@ -152,8 +152,38 @@ _**Subtheme: Other**_
 
 ### Theme 7: Neuronavigation
 
-_**Subtheme: Controls**_
+_**Subtheme: Without MRI**_
 
 _**Subtheme: Other**_
+
+
 ### Other themes 
 
+_**Time management**_
+
+
+_**Outliers**_
+
+
+_**Modelling**_
+
+
+_**Software**_
+
+
+_**Hardware**_
+
+
+_**Documentation**_
+
+
+_**Participants**_
+
+
+_**Machine learning**_
+
+
+_**TMS-EEG**_
+
+
+_**Other**_
