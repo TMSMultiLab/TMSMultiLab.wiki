@@ -140,11 +140,17 @@ _"How can we deal with the variability in TMS outcomes, and how can we improve t
 
 ### Theme 4: Data 
 
-_**Subtheme: BIDS**_
+_**Subtheme: BIDS**_ Five comments specifically mentioned the Brain Imaging Data Structure (BIDS) as a desired standard for TMS-EMG data. Users would like to see standard analysis pipelines that format data in the BIDS specifications to allow greater sharing:
 
-_**Subtheme: Format**_
+_"Standardisation of file structure (BIDS) for TMS data, and the development of established pipelines to handle data in this format"_
 
-_**Subtheme: Sharing**_
+
+_**Subtheme: Format**_ In parallel to the desire for BIDS integration, users expressed frustration that different file formats are used by different hardware manufactures. These different formatting standards require bespoke code - or manual effort - to get them into a common format for analysis:
+
+_"the data format on our system is idiosyncratic and takes a lot of scripting to make it usable. A toolbox that does this would be fantastic"_
+
+
+_**Subtheme: Sharing**_ Two comments mentioned the desire for more data sharing in TMS studies, as well as the institutional and personal barriers that can prevent researchers from sharing their data.
 
 ***
 
