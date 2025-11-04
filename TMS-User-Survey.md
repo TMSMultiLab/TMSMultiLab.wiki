@@ -84,5 +84,33 @@ _Figure 14: 59 respondents reported how they shared their data: 23 (39%) used th
 _Figure 15: When asked about the [Brain Imaging Data Structure](https://bids.neuroimaging.io/), 14 (24%) of respondents were unaware of it, 12 (20%) had heard of it but not used it, 12 (20%) knew some details of it and have used it, 18 (31%) have used it, but would like more support, and 3 (5%) reported being expert users of BIDS._
 
 ***
+## Analysis of the free-text comments
 
-Some additional free-text comments will be made available here once they have been analysed.
+171 comments were extracted from answers to the following four questions:
+- What are your main problems or challenges in analysing your EMG data?
+- What new tools, features, or software would you most like to help you analyse your EMG data?
+- What are your biggest problems and challenges with TMS research?
+- What new tools, software, or resources would you most like to see for TMS research?
+
+A qualitative analysis of these comments is given below, ordered by the dominant themes.
+
+![alt](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Survey/Survey_WordCloud.png)
+
+_Figure 16: Word cloud generated at [WooClap](https://www.wooclap.com/en/word-cloud-generator/) from around 2000 words submitted in response to the above four questions._
+
+### Theme 1: Standardisation
+
+### Theme 2: Noisiness
+
+### Theme 3: Variability
+
+### Theme 4: Data 
+
+### Theme 5: Measurement & automation
+
+### Theme 6: Experimental design
+
+### Theme 7: Neuronavigation
+
+### Other themes 
+
