@@ -118,18 +118,42 @@ _**Subtheme: Signal quality**_
 
 ### Theme 3: Variability
 
-_**Subtheme: Baselines**_
+_**Subtheme: General**_
 
-_**Subtheme: Electrical**_
+_**Subtheme: MEPs**_
 
-_**Subtheme: Signal quality**_
+_**Subtheme: Power & reproducibility**_
+
+
 ### Theme 4: Data 
+
+_**Subtheme: BIDS**_
+
+_**Subtheme: Format**_
+
+_**Subtheme: Sharing**_
+
 
 ### Theme 5: Measurement & automation
 
+_**Subtheme: Latency**_
+
+_**Subtheme: MEPs**_
+
+_**Subtheme: Other**_
+
+
 ### Theme 6: Experimental design
+
+_**Subtheme: Controls**_
+
+_**Subtheme: Other**_
+
 
 ### Theme 7: Neuronavigation
 
+_**Subtheme: Controls**_
+
+_**Subtheme: Other**_
 ### Other themes 
 
