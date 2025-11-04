@@ -98,14 +98,19 @@ A qualitative analysis of these comments is given below, ordered by the dominant
 
 _Figure 16: Word cloud generated at [WooClap](https://www.wooclap.com/en/word-cloud-generator/) from around 2000 words submitted in response to the above four questions._
 
+***
+
 ### Theme 1: Standardisation
 
-_**Subtheme: Heterogeneity**_
+_**Subtheme: Heterogeneity**_ Fifteen separate comments mentioned the general lack of standardisation of TMS and EMG protocols in the literature, and the consequent heterogeneity of research methods. Each laboratory seems to collect data using local protocols, and there is a perceived lack of consensus or evidence-based recommendations. One comment in particular captured this sub-theme well:
+
+_"There are so many different ways of doing things, which one should I follow?"_
 
 _**Subtheme: Pipeline**_
 
 _**Subtheme: Quality control**_
 
+***
 
 ### Theme 2: Noisiness
 
@@ -115,6 +120,7 @@ _**Subtheme: Electrical**_
 
 _**Subtheme: Signal quality**_
 
+***
 
 ### Theme 3: Variability
 
@@ -124,6 +130,7 @@ _**Subtheme: MEPs**_
 
 _**Subtheme: Power & reproducibility**_
 
+***
 
 ### Theme 4: Data 
 
@@ -133,6 +140,7 @@ _**Subtheme: Format**_
 
 _**Subtheme: Sharing**_
 
+***
 
 ### Theme 5: Measurement & automation
 
@@ -142,6 +150,7 @@ _**Subtheme: MEPs**_
 
 _**Subtheme: Other**_
 
+***
 
 ### Theme 6: Experimental design
 
@@ -149,6 +158,7 @@ _**Subtheme: Controls**_
 
 _**Subtheme: Other**_
 
+***
 
 ### Theme 7: Neuronavigation
 
@@ -156,6 +166,7 @@ _**Subtheme: Without MRI**_
 
 _**Subtheme: Other**_
 
+***
 
 ### Other themes 
 
