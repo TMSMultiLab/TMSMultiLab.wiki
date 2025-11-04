@@ -126,11 +126,15 @@ _**Subtheme: Signal quality**_ Removal of physiological noise, electrical noise,
 
 ### Theme 3: Variability
 
-_**Subtheme: General**_
+_**Subtheme: General**_ Researchers are concerned at the levels of variability seen in TMS studies in general. This may be due to individual differences, inconsistencies of method, or the inherent variability of the data. It may occur within a single testing session, between testing sessions in the same participant, or across participants, studies, laboratories or protocols. Eleven comments expressed these concerns over data variability:
 
-_**Subtheme: MEPs**_
+_"Need to control our variables and the intra- and inter-individual variability in responses"_
 
-_**Subtheme: Power & reproducibility**_
+_**Subtheme: MEPs**_ In particular, four comments focussed on the _"tremendous variability"_ of MEP signals, how this data acquisition across sessions and people, and lowers researchers' ability or resources to do detailed physiological studies. Highly variable data require more data to be acquired, which impacts on the attention and fatigue of the participants.
+
+_**Subtheme: Power & reproducibility**_ The above concerns over variability are fundamentally about statistical power - how can we collect enough data and precisely enough so that we can spend our resources well and get good, reliable and repeatable answers to our research questions:
+
+_"How can we deal with the variability in TMS outcomes, and how can we improve the reproducibility of our work?"_
 
 ***
 
