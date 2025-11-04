@@ -100,10 +100,29 @@ _Figure 16: Word cloud generated at [WooClap](https://www.wooclap.com/en/word-cl
 
 ### Theme 1: Standardisation
 
+_**Subtheme: Heterogeneity**_
+
+_**Subtheme: Pipeline**_
+
+_**Subtheme: Quality control**_
+
+
 ### Theme 2: Noisiness
+
+_**Subtheme: Baselines**_
+
+_**Subtheme: Electrical**_
+
+_**Subtheme: Signal quality**_
+
 
 ### Theme 3: Variability
 
+_**Subtheme: Baselines**_
+
+_**Subtheme: Electrical**_
+
+_**Subtheme: Signal quality**_
 ### Theme 4: Data 
 
 ### Theme 5: Measurement & automation
