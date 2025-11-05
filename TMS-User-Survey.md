@@ -176,39 +176,22 @@ _**Subtheme: Other**_ Other aspects of experimental design include the number of
 
 ### Theme 7: Neuronavigation
 
-_**Subtheme: Without MRI**_
-
-_**Subtheme: Other**_
+Three respondents wanted systems and processes for localising brain areas without the need for individual MRI scans or even without neuronavigation. Others pointed to the costs and barriers of neuronavigation, or wanting to integrate with other devices. Simpler tools and more precise navigation was desired. Two further comments noted the problems of trying to use the motor cortex as a guide to finding other brain areas.
 
 ***
 
 ### Other themes 
 
-_**Time management**_
+_**Time management**_ Four responses mentioned the time-consuming methods required for running TMS protocols, and the need for multiple experimenters to run complex experiments.
 
+_**Outliers**_ Seven respondents were concerned with outlier responses, or how to handle data when a response was expected but did not occur. Others worried about how to decide which data to keep and which to remove, concerned that they might remove good data as well as bad.
 
-_**Outliers**_
+_**Modelling & Software**_ Respondents were keen for new software tools to be developed - _"a dataprocessing toolbox that actually works!"_ - tools for real-time online analysis of data as it is collected, for software that does not need to be updated with every release of Matlab (for example)
 
+_**Hardware**_ Respondents were looking for better integration between different hardwares, and between TMS and EEG or robotic systems. The most comprehensive response requested: _"An all-in-one solution for controlling TMS and recording data from multiple sources such as EMG and EEG"_ (please note that the BEST toolbox aims to do just this!)
 
-_**Modelling**_
+_**Documentation**_ One respondent requested documentation online to explain the steps in analysis pipelines: _"an accessible documentation that explains consensus on recommended preprocessing pipeline and reasons for and against certain practices, dos and don'ts for beginners to experts"_
 
+_**Participants**_ Three comments mentioend the difficulty of finding participants, the number of participants that drop out of TMS studies, and the differences in side effects and tolerability for different populations, both healhy and clinical.
 
-_**Software**_
-
-
-_**Hardware**_
-
-
-_**Documentation**_
-
-
-_**Participants**_
-
-
-_**Machine learning**_
-
-
-_**TMS-EEG**_
-
-
-_**Other**_
+_**TMS-EEG**_ Three respondents requested better integration of TMS and EEG, both in hardware and software.
