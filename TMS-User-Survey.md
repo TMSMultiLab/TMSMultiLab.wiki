@@ -166,9 +166,11 @@ _**Subtheme: Other**_ Additional requests were automated methods of measuring th
 
 ### Theme 6: Experimental design
 
-_**Subtheme: Controls**_
+_**Subtheme: Controls**_ A very common concern was how to choose the right control conditions in TMS experiments. Controls could be a differnt area of the head, or a sham or placebo condition. The reliability of sham was questioned, and more guidance is needed on how to properly balance sham conditions. With any control condition there is a trade-off:
 
-_**Subtheme: Other**_
+_"With a complex study, the number of control conditions we could do can easily get out of hand - need ways to constrain and select"_
+
+_**Subtheme: Other**_ Other aspects of experimental design include the number of pulses for each condition, how to select intensities, and trying to control the influence of nuisance or confounding variables.
 
 ***
 
