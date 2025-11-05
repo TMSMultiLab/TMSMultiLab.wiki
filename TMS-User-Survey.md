@@ -156,11 +156,11 @@ _**Subtheme: Sharing**_ Two comments mentioned the desire for more data sharing 
 
 ### Theme 5: Measurement & automation
 
-_**Subtheme: Latency**_
+_**Subtheme: MEPs**_ Three researchers requested automated methods for detecting the onsets and offsets of MEPs and of EMG signals, two for other aspects of MEPs, and one for other parameters. These can be summarised as:
 
-_**Subtheme: MEPs**_
+_"Reliable, automated detection of MEPs (peak-to-peak and AUC), latencies and silent periods"_
 
-_**Subtheme: Other**_
+_**Subtheme: Other**_ Additional requests were automated methods of measuring the presence or absence of signals. In particular, what should researchers do when an expected signal is not there - discard the data or measure whatever (noise) is there?
 
 ***
 
