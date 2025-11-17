@@ -17,6 +17,7 @@ The BEST toolbox allows hardware control, experimental design, and recording of 
 ## Threshold-hunting
 | Method | Toolbox | Function | Language | Hardware | Reference | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
+| Threshold-hunting | Stochastic Approximator of Motor Threshold (SAMT) |  |  |  | [Wang et al. (2025)](https://doi.org/10.1101/2025.06.03.25328918) |  |
 | Threshold-hunting | TMS motor threshold assessment tool<br>(MTAT 2.1) |  |  |  | [Awiszus & Borckardt (2018)](https://www.clinicalresearcher.org/software.htm) | PEST, MLE |
 
 ## Neurophysiology & signal processing
