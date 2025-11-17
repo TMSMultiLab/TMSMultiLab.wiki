@@ -12,6 +12,8 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 |-|-|-|-|-|
 | December 2025 - No meeting |  | Merry Christmas 🎅 |  |  |
 | 30 January 2026 | 14:00 GMT | ShoMoLLaAMa: a paradigm-shift for afferent stimulation protocols 🤔 | [@TheHandLab](https://github.com/TheHandLab) |  |
+| 27 February 2026 | 14:00 GMT | ... | ... |  |
+| 27 March 2026 | 12:00 GMT | "Cardiac, respiratory, and gastric rhythms modulate corticospinal excitability" | Tahnée Engelen |  |
 
 ## 2026 Meeting Schedule
 
