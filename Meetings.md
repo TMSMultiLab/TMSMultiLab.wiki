@@ -11,8 +11,8 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 | Date | Time | Topic(s) | Host | Links |
 |-|-|-|-|-|
 | December 2025 - No meeting |  | Merry Christmas 🎅 |  |  |
-| 30 January 2026 | 14:00 GMT | ShoMoLLaAMa: a paradigm-shift for afferent stimulation protocols 🤔 | [@TheHandLab](https://github.com/TheHandLab) |  |
-| 27 February 2026 | 14:00 GMT | ... | ... |  |
+| 30 January 2026 | 14:00 GMT | [NIBS-BIDS proposal](https://github.com/nigelrogasch/nibs-bids/tree/master/nibs-bids-v6) - Scalable Data Structure for Non-Invasive Brain Stimulation | [Giacomo Bertazzoli](https://www.tmslab.org/aboutus-fellows-bertazzoli.php) |  |
+| 27 February 2026 | 14:00 GMT | ShoMoLLaAMa: a paradigm-shift for afferent stimulation protocols 🤔 | [@TheHandLab](https://github.com/TheHandLab) |  |
 | 27 March 2026 | 12:00 GMT | Cardiac, respiratory, and gastric rhythms modulate corticospinal excitability | Tahnée Engelen |  |
 
 ## 2026 Meeting Schedule
