@@ -5,28 +5,23 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 ## Next Meeting
 | Date | Time | Topic(s) | Host | Links |
 |-|-|-|-|-|
-| 28 November 2025 | 14:00 GMT | The eyes are the window to ~~the soul~~ brain excitability  | [Phivos Phylacou](https://github.com/orgs/TMSMultiLab/people/phivph) |  |
+| December 2025 - No meeting |  | Merry Christmas | 🎅 |  |
 
 ## Future Meetings
 | Date | Time | Topic(s) | Host | Links |
 |-|-|-|-|-|
-| December 2025 - No meeting |  | Merry Christmas 🎅 |  |  |
 | 30 January 2026 | 14:00 GMT | [NIBS-BIDS proposal](https://github.com/nigelrogasch/nibs-bids/tree/master/nibs-bids-v6) - Scalable Data Structure for Non-Invasive Brain Stimulation | [Giacomo Bertazzoli](https://www.tmslab.org/aboutus-fellows-bertazzoli.php) |  |
 | 27 February 2026 | 14:00 GMT | ShoMoLLaAMa: a paradigm-shift for afferent stimulation protocols 🤔 | [@TheHandLab](https://github.com/TheHandLab) |  |
 | 27 March 2026 | 12:00 GMT | Cardiac, respiratory, and gastric rhythms modulate corticospinal excitability | Tahnée Engelen |  |
 
 ## 2026 Meeting Schedule
-
-Discuss the following at November's meeting:
-* Topics for 2026
-* is 14:00 the best time for UK/Europe?
-* shall we have occasional Eastern time meetings (eg 09:00)
-* shall we have occasional Western time meetings (eg 17:00)
-
+* shall we have occasional Eastern time meetings (e.g. 09:00)
+* shall we have occasional Western time meetings (e.g. 17:00)
 
 ## Past Meetings
 | # | Date | Time | Topic(s) | Host | Links |
 |-|-|-|-|-|-|
+| 11 | 28 November 2025 | 14:00 GMT | The eyes are the window to ~~the soul~~ brain excitability  | [Phivos Phylacou](https://github.com/orgs/TMSMultiLab/people/phivph) | [Invite](https://github.com/orgs/TMSMultiLab/discussions/44) |
 | 10 | 31 October 2025 |14:00 GMT | The [Big NIBS data analysis structure](https://bignibsdata.com/): a repository and pipeline for big data analyses in NIBS | Daniel T Corp | [Invite](https://github.com/orgs/TMSMultiLab/discussions/38)<br><br>[Presentation](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Meetings/2025_10_31_Corp_D_BigNIBSData.pdf) |
 | 9 | 26 September 2025 | 14:00 BST<br>(13:00 GMT) | The [TMS-RAT](https://tms-rat.org/) 🐀 | [Solya Székely](https://orcid.org/0000-0003-1614-3965) |   [Invite](https://github.com/orgs/TMSMultiLab/discussions/35)<br><br>[Presentation](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Meetings/2025_09_26_Szekely-O_TMS-RAT.pdf)<br><br>[Notes](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS-Reporting-Assessment-Tool-(TMS%E2%80%90RAT%F0%9F%90%80)) |
 | 8 | 29 August 2025 | 14:00 BST<br>(13:00 GMT) | Coordinating undergraduate TMS projects | [Nick Holmes](https://github.com/TheHandLab) | [Invite](https://github.com/orgs/TMSMultiLab/discussions/32)<br><br>[Presentation](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Meetings/2025_08_29_TMSMultiLab_Students.pptx) |
