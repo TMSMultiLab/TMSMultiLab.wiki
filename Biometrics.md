@@ -19,11 +19,16 @@ Many hundreds or thousands of studies have used the N20 potential to guide the t
 
 The latency of the N20 potential is closely related to a participant's arm length, shoulder-width, height, sex, & age. [Allison et al. 1983](https://doi.org/10.1016/0013-4694(83)90272-9) measured up to 12 different SEP components in 286 participants, and reported regression equations linking sex, age, and height to the expected latencies. For N20, they used the following equations:
 
-Males: <code>N20 Latency (ms) = 0.0444\*AGE(years) + 0.0542\*HEIGHT(cm) + 8.541</code>
 
-Females: <code>N20 Latency (ms) = 0.0314\*AGE(years) + 0.0633\*HEIGHT(cm) + 7.012</code>
-
-Children (under 18 years): <code>N20 Latency (ms) = 0.2571\*AGE(years) + 14.50</code>
+| Group | Fit | Age<br>(years) | Height<br>(cm) | Intercept<br>(ms) | R<sup>2</sup> | Source |
+|-|-|-|-|-|-|-|
+| Males | Linear | 0.0444 | 0.0542 | 8.541 | | Allison et al. 1983 |
+| Females | Linear | 0.0314 | 0.0633 | 7.012 | | Allison et al. 1983 |
+| Children<br>(under 18 years) | Linear | 0.2571 | | 14.50 | | Allison et al. 1983 |
+| Males<br>(all ages) | Linear | 0.0593 |  | 17.3 | 0.630 | Allison et al. 1983 |
+| Males<br>(all ages) | Log10 | 4.67 |  | 12.6 | 0.712 | Allison et al. 1983 |
+| Females<br>(all ages) | Linear | 0.0497 |  | 17.7 | 0.543 | Allison et al. 1983 |
+| Females<br>(all ages) | Log10 | 4.03 |  | 13.6 | 0.672 | Allison et al. 1983 |
 
 Data extracted from Allison et al. (1983), Figure 4, 5, and 6, and code to analyse it are in the [BioMetrics folder](https://github.com/TMSMultiLab/TMSMultiLab/tree/main/BioMetrics). The Figure below shows data separated by male and female participants (but with children and adults pooled together, unlike in the original paper). Log(age) leads to better linear fits (higher R<sup>2</sup>) of latency versus age for 21 out of 22 plots examined. Better fits will (almost certainly) result from including arm length, height, log(age), & sex as predictors.
 
