@@ -35,7 +35,7 @@ Heterotopic
 |||[]()|||
 |**LOWER LIMB**|||||
 |Tibial||[FDL](https://en.wikipedia.org/wiki/Flexor_digitorum_longus_muscle) [FHL](https://en.wikipedia.org/wiki/Flexor_hallucis_longus_muscle)||||
-|Plantar||[FDB](https://en.wikipedia.org/wiki/Flexor_digitorum_brevis_muscle)|||
+|Plantar||[FDB](https://en.wikipedia.org/wiki/Flexor_digitorum_brevis_muscle) [FHB](https://en.wikipedia.org/wiki/Flexor_hallucis_brevis_muscle)|||
 |Sural|||||
 |Fibular||[EDB](https://en.wikipedia.org/wiki/Extensor_digitorum_brevis_muscle), [EDL](https://en.wikipedia.org/wiki/Extensor_digitorum_longus_muscle)|||
 ||||||
