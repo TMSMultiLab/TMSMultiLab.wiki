@@ -34,11 +34,11 @@ Heterotopic
 ||||||
 |||[]()|||
 |**LOWER LIMB**|||||
-|Tibial||[FDL](https://en.wikipedia.org/wiki/Flexor_digitorum_longus_muscle) [FHL](https://en.wikipedia.org/wiki/Flexor_hallucis_longus_muscle)||||
-|Plantar||[FDB](https://en.wikipedia.org/wiki/Flexor_digitorum_brevis_muscle) [FHB](https://en.wikipedia.org/wiki/Flexor_hallucis_brevis_muscle)|||
-|Sural|||||
-|Fibular||[EDB](https://en.wikipedia.org/wiki/Extensor_digitorum_brevis_muscle), [EDL](https://en.wikipedia.org/wiki/Extensor_digitorum_longus_muscle)|||
-||||||
+| Tibial | | [FDL](https://en.wikipedia.org/wiki/Flexor_digitorum_longus_muscle), [FHL](https://en.wikipedia.org/wiki/Flexor_hallucis_longus_muscle), [SOL](https://en.wikipedia.org/wiki/Soleus_muscle), [TP](https://en.wikipedia.org/wiki/Tibialis_posterior_muscle) ||||
+| Plantar | |[FDB](https://en.wikipedia.org/wiki/Flexor_digitorum_brevis_muscle), [FHB](https://en.wikipedia.org/wiki/Flexor_hallucis_brevis_muscle) |||
+| Sural | | | | |
+| Fibular | | [EDB](https://en.wikipedia.org/wiki/Extensor_digitorum_brevis_muscle), [EDL](https://en.wikipedia.org/wiki/Extensor_digitorum_longus_muscle), [TA](https://en.wikipedia.org/wiki/Tibialis_anterior_muscle) | | |
+| | | | | |
 
 1DI / FDI - first dorsal interosseus;
 2DI - second dorsal interosseus;
