@@ -34,7 +34,7 @@ Heterotopic
 ||||||
 |||[]()|||
 |**LOWER LIMB**|||||
-|Tibial||[FDL](https://en.wikipedia.org/wiki/Flexor_digitorum_longus_muscle)||||
+|Tibial||[FDL](https://en.wikipedia.org/wiki/Flexor_digitorum_longus_muscle) [FHL](https://en.wikipedia.org/wiki/Flexor_hallucis_longus_muscle)||||
 |Plantar||[FDB](https://en.wikipedia.org/wiki/Flexor_digitorum_brevis_muscle)|||
 |Sural|||||
 |Fibular||[EDB](https://en.wikipedia.org/wiki/Extensor_digitorum_brevis_muscle), [EDL](https://en.wikipedia.org/wiki/Extensor_digitorum_longus_muscle)|||
@@ -66,6 +66,7 @@ FDI - first dorsal interosseus;
 FCU - flexor carpi ulnaris;
 FDP - flexor digitorum profundus;
 FDS - flexor digitorum superficialis;
+FHL - flexor hallucis longus;
 FPB - flexor pollicis brevis;
 FPL - flexor pollicis longus;
 OP - opponens pollicis;
