@@ -1,26 +1,23 @@
-Workshops (9:30–11:00) – Monica Partridge, A Floor Atrium
- MagVenture
- Brain Products UK
- Cambridge Electronic Design Limited
-Oral Presentations – Monica Partridge, A03 Lecture Theatre
-11:00–11:05 Welcome and housekeeping
-Fundamentals
-11:05–11:25 MagVenture: TMS Fundamentals
-11:25–11:50 Brain Products UK: Combining non-invasive brain stimulation with EEG
-11:50–13:30 Lunch break (not provided) and poster presentations
-Peripheral Electrical Stimulation
-13:30–13:55 Dr Mairi Houlgreave, University of Nottingham – Median nerve stimulation for 
-Tourette Syndrome
-13:55–14:20 Professor Philip Bath, University of Nottingham – Pharyngeal electrical stimulation 
-for post-stroke dysphagia: Translational to phase-4 development
-14:20–14:40 Quick fire talks
-14:40–15:00 Break and Refreshments (provided)
-Transcranial Electrical Stimulation
-15:00–15:25 Dr Ryan Elson, University of Nottingham – Using transcranial direct current 
-stimulation to modulate working memory
-15:25–15:50 Dr Paul Briley, University of Nottingham – Developing augmentation strategies for 
-TMS – Combining TMS and tACS
-15:50–16:00 Day 1 close
+Workshops (9:30–11:00)
+
+MagVenture
+
+Brain Products UK
+
+Cambridge Electronic Design Limited
+
+Oral Presentations
+| Time | Speaker | Topic |
+|-|-|-|
+| 11:00–11:05 | | Welcome and housekeeping |
+| 11:05–11:25 | MagVenture | TMS Fundamentals |
+| 11:25–11:50 | Brain Products UK | Combining non-invasive brain stimulation with EEG |
+| 13:30–13:55 | Dr Mairi Houlgreave, University of Nottingham | Median nerve stimulation for Tourette Syndrome |
+| 13:55–14:20 | Professor Philip Bath, University of Nottingham | Pharyngeal electrical stimulation for post-stroke dysphagia: Translational to phase-4 development |
+| 14:20–14:40 | Various | Quick fire talks |
+| 15:00–15:25 | Dr Ryan Elson, University of Nottingham | Using transcranial direct current stimulation to modulate working memory |
+| 15:25–15:50 | Dr Paul Briley, University of Nottingham | Developing augmentation strategies for TMS – Combining TMS and tACS |
+
 
 Day 2 – Wednesday 7th January 2026
 Workshops (10:00–11:30) – Monica Partridge, A Floor Atrium
