@@ -22,7 +22,7 @@ Day 2 – Wednesday 7th January 2026
 | Time | Speaker | Topic |
 |-|-|-|
 | 13:00–13:30 | Dr Cyril Atkinson-Clement, University of Plymouth | Transcranial Ultrasound Stimulation: A history of challenges and progress |
-| 13:30–13:55 Dr JeYoung Jung, University of Nottingham | Integrating multimodal imaging and transcranial focused ultrasound stimulation |
+| 13:30–13:55 | Dr JeYoung Jung, University of Nottingham | Integrating multimodal imaging and transcranial focused ultrasound stimulation |
 | 13:55–14:15 | Various | Quick-fire talks |
 | 14:35–15:00 | Dr Katherine Dyke, University of Nottingham | A multimodal approach to understanding intermittent theta burst stimulation |
 | 15:00–15:25 | Dr Domenica Veniero, University of Nottingham | Potentials and Pitfalls of Combining TMS and EEG |
