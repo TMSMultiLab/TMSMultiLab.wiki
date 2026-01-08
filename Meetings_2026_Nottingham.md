@@ -18,26 +18,12 @@ Oral Presentations
 | 15:00–15:25 | Dr Ryan Elson, University of Nottingham | Using transcranial direct current stimulation to modulate working memory |
 | 15:25–15:50 | Dr Paul Briley, University of Nottingham | Developing augmentation strategies for TMS – Combining TMS and tACS |
 
-
 Day 2 – Wednesday 7th January 2026
-Workshops (10:00–11:30) – Monica Partridge, A Floor Atrium
- MagVenture
- Brain Products UK
- Cambridge Electronic Design Limited
-11:30–13:00 Lunch break (not provided) and poster presentations
-Oral Presentations – Monica Partridge, A03 Lecture Theatre
-Low Intensity Focused Ultrasound Stimulation
-13:00–13:30 Dr Cyril Atkinson-Clement, University of Plymouth – Transcranial Ultrasound 
-Stimulation: A history of challenges and progress
-13:30–13:55 Dr JeYoung Jung, University of Nottingham – Integrating multimodal imaging and 
-transcranial focused ultrasound stimulation
-13:55–14:15 Quick-fire talks
-14:15–14:35 Break and Refreshments (provided)
-Transcranial Magnetic Stimulation
-14:35–15:00 Dr Katherine Dyke, University of Nottingham – A multimodal approach to 
-understanding intermittent theta burst stimulation
-15:00–15:25 Dr Domenica Veniero, University of Nottingham – Potentials and Pitfalls of 
-Combining TMS and EEG
-15:25–15:50 Dr Nicholas Holmes, University of Birmingham – Reproducibility in TMS: Is there a 
-problem and why TMSMultiLab is the solution
-15:50–16:00 Workshop clos
+| Time | Speaker | Topic |
+|-|-|-|
+| 13:00–13:30 | Dr Cyril Atkinson-Clement, University of Plymouth | Transcranial Ultrasound Stimulation: A history of challenges and progress |
+| 13:30–13:55 Dr JeYoung Jung, University of Nottingham | Integrating multimodal imaging and transcranial focused ultrasound stimulation |
+| 13:55–14:15 | Various | Quick-fire talks |
+| 14:35–15:00 | Dr Katherine Dyke, University of Nottingham | A multimodal approach to understanding intermittent theta burst stimulation |
+| 15:00–15:25 | Dr Domenica Veniero, University of Nottingham | Potentials and Pitfalls of Combining TMS and EEG |
+| 15:25–15:50 | Dr Nicholas Holmes, University of Birmingham – Reproducibility in TMS: Is there a problem and why TMSMultiLab is the solution |
