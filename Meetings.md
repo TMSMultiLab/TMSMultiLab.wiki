@@ -55,6 +55,7 @@ Topics can be anything. For example we could focus on one method, one page on th
   * Threshold-tracking (PEST, adaptive) versus other methods (relative frequency, constant)
 * TMS Mapping methods (Cavaleri?)
 * Number of trials, statistical power
+* TMS of the cerebellum
 
 ### Training
 * What and how should we be training TMS researchers?
