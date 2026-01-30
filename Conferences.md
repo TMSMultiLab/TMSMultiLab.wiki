@@ -3,8 +3,7 @@ Links to and information about meetings focussed on TMS (and other non-invasive 
 |Meeting|Dates|Location|Details|
 |-|-|-|-|
 | [7th International Brain Stimulation Conference](https://www.elsevier.com/events/conferences/all/international-brain-stimulation-conference) | February 21-24 2027 | Lyon, France |  |
-| Non-Invasive Neuromodulation Workshop) | January 06-07 2026 | University of Nottingham |  |
-| [Non-Invasive Neuromodulation Workshop](https://neuromodplus.org/event2/uk-symposium-on-neuromodulation-and-neurotechnology-2025/) | November 25-26 2025 | University of Nottingham | [Details](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings_2026_Nottingham) |
+| [Non-Invasive Neuromodulation Workshop](https://neuromodplus.org/event2/uk-symposium-on-neuromodulation-and-neurotechnology-2025/) | January 06-07 2026 | University of Nottingham | [Details](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings_2026_Nottingham) |
 | [NeuroModPlus Symposium on Neuromodulation and Neutotechnology](https://neuromodplus.org/event2/uk-symposium-on-neuromodulation-and-neurotechnology-2025/) | November 25-26 2025 | County Hotel, Newcastle |  |
 | [TMS Masterclass & Certification Course 2025](https://brainclinics.com/masterclass/masterclass-2025) | September 30 to October 02 2025 | Nijmegen, the Netherlands |  |
 | [TMS at 40](https://brainbox-initiative.com/workshops/tms-xl-celebrating-40-years-of-innovation-and-advancing-frontiers-in-transcranial-magnetic-stimulation) | September 08 2025 | Queen Square, London |  |
