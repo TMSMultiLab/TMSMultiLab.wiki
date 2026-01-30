@@ -5,7 +5,7 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 ## Next Meeting
 | Date | Time | Topic(s) | Host | Links |
 |-|-|-|-|-|
-| 30 January 2026 | 14:00 GMT | [NIBS-BIDS proposal](https://github.com/nigelrogasch/nibs-bids/tree/master/nibs-bids-v6) - Scalable Data Structure for Non-Invasive Brain Stimulation | [Giacomo Bertazzoli](https://www.tmslab.org/aboutus-fellows-bertazzoli.php) |  |
+| 30 January 2026 | 14:00 GMT | [NIBS-BIDS proposal](https://github.com/nigelrogasch/nibs-bids/tree/master/nibs-bids-v6) - Scalable Data Structure for Non-Invasive Brain Stimulation | [Giacomo Bertazzoli](https://www.tmslab.org/aboutus-fellows-bertazzoli.php) | [Invite](https://github.com/orgs/TMSMultiLab/discussions/48) |
 
 ## Future Meetings
 | Date | Time | Topic(s) | Host | Links |
