@@ -5,12 +5,11 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 ## Next Meeting
 | Date | Time | Topic(s) | Host | Links |
 |-|-|-|-|-|
-| 30 January 2026 | 14:00 GMT | [NIBS-BIDS proposal](https://github.com/nigelrogasch/nibs-bids/tree/master/nibs-bids-v6) - Scalable Data Structure for Non-Invasive Brain Stimulation | [Giacomo Bertazzoli](https://www.tmslab.org/aboutus-fellows-bertazzoli.php) | [Invite](https://github.com/orgs/TMSMultiLab/discussions/48) |
+| 27 February 2026 | 14:00 GMT | Measuring TMS dose-response functions (input-output curves) | [@TheHandLab](https://github.com/TheHandLab) |  |
 
 ## Future Meetings
 | Date | Time | Topic(s) | Host | Links |
 |-|-|-|-|-|
-| 27 February 2026 | 14:00 GMT | Measuring TMS dose-response functions (input-output curves) | [@TheHandLab](https://github.com/TheHandLab) |  |
 | 27 March 2026 | 12:00 GMT | Cardiac, respiratory, and gastric rhythms modulate corticospinal excitability | Tahnée Engelen |  |
 
 ## 2026 Meeting Schedule
@@ -20,6 +19,7 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 ## Past Meetings
 | # | Date | Time | Topic(s) | Host | Links |
 |-|-|-|-|-|-|
+| 30 January 2026 | 14:00 GMT | [NIBS-BIDS proposal](https://github.com/nigelrogasch/nibs-bids/tree/master/nibs-bids-v6) - Scalable Data Structure for Non-Invasive Brain Stimulation | [Giacomo Bertazzoli](https://www.tmslab.org/aboutus-fellows-bertazzoli.php) | [Invite](https://github.com/orgs/TMSMultiLab/discussions/48) |
 | - | December 2025 - No meeting |  | Merry Christmas | 🎅 |  |
 | 11 | 28 November 2025 | 14:00 GMT | The eyes are the window to ~~the soul~~ brain excitability  | [Phivos Phylacou](https://github.com/orgs/TMSMultiLab/people/phivph) | [Invite](https://github.com/orgs/TMSMultiLab/discussions/44)<br><br>[Presentation](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Meetings/2025_11_28_StimulEYE_TMSMultiLab.pdf) |
 | 10 | 31 October 2025 |14:00 GMT | The [Big NIBS data analysis structure](https://bignibsdata.com/): a repository and pipeline for big data analyses in NIBS | Daniel T Corp | [Invite](https://github.com/orgs/TMSMultiLab/discussions/38)<br><br>[Presentation](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Meetings/2025_10_31_Corp_D_BigNIBSData.pdf) |
