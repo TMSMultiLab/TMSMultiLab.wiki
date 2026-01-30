@@ -3,7 +3,9 @@
 
 
 ## Data formats
-[NIBS-BIDS](https://github.com/GiacomoBert/NIBS-BIDS)
+[NIBS-BIDS v6](https://github.com/nigelrogasch/nibs-bids/tree/master/nibs-bids-v6)
+
+[NIBS-BIDS v1](https://github.com/GiacomoBert/NIBS-BIDS)
 
 ## Data sharing
 [Big NIBS Data](https://bignibsdata.com/)- A free and open-access platform for sharing NIBS data and code
