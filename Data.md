@@ -1,5 +1,5 @@
 ## Data recording
-[Protocol sheet](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Docs/TMSMultiLab_Protocol_Sheet.odt) - a form used to record experiment-specific information during a TMS session
+[Protocol sheet](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Docs/TMSMultiLab_Protocol_Sheet_v4.1.odt) - a form used to record experiment-specific information during a TMS session ([.pdf version](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Docs/TMSMultiLab_Protocol_Sheet_v4.1.pdf))
 
 
 ## Data formats
