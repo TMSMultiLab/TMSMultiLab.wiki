@@ -28,7 +28,9 @@ Which checklist items are used in different articles is indicated with these cod
 * R: from [Rohel et al. 2021](https://doi.org/10.1002/ejp.1746)
 * G: from [Gefferie et al. 2023](https://doi.org/10.1002/hbm.26260)
 
-Operational definitions were first taken from [Rohel et al. (2021)](https://doi.org/10.1002/ejp.1746) and are abbreviated in these tables. Inter-rater reliabilities are also taken from Rohel et al. (2021), who reported Gwet's AC1 across 41 studies.
+Operational definitions were first taken from [Rohel et al. (2021)](https://doi.org/10.1002/ejp.1746) and are abbreviated in these tables. 
+
+Inter-rater reliabilities are taken from Rohel et al. (2021), who reported Gwet's AC1 across 40 studies. [Desmons et al (2023)](https://doi.org/10.3389/fnins.2023.1180816) also reported AC1, but only to 1 decimal place, so the values are not as precise.
 
 **N/A** = not applicable
 
