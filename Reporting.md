@@ -2,7 +2,7 @@ For TMS studies to be reproducible over time and in different laboratories, the 
 
 These resources provide the TMS methods and results information that need to be reported, along with the checklists and tools that are available and how they have been developed.
 
-This page provides an overview. A [separate page](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Reporting-checklist) details work on the main existing tool, by [Chipchase et al. 2012](https://doi.org/10.1016/j.clinph.2012.05.003).
+This page provides an overview. A separate page on [Reporting checklists](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Reporting-checklist) details work on the main existing tool, by [Chipchase et al. 2012](https://doi.org/10.1016/j.clinph.2012.05.003).
 
 TMSMultiLab members have developed a comprehensive [TMS Reporting Assessment Tool](https://tms-rat.org/). (see also the [wiki page](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS-Reporting-Assessment-Tool))
 
