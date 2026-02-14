@@ -1,4 +1,4 @@
-[Pellegrini et al. 2020](https://doi.org/10.1089/brain.2019.0715) conducted a systematic review of 84 TMS articles studying corticospinal excitability which also reported controlling for one or more participant factors. They produced a checklist aimed to decrease between-participant variability, as follows:
+[Pellegrini et al. 2020](https://doi.org/10.1089/brain.2019.0715) conducted a systematic review of 84 TMS articles studying corticospinal excitability which also reported controlling for one or more participant factors. They produced a checklist aimed to decrease between-participant variability, given below. For more discussion see [TMS reporting](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Reporting), [Reporting checklists](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Reporting-checklist) and [TMS Reporting Assessment Tool](https://tms-rat.org).
 
 ## Part A. Participant Selection
 |Criterion|Description||
