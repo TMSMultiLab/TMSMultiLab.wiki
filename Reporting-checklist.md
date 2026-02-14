@@ -2,7 +2,7 @@ This page details past work on [TMS reporting quality assessments](https://githu
 
 The data and figures come from .csv files and matlab code in the the [Reporting folder](https://github.com/TMSMultiLab/TMSMultiLab/tree/main/Reporting).
 
-The [latest work](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS-Reporting-Assessment-Tool) on developing and testing a reporting checklist is in progress.
+TMSMultiLab has developed a new [TMS-Reporting-Assessment-Tool](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS-Reporting-Assessment-Tool), for more details see the [TMS-RAT website](https://tms-rat.org).
 
 ## TMS reporting over time
 ![](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Reporting/Chipchase_study_reporting.png)
