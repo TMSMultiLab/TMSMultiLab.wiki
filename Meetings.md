@@ -5,7 +5,7 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 ## Next Meeting
 | Date | Time | Topic(s) | Host | Links |
 |-|-|-|-|-|
-| 27 February 2026 | 14:00 GMT | Dose-response (input-output) curves: Ground truth for testing TMS methods? | [@TheHandLab](https://github.com/TheHandLab) |  |
+| 27 February 2026 | 14:00 GMT | Dose-response (input-output) curves: Ground truth for testing TMS methods? | [@TheHandLab](https://github.com/TheHandLab) | [invitation](https://github.com/orgs/TMSMultiLab/discussions/50) |
 
 ## Future Meetings
 | Date | Time | Topic(s) | Host | Links |
