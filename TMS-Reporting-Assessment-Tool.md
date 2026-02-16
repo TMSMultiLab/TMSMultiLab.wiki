@@ -1,5 +1,8 @@
 This page details notes and discussion on the development and testing of [a new TMS reporting checklist](https://tms-rat.org/) by Szekely, Holmes, et al. (in progress). For full details, please see the [TMS-RAT website](https://tms-rat.org/).
 
+NOTE: These pages are under development and are not 'publication-ready'.
+
+
 ## Feedback from [Meeting #9](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings#past-meetings) in September 2025
 
 (Anonymised transcript of discussion, with post-discussion responses)
