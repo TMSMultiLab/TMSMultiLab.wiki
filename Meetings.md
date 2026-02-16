@@ -36,7 +36,6 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 | 1 | 31 January  2025 | 14:00 GMT | Introduction (15mins): TMSMultiLab, [TMS@40](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40)<br><br>Discussion (15mins)<br><br>Project proposal (5-10mins) | [@TheHandLab](https://github.com/TheHandLab) | [Invite](https://github.com/orgs/TMSMultiLab/discussions/9) <br><br>[Presentation](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Meetings/2025_01_31_TMSMultiLab_Intro.pptx)<br><br>[Notes](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Meetings/2025_01_Notes.md) |
 
 ## Possible topics
-
 Topics can be anything. For example we could focus on one method, one page on the wiki, or one piece of code. Suggestions for topics so far include:
 
 ### Open science
@@ -82,7 +81,6 @@ Topics can be anything. For example we could focus on one method, one page on th
 * How (or whether) to transfer protocols and findings from motor TMS to non-motor (cognitive, clinical) TMS
 
 ### Cleaning and filtering data
-* Hardware settings, de-noising your experiment
 * Removing electrical spike artefacts (e.g., from EMG data)
 * Artefact removal (removing bad things from raw data)
 * Motor-evoked-potential (MEP) pre-processing (filtering or 'cleaning', noisy baselines)
@@ -94,6 +92,3 @@ Topics can be anything. For example we could focus on one method, one page on th
 ### Statistical analysis
 * Correlating data that share a baseline
 * How many trials do I need for..?
-
-### Data archiving & sharing
-* NIBS-BIDS
