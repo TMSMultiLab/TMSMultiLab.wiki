@@ -11,7 +11,7 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 | Date | Time | Topic(s) | Host | Links |
 |-|-|-|-|-|
 | 27 March 2026 | 12:00 GMT | Cardiac, respiratory, and gastric rhythms modulate corticospinal excitability | Tahnée Engelen |  |
-| 24 April 2026 | 14:00 GMT |  | Automated TMS/MEP Analysis Tools | [Gleb Perevoznyuk](https://github.com/orgs/TMSMultiLab/people/Gotlibb) |
+| 24 April 2026 | 14:00 GMT |  Automated TMS/MEP Analysis Tools | [Gleb Perevoznyuk](https://github.com/orgs/TMSMultiLab/people/Gotlibb) |  |
 | 27 March 2026 | 14:00 GMT | TMS safety and adverse events | [Roisin McMackin](https://github.com/orgs/TMSMultiLab/people/RMcM-Physiol) |  |
 
 ## 2026 Meeting Schedule
