@@ -1,3 +1,3 @@
 # Input-output curve (IOC) or MEP recruitment curve
 
-Boltzmann/sigmoidal fits, etc...
+[Meeting #13](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings#past-meetings) discussed how to model dose-response curves.
