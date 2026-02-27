@@ -10,7 +10,6 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 ## Future Meetings
 | Date | Time | Topic(s) | Host | Links |
 |-|-|-|-|-|
-
 | 24 April 2026 | 14:00 GMT |  AutoMEP: Automatized TMS/MEP Analysis Tools | [Gleb Perevoznyuk](https://github.com/orgs/TMSMultiLab/people/Gotlibb) |  |
 | 29 May 2026 | 14:00 GMT | TMS safety and adverse events | [Roisin McMackin](https://github.com/orgs/TMSMultiLab/people/RMcM-Physiol) |  |
 
