@@ -5,12 +5,12 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 ## Next Meeting
 | Date | Time | Topic(s) | Host | Links |
 |-|-|-|-|-|
-| 27 February 2026 | 14:00 GMT | Dose-response (input-output) curves: Ground truth for testing TMS methods? | [@TheHandLab](https://github.com/TheHandLab) | [Invite](https://github.com/orgs/TMSMultiLab/discussions/50) |
+| 27 March 2026 | 12:00 GMT | Cardiac, respiratory, and gastric rhythms modulate corticospinal excitability | Tahnée Engelen |  |
 
 ## Future Meetings
 | Date | Time | Topic(s) | Host | Links |
 |-|-|-|-|-|
-| 27 March 2026 | 12:00 GMT | Cardiac, respiratory, and gastric rhythms modulate corticospinal excitability | Tahnée Engelen |  |
+
 | 24 April 2026 | 14:00 GMT |  AutoMEP: Automatized TMS/MEP Analysis Tools | [Gleb Perevoznyuk](https://github.com/orgs/TMSMultiLab/people/Gotlibb) |  |
 | 29 May 2026 | 14:00 GMT | TMS safety and adverse events | [Roisin McMackin](https://github.com/orgs/TMSMultiLab/people/RMcM-Physiol) |  |
 
@@ -21,6 +21,7 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 ## Past Meetings
 | # | Date | Time | Topic(s) | Host | Links |
 |-|-|-|-|-|-|
+| 13 | 27 February 2026 | 14:00 GMT | Dose-response (input-output) curves: Ground truth for testing TMS methods? | [@TheHandLab](https://github.com/TheHandLab) | [Invite](https://github.com/orgs/TMSMultiLab/discussions/50)<br><br>[Presentation](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Meetings/2026_02_27_TMSMultiLab_Dose_Response_Curves.pptx) |
 | 12 | 30 January 2026 | 14:00 GMT | [NIBS-BIDS proposal](https://github.com/nigelrogasch/nibs-bids/tree/master/nibs-bids-v6) - Scalable Data Structure for Non-Invasive Brain Stimulation | [Giacomo Bertazzoli](https://www.tmslab.org/aboutus-fellows-bertazzoli.php) | [Invite](https://github.com/orgs/TMSMultiLab/discussions/48) |
 | - | December 2025 - No meeting |  | Merry Christmas | 🎅 |  |
 | 11 | 28 November 2025 | 14:00 GMT | The eyes are the window to ~~the soul~~ brain excitability  | [Phivos Phylacou](https://github.com/orgs/TMSMultiLab/people/phivph) | [Invite](https://github.com/orgs/TMSMultiLab/discussions/44)<br><br>[Presentation](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Meetings/2025_11_28_StimulEYE_TMSMultiLab.pdf) |
