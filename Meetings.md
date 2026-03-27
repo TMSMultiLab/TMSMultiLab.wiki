@@ -3,14 +3,13 @@ TMSMultiLab meets on the last Friday of each month for one hour. Ideas for futur
 The schedule of meetings is below. Zoom links will be sent to members before the meeting, via the [Github Team](https://github.com/orgs/TMSMultiLab/teams/meetings) and [Slack workspace](https://tmsmultilab.slack.com). Meetings may be recorded and documents or slides will be posted or linked on these pages - as a record and resource.
 
 ## Next Meeting
-| Date | Time | Topic(s) | Host | Links |
-|-|-|-|-|-|
-| 27 March 2026 | 12:00 GMT | Cardiac, respiratory, and gastric rhythms modulate corticospinal excitability | Tahnée Engelen |  |
-
-## Future Meetings
-| Date | Time | Topic(s) | Host | Links |
+| Date | Time | Topic(s) | Host / Speaker | Links |
 |-|-|-|-|-|
 | 24 April 2026 | 14:00 GMT |  AutoMEP: Automatized TMS/MEP Analysis Tools | [Gleb Perevoznyuk](https://github.com/orgs/TMSMultiLab/people/Gotlibb) |  |
+
+## Future Meetings
+| Date | Time | Topic(s) | Host / Speaker | Links |
+|-|-|-|-|-|
 | 29 May 2026 | 14:00 GMT | TMS safety and adverse events | [Roisin McMackin](https://github.com/orgs/TMSMultiLab/people/RMcM-Physiol) |  |
 
 ## 2026 Meeting Schedule
@@ -18,8 +17,9 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 * shall we have occasional Western time meetings (e.g. 17:00)
 
 ## Past Meetings
-| # | Date | Time | Topic(s) | Host | Links |
+| # | Date | Time | Topic(s) | Host / Speaker | Links |
 |-|-|-|-|-|-|
+| 14 | 27 March 2026 | 12:00 GMT | Cardiac, respiratory, and gastric rhythms modulate corticospinal excitability | Tahnée Engelen |  |
 | 13 | 27 February 2026 | 14:00 GMT | Dose-response (input-output) curves: Ground truth for testing TMS methods? | [Nick Holmes](https://github.com/TheHandLab) | [Invite](https://github.com/orgs/TMSMultiLab/discussions/50)<br><br>Presentation:<br>[.pptx](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Meetings/2026_02_27_TMSMultiLab_Dose_Response_Curves.pptx) [.pdf](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Meetings/2026_02_27_TMSMultiLab_Dose_Response_Curves.pdf)|
 | 12 | 30 January 2026 | 14:00 GMT | [NIBS-BIDS proposal](https://github.com/nigelrogasch/nibs-bids/tree/master/nibs-bids-v6) - Scalable Data Structure for Non-Invasive Brain Stimulation | [Giacomo Bertazzoli](https://www.tmslab.org/aboutus-fellows-bertazzoli.php) | [Invite](https://github.com/orgs/TMSMultiLab/discussions/48) |
 | - | December 2025 - No meeting |  | Merry Christmas | 🎅 |  |
