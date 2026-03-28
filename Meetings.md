@@ -3,14 +3,14 @@ TMSMultiLab meets on the last Friday of each month for one hour. Ideas for futur
 The schedule of meetings is below. Zoom links will be sent to members before the meeting, via the [Github Team](https://github.com/orgs/TMSMultiLab/teams/meetings) and [Slack workspace](https://tmsmultilab.slack.com). Meetings may be recorded and documents or slides will be posted or linked on these pages - as a record and resource.
 
 ## Next Meeting
-| Date | Time | Topic(s) | Host / Speaker | Links |
-|-|-|-|-|-|
-| 24 April 2026 | 14:00 GMT |  AutoMEP: Automatized TMS/MEP Analysis Tools | [Gleb Perevoznyuk](https://github.com/orgs/TMSMultiLab/people/Gotlibb) |  |
+| # | Date | Time | Topic(s) | Host / Speaker | Links |
+|-|-|-|-|-|-|
+| 15 | 24 April 2026 | 14:00 GMT |  AutoMEP: Automatized TMS/MEP Analysis Tools | [Gleb Perevoznyuk](https://github.com/orgs/TMSMultiLab/people/Gotlibb) |  |
 
 ## Future Meetings
-| Date | Time | Topic(s) | Host / Speaker | Links |
-|-|-|-|-|-|
-| 29 May 2026 | 14:00 GMT | TMS safety and adverse events | [Roisin McMackin](https://github.com/orgs/TMSMultiLab/people/RMcM-Physiol) |  |
+| # | Date | Time | Topic(s) | Host / Speaker | Links |
+|-|-|-|-|-|-|
+| 16 | 29 May 2026 | 14:00 GMT | TMS safety and adverse events | [Roisin McMackin](https://github.com/orgs/TMSMultiLab/people/RMcM-Physiol) |  |
 
 ## 2026 Meeting Schedule
 * shall we have occasional Eastern time meetings (e.g. 09:00)
