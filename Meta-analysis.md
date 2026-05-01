@@ -3,7 +3,8 @@
 
 |Topic|Study|Measure|Results|Conclusions|
 |---|---|---|---|---|
-|TMS near M1, during natural movement|[Holmes et al. 2024](https://doi.org/10.1152/jn.00369.2023)|Location of TMS|>50 experiments have applied TMS near M1 (within ~7cm) during natural movement<br>Only 2 studies reported EMG data, both showed MEPs were evoked|Natural movement lowers corticospinal threshold<br>TMS within ~55mm of M1 may induce MEPs during natural movement|
+| Repetitive TMS | [Yassi et al 2026](https://doi.org/10.1016/j.neubiorev.2026.106648) | MEPs, TEPs | | |
+|TMS near M1, during natural movement|[Holmes et al. 2024](https://doi.org/10.1152/jn.00369.2023) |Location of TMS | >50 experiments have applied TMS near M1 (within ~7cm) during natural movement<br>Only 2 studies reported EMG data, both showed MEPs were evoked|Natural movement lowers corticospinal threshold<br>TMS within ~55mm of M1 may induce MEPs during natural movement|
 |Various TMS protocols in schizophrenia|[Lányi et al 2024](https://doi.org/10.1038/s41537-024-00476-y)||||
 |Phosphene and motor threshold correlation|[Phylactou et al 2024](https://doi.org/10.1016/j.pnpbp.2024.111020)|rMT-PT relationship|16 experiments from 8 studies showed a correlation (ρ = 0.4) between rMT and PT. Subgroup analyses showed changes to the correlation size (smaller ρ for paired-pulse PT vs single pulse PT; smaller ρ for rMT based on >100μV vs >50μV). A subset of experiments (7) indicated that PTs were larger than rMTs in terms of MSO%|PTs and rMTs might serve as a 'global' proxy of cortical excitability|
 |TMS in non-human primates|[de Lima-Pardini et al 2023](https://doi.org/10.1016/j.neubiorev.2023.105273)||||
