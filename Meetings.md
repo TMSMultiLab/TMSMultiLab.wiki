@@ -12,7 +12,7 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 |-|-|-|-|-|-|
 | 17 | 26 June 2026 | 14:00 BST<br>(13:00 GMT) | [Emir Yassi](https://scholar.google.com/citations?hl=en&user=cuGCMowAAAAJ) | [Re-assessing the effects of rTMS: A meta-analysis](https://doi.org/10.1016/j.neubiorev.2026.106648) |  |
 | 18 | 31 July 2026 | | | | |
-| 19 | 10-12 August 2026 | | Hackathon! | | |
+| 19 | 10-12 August 2026 | | [Hackathon!](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hackathon2026) | | |
 | 20 | 25 September 2026 | | | | |
 
 
