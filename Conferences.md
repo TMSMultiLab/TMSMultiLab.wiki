@@ -3,6 +3,7 @@ Links to and information about meetings focussed on TMS (and other non-invasive 
 |Meeting|Dates|Location|Details|
 |-|-|-|-|
 | [7th International Brain Stimulation Conference](https://www.elsevier.com/events/conferences/all/international-brain-stimulation-conference) | February 21-24 2027 | Lyon, France |  |
+| TMS Workshop | May 14-15 2026 | London, UK |  |
 | Non-Invasive Neuromodulation Workshop | January 06-07 2026 | University of Nottingham | [Details](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings_2026_Nottingham) |
 | [NeuroModPlus Symposium on Neuromodulation and Neutotechnology](https://neuromodplus.org/event2/uk-symposium-on-neuromodulation-and-neurotechnology-2025/) | November 25-26 2025 | County Hotel, Newcastle |  |
 | [TMS Masterclass & Certification Course 2025](https://brainclinics.com/masterclass/masterclass-2025) | September 30 to October 02 2025 | Nijmegen, the Netherlands |  |
