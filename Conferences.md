@@ -3,25 +3,25 @@ Links to and information about meetings focussed on TMS (and other non-invasive 
 |Meeting|Dates|Location|Details|
 |-|-|-|-|
 | [7th International Brain Stimulation Conference](https://www.elsevier.com/events/conferences/all/international-brain-stimulation-conference) | February 21-24 2027 | Lyon, France |  |
-| TMS Workshop | May 14-15 2026 | London, UK |  |
-| Non-Invasive Neuromodulation Workshop | January 06-07 2026 | University of Nottingham | [Details](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings_2026_Nottingham) |
-| [NeuroModPlus Symposium on Neuromodulation and Neutotechnology](https://neuromodplus.org/event2/uk-symposium-on-neuromodulation-and-neurotechnology-2025/) | November 25-26 2025 | County Hotel, Newcastle |  |
+| TMS Workshop | May 14-15 2026 | Queen Square, London, UK |  |
+| Non-Invasive Neuromodulation Workshop | January 06-07 2026 | University of Nottingham, UK | [Details](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings_2026_Nottingham) |
+| [NeuroModPlus Symposium on Neuromodulation and Neutotechnology](https://neuromodplus.org/event2/uk-symposium-on-neuromodulation-and-neurotechnology-2025/) | November 25-26 2025 | County Hotel, Newcastle, UK |  |
 | [TMS Masterclass & Certification Course 2025](https://brainclinics.com/masterclass/masterclass-2025) | September 30 to October 02 2025 | Nijmegen, the Netherlands |  |
-| [TMS at 40](https://brainbox-initiative.com/workshops/tms-xl-celebrating-40-years-of-innovation-and-advancing-frontiers-in-transcranial-magnetic-stimulation) | September 08 2025 | Queen Square, London |  |
-| [TMS Workshop: Basic Research and Clinical Application](https://www.eventbrite.co.uk/e/tms-workshop-basic-research-and-clinical-application-tickets-1332854065389?aff=oddtdtcreator) | June 12-13, 2025|Oxford Brookes University (UK) | Organised by<br>Sanjay Kumar<br>[Details](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings_2025_Oxford) |
+| [TMS at 40](https://brainbox-initiative.com/workshops/tms-xl-celebrating-40-years-of-innovation-and-advancing-frontiers-in-transcranial-magnetic-stimulation) | September 08 2025 | Queen Square, London, UK |  |
+| [TMS Workshop: Basic Research and Clinical Application](https://www.eventbrite.co.uk/e/tms-workshop-basic-research-and-clinical-application-tickets-1332854065389?aff=oddtdtcreator) | June 12-13, 2025 | Oxford Brookes University, UK | Organised by<br>Sanjay Kumar<br>[Details](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings_2025_Oxford) |
 | [The experimental psychology of TMS: The next 40 years (TMS@40)](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40) | April 23-25, 2025|University of Birmingham (UK) | The first TMSMultiLab workshop. [Details](https://github.com/TMSMultiLab/TMSMultiLab/wiki/TMS@40) |
-| Advances in non-invasive brain stimulation|Mar 10-11 2025|University of Nottingham (UK) |  |
-|[6th International Brain Stimulation Conference](https://www.elsevier.com/events/conferences/all/international-brain-stimulation-conference)|February 23-26, 2025|Kobe (Japan)||
-|[4th Transcranial Brain Stimulation in Cognitive Neuroscience Workshop](https://event.unitn.it/tbs-cnw/)|November 29-30, 2024|Trento University, Rovereto (Italy)|([TMSMultiLab talk](https://drive.google.com/file/d/1-8OKU6220fwzZ98SsnXEDZlUkpNOo9_H/view?usp=drive_link))|
-|[BrainBox 8](https://brainbox-initiative.com/conference/2024)|September 19-20, 2024|London (UK)||
-|[UK Symposium on Neuromodulation and Neurotechnology](https://neuromodplus.org/event2/uk-symposium-on-neuromodulation-and-neurotechnology/)|September 12-13, 2024|University of Nottingham (UK)||
-|[NYC Neuromodulation Conference](https://neuromodec.org/nyc-neuromodulation-2024/)|July 31-August 04, 2024|New York (USA)|
-|[TMS Workshop](https://www.eventbrite.com/e/workshop-on-fundamentals-of-tms-tickets-888316327047)|June 06-07, 2024|Oxford Brookes University (UK)|Organised by<br>Sanjay Kumar<br>[Details](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings_2024_Oxford)|
-|TMS Workshop|April 25-26, 2024|University of Nottingham (UK)|Organised by<br>Stephen Jackson<br>[Details](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings_2024_Nottingham)|
-|[6th European Conference on Brain Stimulation in Mental Health: Optimising therapeutic brain stimulation: from precision to personalisation](https://www.brain-stimulation.eu/events-education/conferences/)|April 11-12, 2024|Lisbon, Portugal|
-|5th International Brain Stimulation Conference|2023|Lisbon (Portugal)||
-|[BrainBox 7](https://brainbox-initiative.com/conference/2023)|September 21-23, 2023|London (UK)||
-|[2nd International Workshop on Concurrent TMS/fMRI](https://sites.google.com/view/tmsfmri/home)|May 31-June 02, 2023|Island of Evia, Greece||
+| Advances in non-invasive brain stimulation | Mar 10-11 2025 | University of Nottingham, UK |  |
+| [6th International Brain Stimulation Conference](https://www.elsevier.com/events/conferences/all/international-brain-stimulation-conference)|February 23-26, 2025|Kobe (Japan)||
+| [4th Transcranial Brain Stimulation in Cognitive Neuroscience Workshop](https://event.unitn.it/tbs-cnw/)|November 29-30, 2024|Trento University, Rovereto (Italy)|([TMSMultiLab talk](https://drive.google.com/file/d/1-8OKU6220fwzZ98SsnXEDZlUkpNOo9_H/view?usp=drive_link))|
+| [BrainBox 8](https://brainbox-initiative.com/conference/2024)|September 19-20, 2024 | London, UK ||
+| [UK Symposium on Neuromodulation and Neurotechnology](https://neuromodplus.org/event2/uk-symposium-on-neuromodulation-and-neurotechnology/)|September 12-13, 2024 | University of Nottingham, UK ||
+| [NYC Neuromodulation Conference](https://neuromodec.org/nyc-neuromodulation-2024/)|July 31-August 04, 2024|New York (USA)|
+| [TMS Workshop](https://www.eventbrite.com/e/workshop-on-fundamentals-of-tms-tickets-888316327047)|June 06-07, 2024|Oxford Brookes University (UK)|Organised by<br>Sanjay Kumar<br>[Details](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings_2024_Oxford)|
+| TMS Workshop|April 25-26, 2024|University of Nottingham (UK)|Organised by<br>Stephen Jackson<br>[Details](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Meetings_2024_Nottingham)|
+| [6th European Conference on Brain Stimulation in Mental Health: Optimising therapeutic brain stimulation: from precision to personalisation](https://www.brain-stimulation.eu/events-education/conferences/)|April 11-12, 2024|Lisbon, Portugal|
+| 5th International Brain Stimulation Conference|2023|Lisbon (Portugal)||
+| [BrainBox 7](https://brainbox-initiative.com/conference/2023)|September 21-23, 2023| London (UK)||
+| [2nd International Workshop on Concurrent TMS/fMRI](https://sites.google.com/view/tmsfmri/home)|May 31-June 02, 2023|Island of Evia, Greece||
 |[3rd Transcranial Brain Stimulation in Cognitive Neuroscience Workshop](https://event.unitn.it/2022/tbs-cnw/)|December 02-03, 2022|Trento University, Rovereto (Italy)||
 |[BrainBox 6](https://brainbox-initiative.com/conference/2022)|September 22-23, 2022|London (UK)||
 |[5th European Conference on Brain Stimulation in Psychiatry: What works and what fails?](https://www.brain-stimulation.eu/events-education/conferences/)|June 3-4, 2022|Zagreb, Croatia|
