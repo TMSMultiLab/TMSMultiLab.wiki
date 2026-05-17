@@ -1,4 +1,4 @@
-TMSMultiLab meets on the last Friday of each month for one hour. Ideas for future meetings are at the end of the page. There will be no meeting in December each year.
+TMSMultiLab meets on the last Friday of each month for one hour. Ideas for future meetings are at the end of the page. There will be no meeting in December each year. Hackathons and workshops may also occur.
 
 The schedule of meetings is below. Zoom links will be sent to members before the meeting, via the [Github Team](https://github.com/orgs/TMSMultiLab/teams/meetings) and [Slack workspace](https://tmsmultilab.slack.com). Meetings may be recorded and documents or slides will be posted or linked on these pages - as a record and resource.
 
