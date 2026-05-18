@@ -48,6 +48,8 @@ Topics can be anything. For example we could focus on one method, one page on th
 
 ### TMS software
 * The BEST toolbox
+* QTMS / QTRAC
+* TMS Analysis Toolbox
 
 ### Ethics & Safety
 * Screening forms - can we reach consensus, harmonise across labs?
@@ -88,6 +90,7 @@ Topics can be anything. For example we could focus on one method, one page on th
 * Removing electrical spike artefacts (e.g., from EMG data)
 * Artefact removal (removing bad things from raw data)
 * Motor-evoked-potential (MEP) pre-processing (filtering or 'cleaning', noisy baselines)
+* De-trending data (e.g. due to drift in MagStim MSO)
 
 ### Electromyography processing
 * MEP analysis (extracting amplitude, latency and waveform)
