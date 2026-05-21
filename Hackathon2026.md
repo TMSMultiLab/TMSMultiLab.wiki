@@ -1,4 +1,6 @@
 
+below is just a draft, for planning how the timezones will work - nothing is confirmed!
+
 ## Sessions
 
 ### 10th August 2026
