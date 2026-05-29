@@ -13,7 +13,7 @@ Eg, report a headache, faintness, nausea
 ## Adverse events
 Not all adverse events of TMS are publishable (due to, e.g., editorial policy).
 
-An incomplete list of unpublished adverse events (i.e., known to the authors of this Wiki) is provided here:
+An incomplete list of (un)published adverse events (i.e., known to the authors of this Wiki) is provided here:
 
 | Date | Lab | Details | Hardware | Stimulation | Outcome |
 |-|-|-|-|-|-|
