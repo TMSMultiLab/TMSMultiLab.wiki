@@ -5,16 +5,14 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 ## Next Meeting
 | # | Date | Time | Topic(s) | Host / Speaker | Links |
 |-|-|-|-|-|-|
-| 16 | 29 May 2026 | 14:00 BST<br>(13:00 GMT) | TMS safety and adverse events | [Roisin McMackin](https://github.com/orgs/TMSMultiLab/people/RMcM-Physiol) | [Invite](https://github.com/orgs/TMSMultiLab/discussions/58) |
+| 17 | 26 June 2026 | 14:00 BST<br>(13:00 GMT) | [Re-assessing the effects of rTMS: A meta-analysis](https://doi.org/10.1016/j.neubiorev.2026.106648) | [Emir Yassi](https://scholar.google.com/citations?hl=en&user=cuGCMowAAAAJ) | Invite<br><br>[Paper of the month](https://doi.org/10.1111/ejn.70548) |
 
 ## Future Meetings
 | # | Date | Time | Topic(s) | Host / Speaker | Links |
 |-|-|-|-|-|-|
-| 17 | 26 June 2026 | 14:00 BST<br>(13:00 GMT) | [Re-assessing the effects of rTMS: A meta-analysis](https://doi.org/10.1016/j.neubiorev.2026.106648) | [Emir Yassi](https://scholar.google.com/citations?hl=en&user=cuGCMowAAAAJ) | Invite<br><br>[Paper of the month](https://doi.org/10.1111/ejn.70548) |
 | 18 | 31 July 2026 | 14:00 BST<br>(13:00 GMT) | Hackathon planning | [Nick Holmes](https://github.com/TheHandLab) | Invite |
 | 19 | 10-12 August 2026 | | [Hackathon!](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hackathon2026) | | |
 | 20 | 25 September 2026 | | | | Invite<br><br>[Paper of the month] |
-
 
 ## 2026 Meeting Schedule
 * shall we have occasional Eastern time meetings (e.g. 09:00)
@@ -23,6 +21,7 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 ## Past Meetings
 | # | Date | Time | Topic(s) | Host / Speaker | Links |
 |-|-|-|-|-|-|
+| 16 | 29 May 2026 | 14:00 BST<br>(13:00 GMT) | TMS safety and adverse events | [Roisin McMackin](https://github.com/orgs/TMSMultiLab/people/RMcM-Physiol) | [Invite](https://github.com/orgs/TMSMultiLab/discussions/58) |
 | 15 | 24 April 2026 | 14:00 BST<br>(13:00 GMT) |  AutoMEP: Automatized TMS/MEP Analysis Tools | [Gleb Perevoznyuk](https://github.com/orgs/TMSMultiLab/people/Gotlibb) | [Invite](https://github.com/orgs/TMSMultiLab/discussions/54)<br><br>Presentation:<br>[.pdf](https://github.com/user-attachments/files/27125723/presentation_auto_mep_TMSMultiLab_meetings.pdf) [.pptx](https://github.com/user-attachments/files/27125724/presentation_auto_mep_TMSMultiLab_meetings.pptx)|
 | 14 | 27 March 2026 | 12:00 GMT | [Cardiac, respiratory, and gastric rhythms modulate corticospinal excitability](https://doi.org/10.1371/journal.pbio.3003478) | Tahnée Engelen | [Invite](https://github.com/orgs/TMSMultiLab/discussions/52)<br><br>[Presentation](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Meetings/2026_03_27_TMSMultiLab_Engelen.pdf) |
 | 13 | 27 February 2026 | 14:00 GMT | Dose-response (input-output) curves: Ground truth for testing TMS methods? | [Nick Holmes](https://github.com/TheHandLab) | [Invite](https://github.com/orgs/TMSMultiLab/discussions/50)<br><br>Presentation:<br>[.pptx](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Meetings/2026_02_27_TMSMultiLab_Dose_Response_Curves.pptx) [.pdf](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Meetings/2026_02_27_TMSMultiLab_Dose_Response_Curves.pdf)|
@@ -53,7 +52,6 @@ Topics can be anything. For example we could focus on one method, one page on th
 
 ### Ethics & Safety
 * Screening forms - can we reach consensus, harmonise across labs?
-* Adverse events: pocedures for dealing with & reporting adverse effects, side-effects (eg, faint, headache; flowcharts, procedures, ethics approval); how do we report them all?
 
 ### Basic TMS methods
 * TMS thresholds
@@ -65,6 +63,7 @@ Topics can be anything. For example we could focus on one method, one page on th
 * TMS of the cerebellum
 
 ### Training
+* Can we set up researcher exchanges between labs?
 * What and how should we be training TMS researchers?
 * What counts as 'trained' for (eg) safety and ethics
 
