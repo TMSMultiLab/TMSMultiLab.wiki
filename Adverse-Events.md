@@ -3,6 +3,10 @@ TMS comes with some risk of side-effects and adverse events. In our experience, 
 ## Published guidance
 [Maizey et al. 2013](https://doi.org/10.1016/j.clinph.2012.07.024): "Comparative incidence rates of mild adverse effects to transcranial magnetic stimulation"
 
+## Hints and tips
+* Demonstrate the TMS on yourself - on your head and/or arm
+* Install a mirror on one side so the experimenter can see the participant's face during testing
+
 ## How to deal with side-effects during a TMS session
 If a participant reports discomfort, what should we do and when?
 
