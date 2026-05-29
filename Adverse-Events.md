@@ -1,4 +1,4 @@
-TMS comes with some risk of side-effects and adverse events. In our experience, these are mostly due to the anxiety that some participants may have about the procedures.
+TMS comes with some risk of side-effects and adverse events. In our experience, these are mostly due to the anxiety that some participants may have about the procedures. (see also [Ethics & Safety](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Ethics-&-Safety))
 
 ## How to deal with side-effects during a TMS session
 If a participant reports discomfort, what should we do and when?
