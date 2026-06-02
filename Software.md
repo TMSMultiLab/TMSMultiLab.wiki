@@ -1,8 +1,16 @@
 Lots of software to design, run, and analyse data from TMS experiments is available. The information here provides an overview, with links to the sources.
 
 ## Multi-purpose software
-The BEST toolbox allows hardware control, experimental design, and recording of data for TMS and other electrophysiological studies. It also provides some analysis and plotting of data
-[BEST, Hassan et al. (2022)](https://doi.org/10.1016/j.brs.2021.11.017) - [github](https://github.com/umair-hassan/best-toolbox/releases)
+The BEST toolbox allows hardware control, experimental design, and recording of data for TMS and other electrophysiological studies. It also provides some analysis and plotting of data: [BEST, Hassan et al. (2022)](https://doi.org/10.1016/j.brs.2021.11.017) - [github](https://github.com/umair-hassan/best-toolbox/releases).
+
+## Closed-loop control
+Closed-loop control aims to reduce the experimenter's input as much as possible. This page lists the papers and resources available to achieve closed-loop control.
+
+| Reference | Tool | Language | Functions |
+|-|-|-|-|
+| [Boidequin et al., 2026](https://www.biorxiv.org/content/10.64898/2026.03.25.714235v1) | RMT-Finder | Signal | RMT relative frequency |
+| [Hassan et al., 2022](https://doi.org/10.1016/j.brs.2021.11.017) | BEST toolbox | Matlab | Multi: Hardware control, thresholds |
+| [Kaelin-Lang & Cohen, 2000](https://doi.org/10.1016/S0165-0270(00)00284-3) | | LabView | Multi: Thresholds, curve-fitting |
 
 ## Stimulator control
 
