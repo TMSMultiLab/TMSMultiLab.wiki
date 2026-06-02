@@ -4,7 +4,7 @@ Lots of software to design, run, and analyse data from TMS experiments is availa
 The BEST toolbox allows hardware control, experimental design, and recording of data for TMS and other electrophysiological studies. It also provides some analysis and plotting of data: [BEST, Hassan et al. (2022)](https://doi.org/10.1016/j.brs.2021.11.017) - [github](https://github.com/umair-hassan/best-toolbox/releases).
 
 ## Closed-loop control
-Closed-loop control aims to reduce the experimenter's input as much as possible. This page lists the papers and resources available to achieve closed-loop control.
+Closed-loop control aims to reduce the experimenter's input as much as possible while running TMS studies.
 
 | Reference | Tool | Language | Functions |
 |-|-|-|-|
