@@ -21,7 +21,7 @@ Sessions will run between a maximum of 08:30 and 17:30 each day...
 | 1 | 09:00 | 12:00 | Hack #1a | - | - | Hack #2a | - | - |
 | 2 | 13:00 | 16:00 | Hack #1b | - | - | Hack #2b | - | - |
 
-### Invited talk
+### Invited KeyNote #1
 
 **[Speaker's name]**: _"Invited talk"_
 
@@ -45,7 +45,7 @@ Sessions will run between a maximum of 08:30 and 17:30 each day...
 | 1 | 09:00 | 12:00 | Hack #1c | - | - | Hack #2c | - | - |
 | 2 | 13:00 | 16:00 | Hack #1d | - | - | Hack #2d | - | - |
 
-### Invited talk
+### Invited KeyNote #2
 
 **[Speaker's name]**: _"Invited talk"_
 
