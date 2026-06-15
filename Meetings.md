@@ -5,7 +5,7 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 ## Next Meeting
 | # | Date | Time | Topic(s) | Host / Speaker | Links |
 |-|-|-|-|-|-|
-| 17 | 26 June 2026 | 14:00 BST<br>(13:00 GMT) | [Re-assessing the effects of rTMS: A meta-analysis](https://doi.org/10.1016/j.neubiorev.2026.106648) | [Emir Yassi](https://scholar.google.com/citations?hl=en&user=cuGCMowAAAAJ) | Invite<br><br>[Paper of the month](https://doi.org/10.1111/ejn.70548) |
+| 17 | 26 June 2026 | 14:00 BST<br>(13:00 GMT) | [Re-assessing the effects of rTMS: A meta-analysis](https://doi.org/10.1016/j.neubiorev.2026.106648) | [Emir Yassi](https://scholar.google.com/citations?hl=en&user=cuGCMowAAAAJ) | [Invite](https://github.com/orgs/TMSMultiLab/discussions/62)<br><br>[Paper of the month](https://doi.org/10.1111/ejn.70548) |
 
 ## Future Meetings
 | # | Date | Time | Topic(s) | Host / Speaker | Links |
