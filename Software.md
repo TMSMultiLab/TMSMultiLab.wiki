@@ -53,6 +53,7 @@ Closed-loop control aims to reduce the experimenter's input as much as possible 
 | EMG & MEP analysis | MAVIN |  |  |  | [Mullins and Hanlon, 2016](https://doi.org/10.1016/j.brs.2015.11.009) | 8 citations |
 | EMG & MEP analysis | CortExTool |  | Matlab |  | [Harquel et al., 2016](https://hal.archives-ouvertes.fr/hal-01390016) | 12 citations |
 | EMG & MEP analysis | HandLabToolBox | <code>hl_emg_filter.m</code><br><code>hl_mep.m</code> | Matlab |  |  | [github](https://github.com/TheHandLab/HandLabToolBox)<br><br>3 watching, 0 forks |
+| EMG analysis | BioSspy | | | | [Abbink et al. 1998](https://doi.org/10.1046/j.1365-2842.1998.00242.x) | [BioSspy](https://biosppy.readthedocs.io/en/stable/biosppy.signals.html#biosppy-signals-emg) |
 
 ## TMS-EEG
 
