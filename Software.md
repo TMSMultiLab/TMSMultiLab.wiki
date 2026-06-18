@@ -47,6 +47,7 @@ Closed-loop control aims to reduce the experimenter's input as much as possible 
 | MEP analysis | Motometrics |  | Matlab |  | [Giridharan et al., 2019](https://doi.org/10.3389/fninf.2019.00008) | [github](https://github.com/shivak7/Motometrics)<br><br>focus on recruitment curves, 15 citations |
 | MEP analysis | SignalHunter |  | Matlab |  | [Souza et al. (2018)](https://doi.org/10.5281/zenodo.1326308) | [github](https://github.com/biomaglab/signalhunter)<br><br>4 watching, 11 forks, 4 citations |
 | MEP analysis | APP |  | Mathcad 14 |  | [Rábago et al. (2009)](https://doi.org/10.1016/j.clinph.2009.04.020) | 35 citations |
+| MEP analysis | MEP Analysis | | Python | | | [github](https://github.com/nicolasmcnair/MEPAnalysis)<br><br>1 watching, 1 fork |
 | EMG recording & analysis | VETA |  | Matlab |  | [Jackson & Greenhouse, 2019](https://doi.org/10.3389/fnins.2019.00975) | [github](https://github.com/greenhouselab/Veta/tree/master)<br><br>0 watching, 2 forks, 23 citations |
 | EMG & MEP analysis | TMS Analysis ToolBox |  | Matlab |   | | [github](https://github.com/CunninghamLab/TMSAnalysisToolBox)<br><br>6 watching, 4 forks |
 | EMG & MEP analysis | MAVIN |  |  |  | [Mullins and Hanlon, 2016](https://doi.org/10.1016/j.brs.2015.11.009) | 8 citations |
