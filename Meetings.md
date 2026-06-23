@@ -44,6 +44,9 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 ## Possible topics
 Topics can be anything. For example we could focus on one method, one page on the wiki, or one piece of code. Suggestions for topics so far include:
 
+### ENIGMA working group / Data Science and Analytics for Precision Rehabilitation (DAPR) Center
+* potentially: [Keith Lohse](https://pt.wustl.edu/people/keith-lohse-phd-pstat/) and/or [Sook-Lei Liew](https://chan.usc.edu/people/faculty/Sook-Lei_Liew)
+
 ### Open science
 * TMS pre-registration template (see TDCS template from Sam Westwood)
 
