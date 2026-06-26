@@ -12,7 +12,7 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 |-|-|-|-|-|-|
 | 18 | 31 July 2026 | 14:00 BST<br>(13:00 GMT) | Hackathon planning | [Nick Holmes](https://github.com/TheHandLab) | Invite<br><br>[Paper of the month] |
 | 19 | 10-12 August 2026 | | [Hackathon!](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hackathon2026) | | |
-| 20 | 25 September 2026 | 14:00 BST<br>(13:00 GMT) | RMT-Finder | | Invite<br><br>[Paper of the month] |
+| 20 | 25 September 2026 | 14:00 BST<br>(13:00 GMT) | RMT-Finder | Robert Hardwick | Invite<br><br>[Paper of the month] |
 | 21 | 30 October 2026 | | | | Invite<br><br>[Paper of the month] |
 | 22 | 27 November 2026 | | | | Invite<br><br>[Paper of the month] |
 
