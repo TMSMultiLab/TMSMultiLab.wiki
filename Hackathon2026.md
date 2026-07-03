@@ -23,7 +23,7 @@ Sessions will run between a maximum of 08:30 and 17:30 each day...
 
 ### Invited KeyNote #1
 
-**[Speaker's name]**: _"Invited talk"_
+**Dr Sara Hussain**: "(title to be confirmed)"
 
 16-17h UTC+2, 09-10h UTC-6
 
@@ -45,10 +45,7 @@ Sessions will run between a maximum of 08:30 and 17:30 each day...
 | 1 | 09:00 | 12:00 | Hack #1c | - | - | Hack #2c | - | - |
 | 2 | 13:00 | 16:00 | Hack #1d | - | - | Hack #2d | - | - |
 
-### Invited KeyNote #2
-
-**[Speaker's name]**: _"Invited talk"_
-
+### Plenary Discussion
 16-17h UTC+2, 09-10h UTC-6
 
 ### UTC-6 Hackathon sessions
