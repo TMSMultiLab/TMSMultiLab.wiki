@@ -1,5 +1,5 @@
 
-**below is just a draft, for planning how the timezones will work - nothing is confirmed!**
+**below is just a draft, for planning how the timezones will work - not everything is confirmed!**
 
 Sessions will run between a maximum of 08:30 and 17:30 each day...
 
