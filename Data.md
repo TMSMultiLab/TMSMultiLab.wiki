@@ -10,6 +10,9 @@
 ## Data sharing
 [Big NIBS Data](https://bignibsdata.com/)- A free and open-access platform for sharing NIBS data and code
 
+## Open datasets
+["Real-time personalized brain state-dependent TMS in healthy adults"](https://doi.org/10.82901/nemar.on005779) - Uttara Khatri and Sara Hussain (2026)
+
 [One Million MEPs](to be announced..!)
 
 ## Meta-data
