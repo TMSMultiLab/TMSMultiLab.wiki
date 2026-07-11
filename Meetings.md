@@ -3,12 +3,12 @@ TMSMultiLab meets on the last Friday of each month for one hour. Ideas for futur
 The schedule of meetings is below. Zoom links will be sent to members before the meeting, via the [Github Team](https://github.com/orgs/TMSMultiLab/teams/meetings) and [Slack workspace](https://tmsmultilab.slack.com). Meetings may be recorded and documents or slides will be posted or linked on these pages - as a record and resource.
 
 ## Next Meeting
-| # | Date | Time | Topic(s) | Host / Speaker | Links |
+| # | Date | Time | Topic(s) | Host(s) / Speaker(s) | Links |
 |-|-|-|-|-|-|
 | 18 | 31 July 2026 | 14:00 BST<br>(13:00 GMT) | Hackathon planning | [Nick Holmes](https://github.com/TheHandLab) | Invite<br><br>[Paper of the month]
 
 ## Future Meetings
-| # | Date | Time | Topic(s) | Host / Speaker | Links |
+| # | Date | Time | Topic(s) | Host(s) / Speaker(s) | Links |
 |-|-|-|-|-|-|
 | 19 | 10-12 August 2026 | | [Hackathon!](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hackathon2026) | | |
 | 20 | 25 September 2026 | 14:00 BST<br>(13:00 GMT) | RMT-Finder | Robert Hardwick | Invite<br><br>[Paper of the month] |
@@ -20,7 +20,8 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 * shall we have occasional Western time meetings (e.g. 17:00 UTC)?
 
 ## Past Meetings
-| # | Date | Time | Topic(s) | Host / Speaker | Links |
+| # | Date | Time | Topic(s) | Host(s) / Speaker 
+(s) | Links |
 |-|-|-|-|-|-|
 | 17 | 26 June 2026 | 14:00 BST<br>(13:00 GMT) | [Re-assessing the effects of rTMS: A meta-analysis](https://doi.org/10.1016/j.neubiorev.2026.106648)<br><br>[Gwynne et al. 2026](https://doi.org/10.1111/ejn.70548) | [Emir Yassi](https://scholar.google.com/citations?hl=en&user=cuGCMowAAAAJ)<br><br>Louisa Gwynne | [Invite](https://github.com/orgs/TMSMultiLab/discussions/62) |
 | 16 | 29 May 2026 | 14:00 BST<br>(13:00 GMT) | TMS safety and adverse events | [Roisin McMackin](https://github.com/orgs/TMSMultiLab/people/RMcM-Physiol) | [Invite](https://github.com/orgs/TMSMultiLab/discussions/58) |
