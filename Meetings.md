@@ -20,8 +20,7 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 * shall we have occasional Western time meetings (e.g. 17:00 UTC)?
 
 ## Past Meetings
-| # | Date | Time | Topic(s) | Host(s) / Speaker 
-(s) | Links |
+| # | Date | Time | Topic(s) | Host(s) / Speaker(s) | Links |
 |-|-|-|-|-|-|
 | 17 | 26 June 2026 | 14:00 BST<br>(13:00 GMT) | [Re-assessing the effects of rTMS: A meta-analysis](https://doi.org/10.1016/j.neubiorev.2026.106648)<br><br>[Gwynne et al. 2026](https://doi.org/10.1111/ejn.70548) | [Emir Yassi](https://scholar.google.com/citations?hl=en&user=cuGCMowAAAAJ)<br><br>Louisa Gwynne | [Invite](https://github.com/orgs/TMSMultiLab/discussions/62) |
 | 16 | 29 May 2026 | 14:00 BST<br>(13:00 GMT) | TMS safety and adverse events | [Roisin McMackin](https://github.com/orgs/TMSMultiLab/people/RMcM-Physiol) | [Invite](https://github.com/orgs/TMSMultiLab/discussions/58) |
