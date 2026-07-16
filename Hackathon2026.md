@@ -23,7 +23,7 @@ Sessions will run between a maximum of 08:30 and 17:30 each day...
 
 ### Invited KeyNote #1
 
-### **[Dr Sara Hussain](https://hshp.uiowa.edu/people/sara-hussain)**: "(title to be confirmed)"
+### **[Dr Sara Hussain](https://hshp.uiowa.edu/people/sara-hussain)**: "[Debunking the myth of excitatory and inhibitory repetitive TMS](https://doi.org/10.1162/jocn_a_02288)"
 
 16-17h UTC+2, 09-10h UTC-6
 
