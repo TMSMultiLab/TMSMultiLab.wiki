@@ -5,7 +5,7 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 ## Next Meeting
 | # | Date | Time | Topic(s) | Host(s) / Speaker(s) | Links |
 |-|-|-|-|-|-|
-| 18 | 31 July 2026 | 14:00 BST<br>(13:00 GMT) | Hackathon planning | [Nick Holmes](https://github.com/TheHandLab) | Invite<br><br>[Paper of the month]
+| 18 | 31 July 2026 | 14:00 BST<br>(13:00 GMT) | Cortical Mapping Techniques for Clinical Applications<br><br>Hackathon planning | Adam Shann<br><br>[Nick Holmes](https://github.com/TheHandLab) | Invite |
 
 ## Future Meetings
 | # | Date | Time | Topic(s) | Host(s) / Speaker(s) | Links |
