@@ -79,7 +79,7 @@ Open a browser tab with these timezones on as a reminder!
 
 Groups have been made according to timezone (Europe/Americas), language (Matlab, Python, R), and Topic. Groups are flexible - please move if you are needed elsewhere.
 
-\* denotes leaders / facilitators of the groups (also flexible!)
+\* denotes leaders / facilitators / experienced TMSMultiLab members (leadership is also flexible!)
 
 ## European Groups
 
@@ -103,13 +103,13 @@ Groups have been made according to timezone (Europe/Americas), language (Matlab,
 | - | - |
 | Gleb*| Python |
 | Justin*| Matlab/Python |
-| Louisa | Matlab |
+| Louisa* | Matlab |
 | Evgenia | Matlab |
+| Arran* | Python |
 | Irfan | Python |
-| Nikunj | R |
-| Arran | Python |
 | Ali | Python |
 | Eyasu | Python |
+| Nikunj | R |
 
 ## American Groups
 
@@ -142,5 +142,5 @@ Groups have been made according to timezone (Europe/Americas), language (Matlab,
 | Raziyeh | Matlab |
 | Vivian | Python |
 | Jasmine | Python |
-| Evan | Python/R |
 | Anjali | Python |
+| Evan | Python/R |
