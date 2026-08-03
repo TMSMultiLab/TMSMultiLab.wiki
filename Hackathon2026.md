@@ -3,14 +3,20 @@
 
 Sessions will run between a maximum of 08:00 and 18:00 each day...
 
-Times will be listed as **PARIS (UTC+2; Central European Summer Time) and/or DENVER (UTC-6; Mountain Daylight Time)** - open a browser tab with these timezones on as a reminder.
+# Times
+Times will be listed as:
+**PARIS (UTC+2; Central European Summer Time)
+and/or
+DENVER (UTC-6; Mountain Daylight Time)**
+Paris is 8 hours ahead of Denver; the UK is 1 hour behind Paris; New York is 2 hours ahead of Denver; Los Angeles is 1 hour behind Denver.
+Open a browser tab with these timezones on as a reminder!
 
 # Sessions
 
 ## 10th August 2026
 | # | PARIS (UTC+2)<br>Start | PARIS (UTC+2)<br>End | Topic | Lead | Link | DENVER (UTC-6)<br>Start | DENVER (UTC-6)<br>End |
 |-|-|-|-|-|-|-|-|
-| 1 | 16:00 | 18:00 | GitHub<br>training | Nick<br>Holmes | - | 08:00 | 10:00 |
+| 1 | 16:00 | 18:00 | Introduction & GitHub<br>training | Nick<br>Holmes | - | 08:00 | 10:00 |
 
 <hr>
 
@@ -24,11 +30,15 @@ Times will be listed as **PARIS (UTC+2; Central European Summer Time) and/or DEN
 | 1 | 10:00 | 12:30 | Hack #1a | - | - | Hack #1b | - | - |
 | 2 | 13:30 | 16:00 | Hack #2a | - | - | Hack #2b | - | - |
 
-### Invited KeyNote Speaker
+<hr>
+
+## Invited KeyNote Speaker
 
 ### **[Dr Sara Hussain](https://hshp.uiowa.edu/people/sara-hussain)**: "[Debunking the myth of excitatory and inhibitory repetitive TMS](https://doi.org/10.1162/jocn_a_02288)"
 
 16-17h PARIS (UTC+2), 08-09h DENVER (UTC-6)
+
+<hr>
 
 ### UTC-6 Hackathon sessions
 
