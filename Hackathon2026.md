@@ -1,7 +1,6 @@
-
 **below is a draft until it happens...**
 
-Sessions will run between a maximum of 08:00 and 18:00 each day...
+Sessions will run between a maximum of 08:00 and 18:00 each day. Attendees will be in Groups; you have been put into preliminary groups (see the bottom of the page), but these are flexible!
 
 # Times
 Times will be listed as:
@@ -73,3 +72,43 @@ Open a browser tab with these timezones on as a reminder!
 |-|-|-|-|-|-|-|-|-|
 | 7 | 10:00 | 12:30 | Hack #7a | - | - | Hack #7b | - | - |
 | 8 | 13:30 | 16:00 | Hack #8a | - | - | Hack #8b | - | - |
+
+<hr>
+
+# Groups
+
+Groups have been made according to timezone (Europe/Americas), language (Matlab, Python, R), and Topic. Groups are flexible - please move if you are needed elsewhere.
+
+\* denotes leaders / facilitators of the groups (also flexible!)
+
+## European Groups
+
+### Group 1: EMG/MEP onset/offset
+| Name | Language(s) | Topic(s) |
+| - | - | - |
+| Nick* | Matlab |
+| Hsin-Yuan* | Matlab/Python |
+| Uttara | Matlab/Python | 
+| Ashish| Matlab/Python |
+| Igor | Python |
+| Afra | Python |
+| Lorenzo| Python |
+| Eyasu | Python |
+|  |  |  | 
+|  |  |  | 
+
+### Group 2: MEP timing/variability
+| Name | Language(s) | Topic(s) |
+| - | - | - |
+| Gleb*| Python |
+| Justin*| Matlab/Python |
+| Louisa | Matlab |
+| Evgenia | Matlab |
+| Irfan | Python |
+| Nikunj | R |
+| Arran | Python |
+| Ali | Python |
+|  |  |  | 
+
+## American Groups
+
