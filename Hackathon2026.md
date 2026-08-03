@@ -1,6 +1,6 @@
 **below is a draft until it happens...**
 
-Jump to: [TIMES](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hackathon2026#times) [SESSIONS](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hackathon2026#sessions) [TOPICS] [GROUPS](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hackathon2026#groups)
+Jump to: [TIMES](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hackathon2026#times) - [SESSIONS](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hackathon2026#sessions) - [Monday 10th August](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hackathon2026#10th-august-2026) - [Tuesday 11th August](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hackathon2026#11th-august-2026) - [Wednesday 12th August](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hackathon2026#12th-august-2026) - [TOPICS] - [GROUPS](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hackathon2026#groups)
 
 Sessions will run between a maximum of 08:00 and 18:00 each day. Attendees will be in Groups; you have been put into preliminary groups (see the bottom of the page), but these are flexible!
 
