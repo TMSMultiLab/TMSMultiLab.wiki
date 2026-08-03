@@ -22,7 +22,7 @@ Open a browser tab with these timezones on as a reminder!
 
 ## 11th August 2026
 
-### UTC+2 Hackathon sessions
+### European Hackathon sessions
 
 | # | PARIS (UTC+2)<br>Start | PARIS (UTC+2)<br>End | Topic 1 | Lead | Link | Topic 2 | Lead | Link |
 |-|-|-|-|-|-|-|-|-|
@@ -40,7 +40,7 @@ Open a browser tab with these timezones on as a reminder!
 
 <hr>
 
-### UTC-6 Hackathon sessions
+### American Hackathon sessions
 
 | # | DENVER (UTC-6)<br>Start | DENVER (UTC-6)<br>End | Topic 3 | Lead | Link | Topic 4 | Lead | Link |
 |-|-|-|-|-|-|-|-|-|
@@ -52,7 +52,7 @@ Open a browser tab with these timezones on as a reminder!
 
 ## 12th August 2026
 
-### UTC+2 Hackathon sessions
+### European Hackathon sessions
 
 | # | PARIS (UTC+2)<br>Start | PARIS (UTC+2)<br>End | Topic 1 | Lead | Link | Topic 2 | Lead | Link |
 |-|-|-|-|-|-|-|-|-|
@@ -63,7 +63,7 @@ Open a browser tab with these timezones on as a reminder!
 ### Plenary Discussion & handover
 16-17h PARIS (UTC+2), 08-10h DENVER (UTC-6)
 
-### UTC-6 Hackathon sessions
+### American Hackathon sessions
 
 | # | DENVER (UTC-6)<br>Start | DENVER (UTC-6)<br>End | Topic 3 | Lead | Link | Topic 4 | Lead | Link |
 |-|-|-|-|-|-|-|-|-|
