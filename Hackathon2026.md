@@ -19,7 +19,7 @@ Open a browser tab with these timezones on as a reminder!
 ## 10th August 2026
 | # | PARIS (UTC+2)<br>Start | PARIS (UTC+2)<br>End | Topic | Lead | Link | DENVER (UTC-6)<br>Start | DENVER (UTC-6)<br>End |
 |-|-|-|-|-|-|-|-|
-| 1 | 16:00 | 18:00 | Introduction & GitHub<br>training | Nick<br>Holmes | - | 08:00 | 10:00 |
+| 0 | 16:00 | 18:00 | Introduction & GitHub<br>training | Nick<br>Holmes | - | 08:00 | 10:00 |
 
 <hr>
 
