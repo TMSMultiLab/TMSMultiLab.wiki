@@ -93,9 +93,8 @@ Groups have been made according to timezone (Europe/Americas), language (Matlab,
 | Igor | Python |
 | Afra | Python |
 | Lorenzo| Python |
-| Eyasu | Python |
-|  |  |  | 
-|  |  |  | 
+| Stella Panayiotidou | R/Python | 
+| Zahra  | R | 
 
 ### Group 2: MEP timing/variability
 | Name | Language(s) | Topic(s) |
@@ -108,7 +107,7 @@ Groups have been made according to timezone (Europe/Americas), language (Matlab,
 | Nikunj | R |
 | Arran | Python |
 | Ali | Python |
-|  |  |  | 
+| Eyasu | Python |
 
 ## American Groups
 
