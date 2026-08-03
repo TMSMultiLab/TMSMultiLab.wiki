@@ -5,9 +5,13 @@ Sessions will run between a maximum of 08:00 and 18:00 each day...
 
 # Times
 Times will be listed as:
-**PARIS (UTC+2; Central European Summer Time)
+
+**PARIS (UTC+2; Central European Summer Time)**
+
 and/or
-DENVER (UTC-6; Mountain Daylight Time)**
+
+**DENVER (UTC-6; Mountain Daylight Time)**
+
 Paris is 8 hours ahead of Denver; the UK is 1 hour behind Paris; New York is 2 hours ahead of Denver; Los Angeles is 1 hour behind Denver.
 Open a browser tab with these timezones on as a reminder!
 
