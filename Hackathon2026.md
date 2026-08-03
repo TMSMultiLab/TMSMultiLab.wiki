@@ -84,8 +84,8 @@ Groups have been made according to timezone (Europe/Americas), language (Matlab,
 ## European Groups
 
 ### Group 1: EMG/MEP onset/offset
-| Name | Language(s) | Topic(s) |
-| - | - | - |
+| Name | Language(s) |
+| - | - |
 | Nick* | Matlab |
 | Hsin-Yuan* | Matlab/Python |
 | Uttara | Matlab/Python | 
@@ -97,8 +97,8 @@ Groups have been made according to timezone (Europe/Americas), language (Matlab,
 | Zahra  | R | 
 
 ### Group 2: MEP timing/variability
-| Name | Language(s) | Topic(s) |
-| - | - | - |
+| Name | Language(s) |
+| - | - |
 | Gleb*| Python |
 | Justin*| Matlab/Python |
 | Louisa | Matlab |
@@ -110,4 +110,32 @@ Groups have been made according to timezone (Europe/Americas), language (Matlab,
 | Eyasu | Python |
 
 ## American Groups
+### Group 3: EMG/MEP onset/offset
+| Name | Language(s) |
+| - | - |
+| David* | Matlab |
+| Mathew | Matlab |
+| Joanne | Matlab |
+| Fatemeh | Matlab |
+| Negar | Matlab/Python |
+| Hidetaka | Matlab/Python |
+| Christy | Matlab/Python |
+| Sebastian | Matlab/Python |
+| Akhil | Python |
+| Qingqing | Python |
+| Kess | ? |
 
+### Group 4: MEP timing/variability
+| Name | Language(s) |
+| - | - |
+| Phivos* | Python |
+| Umair* | Matlab/Python |
+| Matheus | Matlab/Python |
+| Tharan | Matlab/Python |
+| Ashley | Matlab/Python |
+| Hannah | Matlab/Python|
+| Raziyeh | Matlab |
+| Vivian | Python |
+| Jasmine | Python |
+| Evan | Python/R |
+| Anjali | Python |
