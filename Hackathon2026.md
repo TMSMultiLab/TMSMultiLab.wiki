@@ -3,10 +3,12 @@
 
 Sessions will run between a maximum of 08:30 and 17:30 each day...
 
+Times will be listed as PARIS (UTC+2) and/or NEW YORK (
+
 # Sessions
 
 ## 10th August 2026
-| # | UTC+2<br>Start | UTC+2<br>End | Topic | Lead | Link | UTC-6<br>Start | UTC-6<br>End |
+| # | PARIS (UTC+2)<br>Start | PARIS (UTC+2)<br>End | Topic | Lead | Link | UTC-6<br>Start | UTC-6<br>End |
 |-|-|-|-|-|-|-|-|
 | 1 | 15:30 | 17:30 | GitHub<br>training | Nick<br>Holmes | - | 08:30 | 10:30 |
 
