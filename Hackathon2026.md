@@ -83,7 +83,8 @@ Groups have been made according to timezone (Europe/Americas), language (Matlab,
 
 ## European Groups
 
-### Group 1: EMG/MEP onset/offset
+### Group 1: Hedgehogs 🦔
+### Topic: EMG/MEP onset/offset
 | Name | Language(s) |
 | - | - |
 | Nick* | Matlab |
@@ -96,7 +97,8 @@ Groups have been made according to timezone (Europe/Americas), language (Matlab,
 | Stella Panayiotidou | R/Python | 
 | Zahra  | R | 
 
-### Group 2: MEP timing/variability
+### Group 2: Squirrels 🐿️
+### Topic: MEP timing/variability
 | Name | Language(s) |
 | - | - |
 | Gleb*| Python |
@@ -110,7 +112,9 @@ Groups have been made according to timezone (Europe/Americas), language (Matlab,
 | Eyasu | Python |
 
 ## American Groups
-### Group 3: EMG/MEP onset/offset
+
+### Group 3: Wolves 🐺
+### Topic: EMG/MEP onset/offset
 | Name | Language(s) |
 | - | - |
 | David* | Matlab |
@@ -125,7 +129,8 @@ Groups have been made according to timezone (Europe/Americas), language (Matlab,
 | Qingqing | Python |
 | Kess | ? |
 
-### Group 4: MEP timing/variability
+### Group 4: Rattlesnakes 🐍
+### Topic: MEP timing/variability
 | Name | Language(s) |
 | - | - |
 | Phivos* | Python |
