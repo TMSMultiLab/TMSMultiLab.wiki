@@ -66,7 +66,7 @@ Open a browser tab with these timezones on as a reminder!
 | 6 | 13:30 | 16:00 | Hack #6a | - | - | Hack #6b | - | - |
 
 ### Plenary Discussion & handover
-16-17h PARIS (UTC+2), 08-10h DENVER (UTC-6)
+16-18h PARIS (UTC+2), 08-10h DENVER (UTC-6)
 
 ### American Hackathon sessions
 
