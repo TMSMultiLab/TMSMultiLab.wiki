@@ -79,9 +79,23 @@ Open a browser tab with these timezones on as a reminder!
 
 # Topics
 
-A. EMG/MEP onset/offset detection
+## A. EMG/MEP onset/offset detection
 
-B. MEP timing and variability
+EMG data are continuously-varying, averaging around 0mV, but fluctuating negative and positive all the time; with resting muscles the fluctuations are small, with active muscles they are very big. So, how do you decide when the EMG signal changes?
+
+This topic will work on several things:
+* EMG onsets (changes from 'less active' to 'active')
+* EMG offsets (from 'active' to 'less active')
+* MEP onsets in 'resting' muscles (from 'rest' to 'MEP')
+* MEP onsets in 'active' muscles
+
+<hr>
+
+## B. MEP timing and variability
+
+Since the brain and body are never at rest, with neuronal and muscular activity constantly fluctuating, the precise time at which you present a TMS pulse may make a big difference to the MEP measured. This topic will assess the variability of MEPs over time, and relative to particular sensory and motor events.
+
+<hr>
 
 # Groups
 
