@@ -29,7 +29,7 @@ Open a browser tab with these timezones on as a reminder!
 
 ### European Hackathon sessions
 
-| # | PARIS (UTC+2)<br>Start | PARIS (UTC+2)<br>End | Topic 1 | Lead | Link | Topic 2 | Lead | Link |
+| # | PARIS (UTC+2)<br>Start | PARIS (UTC+2)<br>End | Topic A | Lead | Link | Topic B | Lead | Link |
 |-|-|-|-|-|-|-|-|-|
 | 0 | 09:30 | 10:00 | Introduction | - | - | - | - | - |
 | 1 | 10:00 | 12:30 | Hack #1a | - | - | Hack #1b | - | - |
@@ -47,7 +47,7 @@ Open a browser tab with these timezones on as a reminder!
 
 ### American Hackathon sessions
 
-| # | DENVER (UTC-6)<br>Start | DENVER (UTC-6)<br>End | Topic 3 | Lead | Link | Topic 4 | Lead | Link |
+| # | DENVER (UTC-6)<br>Start | DENVER (UTC-6)<br>End | Topic A | Lead | Link | Topic B | Lead | Link |
 |-|-|-|-|-|-|-|-|-|
 | 0 | 09:00 | 10:00 | Introduction & Handover | - | - | - | - | - |
 | 3 | 10:00 | 12:30 | Hack #3a | - | - | Hack #3b | - | - |
@@ -59,7 +59,7 @@ Open a browser tab with these timezones on as a reminder!
 
 ### European Hackathon sessions
 
-| # | PARIS (UTC+2)<br>Start | PARIS (UTC+2)<br>End | Topic 1 | Lead | Link | Topic 2 | Lead | Link |
+| # | PARIS (UTC+2)<br>Start | PARIS (UTC+2)<br>End | Topic A | Lead | Link | Topic B | Lead | Link |
 |-|-|-|-|-|-|-|-|-|
 | 0 | 09:30 | 10:00 | Introduction | - | - | - | - | - |
 | 5 | 10:00 | 12:30 | Hack #5a | - | - | Hack #5b | - | - |
@@ -70,7 +70,7 @@ Open a browser tab with these timezones on as a reminder!
 
 ### American Hackathon sessions
 
-| # | DENVER (UTC-6)<br>Start | DENVER (UTC-6)<br>End | Topic 3 | Lead | Link | Topic 4 | Lead | Link |
+| # | DENVER (UTC-6)<br>Start | DENVER (UTC-6)<br>End | Topic A | Lead | Link | Topic B | Lead | Link |
 |-|-|-|-|-|-|-|-|-|
 | 7 | 10:00 | 12:30 | Hack #7a | - | - | Hack #7b | - | - |
 | 8 | 13:30 | 16:00 | Hack #8a | - | - | Hack #8b | - | - |
@@ -79,9 +79,9 @@ Open a browser tab with these timezones on as a reminder!
 
 # Topics
 
-1. EMG/MEP onset/offset detection
+A. EMG/MEP onset/offset detection
 
-2. MEP timing and variability
+B. MEP timing and variability
 
 # Groups
 
