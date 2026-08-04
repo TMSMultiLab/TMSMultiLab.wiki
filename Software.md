@@ -50,7 +50,7 @@ Closed-loop control aims to reduce the experimenter's input as much as possible 
 | MEP analysis | MEP Analysis | | Python | | | [github](https://github.com/nicolasmcnair/MEPAnalysis)<br><br>1 watching, 1 fork |
 | EMG recording & analysis | VETA |  | Matlab |  | [Jackson & Greenhouse, 2019](https://doi.org/10.3389/fnins.2019.00975) | [github](https://github.com/greenhouselab/Veta/tree/master)<br><br>0 watching, 2 forks, 23 citations |
 | EMG & MEP analysis | TMS Analysis ToolBox |  | Matlab |   | | [github](https://github.com/CunninghamLab/TMSAnalysisToolBox)<br><br>6 watching, 4 forks |
-| EMG & MEP analysis | MEP CMAP Analyser|  | Python & Rust |   | | [github](https://github.com/jandrushko/mep-cmap-analyser)<br><br>6 watching, 4 forks |
+| EMG & MEP analysis | MEP CMAP Analyser|  | Python & Rust |   | | [github](https://github.com/jandrushko/mep-cmap-analyser)<br><br>0 watching, 0 forks |
 | EMG & MEP analysis | MAVIN |  |  |  | [Mullins and Hanlon, 2016](https://doi.org/10.1016/j.brs.2015.11.009) | 8 citations |
 | EMG & MEP analysis | CortExTool |  | Matlab |  | [Harquel et al., 2016](https://hal.archives-ouvertes.fr/hal-01390016) | 12 citations |
 | EMG & MEP analysis | HandLabToolBox | <code>hl_emg_filter.m</code><br><code>hl_mep.m</code> | Matlab |  |  | [github](https://github.com/TheHandLab/HandLabToolBox)<br><br>3 watching, 0 forks |
