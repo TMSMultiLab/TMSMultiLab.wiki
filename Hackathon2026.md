@@ -85,7 +85,7 @@ Open a browser tab with these timezones on as a reminder!
 
 # Groups
 
-Groups have been made according to timezone (Europe/Americas), language (Matlab, Python, R), and Topic. Groups are flexible - please move if you are needed elsewhere.
+Groups have been made according to timezone (Europe/Americas), language (Matlab, Python, R), and Topic. Groups are flexible - please move if you are needed elsewhere. If you move, please update the tables below.
 
 \* denotes leaders / facilitators / experienced TMSMultiLab members (leadership is also flexible!)
 
