@@ -1,6 +1,6 @@
 **below is a draft until it happens...**
 
-Jump to: [TIMES](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hackathon2026#times) - [TOPICS](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hackathon2026#topics) - [SESSIONS](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hackathon2026#sessions) - [Monday 10th August](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hackathon2026#10th-august-2026) - [Tuesday 11th August](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hackathon2026#11th-august-2026) - [Wednesday 12th August](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hackathon2026#12th-august-2026) - [GROUPS](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hackathon2026#groups)
+Jump to: [TIMES](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hackathon2026#times) - [TOPICS](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hackathon2026#topics) - [SESSIONS](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hackathon2026#sessions) - [Monday 10th August](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hackathon2026#10th-august-2026) - [Tuesday 11th August](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hackathon2026#11th-august-2026) - [Wednesday 12th August](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hackathon2026#12th-august-2026) - [TEAMS](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hackathon2026#teams)
 
 Sessions will run between a maximum of 08:00 and 18:00 each day. Attendees will be in Groups; you have been put into preliminary groups (see the bottom of the page), but these are flexible!
 
@@ -104,15 +104,15 @@ Since the brain and body are never at rest, with neuronal and muscular activity 
 
 <hr>
 
-# Groups
+# Teams
 
 Groups have been made according to timezone (Europe/Americas), language (Matlab, Python, R), and Topic. Groups are flexible - please move if you are needed elsewhere. If you move, please update the tables below.
 
 \* denotes leaders / facilitators / experienced TMSMultiLab members (leadership is also flexible!)
 
-## European Groups
+## European Teams
 
-### Group 1: Hedgehogs 🦔
+### Team 1: Hedgehogs 🦔
 <img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Hackathon26_Hedgehogs.png" width="40%">
 
 ### Topic: EMG/MEP onset/offset
@@ -128,7 +128,7 @@ Groups have been made according to timezone (Europe/Americas), language (Matlab,
 | Stella Panayiotidou | R/Python | 
 | Zahra  | R | 
 
-### Group 2: Squirrels 🐿️
+### Team 2: Squirrels 🐿️
 <img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Hackathon26_Squirrels.png" width="40%">
 
 ### Topic: MEP timing/variability
@@ -145,9 +145,9 @@ Groups have been made according to timezone (Europe/Americas), language (Matlab,
 | Eyasu | Python |
 | Nikunj | R |
 
-## American Groups
+## American Teams
 
-### Group 3: Wolves 🐺
+### Team 3: Wolves 🐺
 <img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Hackathon26_Wolves.png" width="40%">
 
 ### Topic: EMG/MEP onset/offset
@@ -165,7 +165,7 @@ Groups have been made according to timezone (Europe/Americas), language (Matlab,
 | Qingqing | Python |
 | Kess | ? |
 
-### Group 4: Rattlesnakes 🐍
+### Team 4: Rattlesnakes 🐍
 <img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Hackathon26_Rattlesnakes.png" width="40%">
 
 ### Topic: MEP timing/variability
