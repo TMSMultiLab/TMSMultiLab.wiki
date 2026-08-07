@@ -44,7 +44,7 @@ Since the brain and body are never at rest, with neuronal and muscular activity 
 ## 10th August 2026
 | # | PARIS (UTC+2)<br>Start | PARIS (UTC+2)<br>End | Topic | Lead | Link | DENVER (UTC-6)<br>Start | DENVER (UTC-6)<br>End |
 |-|-|-|-|-|-|-|-|
-| 0 | 16:00 | 18:00 | Introduction & GitHub<br>training | Nick<br>Holmes | [ZOOM](https://bham-ac-uk.zoom.us/j/86201752364?pwd=LnSPVYuBDGa5BEbFNy5SmENqcDsvpC.1) | 08:00 | 10:00 |
+| 0 | 16:00 | 18:00 | Introduction & GitHub<br>training | Nick | [ZOOM](https://bham-ac-uk.zoom.us/j/86201752364?pwd=LnSPVYuBDGa5BEbFNy5SmENqcDsvpC.1) | 08:00 | 10:00 |
 
 <hr>
 
@@ -75,8 +75,8 @@ Since the brain and body are never at rest, with neuronal and muscular activity 
 | # | DENVER (UTC-6)<br>Start | DENVER (UTC-6)<br>End | Topic A | Lead | Link | Topic B | Lead | Link |
 |-|-|-|-|-|-|-|-|-|
 | 0 | 09:00 | 10:00 | Introduction & Handover | David, Phivo, Nick | [ZOOM](https://bham-ac-uk.zoom.us/j/86201752364?pwd=LnSPVYuBDGa5BEbFNy5SmENqcDsvpC.1) | - | - | - |
-| 3 | 10:00 | 12:30 | Hack #3a | - | - | Hack #3b | - | - |
-| 4 | 13:30 | 16:00 | Hack #4a | - | - | Hack #4b | - | - |
+| 3 | 10:00 | 12:30 | Hack #3a | David | - | Hack #3b | Phivo, Umair | - |
+| 4 | 13:30 | 16:00 | Hack #4a | David | - | Hack #4b | Phivo, Umair | - |
 
 <hr>
 
@@ -99,8 +99,8 @@ Since the brain and body are never at rest, with neuronal and muscular activity 
 
 | # | DENVER (UTC-6)<br>Start | DENVER (UTC-6)<br>End | Topic A | Lead(s) | Link | Topic B | Lead(s) | Link |
 |-|-|-|-|-|-|-|-|-|
-| 7 | 10:00 | 12:30 | Hack #7a | - | - | Hack #7b | - | - |
-| 8 | 13:30 | 16:00 | Hack #8a | - | - | Hack #8b | - | - |
+| 7 | 10:00 | 12:30 | Hack #7a | David | - | Hack #7b | Phivo, Umair | - |
+| 8 | 13:30 | 16:00 | Hack #8a | David | - | Hack #8b | Phivo, Umair | - |
 
 <hr>
 
