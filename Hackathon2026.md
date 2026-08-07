@@ -21,7 +21,7 @@ Open a browser tab with these timezones on as a reminder!
 ## 10th August 2026
 | # | PARIS (UTC+2)<br>Start | PARIS (UTC+2)<br>End | Topic | Lead | Link | DENVER (UTC-6)<br>Start | DENVER (UTC-6)<br>End |
 |-|-|-|-|-|-|-|-|
-| 0 | 16:00 | 18:00 | Introduction & GitHub<br>training | Nick<br>Holmes | - | 08:00 | 10:00 |
+| 0 | 16:00 | 18:00 | Introduction & GitHub<br>training | Nick<br>Holmes | [ZOOM](https://bham-ac-uk.zoom.us/j/86201752364?pwd=LnSPVYuBDGa5BEbFNy5SmENqcDsvpC.1) | 08:00 | 10:00 |
 
 <hr>
 
@@ -31,7 +31,7 @@ Open a browser tab with these timezones on as a reminder!
 
 | # | PARIS (UTC+2)<br>Start | PARIS (UTC+2)<br>End | Topic A | Lead | Link | Topic B | Lead | Link |
 |-|-|-|-|-|-|-|-|-|
-| 0 | 09:30 | 10:00 | Introduction | - | - | - | - | - |
+| 0 | 09:30 | 10:00 | Introduction | Nick | [ZOOM](https://bham-ac-uk.zoom.us/j/86201752364?pwd=LnSPVYuBDGa5BEbFNy5SmENqcDsvpC.1) | - | - | - |
 | 1 | 10:00 | 12:30 | Hack #1a | - | - | Hack #1b | - | - |
 | 2 | 13:30 | 16:00 | Hack #2a | - | - | Hack #2b | - | - |
 
@@ -43,13 +43,15 @@ Open a browser tab with these timezones on as a reminder!
 
 16-17h PARIS (UTC+2), 08-09h DENVER (UTC-6)
 
+[ZOOM MEETING LINK](https://bham-ac-uk.zoom.us/j/86201752364?pwd=LnSPVYuBDGa5BEbFNy5SmENqcDsvpC.1)
+
 <hr>
 
 ### American Hackathon sessions
 
 | # | DENVER (UTC-6)<br>Start | DENVER (UTC-6)<br>End | Topic A | Lead | Link | Topic B | Lead | Link |
 |-|-|-|-|-|-|-|-|-|
-| 0 | 09:00 | 10:00 | Introduction & Handover | - | - | - | - | - |
+| 0 | 09:00 | 10:00 | Introduction & Handover | David, Phivo, Nick | [ZOOM](https://bham-ac-uk.zoom.us/j/86201752364?pwd=LnSPVYuBDGa5BEbFNy5SmENqcDsvpC.1) | - | - | - |
 | 3 | 10:00 | 12:30 | Hack #3a | - | - | Hack #3b | - | - |
 | 4 | 13:30 | 16:00 | Hack #4a | - | - | Hack #4b | - | - |
 
@@ -61,12 +63,14 @@ Open a browser tab with these timezones on as a reminder!
 
 | # | PARIS (UTC+2)<br>Start | PARIS (UTC+2)<br>End | Topic A | Lead | Link | Topic B | Lead | Link |
 |-|-|-|-|-|-|-|-|-|
-| 0 | 09:30 | 10:00 | Introduction | - | - | - | - | - |
+| 0 | 09:30 | 10:00 | Introduction/Catchup | Nick | [ZOOM](https://bham-ac-uk.zoom.us/j/86201752364?pwd=LnSPVYuBDGa5BEbFNy5SmENqcDsvpC.1) | - | - | - |
 | 5 | 10:00 | 12:30 | Hack #5a | - | - | Hack #5b | - | - |
 | 6 | 13:30 | 16:00 | Hack #6a | - | - | Hack #6b | - | - |
 
 ### Plenary Discussion & handover
 16-18h PARIS (UTC+2), 08-10h DENVER (UTC-6)
+
+[ZOOM MEETING LINK](https://bham-ac-uk.zoom.us/j/86201752364?pwd=LnSPVYuBDGa5BEbFNy5SmENqcDsvpC.1)
 
 ### American Hackathon sessions
 
