@@ -52,7 +52,7 @@ Since the brain and body are never at rest, with neuronal and muscular activity 
 
 ### European Hackathon sessions
 
-| # | PARIS (UTC+2)<br>Start | PARIS (UTC+2)<br>End | A: Hedgehogs | Lead(s) | Link | B: Squirrels | Lead(s) | Link |
+| # | PARIS (UTC+2)<br>Start | PARIS (UTC+2)<br>End | A: Hedgehogs<br>🦔 | Lead(s) | Link | B: Squirrels<br>🐿️ | Lead(s) | Link |
 |-|-|-|-|-|-|-|-|-|
 | 0 | 09:30 | 10:00 | Introduction | Nick | [ZOOM](https://bham-ac-uk.zoom.us/j/86201752364?pwd=LnSPVYuBDGa5BEbFNy5SmENqcDsvpC.1) | - | - | - |
 | 1 | 10:00 | 12:30 | Hack #1a | Nick, Hsin-Yuan | - | Hack #1b | Justin, Gleb | - |
@@ -72,7 +72,7 @@ Since the brain and body are never at rest, with neuronal and muscular activity 
 
 ### American Hackathon sessions
 
-| # | DENVER (UTC-6)<br>Start | DENVER (UTC-6)<br>End | A: Wolves | Lead | Link | B: Rattlesnakes | Lead | Link |
+| # | DENVER (UTC-6)<br>Start | DENVER (UTC-6)<br>End | A: Wolves<br>🐺 | Lead | Link | B: Rattlesnakes<br>🐍 | Lead | Link |
 |-|-|-|-|-|-|-|-|-|
 | 0 | 09:00 | 10:00 | Introduction & Handover | David, Phivo, Nick | [ZOOM](https://bham-ac-uk.zoom.us/j/86201752364?pwd=LnSPVYuBDGa5BEbFNy5SmENqcDsvpC.1) | - | - | - |
 | 3 | 10:00 | 12:30 | Hack #3a | David | - | Hack #3b | Phivo, Umair | - |
@@ -84,7 +84,7 @@ Since the brain and body are never at rest, with neuronal and muscular activity 
 
 ### European Hackathon sessions
 
-| # | PARIS (UTC+2)<br>Start | PARIS (UTC+2)<br>End | A: Hedgehogs | Lead(s) | Link | B: Squirrels | Lead(s) | Link |
+| # | PARIS (UTC+2)<br>Start | PARIS (UTC+2)<br>End | A: Hedgehogs<br>🦔 | Lead(s) | Link | B: Squirrels<br>🐿️ | Lead(s) | Link |
 |-|-|-|-|-|-|-|-|-|
 | 0 | 09:30 | 10:00 | Introduction/Catchup | Nick | [ZOOM](https://bham-ac-uk.zoom.us/j/86201752364?pwd=LnSPVYuBDGa5BEbFNy5SmENqcDsvpC.1) | - | - | - |
 | 5 | 10:00 | 12:30 | Hack #5a | Nick, Hsin-Yuan | - | Hack #5b | Justin, Gleb | - |
@@ -97,7 +97,7 @@ Since the brain and body are never at rest, with neuronal and muscular activity 
 
 ### American Hackathon sessions
 
-| # | DENVER (UTC-6)<br>Start | DENVER (UTC-6)<br>End | A: Wolves | Lead(s) | Link | B: Rattlesnakes | Lead(s) | Link |
+| # | DENVER (UTC-6)<br>Start | DENVER (UTC-6)<br>End | A: Wolves<br>🐺 | Lead(s) | Link | B: Rattlesnakes<br>🐍 | Lead(s) | Link |
 |-|-|-|-|-|-|-|-|-|
 | 7 | 10:00 | 12:30 | Hack #7a | David | - | Hack #7b | Phivo, Umair | - |
 | 8 | 13:30 | 16:00 | Hack #8a | David | - | Hack #8b | Phivo, Umair | - |
