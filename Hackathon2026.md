@@ -113,6 +113,8 @@ Groups have been made according to timezone (Europe/Americas), language (Matlab,
 ## European Groups
 
 ### Group 1: Hedgehogs 🦔
+<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Hackathon26_Hedgehogs.png" width="40%">
+
 ### Topic: EMG/MEP onset/offset
 | Name | Language(s) |
 | - | - |
@@ -127,6 +129,8 @@ Groups have been made according to timezone (Europe/Americas), language (Matlab,
 | Zahra  | R | 
 
 ### Group 2: Squirrels 🐿️
+<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Hackathon26_Squirrels.png" width="40%">
+
 ### Topic: MEP timing/variability
 | Name | Language(s) |
 | - | - |
@@ -144,6 +148,8 @@ Groups have been made according to timezone (Europe/Americas), language (Matlab,
 ## American Groups
 
 ### Group 3: Wolves 🐺
+<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Hackathon26_Wolves.png" width="40%">
+
 ### Topic: EMG/MEP onset/offset
 | Name | Language(s) |
 | - | - |
@@ -160,6 +166,8 @@ Groups have been made according to timezone (Europe/Americas), language (Matlab,
 | Kess | ? |
 
 ### Group 4: Rattlesnakes 🐍
+<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Hackathon26_Rattlesnakes.png" width="40%">
+
 ### Topic: MEP timing/variability
 | Name | Language(s) |
 | - | - |
