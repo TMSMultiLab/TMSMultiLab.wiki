@@ -1,6 +1,6 @@
 **below is a draft until it happens...**
 
-Jump to: [TIMES](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hackathon2026#times) - [SESSIONS](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hackathon2026#sessions) - [Monday 10th August](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hackathon2026#10th-august-2026) - [Tuesday 11th August](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hackathon2026#11th-august-2026) - [Wednesday 12th August](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hackathon2026#12th-august-2026) - [TOPICS](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hackathon2026#topics) - [GROUPS](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hackathon2026#groups)
+Jump to: [TIMES](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hackathon2026#times) - [TOPICS](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hackathon2026#topics) - [SESSIONS](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hackathon2026#sessions) - [Monday 10th August](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hackathon2026#10th-august-2026) - [Tuesday 11th August](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hackathon2026#11th-august-2026) - [Wednesday 12th August](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hackathon2026#12th-august-2026) - [GROUPS](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hackathon2026#groups)
 
 Sessions will run between a maximum of 08:00 and 18:00 each day. Attendees will be in Groups; you have been put into preliminary groups (see the bottom of the page), but these are flexible!
 
@@ -16,6 +16,29 @@ and/or
 Paris is 8 hours ahead of Denver; the UK is 1 hour behind Paris; New York is 2 hours ahead of Denver; Los Angeles is 1 hour behind Denver.
 Open a browser tab with these timezones on as a reminder!
 
+<hr>
+
+# Topics
+
+## A. EMG/MEP onset/offset detection
+
+EMG data are continuously-varying, averaging around 0mV, but fluctuating negative and positive all the time; with resting muscles the fluctuations are small, with active muscles they are very big. So, how do you decide when the EMG signal changes?
+
+This topic will work on several things:
+* EMG onsets (changes from 'less active' to 'active')
+* EMG offsets (from 'active' to 'less active')
+* MEP onsets in 'resting' muscles (from 'rest' to 'MEP')
+* MEP onsets in 'active' muscles
+
+<hr>
+
+## B. MEP timing and variability
+
+Since the brain and body are never at rest, with neuronal and muscular activity constantly fluctuating, the precise time at which you present a TMS pulse may make a big difference to the MEP measured. This topic will assess the variability of MEPs over time, and relative to particular sensory and motor events.
+
+<hr>
+
+
 # Sessions
 
 ## 10th August 2026
@@ -29,11 +52,11 @@ Open a browser tab with these timezones on as a reminder!
 
 ### European Hackathon sessions
 
-| # | PARIS (UTC+2)<br>Start | PARIS (UTC+2)<br>End | Topic A | Lead | Link | Topic B | Lead | Link |
+| # | PARIS (UTC+2)<br>Start | PARIS (UTC+2)<br>End | Topic A | Lead(s) | Link | Topic B | Lead(s) | Link |
 |-|-|-|-|-|-|-|-|-|
 | 0 | 09:30 | 10:00 | Introduction | Nick | [ZOOM](https://bham-ac-uk.zoom.us/j/86201752364?pwd=LnSPVYuBDGa5BEbFNy5SmENqcDsvpC.1) | - | - | - |
-| 1 | 10:00 | 12:30 | Hack #1a | - | - | Hack #1b | - | - |
-| 2 | 13:30 | 16:00 | Hack #2a | - | - | Hack #2b | - | - |
+| 1 | 10:00 | 12:30 | Hack #1a | Nick, Hsin-Yuan | - | Hack #1b | Justin, Gleb | - |
+| 2 | 13:30 | 16:00 | Hack #2a | Nick, Hsin-Yuan | - | Hack #2b | Justin, Gleb | - |
 
 <hr>
 
@@ -61,11 +84,11 @@ Open a browser tab with these timezones on as a reminder!
 
 ### European Hackathon sessions
 
-| # | PARIS (UTC+2)<br>Start | PARIS (UTC+2)<br>End | Topic A | Lead | Link | Topic B | Lead | Link |
+| # | PARIS (UTC+2)<br>Start | PARIS (UTC+2)<br>End | Topic A | Lead(s) | Link | Topic B | Lead(s) | Link |
 |-|-|-|-|-|-|-|-|-|
 | 0 | 09:30 | 10:00 | Introduction/Catchup | Nick | [ZOOM](https://bham-ac-uk.zoom.us/j/86201752364?pwd=LnSPVYuBDGa5BEbFNy5SmENqcDsvpC.1) | - | - | - |
-| 5 | 10:00 | 12:30 | Hack #5a | - | - | Hack #5b | - | - |
-| 6 | 13:30 | 16:00 | Hack #6a | - | - | Hack #6b | - | - |
+| 5 | 10:00 | 12:30 | Hack #5a | Nick, Hsin-Yuan | - | Hack #5b | Justin, Gleb | - |
+| 6 | 13:30 | 16:00 | Hack #6a | Nick, Hsin-Yuan | - | Hack #6b | Justin, Gleb | - |
 
 ### Plenary Discussion & handover
 16-18h PARIS (UTC+2), 08-10h DENVER (UTC-6)
@@ -74,30 +97,10 @@ Open a browser tab with these timezones on as a reminder!
 
 ### American Hackathon sessions
 
-| # | DENVER (UTC-6)<br>Start | DENVER (UTC-6)<br>End | Topic A | Lead | Link | Topic B | Lead | Link |
+| # | DENVER (UTC-6)<br>Start | DENVER (UTC-6)<br>End | Topic A | Lead(s) | Link | Topic B | Lead(s) | Link |
 |-|-|-|-|-|-|-|-|-|
 | 7 | 10:00 | 12:30 | Hack #7a | - | - | Hack #7b | - | - |
 | 8 | 13:30 | 16:00 | Hack #8a | - | - | Hack #8b | - | - |
-
-<hr>
-
-# Topics
-
-## A. EMG/MEP onset/offset detection
-
-EMG data are continuously-varying, averaging around 0mV, but fluctuating negative and positive all the time; with resting muscles the fluctuations are small, with active muscles they are very big. So, how do you decide when the EMG signal changes?
-
-This topic will work on several things:
-* EMG onsets (changes from 'less active' to 'active')
-* EMG offsets (from 'active' to 'less active')
-* MEP onsets in 'resting' muscles (from 'rest' to 'MEP')
-* MEP onsets in 'active' muscles
-
-<hr>
-
-## B. MEP timing and variability
-
-Since the brain and body are never at rest, with neuronal and muscular activity constantly fluctuating, the precise time at which you present a TMS pulse may make a big difference to the MEP measured. This topic will assess the variability of MEPs over time, and relative to particular sensory and motor events.
 
 <hr>
 
