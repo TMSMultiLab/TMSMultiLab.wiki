@@ -128,6 +128,8 @@ Groups have been made according to timezone (Europe/Americas), language (Matlab,
 | Stella Panayiotidou | R/Python | 
 | Zahra  | R | 
 
+<hr>
+
 ### Team 2: Squirrels 🐿️
 <img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Hackathon26_Squirrels.png" width="40%">
 
@@ -144,6 +146,8 @@ Groups have been made according to timezone (Europe/Americas), language (Matlab,
 | Ali | Python |
 | Eyasu | Python |
 | Nikunj | R |
+
+<hr>
 
 ## American Teams
 
@@ -164,6 +168,8 @@ Groups have been made according to timezone (Europe/Americas), language (Matlab,
 | Akhil | Python |
 | Qingqing | Python |
 | Kess | ? |
+
+<hr>
 
 ### Team 4: Rattlesnakes 🐍
 <img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Hackathon26_Rattlesnakes.png" width="40%">
