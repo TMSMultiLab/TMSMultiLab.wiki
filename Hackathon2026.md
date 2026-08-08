@@ -75,8 +75,8 @@ Since the brain and body are never at rest, with neuronal and muscular activity 
 | # | DENVER (UTC-6)<br>Start | DENVER (UTC-6)<br>End | Topic A:<br>Wolves<br>🐺 | Lead | Link | Topic B:<br>Rattlesnakes<br>🐍 | Lead | Link |
 |-|-|-|-|-|-|-|-|-|
 | 0 | 09:00 | 10:00 | Introduction & Handover | David, Phivo, Nick | [ZOOM](https://bham-ac-uk.zoom.us/j/86201752364?pwd=LnSPVYuBDGa5BEbFNy5SmENqcDsvpC.1) | Introduction & Handover | - | [ZOOM](https://bham-ac-uk.zoom.us/j/86201752364?pwd=LnSPVYuBDGa5BEbFNy5SmENqcDsvpC.1) |
-| 3 | 10:00 | 12:30 | Hack #3a | David | [ZOOM](https://cwru.zoom.us/j/99097644976?pwd=w3rHTsZGNe2kG5fVWVx7d2P7yQ4jmb.1) | Hack #3b | Phivo, Umair | - |
-| 4 | 13:30 | 16:00 | Hack #4a | David | [ZOOM](https://cwru.zoom.us/j/99097644976?pwd=w3rHTsZGNe2kG5fVWVx7d2P7yQ4jmb.1) | Hack #4b | Phivo, Umair | - |
+| 3 | 10:00 | 12:30 | Hack #3a | David | [WOLVES ZOOM](https://cwru.zoom.us/j/99097644976?pwd=w3rHTsZGNe2kG5fVWVx7d2P7yQ4jmb.1) | Hack #3b | Phivo, Umair | - |
+| 4 | 13:30 | 16:00 | Hack #4a | David | [WOLVES ZOOM](https://cwru.zoom.us/j/99097644976?pwd=w3rHTsZGNe2kG5fVWVx7d2P7yQ4jmb.1) | Hack #4b | Phivo, Umair | - |
 
 <hr>
 
@@ -99,8 +99,8 @@ Since the brain and body are never at rest, with neuronal and muscular activity 
 
 | # | DENVER (UTC-6)<br>Start | DENVER (UTC-6)<br>End | Topic A:<br>Wolves<br>🐺 | Lead(s) | Link | Topic B:<br>Rattlesnakes<br>🐍 | Lead(s) | Link |
 |-|-|-|-|-|-|-|-|-|
-| 7 | 10:00 | 12:30 | Hack #7a | David | [ZOOM](https://cwru.zoom.us/j/99097644976?pwd=w3rHTsZGNe2kG5fVWVx7d2P7yQ4jmb.1) | Hack #7b | Phivo, Umair | - |
-| 8 | 13:30 | 16:00 | Hack #8a | David | [ZOOM](https://cwru.zoom.us/j/99097644976?pwd=w3rHTsZGNe2kG5fVWVx7d2P7yQ4jmb.1) | Hack #8b | Phivo, Umair | - |
+| 7 | 10:00 | 12:30 | Hack #7a | David | [WOLVES ZOOM](https://cwru.zoom.us/j/99097644976?pwd=w3rHTsZGNe2kG5fVWVx7d2P7yQ4jmb.1) | Hack #7b | Phivo, Umair | - |
+| 8 | 13:30 | 16:00 | Hack #8a | David | [WOLVES ZOOM](https://cwru.zoom.us/j/99097644976?pwd=w3rHTsZGNe2kG5fVWVx7d2P7yQ4jmb.1) | Hack #8b | Phivo, Umair | - |
 
 <hr>
 
