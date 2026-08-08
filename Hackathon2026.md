@@ -137,11 +137,11 @@ Groups have been made according to timezone (Europe/Americas), language (Matlab,
 | Name | Language(s) |
 | - | - |
 | Gleb*| Python |
+| Arran* | Python |
 | Justin*| Matlab/Python |
 | Louisa* | Matlab |
-| Evgenia | Matlab |
 | Xiaoxia | Matlab |
-| Arran* | Python |
+| Evgenia | Matlab |
 | Irfan | Python |
 | Ali | Python |
 | Eyasu | Python |
