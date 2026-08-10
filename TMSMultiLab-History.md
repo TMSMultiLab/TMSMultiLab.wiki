@@ -2,7 +2,7 @@
 
 * Publish multiple TMSMultiLab papers
 * Develop GitHub code & resources
-* ...
+* Run the first [Hackathon](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hackathon2026) event
 
 ## Year 3 (2025) 
 * Advertise the resources more widely to the internet, to European, American, Asian and Australasian researchers.
