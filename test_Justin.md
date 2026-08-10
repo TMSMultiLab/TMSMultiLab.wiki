@@ -18,4 +18,7 @@ Test no level
 | - | - | - |
 | 2 | 3 | 4 |
 
+### Team 2: Squirrels 🐿️
+<img src="https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Branding/Hackathon26_Squirrels.png" width="40%">
+
 [MEP-CMAP Analyser](https://github.com/jandrushko/mep-cmap-analyser)
