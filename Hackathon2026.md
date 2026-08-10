@@ -189,7 +189,6 @@ Groups have been made according to timezone (Europe/Americas), language (Matlab,
 | Matheus | Matlab/Python |
 | Tharan | Matlab/Python |
 | Ashley | Matlab/Python |
-| Hannah | Matlab/Python|
 | Raziyeh | Matlab |
 | Vivian | Python |
 | Jasmine | Python |
