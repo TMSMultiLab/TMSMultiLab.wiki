@@ -4,6 +4,13 @@ Jump to: [TIMES](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hackathon2026#t
 
 Sessions will run between a maximum of 08:00 and 18:00 each day. Attendees will be in [Teams](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hackathon2026#teams); you have been put into preliminary Teams, but these are flexible!
 
+# Preparation
+1. Create a Github account
+2. Join TMSMultiLab GitHub Organisation
+3. Join TMSMultiLab Slack channel
+4. Prepare your working environment - IT, access, administrator rights, coffee ;-)
+5. Think about what data you can contribute (see emails)
+
 # Times
 Times will be listed as:
 
