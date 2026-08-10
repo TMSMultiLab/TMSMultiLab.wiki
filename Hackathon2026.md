@@ -55,8 +55,8 @@ Since the brain and body are never at rest, with neuronal and muscular activity 
 | # | PARIS (UTC+2)<br>Start | PARIS (UTC+2)<br>End | Topic A:<br>Hedgehogs<br>🦔 | Lead(s) | Link | Topic B:<br>Squirrels<br>🐿️ | Lead(s) | Link |
 |-|-|-|-|-|-|-|-|-|
 | 0 | 09:30 | 10:00 | Introduction | Nick | [ZOOM](https://bham-ac-uk.zoom.us/j/86201752364?pwd=LnSPVYuBDGa5BEbFNy5SmENqcDsvpC.1) | Introduction | - | [ZOOM](https://bham-ac-uk.zoom.us/j/86201752364?pwd=LnSPVYuBDGa5BEbFNy5SmENqcDsvpC.1) | 
-| 1 | 10:00 | 12:30 | Hack #1a | Nick, Hsin-Yuan | - | Hack #1b | Justin, Gleb | - |
-| 2 | 13:30 | 16:00 | Hack #2a | Nick, Hsin-Yuan | - | Hack #2b | Justin, Gleb | - |
+| 1 | 10:00 | 12:30 | Hack #1a | Nick, Hsin-Yuan | - | Hack #1b | Justin, Gleb | - | [ZOOM](https://us04web.zoom.us/j/76777853703?pwd=IPmWIgig6Jy6u2Yc2h1L8rjNqilFU3.1)
+| 2 | 13:30 | 16:00 | Hack #2a | Nick, Hsin-Yuan | - | Hack #2b | Justin, Gleb | - | [ZOOM](https://us04web.zoom.us/j/76777853703?pwd=IPmWIgig6Jy6u2Yc2h1L8rjNqilFU3.1)
 
 <hr>
 
@@ -87,8 +87,8 @@ Since the brain and body are never at rest, with neuronal and muscular activity 
 | # | PARIS (UTC+2)<br>Start | PARIS (UTC+2)<br>End | Topic A:<br>Hedgehogs<br>🦔 | Lead(s) | Link | Topic B:<br>Squirrels<br>🐿️ | Lead(s) | Link |
 |-|-|-|-|-|-|-|-|-|
 | 0 | 09:30 | 10:00 | Introduction/Catchup | Nick | [ZOOM](https://bham-ac-uk.zoom.us/j/86201752364?pwd=LnSPVYuBDGa5BEbFNy5SmENqcDsvpC.1) | Introduction/Catchup | - | [ZOOM](https://bham-ac-uk.zoom.us/j/86201752364?pwd=LnSPVYuBDGa5BEbFNy5SmENqcDsvpC.1) |
-| 5 | 10:00 | 12:30 | Hack #5a | Nick, Hsin-Yuan | - | Hack #5b | Justin, Gleb | - |
-| 6 | 13:30 | 16:00 | Hack #6a | Nick, Hsin-Yuan | - | Hack #6b | Justin, Gleb | - |
+| 5 | 10:00 | 12:30 | Hack #5a | Nick, Hsin-Yuan | - | Hack #5b | Justin, Gleb | - | [ZOOM](https://us04web.zoom.us/j/76777853703?pwd=IPmWIgig6Jy6u2Yc2h1L8rjNqilFU3.1)
+| 6 | 13:30 | 16:00 | Hack #6a | Nick, Hsin-Yuan | - | Hack #6b | Justin, Gleb | - | [ZOOM](https://us04web.zoom.us/j/76777853703?pwd=IPmWIgig6Jy6u2Yc2h1L8rjNqilFU3.1)
 
 ### Plenary Discussion & handover
 16-18h PARIS (UTC+2), 08-10h DENVER (UTC-6)
