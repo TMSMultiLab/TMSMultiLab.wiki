@@ -51,7 +51,7 @@ Since the brain and body are never at rest, with neuronal and muscular activity 
 ## 10th August 2026
 | # | PARIS (UTC+2)<br>Start | PARIS (UTC+2)<br>End | Topic | Lead | Link | DENVER (UTC-6)<br>Start | DENVER (UTC-6)<br>End |
 |-|-|-|-|-|-|-|-|
-| 0 | 16:00 | 18:00 | Introduction & GitHub<br>training | Nick | [ZOOM](https://bham-ac-uk.zoom.us/j/86201752364?pwd=LnSPVYuBDGa5BEbFNy5SmENqcDsvpC.1) | 08:00 | 10:00 |
+| 0 | 16:00 | 18:00 | Introduction & GitHub<br>training | Nick | [ZOOM](https://bham-ac-uk.zoom.us/j/86201752364?pwd=LnSPVYuBDGa5BEbFNy5SmENqcDsvpC.1)<br>[SLIDES](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Meetings/2026_08_10_GitHub_Intro.pdf) | 08:00 | 10:00 |
 
 <hr>
 
