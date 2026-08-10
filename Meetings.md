@@ -5,7 +5,7 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 ## Next Meeting
 | # | Date | Time | Topic(s) | Host(s) / Speaker(s) | Links |
 |-|-|-|-|-|-|
-| 19 | 10-12 August 2026 | | [Hackathon!](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hackathon2026) | (various) | |
+| 19 | 10-12 August 2026 | | [**Hackathon!**](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hackathon2026) | (various) | |
 
 ## Future Meetings
 | # | Date | Time | Topic(s) | Host(s) / Speaker(s) | Links |
