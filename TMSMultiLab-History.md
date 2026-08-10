@@ -1,6 +1,7 @@
 ## Year 4 (2026)
 
-* Publish multiple TMSMultiLab papers
+* Publish multiple TMSMultiLab papers ([Székely et al. (2026): TMS-RAT](https://doi.org/10.1016/j.brs.2026.103155))
+* Attracted >100 members total to Slack and GitHub communities
 * Develop GitHub code & resources
 * Run the first [Hackathon](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hackathon2026) event
 
