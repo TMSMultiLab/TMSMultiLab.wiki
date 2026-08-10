@@ -61,7 +61,7 @@ Since the brain and body are never at rest, with neuronal and muscular activity 
 
 | # | PARIS (UTC+2)<br>Start | PARIS (UTC+2)<br>End | Topic A:<br>Hedgehogs<br>🦔 | Lead(s) | Link | Topic B:<br>Squirrels<br>🐿️ | Lead(s) | Link |
 |-|-|-|-|-|-|-|-|-|
-| 0 | 09:30 | 10:00 | Introduction | Nick | [ZOOM](https://bham-ac-uk.zoom.us/j/86201752364?pwd=LnSPVYuBDGa5BEbFNy5SmENqcDsvpC.1) | Introduction | - | [ZOOM](https://bham-ac-uk.zoom.us/j/86201752364?pwd=LnSPVYuBDGa5BEbFNy5SmENqcDsvpC.1) | 
+| 0 | 09:30 | 10:00 | Introduction | Nick | [ZOOM](https://bham-ac-uk.zoom.us/j/86201752364?pwd=LnSPVYuBDGa5BEbFNy5SmENqcDsvpC.1)<br>[SLIDES](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Meetings/2026_08_11_Hackathon_Intro.pdf) | Introduction | - | [ZOOM](https://bham-ac-uk.zoom.us/j/86201752364?pwd=LnSPVYuBDGa5BEbFNy5SmENqcDsvpC.1) | 
 | 1 | 10:00 | 12:30 | Hack #1a | Nick, Hsin-Yuan | [Hedgehogs ZOOM](https://bham-ac-uk.zoom.us/j/86201752364?pwd=LnSPVYuBDGa5BEbFNy5SmENqcDsvpC.1) | Introduction | - | [ZOOM](https://bham-ac-uk.zoom.us/j/86201752364?pwd=LnSPVYuBDGa5BEbFNy5SmENqcDsvpC.1) | Hack #1b | Justin, Gleb | [SQUIRRELS ZOOM](https://us06web.zoom.us/j/76777853703?pwd=IPmWIgig6Jy6u2Yc2h1L8rjNqilFU3.1) | 
 | 2 | 13:30 | 16:00 | Hack #2a | Nick, Hsin-Yuan | [Hedgehogs ZOOM](https://bham-ac-uk.zoom.us/j/86201752364?pwd=LnSPVYuBDGa5BEbFNy5SmENqcDsvpC.1) | Introduction | - | [ZOOM](https://bham-ac-uk.zoom.us/j/86201752364?pwd=LnSPVYuBDGa5BEbFNy5SmENqcDsvpC.1) | Hack #1b | Justin, Gleb | [SQUIRRELS ZOOM](https://us06web.zoom.us/j/76777853703?pwd=IPmWIgig6Jy6u2Yc2h1L8rjNqilFU3.1) | Hack #2b | Justin, Gleb | [SQUIRRELS ZOOM](https://us06web.zoom.us/j/76777853703?pwd=IPmWIgig6Jy6u2Yc2h1L8rjNqilFU3.1) |
 
@@ -81,7 +81,7 @@ Since the brain and body are never at rest, with neuronal and muscular activity 
 
 | # | DENVER (UTC-6)<br>Start | DENVER (UTC-6)<br>End | Topic A:<br>Wolves<br>🐺 | Lead | Link | Topic B:<br>Rattlesnakes<br>🐍 | Lead | Link |
 |-|-|-|-|-|-|-|-|-|
-| 0 | 09:00 | 10:00 | Introduction & Handover | David, Phivo, Nick | [ZOOM](https://bham-ac-uk.zoom.us/j/86201752364?pwd=LnSPVYuBDGa5BEbFNy5SmENqcDsvpC.1) | Introduction & Handover | - | [ZOOM](https://bham-ac-uk.zoom.us/j/86201752364?pwd=LnSPVYuBDGa5BEbFNy5SmENqcDsvpC.1) |
+| 0 | 09:00 | 10:00 | Introduction & Handover | David, Phivo, Nick | [ZOOM](https://bham-ac-uk.zoom.us/j/86201752364?pwd=LnSPVYuBDGa5BEbFNy5SmENqcDsvpC.1)<br>[SLIDES](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Meetings/2026_08_11_Hackathon_Intro.pdf) | Introduction & Handover | - | [ZOOM](https://bham-ac-uk.zoom.us/j/86201752364?pwd=LnSPVYuBDGa5BEbFNy5SmENqcDsvpC.1) |
 | 3 | 10:00 | 12:30 | Hack #3a | David | [WOLVES ZOOM](https://cwru.zoom.us/j/99097644976?pwd=w3rHTsZGNe2kG5fVWVx7d2P7yQ4jmb.1) | Hack #3b | Phivo, Umair | [Rattlesnakes ZOOM](https://unr.zoom.us/j/84467658444) |
 | 4 | 13:30 | 16:00 | Hack #4a | David | [WOLVES ZOOM](https://cwru.zoom.us/j/99097644976?pwd=w3rHTsZGNe2kG5fVWVx7d2P7yQ4jmb.1) | Hack #4b | Phivo, Umair | [Rattlesnakes ZOOM](https://unr.zoom.us/j/84467658444) |
 
