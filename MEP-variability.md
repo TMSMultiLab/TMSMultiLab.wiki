@@ -9,3 +9,11 @@ The variability of MEP amplitude within-subjects can be influenced by a range of
 | Coil positioning relative to the hotspot | Brasil-Neto et al. (1992) | 
 | Number of trials per block/session/condition | Christie et al. (2007) | Xiaoxia |
 | Intertrial interval (ITI) | Hassanzahraee et al. (2019) | Xiaoxia |
+
+
+
+Plans for analysing MEP variability:
+
+1. Methods used to measure MEP variability.
+
+2. Consideration of experimental design when analysing MEP variability.
