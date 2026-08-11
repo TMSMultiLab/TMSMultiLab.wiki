@@ -30,3 +30,7 @@ clear trials trials2 trig trigchan triglev tmss v ylimits xrange xrange2;
 %     6: MEP amplitude (max-min)
 %     7: RMS basline
 
+% OUTPUT = Latencies
+%  7 intensities, 2 epochs (post, pre), 4 muscles, 2 conditions (rest, pegboard), 2 sites (M1, SMG), 12 measures, 12 participants
+% 12 measures (intensity; max mV, max ms; min mV, min ms; 6=onset1; 7=onset2; 8=auto-onsets: Bigoni et al (2022))
+% 7     2     4     2     2    12    12
