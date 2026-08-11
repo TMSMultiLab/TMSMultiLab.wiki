@@ -6,3 +6,4 @@ The amplitude of MEPs can vary within-subjects based on a range of factors. Thes
 | Spontaneous fluctuations in corticospinal and segmental motoneuron excitability levels. | Kiers et al. (1993) |
 | Voluntary contraction/s of the target muscle | Rossini et al. (1987) |
 | Attentional state (e.g. actively thinking about movement of the target muscle) | Kiers et al. (1997) |
+| Coil positioning relative to the hotspot | Brasil-Neto et al. (1992) |
