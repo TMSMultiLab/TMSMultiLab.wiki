@@ -13,6 +13,7 @@ Various automated methods of measuring MEP latency are available. The 'Ground Tr
 
 [Performance metrics are discussed here](https://github.com/TMSMultiLab/TMSMultiLab/wiki/MEP-Latency-Performance-Metrics).
 
+
 |Method|Citation|Resource|Preprocessing|Latency|
 |---|---|---|---|---|
 |DELMEP|[Milardovich et al. (2023)](https://doi.org/10.1038/s41598-023-34801-9)|[Github](https://github.com/connect2brain/delmep)|reject EMG>15uV before TMS<br>trimmed to 10:50ms post-TMS<br>smoothed with 9ms moving average<br>rectified<br>amplitude-normalised|deep learning perceptron network|
