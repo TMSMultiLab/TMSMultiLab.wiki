@@ -1,0 +1,16 @@
+%% HACKATHON analysis
+
+
+% download data:
+%	https://osf.io/2xytm/files/a2j8e
+
+% open MATLAB
+
+% Load data
+load('P10_E14_group_data.mat');
+
+% remove unneeded variables
+clear CI M MEPmax MEPmin N N2 N1 S SE X XS XSE ans autolatency b bs c cb ci;
+clear cols colsnum d d1 d2 data diffs ds e f folder fonts fs hl_dir i id j;
+clear latency latnum lines m m1 markers maxmep mep mpos mx o p r s symbols t;
+clear trials trials2 trig trigchan triglev tmss v ylimits xrange xrange2;
