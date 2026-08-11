@@ -28,9 +28,18 @@ clear trials trials2 trig trigchan triglev tmss v ylimits xrange xrange2;
 %     4: max amp
 %     5: max lat
 %     6: MEP amplitude (max-min)
-%     7: RMS basline
+%     7: RMS baseline
 
 % OUTPUT = Latencies
 %  7 intensities, 2 epochs (post, pre), 4 muscles, 2 conditions (rest, pegboard), 2 sites (M1, SMG), 12 measures, 12 participants
 % 12 measures (intensity; max mV, max ms; min mV, min ms; 6=onset1; 7=onset2; 8=auto-onsets: Bigoni et al (2022))
 % 7     2     4     2     2    12    12
+
+% NEW DATA...
+27000 x 1600; % trials x samples
+
+% META-DATA
+27000 x 15 meta-data (trial, muscle, site, intensity, condition, subject; min-amp, min-lat, max-amp, max-lat, p2p, rms, latency1, latency2, latencyB)
+
+
+
