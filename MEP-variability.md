@@ -1,4 +1,4 @@
-The amplitude of MEPs can vary within-subjects based on a range of factors. These are summarised here:
+The variability of MEP amplitude within-subjects can be influenced by a range of factors. These are summarised here:
 
 | Factor | Relevant citations |
 | - | - |
