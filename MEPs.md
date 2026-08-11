@@ -76,7 +76,7 @@ Perhaps the simplest approach is to define a temporal window (see Latency, below
 
 ### [MEP Latency](https://github.com/TMSMultiLab/TMSMultiLab/wiki/MEP-latency)
 
-## [MEP Variability](https://github.com/TMSMultiLab/TMSMultiLab/wiki/MEP-variability)
+### [MEP Variability](https://github.com/TMSMultiLab/TMSMultiLab/wiki/MEP-variability)
 
 ### Area under the curve
 
