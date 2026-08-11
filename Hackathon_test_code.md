@@ -21,8 +21,8 @@ clear trials trials2 trig trigchan triglev tmss v ylimits xrange xrange2;
 % MAIN VARIABLES:
 % ERP = zeros(samples x1600, trials x20, Muscles x4, Site x2 (M1, IPL), Intensities x7, Conditions x2 (rest, active), Subjects x12);% samples, trials, 4 muscles, 2 positions, 7 intensities, 2 conditions(rest/pegboard), Ps)
 
-% MEPs=nan(6, 2, trials+1, muscle, site, Intensity, condition (rest, active), max(ps));%
-% 7 = 1:latency (Bigoni method, but not reliable)
+% MEPs=nan(7, 2, trials+1, muscle, site, Intensity, condition (rest, active), max(ps));%
+% 7:  1:latency (Bigoni method, but not reliable)
 %     2: min amp
 %     3: min lat
 %     4: max amp
