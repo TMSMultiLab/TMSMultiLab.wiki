@@ -1,0 +1,1 @@
+Hello, I am Uttara! I am a 5th year PhD candidate from UT Austin working on developing brain state dependent TMS interventions for stroke rehabilitation. 
