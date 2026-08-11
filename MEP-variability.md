@@ -7,8 +7,8 @@ The variability of MEP amplitude within-subjects can be influenced by a range of
 | Voluntary contraction/s of the target muscle | Rossini et al. (1987) ; Darling et al. (2006); Goetz et al. (2019) |
 | Attentional state (e.g. actively thinking about movement of the target muscle) | Kiers et al. (1997) |
 | Coil positioning relative to the hotspot | Brasil-Neto et al. (1992) | 
-| Number of trials per block/session/condition | Christie et al. (2007) | Xiaoxia |
-| Intertrial interval (ITI) | Hassanzahraee et al. (2019) | Xiaoxia |
+| Number of trials per block/session/condition | Christie et al. (2007) | 
+| Intertrial interval (ITI) | Hassanzahraee et al. (2019) | 
 
 
 
