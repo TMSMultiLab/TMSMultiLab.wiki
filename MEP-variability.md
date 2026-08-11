@@ -1,0 +1,5 @@
+The amplitude of MEPs can vary within-subjects based on a range of factors. These are summarised here:
+
+| Factor | Relevant citations |
+| - | - |
+| Stimulation intensity (e.g., machine output, % resting motor threshold) | Darling et al. (2006); Kiers et al. (1993) |
