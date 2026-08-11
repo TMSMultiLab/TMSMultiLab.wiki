@@ -174,7 +174,7 @@ Groups have been made according to timezone (Europe/Americas), language (Matlab,
 | Sebastian | Matlab/Python |
 | Akhil | Python |
 | Qingqing | Python |
-| Kess | ? |
+| Kess | Matlab/R |
 
 <hr>
 
