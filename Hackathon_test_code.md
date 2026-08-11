@@ -19,7 +19,7 @@ clear latency latnum lines m m1 markers maxmep mep mpos mx o p r s symbols t;
 clear trials trials2 trig trigchan triglev tmss v ylimits xrange xrange2;
 
 % MAIN VARIABLES:
-% ERP = zeros(samples, trials+2, Muscles x4, Positions x2, Intensities x7, Conditions x2, Subjects x12);% samples,trials,4 muscles,1-27 positions,1-8 orientations,1-3 conditions(rest/iso/pegboard),Ps)
+% ERP = zeros(samples x1600, trials x20, Muscles x4, Site x2 (M1, IPL), Intensities x7, Conditions x2 (rest, active), Subjects x12);% samples, trials, 4 muscles, 2 positions, 7 intensities, 2 conditions(rest/pegboard), Ps)
 
-% MEPs=nan(6,2,     trials+1,numel(ms),numel(poss),numel(os),numel(cs),max(ps));% measures(onset,min,minT,max,maxT,P-P),times(post-TMS, pre-TMS),60 trials,4 muscles,1-27 positions,1-8 orientations,1-3 conditions(rest/iso/pegboard),Ps
+% MEPs=nan(6, 2, trials+1, muscle, site, Intensity, condition (rest, active), max(ps));%
 
