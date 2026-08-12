@@ -1,6 +1,6 @@
 The variability of MEP amplitude within-subjects can be influenced by a range of factors. These are summarised here:
 
-| Factor | Relevant citations | | DOI |
+| Factor | Relevant citations | DOI |
 | - | - | - |
 | Stimulation intensity (e.g., machine output, % resting motor threshold) | Darling et al. (2006); Kiers et al. (1993);  van der Kamp et al. (1996) | https://doi.org/10.1007/s00221-006-0468-9 |
 | Spontaneous fluctuations in corticospinal and segmental motoneuron excitability | Kiers et al. (1993); Capaday.C. (2021) |
