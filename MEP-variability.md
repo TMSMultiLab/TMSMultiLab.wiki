@@ -19,3 +19,4 @@ Variability is typically calculated based on peak-to-peak MEP amplitude. Potenti
 | Intraclass correlation |  |
 | 95% confidence intervals |  |
 | Z-value distribution |  |
+| Standard Deviation |  |
