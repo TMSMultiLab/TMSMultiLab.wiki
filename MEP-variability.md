@@ -24,8 +24,8 @@ Variability is typically calculated based on peak-to-peak MEP amplitude. Potenti
 
 Methods currently used in the literature to reduce MEP variability include:
 
-| Method| Relevant citation/s |
-| - | - |
-| Removing first trials | |
-| Normalising against MVICs or extreme MEP values | |
-| Using median rather than mean MEP | |
+| Method | Relevant citation/s | DOI |
+| - | - | - |
+| Removing first trials | | https://doi.org/10.1113/JP281885 |
+| Normalising against MVICs or extreme MEP values | | https://doi.org/10.3389/fpsyt.2024.1279072 |
+| Using median rather than mean MEP | | https://doi.org/10.1113/JP281885 |
