@@ -15,7 +15,8 @@ Variability is typically calculated based on peak-to-peak MEP amplitude. Potenti
 
 | Measure | Overview | Relevant citations |
 | - | - | - |
-| Coefficient of variation | SD relative to the mean |
+| Coefficient of variation | | https://doi.org/10.1016/0924-980X(96)96541-8 |
+| SD relative to the mean |
 | Intraclass correlation | Reliability/consistency of measurement |
 | 95% confidence intervals | Uncertainty around a value e.g. mean MEP amplitude |
 | Z-value distribution | MEP amplitudes expressed relative to the mean and SD (used for standardisation more than variability) |
