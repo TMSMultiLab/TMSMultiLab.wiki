@@ -20,4 +20,12 @@ Variability is typically calculated based on peak-to-peak MEP amplitude. Potenti
 | 95% confidence intervals | Uncertainty around a value e.g. mean MEP amplitude |
 | Z-value distribution | MEP amplitudes expressed relative to the mean and SD (used for standardisation more than variability) |
 | Standard Deviation | Spread around the mean MEP value |
-| Interquartile Range | Spread around the middle 50% of MEPs | 
+| Interquartile Range | Spread around the middle 50% of MEPs |
+
+Methods currently used in the literature to reduce MEP variability include:
+
+| Method| Relevant citation/s |
+| - | - |
+| Removing first trials | |
+| Normalising against MVICs or extreme MEP values | |
+| Using median rather than mean MEP | |
