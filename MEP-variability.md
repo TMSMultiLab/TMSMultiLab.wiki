@@ -5,10 +5,10 @@ The variability of MEP amplitude within-subjects can be influenced by a range of
 | Stimulation intensity (e.g., machine output, % resting motor threshold) | Darling et al. (2006); Kiers et al. (1993);  van der Kamp et al. (1996) | https://doi.org/10.1007/s00221-006-0468-9; https://doi.org/10.1016/0168-5597(93)90115-6; https://doi.org/10.1097/00004691-199603000-00007 |
 | Spontaneous fluctuations in corticospinal and segmental motoneuron excitability | Kiers et al. (1993); Capaday.C. (2021) | https://doi.org/10.1016/0168-5597(93)90115-6; https://doi.org/10.1007/s00221-021-06169-7 |
 | Voluntary contraction of the target muscle | Rossini et al. (1987) ; Darling et al. (2006); Goetz et al. (2019) | https://doi.org/10.1016/0168-5597(91)90010-U; https://doi.org/10.1007/s00221-006-0468-9; https://doi.org/10.1016/j.brs.2014.03.002 |
-| Attentional state (e.g., actively thinking about movement of the target muscle) | Kiers et al. (1997) |
-| Coil positioning relative to the hotspot | Brasil-Neto et al. (1992) | 
-| Number of trials per block/session/condition | Christie et al. (2007) | 
-| Intertrial interval (ITI) | Hassanzahraee et al. (2019) | 
+| Attentional state (e.g., actively thinking about movement of the target muscle) | Kiers et al. (1997) |https://doi.org/10.1016/S0921-884X(97)00027-1 |
+| Coil positioning relative to the hotspot | Brasil-Neto et al. (1992) | https://doi.org/10.1016/0168-5597(92)90095-S |
+| Number of trials per block/session/condition | Christie et al. (2007) | https://doi.org/10.1016/j.jneumeth.2007.05.011 | 
+| Intertrial interval (ITI) | Hassanzahraee et al. (2019) | https://doi.org/10.1089/brain.2019.0714 |
 
 
 Variability is typically calculated based on peak-to-peak MEP amplitude. Potential measures of variability are summarised here:
