@@ -15,10 +15,11 @@ Variability is typically calculated based on peak-to-peak MEP amplitude. Potenti
 
 | Measure | Overview | Relevant citations |
 | - | - | - |
-| Coefficient of variation | | https://doi.org/10.1016/0924-980X(96)96541-8 |
+| Coefficient of variation | Standard deviation divided by the mean | https://doi.org/10.1016/0924-980X(96)96541-8; https://doi.org/10.1016/0168-5597(93)90115-6 |
 | SD relative to the mean |
 | Intraclass correlation | Reliability/consistency of measurement | https://doi.org/10.1152/japplphysiol.00486.2020 |
 | 95% confidence intervals | Uncertainty around a value e.g. mean MEP amplitude | https://doi.org/10.1016/j.neuroscience.2016.02.012 |
+| 95% limits of agreement (Bland and Altman) | | https://doi.org/10.1152/japplphysiol.00486.2020 |
 | Z-value distribution | MEP amplitudes expressed relative to the mean and SD (used for standardisation more than variability) | https://doi.org/10.1089/brain.2019.0714 |
 | Standard Deviation | Spread around the mean MEP value |
 | Interquartile Range | Spread around the middle 50% of MEPs |
