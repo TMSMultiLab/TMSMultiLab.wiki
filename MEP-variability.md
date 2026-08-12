@@ -28,4 +28,5 @@ Methods currently used in the literature to reduce MEP variability include:
 | - | - | - |
 | Removing first trials | | https://doi.org/10.1113/JP281885 |
 | Normalising against MVICs or extreme MEP values | | https://doi.org/10.3389/fpsyt.2024.1279072 |
+| Normalising to a peripheral electrically evoked response (M-wave) | |  |
 | Using median rather than mean MEP | | https://doi.org/10.1113/JP281885 |
