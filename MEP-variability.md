@@ -15,9 +15,9 @@ Variability is typically calculated based on peak-to-peak MEP amplitude. Potenti
 
 | Measure | Overview | Relevant citations |
 | - | - | - |
-| Coefficient of variation |  |
-| Intraclass correlation |  |
-| 95% confidence intervals |  |
-| Z-value distribution |  |
-| Standard Deviation |  |
-| Interquartile Range |  | 
+| Coefficient of variation | SD relative to the mean |
+| Intraclass correlation | Reliability/consistency of measurement |
+| 95% confidence intervals | Uncertainty around a value e.g. mean MEP amplitude |
+| Z-value distribution | MEP amplitudes expressed relative to the mean and SD (used for standardisation more than variability) |
+| Standard Deviation | Spread around the mean MEP value |
+| Interquartile Range | Spread around the middle 50% of MEPs | 
