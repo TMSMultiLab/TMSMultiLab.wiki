@@ -30,3 +30,4 @@ Methods currently used in the literature to reduce MEP variability include:
 | Normalising against MVICs or extreme MEP values | | https://doi.org/10.3389/fpsyt.2024.1279072 |
 | Normalising to a peripheral electrically evoked response (M-wave) | Besomi et al. (2020) | https://doi.org/10.1016/j.jelekin.2020.102438 |
 | Using median rather than mean MEP | | https://doi.org/10.1113/JP281885 |
+| Using online EEG coherence analysis | Sasaki et al. (2021) | https://doi.org/10.3991/ijoe.v17i06.22553
