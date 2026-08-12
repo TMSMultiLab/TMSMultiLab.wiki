@@ -16,3 +16,6 @@ Variability is typically calculated based on peak-to-peak MEP amplitude. Measure
 | Measure | Relevant citations |
 | - | - | 
 | Coefficient of variation |  |
+| Intraclass correlation |  |
+| 95% confidence intervals |  |
+| Z-value distribution |  |
