@@ -13,7 +13,7 @@ The variability of MEP amplitude within-subjects can be influenced by a range of
 
 Variability is typically calculated based on peak-to-peak MEP amplitude. Potential measures of variability are summarised here:
 
-| Measure | | Overview | Relevant citations |
+| Measure | Overview | Relevant citations |
 | - | - | - |
 | Coefficient of variation |  |
 | Intraclass correlation |  |
