@@ -10,6 +10,7 @@ The variability of MEP amplitude within-subjects can be influenced by a range of
 | Number of trials per block/session/condition | Christie et al. (2007) | 
 | Intertrial interval (ITI) | Hassanzahraee et al. (2019) | 
 
+
 Variability is typically calculated based on peak-to-peak MEP amplitude. Measures of variability are summarised here:
 
 | Measure | Relevant citations |
