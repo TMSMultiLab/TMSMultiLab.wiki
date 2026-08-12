@@ -81,7 +81,7 @@ Since the brain and body are never at rest, with neuronal and muscular activity 
 
 | # | DENVER (UTC-6)<br>Start | DENVER (UTC-6)<br>End | Topic A:<br>Wolves<br>🐺 | Lead | Link | Topic B:<br>Rattlesnakes<br>🐍 | Lead | Link |
 |-|-|-|-|-|-|-|-|-|
-| 0 | 09:00 | 10:00 | Introduction & Handover | David, Phivo, Nick | [ZOOM](https://bham-ac-uk.zoom.us/j/86201752364?pwd=LnSPVYuBDGa5BEbFNy5SmENqcDsvpC.1)<br>[SLIDES](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Meetings/2026_08_11_Hackathon_Intro.pdf) | Introduction & Handover | - | [ZOOM](https://bham-ac-uk.zoom.us/j/86201752364?pwd=LnSPVYuBDGa5BEbFNy5SmENqcDsvpC.1) |
+| 0 | 09:00 | 10:00 | Introduction & Handover | David, Phivo, Nick, Gleb | [ZOOM](https://bham-ac-uk.zoom.us/j/86201752364?pwd=LnSPVYuBDGa5BEbFNy5SmENqcDsvpC.1)<br>[SLIDES](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Meetings/2026_08_11_Hackathon_Intro.pdf) | Introduction & Handover | - | [ZOOM](https://bham-ac-uk.zoom.us/j/86201752364?pwd=LnSPVYuBDGa5BEbFNy5SmENqcDsvpC.1) |
 | 3 | 10:00 | 12:30 | Hack #3a | David | [WOLVES ZOOM](https://cwru.zoom.us/j/99097644976?pwd=w3rHTsZGNe2kG5fVWVx7d2P7yQ4jmb.1) | Hack #3b | Phivo, Umair | [Rattlesnakes ZOOM](https://unr.zoom.us/j/84467658444) |
 | 4 | 13:30 | 16:00 | Hack #4a | David | [WOLVES ZOOM](https://cwru.zoom.us/j/99097644976?pwd=w3rHTsZGNe2kG5fVWVx7d2P7yQ4jmb.1) | Hack #4b | Phivo, Umair | [Rattlesnakes ZOOM](https://unr.zoom.us/j/84467658444) |
 
