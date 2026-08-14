@@ -1,6 +1,8 @@
-MEPs occur with very predictable latencies following TMS, depending primarily on the muscle location (ie, distance from coil-to-muscle), but also (to a lesser extent), on TMS intensity and participant age. Certain diseases come with very prolonged MEP latencies.
+MEPs occur with very predictable latencies following TMS, depending primarily on the muscle location (ie, distance from coil-to-muscle), but also (to a lesser extent), on TMS intensity, TMS coil orientation, participant age, and possibly other factors. Certain diseases come with very prolonged MEP latencies.
 
-[reference to norms needed]
+## Norms for different muscles
+
+[we need more data here!]
 
 |Body part|Muscles|Onset, ms|Offset, ms|Notes|
 |---|---|---|---|---|
@@ -9,10 +11,21 @@ MEPs occur with very predictable latencies following TMS, depending primarily on
 |Forearm|BR, EDC, FDS |14-20?|||
 |Hand|TE, APB, OP, FDI, ADM|20-26?|||
 
-Various automated methods of measuring MEP latency are available. The 'Ground Truth' remains manual estimation by expert observers.
+# MEP onset (latency) measurement
 
-[Performance metrics are discussed here](https://github.com/TMSMultiLab/TMSMultiLab/wiki/MEP-Latency-Performance-Metrics).
+## Manual methods
 
+'Visual inspection' and manual judgements of MEP onset remain the 'ground truth' or 'gold standard' for most purposes.
+
+[Need details on what is known about methods, reliability, constraints, here]
+
+## Automated methods
+
+Various automated methods of measuring MEP latency are available. A range of approaches has been taken by different groups and software implementations. The table below summarises what we know so far, and which algorithms and methods are available in the TMSMultiLab repository.
+
+Once an algorithm has been designed, its performance against some standards needs to be assessed. [Performance metrics are discussed here](https://github.com/TMSMultiLab/TMSMultiLab/wiki/MEP-Latency-Performance-Metrics).
+
+The following table lists algorithms in reverse date order, with sources, links and basic features.
 
 |Method|Citation|Resource|Preprocessing|Latency|
 |---|---|---|---|---|
