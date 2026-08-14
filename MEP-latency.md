@@ -27,12 +27,12 @@ Once an algorithm has been designed, its performance against some standards need
 
 The following table lists algorithms in reverse date order, with sources, links and basic features.
 
-| Method<br>Citation | Links| Sample | Filtering | Windows | Detection principles | Notes |
+| Method<br>Citation/Links | TMSMultiLab Versions | Sample | Filtering | Windows | Detection principles | Notes |
 |-|-|-|-|-|-|-|
-| Derivative ratio<br><br>[Boyles et al. 2026](https://doi.org/10.1038/s41598-026-61560-0) | [Code](https://doi.org/10.5281/zenodo.16966802) | N=3; FDI, APB, ADM, EDC, FDS, BB, TB, AD; Magstim 200^2 | 10-1000Hz; 2kHz | -250:500ms; -100:-1ms; 5:45ms | 1st sample w large ratio of pre:post sample slopes | 14 parameters; 3x human raters<br><br>[our version](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Analysis/Matlab/MEP_onset_Boyles_2026.m) |
-| FeatX<br><br>[Nguyen et al. 2025](https://doi.org/10.3389/fnins.2024.1415257) | [Code](https://github.com/NeuromodulationUEF/MEPFeatX)<br>[Data](https://zenodo.org/records/8194967) | | | | | |
-| DELMEP<br><br>[Milardovich et al. 2023](https://doi.org/10.1038/s41598-023-34801-9) | [Code](https://github.com/connect2brain/delmep) |  | <15uV pre; 9ms moving average; rectified; amp-normalised | 10:50ms | deep learning perceptron network |
-| [Bigoni et al. (2022)](https://doi.org/10.1088%2F1741-2552%2Fac636c) | [Code](https://www.github.com/clovbig/MEP_latency) |  | <25uV; diff(abs(EMG)) to 1st peak | 10:50ms | 1st sample of longest segment w. consec sequence of +ve derivs |
+| Derivative ratio<br><br>[Boyles et al. 2026](https://doi.org/10.1038/s41598-026-61560-0)<br><br>[Code](https://doi.org/10.5281/zenodo.16966802) | [MatLab](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Analysis/Matlab/MEP_onset_Boyles_2026.m) | N=3; FDI, APB, ADM, EDC, FDS, BB, TB, AD | 10-1000Hz; 2kHz | -250:500ms; -100:-1ms; 5:45ms | 1st sample w large ratio of pre:post sample slopes | 14 parameters; 3x human raters |
+| FeatX<br><br>[Nguyen et al. 2025](https://doi.org/10.3389/fnins.2024.1415257)<br><br>[Code](https://github.com/NeuromodulationUEF/MEPFeatX); [Data](https://zenodo.org/records/8194967) | | | | | | |
+| DELMEP<br><br>[Milardovich et al. 2023](https://doi.org/10.1038/s41598-023-34801-9)<br><br>[Code](https://github.com/connect2brain/delmep) |  |  | <15uV pre; 9ms moving average; rectified; amp-normalised | 10:50ms | deep learning perceptron network |
+| [Bigoni et al. (2022)](https://doi.org/10.1088%2F1741-2552%2Fac636c)<br><br>[Code](https://www.github.com/clovbig/MEP_latency) |  |  | <25uV; diff(abs(EMG)) to 1st peak | 10:50ms | 1st sample of longest segment w. consec sequence of +ve derivs |
 |  [Tecuapetla-Trejo et al. (2021)](https://doi.org/10.1007/s11517-021-02315-z) |  |  |  |  |  |  |
 |  [Kindred et al. (2021)](https://doi.org/10.1016/j.neulet.2021.135884) |  |  |  |  |  |  |
 | Absolute Hard Threshold Estimator, AHTE<br><br>[Šoda et al. (2020)](https://doi.org/10.1109%2FACCESS.2020.3033075) |  |  |  |  | 1st sample >10% of abs(max(EMG)) away from mean(EMG); minus (arbitrary) 'magic number' | |
