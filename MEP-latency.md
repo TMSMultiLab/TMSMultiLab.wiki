@@ -27,10 +27,10 @@ Once an algorithm has been designed, its performance against some standards need
 
 The following table lists algorithms in reverse date order, with sources, links and basic features.
 
-| Method | Citation | Resources | Context | Preprocessing | Detection principles | Notes |
-|-|-|-|-|-|-|-|
-| Derivative ratio | [Boyles et al. 2026](https://doi.org/10.1038/s41598-026-61560-0) | [Code](https://doi.org/10.5281/zenodo.16966802)<br>Python 3.13.5 | N=3; 8 muscles (FDI, APB, ADM, EDC, FDS, BB, TB, AD); 10-1000Hz filter; 2kHz sample; -250:500ms; Magstim 200^2 | 100ms baseline, 5-45ms search | first sample with large ratio between pre:post sample slopes | tuned with 14 parameters |
-| DELMEP | [Milardovich et al. 2023](https://doi.org/10.1038/s41598-023-34801-9) | [Code](https://github.com/connect2brain/delmep) |  | reject EMG>15uV before TMS<br>10-50ms search<br>9ms moving average smoothing<br>rectified<br>amplitude-normalised | deep learning perceptron network |
+| Method | Citation | Resources | Sample | Filtering | Windows | Detection principles | Notes |
+|-|-|-|-|-|-|-|-|
+| Derivative ratio | [Boyles et al. 2026](https://doi.org/10.1038/s41598-026-61560-0) | [Code](https://doi.org/10.5281/zenodo.16966802)<br>Python 3.13.5 | N=3; 8 muscles (FDI, APB, ADM, EDC, FDS, BB, TB, AD); Magstim 200^2 | 10-1000Hz; 2kHz; -250:500ms; | -100ms; 5-45ms | first sample with large ratio between pre:post sample slopes | tuned with 14 parameters |
+| DELMEP | [Milardovich et al. 2023](https://doi.org/10.1038/s41598-023-34801-9) | [Code](https://github.com/connect2brain/delmep) |  | EMG<15uV pre TMS<br>10-50ms search<br>9ms moving average smoothing<br>rectified<br>amplitude-normalised | deep learning perceptron network |
 
 | Method | Citation | Resources | Preprocessing | Latency |
 |-|-|-|-|-|
