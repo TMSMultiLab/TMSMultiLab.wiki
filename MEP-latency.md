@@ -27,10 +27,14 @@ Once an algorithm has been designed, its performance against some standards need
 
 The following table lists algorithms in reverse date order, with sources, links and basic features.
 
-| Method | Citation | Resource | Preprocessing | Latency |
+| Method | Citation | Resources | Context | Preprocessing | Detection principles | Notes |
+|-|-|-|-|-|-|-|
+| Derivative ratio | [Boyles et al. 2026](https://doi.org/10.1038/s41598-026-61560-0) | [Code](https://doi.org/10.5281/zenodo.16966802)<br>Python 3.13.5 | N=3; 8 muscles (FDI, APB, ADM, EDC, FDS, BB, TB, AD); 10-1000Hz filter; 2kHz sample; -250:500ms; Magstim 200^2 | 100ms baseline, 5-45ms search | first sample with large ratio between pre:post sample slopes | tuned with 14 parameters |
+| DELMEP | [Milardovich et al. 2023](https://doi.org/10.1038/s41598-023-34801-9) | [Code](https://github.com/connect2brain/delmep) |  | reject EMG>15uV before TMS<br>10-50ms search<br>9ms moving average smoothing<br>rectified<br>amplitude-normalised | deep learning perceptron network |
+
+| Method | Citation | Resources | Preprocessing | Latency |
 |-|-|-|-|-|
-| DELMEP | [Milardovich et al. (2023)](https://doi.org/10.1038/s41598-023-34801-9) | [Github](https://github.com/connect2brain/delmep) | reject EMG>15uV before TMS<br>trimmed to 10:50ms post-TMS<br>smoothed with 9ms moving average<br>rectified<br>amplitude-normalised | deep learning perceptron network |
-| | [Bigoni et al. (2022)](https://doi.org/10.1088%2F1741-2552%2Fac636c) | [GitHub](https://www.github.com/clovbig/MEP_latency) | reject EMG with >25uV before TMS<br>trim to 10:50ms after TMS<br>differentiate(abs(EMG)) up to first peak (max or min) | first sample of the longest segment with a consecutive sequence of positive derivatives |
+| | [Bigoni et al. (2022)](https://doi.org/10.1088%2F1741-2552%2Fac636c) | [GitHub](https://www.github.com/clovbig/MEP_latency) | EMG<25uV pre-TMS<br>10:50ms after TMS<br>differentiate(abs(EMG)) to first peak | first sample of the longest segment with a consecutive sequence of positive derivatives |
 | Absolute Hard Threshold Estimator, AHTE | [Šoda et al. (2020)](https://doi.org/10.1109%2FACCESS.2020.3033075) |  |  | first sample in EMG after TMS which is more than 10% of the abs(max(EMG)) away from mean(EMG) minus (arbitrary) 'magic number' | |
 | Statistical measures | [Šoda et al. (2020)](https://doi.org/10.1109%2FACCESS.2020.3033075) |  | differentiate(filter(EMG)) | first sample in EMG after TMS above threshold*SD |
 | Squared Hard Threshold Estimator, SHTE | [Šoda et al. (2020)](https://doi.org/10.1109%2FACCESS.2020.3033075) | | as AHTE, but square the EMG first | |
