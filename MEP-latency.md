@@ -33,19 +33,12 @@ The following table lists algorithms in reverse date order, with sources, links 
 | FeatX | [Nguyen et al. 2025](https://doi.org/10.3389/fnins.2024.1415257) | [Code](https://github.com/NeuromodulationUEF/MEPFeatX)<br>[Data](https://zenodo.org/records/8194967) | | | | | |
 | DELMEP | [Milardovich et al. 2023](https://doi.org/10.1038/s41598-023-34801-9) | [Code](https://github.com/connect2brain/delmep) |  | <15uV pre; 9ms moving average; rectified; amp-normalised | 10:50ms | deep learning perceptron network |
 | | [Bigoni et al. (2022)](https://doi.org/10.1088%2F1741-2552%2Fac636c) | [Code](https://www.github.com/clovbig/MEP_latency) |  | <25uV; diff(abs(EMG)) to 1st peak | 10:50ms | 1st sample of longest segment w. consec sequence of +ve derivs |
+|  | [Tecuapetla-Trejo et al. (2021)](https://doi.org/10.1007/s11517-021-02315-z) |  |  |  |  |  |  |
+|  | [Kindred et al. (2021)](https://doi.org/10.1016/j.neulet.2021.135884) |  |  |  |  |  |  |
 | Absolute Hard Threshold Estimator, AHTE | [Šoda et al. (2020)](https://doi.org/10.1109%2FACCESS.2020.3033075) |  |  |  |  | 1st sample >10% of abs(max(EMG)) away from mean(EMG); minus (arbitrary) 'magic number' | |
 | Squared Hard Threshold Estimator, SHTE | [Šoda et al. (2020)](https://doi.org/10.1109%2FACCESS.2020.3033075) |  |  |  |  | as AHTE, but square EMG first | |
 | Statistical measures | [Šoda et al. (2020)](https://doi.org/10.1109%2FACCESS.2020.3033075) |  |  | diff(filt(EMG)) |  | 1st sample above M + N*SD |
-| | | | | | | | |
-| | | | | | | | |
-| | | | | | | | |
-| | | | | | | | |
-
-| Method | Citation | Resources | Preprocessing | Latency |
-|-|-|-|-|-|
-|  | [Tecuapetla-Trejo et al. (2021)](https://doi.org/10.1007/s11517-021-02315-z) |  |  |  |
-|  | [Kindred et al. (2021)](https://doi.org/10.1016/j.neulet.2021.135884) |  |  |  |
-| SignalHunter | [Souza et al. (2018)](https://doi.org/10.5281/zenodo.1326308) | find_latency.m | differentiate(moving average filter(EMG)) | first sample >threshold.*SD minus (arbitrary) 'magic number' |
-|  | [Sollmann et al. (2017)](https://doi.org/10.1186/s12868-016-0321-4) |  |  |  |
-|  | Huang G and Mouraux A 2015 | | | Statistical measure, using 5SD threshold |
-| | [Rábago et al. (2009)](https://doi.org/10.1016/j.clinph.2009.04.020) |  |  |  |
+| SignalHunter | [Souza et al. (2018)](https://doi.org/10.5281/zenodo.1326308) | (find_latency.m) |  | diff(moving avg filt(EMG)) |  | 1st sample > M + N.*SD minus (arbitrary) 'magic number' | |
+|  | [Sollmann et al. (2017)](https://doi.org/10.1186/s12868-016-0321-4) |  |  |  |  |  |  |
+|  | Huang G and Mouraux A 2015 | | | Statistical measure, using 5SD threshold |  |  |  |  |
+|  | [Rábago et al. (2009)](https://doi.org/10.1016/j.clinph.2009.04.020) |  |  |  |  |  |  |
