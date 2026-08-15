@@ -8,5 +8,5 @@ The 'gold standard' or 'ground truth' has traditionally been a human observer's 
 
 | Method<br>Citation/Links | TMSMultiLab versions | Sample | Filtering | Windows | Detection principles | Notes |
 |-|-|-|-|-|-|-|
-| [Hodges & Bui 1996](https://doi.org/10.1016/s0013-4694(96)95190-5) |  | 300 trials postural task | 10-1000Hz; Low-pass: 10, 50, 500 | 10, 25, 50ms | 1x, 2x, 3xSD | 27 methods (3x3x3) |
+| [Hodges & Bui 1996](https://doi.org/10.1016/s0013-4694(96)95190-5) |  | 300 trials postural task | 10-1000Hz; Low-pass: 10, 50, 500 | 10, 25, 50ms | 1st sample > M+ (1,2,3)SD for 10/25/50ms | 27 methods (3x3x3) |
 |  |  |  |  |  |  |  |
