@@ -5,7 +5,7 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 ## Next Meeting
 | # | Date | Time | Topic(s) | Host(s) / Speaker(s) | Links |
 |-|-|-|-|-|-|
-| 20 | 25 September 2026 | 14:00 BST<br>(13:00 GMT) | RMT-Finder | Robert Hardwick | Invite<br><br>[Paper of the month] |
+| 20 | 25 September 2026 | 14:00 BST<br>(13:00 GMT) | [RMT-Finder](https://doi.org/10.1016/j.jneumeth.2026.110787) | [Robert Hardwick](https://orcid.org/0000-0002-1696-9321) | Invite<br><br>[Paper of the month] |
 
 ## Future Meetings
 | # | Date | Time | Topic(s) | Host(s) / Speaker(s) | Links |
