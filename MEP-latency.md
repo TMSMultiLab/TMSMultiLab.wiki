@@ -42,4 +42,4 @@ The following table lists algorithms in reverse date order, with sources, links 
 | [Sollmann et al. (2017)](https://doi.org/10.1186/s12868-016-0321-4) |  |  |  |  |  |  |
 | Huang G and Mouraux A 2015 |  |  |  |  | Statistical measure, using 5SD threshold |  |
 | [Rábago et al. (2009)](https://doi.org/10.1016/j.clinph.2009.04.020) |  |  |  |  |  |  |
-| CUSUM | | | | | | |
+| CUSUM | [MatLab](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Analysis/Matlab/MEP_onset_cusum.m) | | | | integrates EMG over  detection window, finds 1st sample > baseline M+N*SD | |
