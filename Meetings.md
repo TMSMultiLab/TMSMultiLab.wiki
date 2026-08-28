@@ -5,13 +5,13 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 ## Next Meeting
 | # | Date | Time | Topic(s) | Host(s) / Speaker(s) | Links |
 |-|-|-|-|-|-|
-| 20 | 25 September 2026 | 14:00 BST<br>(13:00 GMT) | [RMT-Finder](https://doi.org/10.1016/j.jneumeth.2026.110787) | [Robert Hardwick](https://orcid.org/0000-0002-1696-9321) | Invite<br><br>[Paper of the month] |
+| 20 | 25 September 2026 | 14:00 BST<br>(13:00 GMT) | [RMT-Finder](https://doi.org/10.1016/j.jneumeth.2026.110787) | [Robert Hardwick](https://orcid.org/0000-0002-1696-9321)<br><br>[Paper of the month] | Invite |
 
 ## Future Meetings
 | # | Date | Time | Topic(s) | Host(s) / Speaker(s) | Links |
 |-|-|-|-|-|-|
-| 21 | 30 October 2026 | | | Antonio Capozio | Invite<br><br>[Paper of the month] |
-| 22 | 27 November 2026 | | |  | Invite<br><br>[Paper of the month] |
+| 21 | 30 October 2026 | | | Antonio Capozio<br><br>[Paper of the month] | Invite |
+| 22 | 27 November 2026 | | | <br><br>[Paper of the month] | Invite |
 
 ## Alternative meeting times
 * shall we have occasional Eastern time meetings (e.g. 09:00 UTC)?
