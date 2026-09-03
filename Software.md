@@ -14,14 +14,14 @@ Closed-loop control aims to reduce the experimenter's input as much as possible 
 
 ## Stimulator control
 
-| Method | Toolbox | Function | Language | Hardware | Reference | Notes |
-| --- | --- | --- | --- | --- | --- | --- |
-| Coil positioning | NaviNIBS |  |  | Neuronavigation | [Cline et al. (2025)](https://doi.org/10.1088/1741-2552/adfab2) |  |
-| Coil positioning | StimTrack |  | C++ | Optical tracker | [Ambrosini et al. (2018)](https://doi.org/10.1016/j.jneumeth.2017.09.012) |  |
-| Stimulator control | MAGIC | BEST | Matlab | Magstim<br>Magventure | [Saatlou et al. (2018)](https://doi.org/10.1016/j.brs.2018.05.015) | [github](https://github.com/nigelrogasch/MAGIC/releases) |
-| Stimulator control | Magneto |  | Python | Magstim | [A Hurst, GitHub](https://github.com/a-hurst/magneto) |  |
-| Stimulator control | MagPy |  | Python | Magstim | [McNair (2017)](https://doi.org/10.1016/j.jneumeth.2016.11.006) |  |
-| Stimulator control |  |  | LabView | Magstim | [Sinclair et al. (2006)](https://doi.org/10.1016/j.jneumeth.2006.05.021) |  |
+| Method | Toolbox | Language | Hardware | Reference | Notes |
+| --- | --- | --- | --- | --- | --- |
+| Coil positioning | NaviNIBS |  | Neuronavigation | [Cline et al. (2025)](https://doi.org/10.1088/1741-2552/adfab2) |  |
+| Coil positioning | StimTrack | C++ | Optical tracker | [Ambrosini et al. (2018)](https://doi.org/10.1016/j.jneumeth.2017.09.012) |  |
+| Stimulator control | MAGIC | Matlab | Magstim<br>Magventure | [Saatlou et al. (2018)](https://doi.org/10.1016/j.brs.2018.05.015) | [github](https://github.com/nigelrogasch/MAGIC/releases) |
+| Stimulator control | Magneto | Python | Magstim | [A Hurst, GitHub](https://github.com/a-hurst/magneto) |  |
+| Stimulator control | MagPy | Python | Magstim | [McNair (2017)](https://doi.org/10.1016/j.jneumeth.2016.11.006) |  |
+| Stimulator control |  | LabView | Magstim | [Sinclair et al. (2006)](https://doi.org/10.1016/j.jneumeth.2006.05.021) |  |
 
 ## Threshold-hunting
 | Method | Toolbox | Function | Language | Hardware | Reference | Notes |
