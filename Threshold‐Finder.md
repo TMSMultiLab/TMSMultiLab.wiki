@@ -8,7 +8,7 @@ In principle, any signal conditioner (i.e., an EMG amplifier such as AD Instrume
 
 1. EMG data acquisition system (from which you can output real-time signal data to:)
 2. National Instruments data acquisition card with at least 2 anaologue and 2 digital channels
-3. Matlab (Version XX or higher)
+3. Matlab (Built in Version 2023a, but not tested yet)
 4. [MAGIC toolbox](https://github.com/nigelrogasch/MAGIC/releases)
 5. TMS system that can be controlled by the MAGIC toolbox (e.g., MagStim, DuoMag, Magventure)
 
