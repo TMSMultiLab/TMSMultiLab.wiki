@@ -1,0 +1,1 @@
+This set of tools automates the process of finding motor thresholds from TMS and EMG data.
