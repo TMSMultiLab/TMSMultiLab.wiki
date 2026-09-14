@@ -1,6 +1,6 @@
 The set of tools in the [Threshold-Finder](https://github.com/TheHandLab/TMSMultiLab/tree/main/Threshold-Finder) directory automates the process of finding [motor thresholds](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Thresholds) from TMS and EMG data.
 
-The first version uses a [National Instruments data acquisition card](https://www.ni.com/en/shop/hardware-portfolio/daq-sensor-io/multifunction-i-o.html) (NI-DAq) to read EMG data into Matlab, and controls a MagStim TMS system using a serial port (RS232) interface.
+The first version uses a [National Instruments data acquisition card](https://www.ni.com/en/shop/hardware-portfolio/daq-sensor-io/multifunction-i-o.html) (NI-DAq) to read EMG data into [Matlab](https://uk.mathworks.com/products/matlab.html), and controls a MagStim TMS system using a serial port ([RS232](https://en.wikipedia.org/wiki/RS-232)) interface.
 
 In principle, any signal conditioner (i.e., an EMG amplifier such as AD Instruments, BioPac, CED, Delsys or Digitimer) should be able to output voltage data to the NIDAq. The Matlab code then sets up communication with the NIDAq, controls the TMS Machine using the [MAGIC toolbox](https://github.com/nigelrogasch/MAGIC/releases), and runs one of several algorithms to find the motor threshold.
 
