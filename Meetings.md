@@ -10,7 +10,7 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 ## Future Meetings
 | # | Date | Time | Topic(s) | Host(s) / Speaker(s) | Links |
 |-|-|-|-|-|-|
-| 21 | 30 October 2026 | | | Antonio Capozio<br><br> | Invite |
+| 21 | 30 October 2026 | 16:00 BST<br>(15:00 GMT) | | Antonio Capozio<br><br> | Invite |
 | 22 | 27 November 2026 | | | <br><br> | Invite |
 | 23 | 29 January 2027 | | | <br><br> | Invite |
 
