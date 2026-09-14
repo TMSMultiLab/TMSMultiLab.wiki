@@ -11,4 +11,5 @@ In principle, any signal conditioner (i.e., an EMG amplifier such as AD Instrume
 3. Matlab (Built in Version 2023a, but not tested yet)
 4. [MAGIC toolbox](https://github.com/nigelrogasch/MAGIC/releases)
 5. TMS system that can be controlled by the MAGIC toolbox (e.g., MagStim, DuoMag, Magventure)
+6. Cables and other hardware to connect all these things
 
