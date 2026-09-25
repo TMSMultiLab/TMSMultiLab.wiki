@@ -8,7 +8,6 @@ Closed-loop control aims to reduce the experimenter's input as much as possible 
 
 | Reference | Tool | Language | Functions |
 |-|-|-|-|
-| [Boidequin et al., 2026](https://www.biorxiv.org/content/10.64898/2026.03.25.714235v1) | RMT-Finder | Signal | RMT relative frequency |
 | [Hassan et al., 2022](https://doi.org/10.1016/j.brs.2021.11.017) | BEST toolbox | Matlab | Multi: Hardware control, thresholds |
 | [Kaelin-Lang & Cohen, 2000](https://doi.org/10.1016/S0165-0270(00)00284-3) | | LabView | Multi: Thresholds, curve-fitting |
 
@@ -24,10 +23,11 @@ Closed-loop control aims to reduce the experimenter's input as much as possible 
 | Stimulator control |  | LabView | Magstim | [Sinclair et al. (2006)](https://doi.org/10.1016/j.jneumeth.2006.05.021) |  |
 
 ## Threshold-hunting
-| Method | Toolbox | Function | Language | Hardware | Reference | Notes |
-| --- | --- | --- | --- | --- | --- | --- |
-| Threshold-hunting | Stochastic Approximator of Motor Threshold (SAMT) |  |  |  | [Wang et al. (2025)](https://doi.org/10.1101/2025.06.03.25328918) |  |
-| Threshold-hunting | TMS motor threshold assessment tool<br>(MTAT 2.1) |  |  |  | [Awiszus & Borckardt (2018)](https://www.clinicalresearcher.org/software.htm) | PEST, MLE |
+| Tool | Language(s) | Hardware | Reference | Notes |
+| - | - | - | - | - |
+| RMT-Finder | Signal | CED / MagStim | [Boidequin et al., 2026](https://www.biorxiv.org/content/10.64898/2026.03.25.714235v1) | RMT relative frequency |
+| Stochastic Approximator of Motor Threshold (SAMT) |  |  | [Wang et al. (2025)](https://doi.org/10.1101/2025.06.03.25328918) |  |
+| TMS motor threshold assessment tool<br>(MTAT 2.1) |  |  | [Awiszus & Borckardt (2018)](https://www.clinicalresearcher.org/software.htm) | PEST, MLE |
 
 ## Neurophysiology & signal processing
 
