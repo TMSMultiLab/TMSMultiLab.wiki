@@ -5,13 +5,12 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 ## Next Meeting
 | # | Date | Time | Topic(s) | Host(s) / Speaker(s) | Links |
 |-|-|-|-|-|-|
-| 21 | 30 October 2026 | **16:00 GMT** | "Who is Afraid of Brain Stimulation? Acoustic Startle Contributes to Variability in Motor Evoked Potentials" | Antonio Capozio<br><br>[Edge Hill University](https://research.edgehill.ac.uk/en/persons/antonio-capozio/) | Invite |
+| 21 | 30 October 2026 | **16:00 GMT** | "Who is Afraid of Brain Stimulation? Acoustic Startle Contributes to Variability in Motor Evoked Potentials" | Antonio Capozio<br><br>[Edge Hill University](https://research.edgehill.ac.uk/en/persons/antonio-capozio/) | [Invite](https://github.com/orgs/TMSMultiLab/discussions/104) |
 
 ## Future Meetings
 | # | Date | Time | Topic(s) | Host(s) / Speaker(s) | Links |
 |-|-|-|-|-|-|
-
-| 22 | 27 November 2026 | | | <br><br> | Invite |
+| 22 | 27 November 2026 | 14:00 | BIDS-ifying my first dataset | Nick Holmes | Invite |
 | 23 | 29 January 2027 | | | <br><br> | Invite |
 
 ## Alternative meeting times
