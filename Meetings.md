@@ -5,12 +5,12 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 ## Next Meeting
 | # | Date | Time | Topic(s) | Host(s) / Speaker(s) | Links |
 |-|-|-|-|-|-|
-| 20 | 25 September 2026 | 14:00 BST<br>(13:00 GMT) | [RMT-Finder](https://doi.org/10.1016/j.jneumeth.2026.110787) | [Robert Hardwick](https://orcid.org/0000-0002-1696-9321) | [Invite](https://github.com/orgs/TMSMultiLab/discussions/101) |
+| 21 | 30 October 2026 | **16:00 GMT** | "Who is Afraid of Brain Stimulation? Acoustic Startle Contributes to Variability in Motor Evoked Potentials" | Antonio Capozio<br><br>[Edge Hill University](https://research.edgehill.ac.uk/en/persons/antonio-capozio/) | Invite |
 
 ## Future Meetings
 | # | Date | Time | Topic(s) | Host(s) / Speaker(s) | Links |
 |-|-|-|-|-|-|
-| 21 | 30 October 2026 | **16:00 GMT** | | Antonio Capozio<br><br> | Invite |
+
 | 22 | 27 November 2026 | | | <br><br> | Invite |
 | 23 | 29 January 2027 | | | <br><br> | Invite |
 
@@ -21,6 +21,7 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 ## Past Meetings
 | # | Date | Time | Topic(s) | Host(s) / Speaker(s) | Links |
 |-|-|-|-|-|-|
+| 20 | 25 September 2026 | 14:00 BST<br>(13:00 GMT) | [RMT-Finder](https://doi.org/10.1016/j.jneumeth.2026.110787) | [Robert Hardwick](https://orcid.org/0000-0002-1696-9321) | [Invite](https://github.com/orgs/TMSMultiLab/discussions/101) |
 | 19 | 10-12 August 2026 | | [**Hackathon!**](https://github.com/TMSMultiLab/TMSMultiLab/wiki/Hackathon2026) | (various) | |
 | 18 | 31 July 2026 | 14:00 BST<br>(13:00 GMT) | Cortical Mapping Techniques for Clinical Applications<br><br>Hackathon planning | Adam Shann<br><br>[Nick Holmes](https://github.com/TheHandLab) | [Invite](https://github.com/orgs/TMSMultiLab/discussions/63) |
 | 17 | 26 June 2026 | 14:00 BST<br>(13:00 GMT) | [Re-assessing the effects of rTMS: A meta-analysis](https://doi.org/10.1016/j.neubiorev.2026.106648)<br><br>[Gwynne et al. 2026](https://doi.org/10.1111/ejn.70548) | [Emir Yassi](https://scholar.google.com/citations?hl=en&user=cuGCMowAAAAJ)<br><br>[Louisa Gwynne](https://orcid.org/0009-0009-1594-8420) | [Invite](https://github.com/orgs/TMSMultiLab/discussions/62) |
