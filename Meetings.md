@@ -10,7 +10,6 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 ## Future Meetings
 | # | Date | Time | Topic(s) | Host(s) / Speaker(s) | Links |
 |-|-|-|-|-|-|
-
 | 23 | 29 January 2027 | | | <br><br> | Invite |
 | 24 | 26 February 2027 | | | <br><br> | Invite |
 | 25 | 26 March 2027 | | | <br><br> | Invite |
