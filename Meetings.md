@@ -13,7 +13,7 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 | - | December 2026 | - | Merry Christmas | 🎅 |  |
 | 23 | 29 January 2027 | | | <br><br> | Invite |
 | 24 | 26 February 2027 | | "Interhemispheric Connectivity in Preclinical Huntington’s Disease: Single and Paired-Pulse TMS" | [Eva Woods](https://www.mcmackinlab.com/people/eva-woods) | Invite |
-| 25 | 26 March 2027 | | | <br><br> | Invite |
+| 25 | 26 March 2027 | | (booked - waiting confirmation...) | <br><br> | Invite |
 
 ## Alternative meeting times
 * shall we have occasional Eastern time meetings (e.g. 09:00 UTC)?
