@@ -5,7 +5,7 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 ## Next Meeting
 | # | Date | Time | Topic(s) | Host(s) / Speaker(s) | Links |
 |-|-|-|-|-|-|
-| 22 | 27 November 2026 | 14:00 | BIDS-ifying my first dataset | Nick Holmes | [Invite](https://github.com/orgs/TMSMultiLab/discussions/105) |
+| 22 | 27 November 2026 | 14:00 | BIDS-ifying my first dataset | Nick Holmes | [Invite](https://github.com/orgs/TMSMultiLab/discussions/105)<br><br>[Presentation](https://github.com/TMSMultiLab/TMSMultiLab/blob/main/Meetings/2026_11_27_GitHub_TestData.pdf) |
 
 ## Future Meetings
 | # | Date | Time | Topic(s) | Host(s) / Speaker(s) | Links |
