@@ -15,10 +15,6 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 | 24 | 26 February 2027 | 14:00 GMT | "Interhemispheric Connectivity in Preclinical Huntington’s Disease: Single and Paired-Pulse TMS" | [Eva Woods](https://www.mcmackinlab.com/people/eva-woods) | Invite |
 | 25 | 26 March 2027 |14:00 GMT | The Non-Invasive Brain Stimulation Side Effect Scale (NIBS-SES) | [Max Kiebs](https://maximiliankiebs.de)<br><br> | Invite |
 
-## Alternative meeting times
-* shall we have occasional Eastern time meetings (e.g. 09:00 UTC)?
-* shall we have occasional Western time meetings (e.g. 17:00 UTC)?
-
 ## Past Meetings
 | # | Date | Time | Topic(s) | Host(s) / Speaker(s) | Links |
 |-|-|-|-|-|-|
