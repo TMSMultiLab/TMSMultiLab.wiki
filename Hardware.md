@@ -60,7 +60,7 @@ Many are available! The common shapes are round, figure-of-8, and double-cone.
 |Magventure|[MCF-125](https://magventure.com/products/mcf-125/)||Round|125mm|static cooling|
 |Magventure|[Cool-B65](https://magventure.com/products/cool-b65/)||Round|65mm|active cooling|
 |Magventure|[Cool-B65-co](https://magventure.com/products/cool-b65-co/)||Round|65mm|active cooling|
-|Magventure|[Cool-B70-2](https://magventure.com/products/cool-b70-2/)||Figure-8|70mm|active cooling|
+|Magventure|[Cool-B70](https://magventure.com/products/cool-b70/)||Figure-8|70mm|active cooling|
 |Magventure|[Cool-125](https://magventure.com/products/cool-125/)||Round|125mm|active cooling|
 |Magventure|[Cool-D-B80](https://magventure.com/products/cool-d-b80/)||Figure-8, 120°|80mm|active cooling|
 |Magventure|[MC-B65-HO-2](https://magventure.com/products/mc-b65-ho-2/)||Figure-8|65mm|Branding-Iron, 2m cable|
