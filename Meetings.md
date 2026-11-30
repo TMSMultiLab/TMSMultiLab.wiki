@@ -10,7 +10,7 @@ The schedule of meetings is below. Zoom links will be sent to members before the
 ## Future Meetings
 | # | Date | Time | Topic(s) | Host(s) / Speaker(s) | Links |
 |-|-|-|-|-|-|
-| 23 | 29 January 2027 | 14:00 GMT | TMS during sleep(!) | [Friederike Breuer](https://www.tobergmann.de/friederike-breuer/) | Invite |
+| 23.0 | 29 January 2027 | 14:00 GMT | TMS during sleep(!) | [Friederike Breuer](https://www.tobergmann.de/friederike-breuer/) | Invite |
 | 23.5 | 29 January 2027 | 14:30 GMT | Effects of caffeine on corticospinal excitability | [Elsa Greed](https://orcid.org/0009-0001-2087-2485) | Invite |
 | 24 | 26 February 2027 | 14:00 GMT | Interhemispheric Connectivity in Preclinical Huntington’s Disease: Single and Paired-Pulse TMS | [Eva Woods](https://www.mcmackinlab.com/people/eva-woods) | Invite |
 | 25 | 26 March 2027 |14:00 GMT | The Non-Invasive Brain Stimulation Side Effect Scale (NIBS-SES) | [Max Kiebs](https://maximiliankiebs.de)<br><br> | Invite |
