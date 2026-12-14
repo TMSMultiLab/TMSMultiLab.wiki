@@ -9,6 +9,11 @@ This section of the wiki summarises relationships between the body and the brain
 (data and code to follow...)
 
 
+## CMCT
+
+[Boothman et al. 2026](https://doi.org/10.1016/j.cnp.2026.11.001)
+
+
 ## Peripheral nerve stimulation
 Following electrical stimulation of a peripheral nerve (or skin), somatosensory evoked potentials (SEPs) can be measured at all levels of the nervous system, from the peripheral nerve up to the spine, brainstem, somatosensory cortex and beyond.
 
